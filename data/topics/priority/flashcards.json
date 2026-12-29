@@ -1,0 +1,544 @@
+[
+  {
+    "id": "priority-f001",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "front": "What does 'giving priority' (voorrang verlenen) mean?",
+    "back": "Letting the drivers concerned continue without hindrance. If they must brake or swerve because of you, you did not give priority.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "priority-f002",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "front": "Who is a 'driver' (bestuurder) in the Dutch rules?",
+    "back": "Every road user except pedestrians: motorists, cyclists, moped riders, tram drivers, horse riders, people leading animals.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "priority-f003",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "front": "A person pushes a bicycle across the road. Driver or pedestrian?",
+    "back": "Pedestrian. Pushing a bicycle or moped makes you a pedestrian; riding it makes you a driver.",
+    "tags": [
+      "definition",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f004",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "front": "In which order do you check who decides at a junction?",
+    "back": "1 instructions from an officer, 2 traffic lights, 3 signs and markings, 4 general rules.",
+    "tags": [
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "priority-f005",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "front": "Your light is green but you cannot clear the junction. What now?",
+    "back": "Wait before the junction. Drivers must not block a junction, green light or not.",
+    "tags": [
+      "blocking"
+    ]
+  },
+  {
+    "id": "priority-f006",
+    "topic": "priority",
+    "lesson": "priority-l02",
+    "front": "Equal junction: who goes first?",
+    "back": "Drivers from the right. Two exceptions: an unpaved road gives way to a paved road, and all drivers give way to a tram.",
+    "tags": [
+      "equal-junction"
+    ]
+  },
+  {
+    "id": "priority-f007",
+    "topic": "priority",
+    "lesson": "priority-l02",
+    "front": "Cyclist from the right at an equal junction: must a car wait?",
+    "back": "Yes. Priority to the right covers all drivers, also cyclists and moped riders (since 1 May 2001).",
+    "tags": [
+      "equal-junction",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "priority-f008",
+    "topic": "priority",
+    "lesson": "priority-l02",
+    "front": "T-junction without signs: does the road that ends have to give way?",
+    "back": "No. It is an equal junction: the driver from the right goes first, even when he must turn.",
+    "tags": [
+      "equal-junction",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f009",
+    "topic": "priority",
+    "lesson": "priority-l02",
+    "front": "A sand track meets an asphalt road, no signs. Who waits?",
+    "back": "The driver on the unpaved road, also when he comes from the right.",
+    "tags": [
+      "unpaved"
+    ]
+  },
+  {
+    "id": "priority-f010",
+    "topic": "priority",
+    "lesson": "priority-l02",
+    "front": "Is a brick (klinker) road a paved road?",
+    "back": "Yes. Bricks, asphalt and concrete are all paved. Brick against asphalt without signs is an equal junction.",
+    "tags": [
+      "unpaved",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f011",
+    "topic": "priority",
+    "lesson": "priority-l02",
+    "front": "Tram from the left at an equal junction: who goes first?",
+    "back": "The tram. At an equal junction all drivers give priority to a tram, from any direction.",
+    "tags": [
+      "tram"
+    ]
+  },
+  {
+    "id": "priority-f012",
+    "topic": "priority",
+    "lesson": "priority-l02",
+    "front": "Horse rider from the right at an equal junction: who goes first?",
+    "back": "The rider. A horse rider is a driver, so priority to the right applies.",
+    "tags": [
+      "equal-junction",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f013",
+    "topic": "priority",
+    "lesson": "priority-l02",
+    "front": "Pedestrian from the right, equal junction, no zebra crossing, you go straight on. Priority?",
+    "back": "No: he is not a driver. Never endanger him, and a blind person with a white cane always goes first.",
+    "tags": [
+      "pedestrian",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f014",
+    "topic": "priority",
+    "lesson": "priority-l03",
+    "front": "Yellow diamond versus triangle with a thick arrow: what is the difference?",
+    "back": "Yellow diamond: priority on the whole road until the end sign. Triangle: priority at the next junction only.",
+    "sign": "B1",
+    "tags": [
+      "signs",
+      "look-alike"
+    ]
+  },
+  {
+    "id": "priority-f015",
+    "topic": "priority",
+    "lesson": "priority-l03",
+    "front": "Give-way sign versus stop sign: what is the extra duty at the stop sign?",
+    "back": "A full stop before the stop line, always, even when the crossing road is empty. Then give priority.",
+    "sign": "B7",
+    "tags": [
+      "signs",
+      "stop-sign"
+    ]
+  },
+  {
+    "id": "priority-f016",
+    "topic": "priority",
+    "lesson": "priority-l03",
+    "front": "Shark's teeth without a sign: are they valid?",
+    "back": "Yes. Shark's teeth alone mean: give priority to drivers on the crossing road.",
+    "tags": [
+      "shark-teeth"
+    ]
+  },
+  {
+    "id": "priority-f017",
+    "topic": "priority",
+    "lesson": "priority-l03",
+    "front": "Traffic lights flash amber at a junction with shark's teeth. What applies?",
+    "back": "The signs and shark's teeth. Only working lights go above priority signs.",
+    "tags": [
+      "traffic-lights",
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "priority-f018",
+    "topic": "priority",
+    "lesson": "priority-l03",
+    "front": "Green light and a give-way sign on the same pole. Which one counts?",
+    "back": "The green light. Working traffic lights go above signs that regulate priority.",
+    "tags": [
+      "traffic-lights",
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "priority-f019",
+    "topic": "priority",
+    "lesson": "priority-l03",
+    "front": "A tram meets shark's teeth. Who waits?",
+    "back": "The tram. Its special priority exists only at equal junctions; signs, markings and lights bind tram drivers too.",
+    "tags": [
+      "tram",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f020",
+    "topic": "priority",
+    "lesson": "priority-l03",
+    "front": "Two drivers on opposite side roads both have shark's teeth. Who goes first between them?",
+    "back": "The signs do not decide that. Use the general rules: straight on before turning, short turn before long turn.",
+    "tags": [
+      "shark-teeth",
+      "turning"
+    ]
+  },
+  {
+    "id": "priority-f021",
+    "topic": "priority",
+    "lesson": "priority-l03",
+    "front": "Priority-junction triangle: how do you see where the side road is?",
+    "back": "The thin line shows it. Thin line on the left: side road from the left. On the right: from the right.",
+    "sign": "B4",
+    "tags": [
+      "signs",
+      "look-alike"
+    ]
+  },
+  {
+    "id": "priority-f022",
+    "topic": "priority",
+    "lesson": "priority-l04",
+    "front": "You turn left. An oncoming car goes straight on. Who goes first?",
+    "back": "The oncoming car. A driver who turns lets oncoming traffic on the same road go first.",
+    "tags": [
+      "turning"
+    ]
+  },
+  {
+    "id": "priority-f023",
+    "topic": "priority",
+    "lesson": "priority-l04",
+    "front": "You turn right. A cyclist beside you goes straight on. Who goes first?",
+    "back": "The cyclist. Traffic beside or close behind you on the same road that goes straight on goes first.",
+    "tags": [
+      "turning",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "priority-f024",
+    "topic": "priority",
+    "lesson": "priority-l04",
+    "front": "You turn left; an oncoming car turns right into the same road. Who goes first?",
+    "back": "The car that turns right. Short turn before long turn.",
+    "tags": [
+      "turning"
+    ]
+  },
+  {
+    "id": "priority-f025",
+    "topic": "priority",
+    "lesson": "priority-l04",
+    "front": "Do the turning rules also protect pedestrians?",
+    "back": "Yes, they speak of 'traffic'. A pedestrian who goes straight on along your road goes first when you turn, zebra crossing or not.",
+    "tags": [
+      "turning",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "priority-f026",
+    "topic": "priority",
+    "lesson": "priority-l04",
+    "front": "Does 'straight on before turning' work against a car from your right?",
+    "back": "No. It only applies on the same road. Against a driver from another road, signs or right before left decide.",
+    "tags": [
+      "turning",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f027",
+    "topic": "priority",
+    "lesson": "priority-l04",
+    "front": "At an equal junction a tram turns across your path; you go straight on. Who goes first?",
+    "back": "The tram. The turning rules do not apply to tram drivers, and drivers give priority to a tram.",
+    "tags": [
+      "turning",
+      "tram"
+    ]
+  },
+  {
+    "id": "priority-f028",
+    "topic": "priority",
+    "lesson": "priority-l04",
+    "front": "You turn left from a priority road. Oncoming traffic on that road goes straight on. Who goes first?",
+    "back": "The oncoming traffic. A priority road beats side roads; it does not switch off the turning rule.",
+    "tags": [
+      "turning",
+      "priority-road"
+    ]
+  },
+  {
+    "id": "priority-f029",
+    "topic": "priority",
+    "lesson": "priority-l05",
+    "front": "What is the one rule for all special manoeuvres?",
+    "back": "Let all other traffic go first, pedestrians included.",
+    "tags": [
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "priority-f030",
+    "topic": "priority",
+    "lesson": "priority-l05",
+    "front": "Name five special manoeuvres.",
+    "back": "Pulling away, reversing, making a U-turn, changing lanes, using an exit or entrance. Also: joining from or leaving through a slip lane.",
+    "tags": [
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "priority-f031",
+    "topic": "priority",
+    "lesson": "priority-l05",
+    "front": "A car leaves a petrol station on your right. Does it have priority from the right?",
+    "back": "No. It is leaving an exit, a special manoeuvre, and waits for all traffic.",
+    "tags": [
+      "exit",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f032",
+    "topic": "priority",
+    "lesson": "priority-l05",
+    "front": "How do you recognise an exit (uitrit)?",
+    "back": "The pavement or cycle track continues across it, the kerb stones slope, or it clearly leads only to a house, garage, car park or site.",
+    "tags": [
+      "exit"
+    ]
+  },
+  {
+    "id": "priority-f033",
+    "topic": "priority",
+    "lesson": "priority-l05",
+    "front": "You turn off the road into a driveway. A pedestrian walks along the pavement. Who goes first?",
+    "back": "The pedestrian. Driving into an entrance is a special manoeuvre too.",
+    "tags": [
+      "exit",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "priority-f034",
+    "topic": "priority",
+    "lesson": "priority-l05",
+    "front": "Does the sign 'end of erf' oblige you to give way?",
+    "back": "Not by itself. The exit construction at the end of nearly every erf does: then all other traffic goes first.",
+    "sign": "G6",
+    "tags": [
+      "erf",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f035",
+    "topic": "priority",
+    "lesson": "priority-l05",
+    "front": "A bus indicates to leave a bus stop. When must you let it pull away?",
+    "back": "Inside built-up areas only. Outside, the bus is simply pulling away and waits for you.",
+    "tags": [
+      "bus",
+      "scope"
+    ]
+  },
+  {
+    "id": "priority-f036",
+    "topic": "priority",
+    "lesson": "priority-l06",
+    "front": "Which rule in the law gives traffic on a roundabout priority?",
+    "back": "None. The give-way signs and shark's teeth at the entries do. Without them: right before left.",
+    "tags": [
+      "roundabout",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f037",
+    "topic": "priority",
+    "lesson": "priority-l06",
+    "front": "Roundabout without any signs or shark's teeth: who goes first?",
+    "back": "The driver who enters: he comes from the right of the traffic on the roundabout.",
+    "tags": [
+      "roundabout",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f038",
+    "topic": "priority",
+    "lesson": "priority-l06",
+    "front": "You leave a roundabout; a cyclist on its cycle lane stays on. Who goes first?",
+    "back": "The cyclist. Leaving is turning right: traffic beside you that goes straight on goes first.",
+    "tags": [
+      "roundabout",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "priority-f039",
+    "topic": "priority",
+    "lesson": "priority-l06",
+    "front": "Separate cycle track around a roundabout: who goes first where it crosses your exit?",
+    "back": "Read the shark's teeth. On your lane: the cyclists go first. On the cycle track: the cyclists wait.",
+    "tags": [
+      "roundabout",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "priority-f040",
+    "topic": "priority",
+    "lesson": "priority-l07",
+    "front": "For whom do you stop at a zebra crossing?",
+    "back": "Pedestrians and drivers of invalid carriages who are crossing or clearly about to cross.",
+    "tags": [
+      "zebra"
+    ]
+  },
+  {
+    "id": "priority-f041",
+    "topic": "priority",
+    "lesson": "priority-l07",
+    "front": "A cyclist rides across a zebra crossing. Protected by the zebra rule?",
+    "back": "No, a rider is a driver. If the person walks with the bicycle, he is a pedestrian, and then yes.",
+    "tags": [
+      "zebra",
+      "cyclist",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f042",
+    "topic": "priority",
+    "lesson": "priority-l07",
+    "front": "When is the zebra rule switched off for a pedestrian?",
+    "back": "When the pedestrian light is red or flashing amber, and when a priority vehicle with blue lights and siren approaches.",
+    "tags": [
+      "zebra",
+      "exception"
+    ]
+  },
+  {
+    "id": "priority-f043",
+    "topic": "priority",
+    "lesson": "priority-l07",
+    "front": "A blind person with a white cane with red rings wants to cross, no zebra crossing. Rule?",
+    "back": "Let him go first. This duty applies everywhere, and also for people who clearly have difficulty moving.",
+    "tags": [
+      "white-cane"
+    ]
+  },
+  {
+    "id": "priority-f044",
+    "topic": "priority",
+    "lesson": "priority-l07",
+    "front": "Must a tram stop for a pedestrian on a zebra crossing?",
+    "back": "Yes. The zebra rule applies to all drivers, tram drivers included.",
+    "tags": [
+      "zebra",
+      "tram",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f045",
+    "topic": "priority",
+    "lesson": "priority-l08",
+    "front": "What makes an emergency vehicle a priority vehicle?",
+    "back": "Blue flashing lights AND the two-tone siren, both on. One without the other is not enough.",
+    "tags": [
+      "priority-vehicle",
+      "definition"
+    ]
+  },
+  {
+    "id": "priority-f046",
+    "topic": "priority",
+    "lesson": "priority-l08",
+    "front": "Who must let a priority vehicle go first?",
+    "back": "All road users: drivers, tram drivers and pedestrians, whatever their light or sign says.",
+    "tags": [
+      "priority-vehicle"
+    ]
+  },
+  {
+    "id": "priority-f047",
+    "topic": "priority",
+    "lesson": "priority-l08",
+    "front": "An ambulance with signals is behind you at a red light. May you drive through red to make room?",
+    "back": "No. You make room within the rules. Only the driver of the priority vehicle may deviate from them.",
+    "tags": [
+      "priority-vehicle",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f048",
+    "topic": "priority",
+    "lesson": "priority-l08",
+    "front": "A military column or funeral procession crosses your path. What is forbidden?",
+    "back": "Cutting through it. Wait until the last vehicle has passed, also with green or on a priority road.",
+    "tags": [
+      "military-column",
+      "funeral-procession"
+    ]
+  },
+  {
+    "id": "priority-f049",
+    "topic": "priority",
+    "lesson": "priority-l08",
+    "front": "Does the first vehicle of a military column or funeral procession have priority?",
+    "back": "No. The first vehicle follows the normal rules. What the law forbids is cutting through.",
+    "tags": [
+      "military-column",
+      "trap"
+    ]
+  },
+  {
+    "id": "priority-f050",
+    "topic": "priority",
+    "lesson": "priority-l08",
+    "front": "Narrow passage: round sign with red border versus blue square sign, both with two arrows?",
+    "back": "Red circle: you wait for oncoming traffic. Blue square: oncoming drivers wait for you.",
+    "sign": "F5",
+    "tags": [
+      "signs",
+      "look-alike",
+      "narrow-road"
+    ]
+  }
+]

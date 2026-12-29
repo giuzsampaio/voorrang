@@ -1,0 +1,507 @@
+[
+  {
+    "id": "signs-f001",
+    "topic": "signs",
+    "lesson": "signs-l01",
+    "front": "Round sign with a red ring: which family?",
+    "back": "A ban or closed road.",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "signs-f002",
+    "topic": "signs",
+    "lesson": "signs-l01",
+    "front": "Triangle pointing down means?",
+    "back": "Give way. It is the triangle that orders, not only warns.",
+    "sign": "B6",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "signs-f003",
+    "topic": "signs",
+    "lesson": "signs-l01",
+    "front": "Plate with only a symbol: what does it mean?",
+    "back": "The sign applies only to those shown.",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "signs-f004",
+    "topic": "signs",
+    "lesson": "signs-l01",
+    "front": "Plate with 'uitgezonderd' and a symbol?",
+    "back": "The sign does not apply to those shown.",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "signs-f005",
+    "topic": "signs",
+    "lesson": "signs-l01",
+    "front": "Where does a zone sign end?",
+    "back": "At the matching end-of-zone sign, not at the next junction.",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "signs-f006",
+    "topic": "signs",
+    "lesson": "signs-l01",
+    "front": "Blue square with a number: limit or advice?",
+    "back": "Advisory speed. A legal limit has a red ring.",
+    "sign": "A4",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "signs-f007",
+    "topic": "signs",
+    "lesson": "signs-l01",
+    "front": "Officer, lights, signs, general rules: order?",
+    "back": "Officer first, then traffic lights, then signs and markings, then general rules.",
+    "tags": [
+      "basics"
+    ]
+  },
+  {
+    "id": "signs-f008",
+    "topic": "signs",
+    "lesson": "signs-l02",
+    "front": "C1 versus C2?",
+    "back": "C1: closed both ways. C2: no entry from this side; traffic may come towards you.",
+    "sign": "C1",
+    "tags": [
+      "closed-road"
+    ]
+  },
+  {
+    "id": "signs-f009",
+    "topic": "signs",
+    "lesson": "signs-l02",
+    "front": "Is a moped a motor vehicle?",
+    "back": "No. So a ban on motor vehicles does not stop mopeds.",
+    "sign": "C12",
+    "tags": [
+      "closed-road"
+    ]
+  },
+  {
+    "id": "signs-f010",
+    "topic": "signs",
+    "lesson": "signs-l02",
+    "front": "May a motorcycle pass the sign with only a car?",
+    "back": "Yes, without sidecar: the ban is for motor vehicles with more than two wheels.",
+    "sign": "C6",
+    "tags": [
+      "closed-road"
+    ]
+  },
+  {
+    "id": "signs-f011",
+    "topic": "signs",
+    "lesson": "signs-l02",
+    "front": "From which mass is a goods vehicle a lorry?",
+    "back": "More than 3,500 kg maximum permitted mass.",
+    "sign": "C7",
+    "tags": [
+      "closed-road"
+    ]
+  },
+  {
+    "id": "signs-f012",
+    "topic": "signs",
+    "lesson": "signs-l02",
+    "front": "Does a length limit count car and caravan separately?",
+    "back": "No. The combination counts, including the load.",
+    "sign": "C17",
+    "tags": [
+      "closed-road"
+    ]
+  },
+  {
+    "id": "signs-f013",
+    "topic": "signs",
+    "lesson": "signs-l02",
+    "front": "Arrowheads top and bottom in a red ring?",
+    "back": "Height limit. Arrowheads left and right show width.",
+    "sign": "C19",
+    "tags": [
+      "closed-road"
+    ]
+  },
+  {
+    "id": "signs-f014",
+    "topic": "signs",
+    "lesson": "signs-l02",
+    "front": "May you use a street with 'uitgezonderd bestemmingsverkeer' as a short cut?",
+    "back": "No. Only traffic with a destination there is excepted.",
+    "tags": [
+      "closed-road"
+    ]
+  },
+  {
+    "id": "signs-f015",
+    "topic": "signs",
+    "lesson": "signs-l03",
+    "front": "Under the general no-overtaking sign, may you overtake a moped?",
+    "back": "Yes. Mopeds are not motor vehicles.",
+    "sign": "F1",
+    "tags": [
+      "orders"
+    ]
+  },
+  {
+    "id": "signs-f016",
+    "topic": "signs",
+    "lesson": "signs-l03",
+    "front": "Who is banned by the sign with a red lorry?",
+    "back": "Lorry drivers: they may not overtake motor vehicles.",
+    "sign": "F3",
+    "tags": [
+      "orders"
+    ]
+  },
+  {
+    "id": "signs-f017",
+    "topic": "signs",
+    "lesson": "signs-l03",
+    "front": "F5 or F6: with which do you wait?",
+    "back": "F5, the round sign with the red ring. F6 gives you priority.",
+    "sign": "F5",
+    "tags": [
+      "orders"
+    ]
+  },
+  {
+    "id": "signs-f018",
+    "topic": "signs",
+    "lesson": "signs-l03",
+    "front": "Does the no U-turn sign ban a left turn?",
+    "back": "No. It only bans turning round.",
+    "sign": "F7",
+    "tags": [
+      "orders"
+    ]
+  },
+  {
+    "id": "signs-f019",
+    "topic": "signs",
+    "lesson": "signs-l03",
+    "front": "What does 'end of all restrictions' leave in place?",
+    "back": "General rules, such as the normal speed limit for the road.",
+    "sign": "F8",
+    "tags": [
+      "orders"
+    ]
+  },
+  {
+    "id": "signs-f020",
+    "topic": "signs",
+    "lesson": "signs-l03",
+    "front": "Fixed sign 100, electronic sign 70: your limit?",
+    "back": "70 km/h. The lowest limit applies.",
+    "tags": [
+      "orders"
+    ]
+  },
+  {
+    "id": "signs-f021",
+    "topic": "signs",
+    "lesson": "signs-l04",
+    "front": "E1 versus E2?",
+    "back": "E1: no parking. E2: no stopping at all.",
+    "sign": "E2",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "signs-f022",
+    "topic": "signs",
+    "lesson": "signs-l04",
+    "front": "Is waiting for a friend in the car parking?",
+    "back": "Yes. Only immediate boarding or alighting is not parking.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "signs-f023",
+    "topic": "signs",
+    "lesson": "signs-l04",
+    "front": "Which side does a no-stopping sign cover?",
+    "back": "The side of the road where it stands.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "signs-f024",
+    "topic": "signs",
+    "lesson": "signs-l04",
+    "front": "Arrive at 10:10: what may your parking disc show?",
+    "back": "10:30. You may round up to the next half hour or hour.",
+    "sign": "E10",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "signs-f025",
+    "topic": "signs",
+    "lesson": "signs-l04",
+    "front": "Where may you park in a parking disc zone?",
+    "back": "Only in marked parking places or at a blue line.",
+    "sign": "E10",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "signs-f026",
+    "topic": "signs",
+    "lesson": "signs-l04",
+    "front": "Red light, standing next to a no-stopping sign: offence?",
+    "back": "No. Standing still for traffic is not stopping.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "signs-f027",
+    "topic": "signs",
+    "lesson": "signs-l05",
+    "front": "Minimum design speed for motorway and main highway?",
+    "back": "Motorway: more than 60 km/h. Main highway: more than 50 km/h.",
+    "sign": "G1",
+    "tags": [
+      "areas"
+    ]
+  },
+  {
+    "id": "signs-f028",
+    "topic": "signs",
+    "lesson": "signs-l05",
+    "front": "Speed limit and parking in an erf?",
+    "back": "15 km/h. Park only in places marked P.",
+    "sign": "G5",
+    "tags": [
+      "areas"
+    ]
+  },
+  {
+    "id": "signs-f029",
+    "topic": "signs",
+    "lesson": "signs-l05",
+    "front": "Which cycle paths are compulsory?",
+    "back": "The round blue signs. The rectangular 'fietspad' sign is optional.",
+    "sign": "G11",
+    "tags": [
+      "areas"
+    ]
+  },
+  {
+    "id": "signs-f030",
+    "topic": "signs",
+    "lesson": "signs-l05",
+    "front": "Speed limit after the place name sign H1?",
+    "back": "50 km/h for motor vehicles, unless signed otherwise.",
+    "sign": "H1",
+    "tags": [
+      "areas"
+    ]
+  },
+  {
+    "id": "signs-f031",
+    "topic": "signs",
+    "lesson": "signs-l05",
+    "front": "Stopping ban around a pedestrian crossing?",
+    "back": "On it and within 5 metres.",
+    "sign": "L2",
+    "tags": [
+      "areas"
+    ]
+  },
+  {
+    "id": "signs-f032",
+    "topic": "signs",
+    "lesson": "signs-l05",
+    "front": "Stopping at an unmarked bus stop?",
+    "back": "Not within 12 metres, except to let passengers in or out.",
+    "tags": [
+      "areas"
+    ]
+  },
+  {
+    "id": "signs-f033",
+    "topic": "signs",
+    "lesson": "signs-l06",
+    "front": "Steam engine or fence: which has no barriers?",
+    "back": "The steam engine: level crossing without barriers.",
+    "sign": "J11",
+    "tags": [
+      "warnings"
+    ]
+  },
+  {
+    "id": "signs-f034",
+    "topic": "signs",
+    "lesson": "signs-l06",
+    "front": "Single or double cross at a crossing?",
+    "back": "Single: one track. Double: two or more tracks.",
+    "sign": "J13",
+    "tags": [
+      "warnings"
+    ]
+  },
+  {
+    "id": "signs-f035",
+    "topic": "signs",
+    "lesson": "signs-l06",
+    "front": "One bump or several on a warning sign?",
+    "back": "One: speed hump. Several: uneven road.",
+    "sign": "J38",
+    "tags": [
+      "warnings"
+    ]
+  },
+  {
+    "id": "signs-f036",
+    "topic": "signs",
+    "lesson": "signs-l06",
+    "front": "Warning of dangerous crossroads: do you get priority?",
+    "back": "No. Priority to the right still applies.",
+    "sign": "J8",
+    "tags": [
+      "warnings"
+    ]
+  },
+  {
+    "id": "signs-f037",
+    "topic": "signs",
+    "lesson": "signs-l06",
+    "front": "Plate '200 m' under a warning?",
+    "back": "The danger starts about 200 m ahead. Arrows would show a length.",
+    "tags": [
+      "warnings"
+    ]
+  },
+  {
+    "id": "signs-f038",
+    "topic": "signs",
+    "lesson": "signs-l07",
+    "front": "When may you cross a continuous centre line?",
+    "back": "When a broken line is on your side of it.",
+    "tags": [
+      "markings"
+    ]
+  },
+  {
+    "id": "signs-f039",
+    "topic": "signs",
+    "lesson": "signs-l07",
+    "front": "Continuous yellow line at the kerb?",
+    "back": "No stopping.",
+    "tags": [
+      "markings"
+    ]
+  },
+  {
+    "id": "signs-f040",
+    "topic": "signs",
+    "lesson": "signs-l07",
+    "front": "Broken yellow line at the kerb?",
+    "back": "No parking. Short stops are allowed.",
+    "tags": [
+      "markings"
+    ]
+  },
+  {
+    "id": "signs-f041",
+    "topic": "signs",
+    "lesson": "signs-l07",
+    "front": "BUS versus LIJNBUS?",
+    "back": "BUS: scheduled buses, coaches, trams. LIJNBUS: scheduled buses and trams only.",
+    "tags": [
+      "markings"
+    ]
+  },
+  {
+    "id": "signs-f042",
+    "topic": "signs",
+    "lesson": "signs-l07",
+    "front": "May you drive over a diagonally striped area?",
+    "back": "No. Narrow exceptions exist for rush-hour and bus lanes at junctions.",
+    "tags": [
+      "markings"
+    ]
+  },
+  {
+    "id": "signs-f043",
+    "topic": "signs",
+    "lesson": "signs-l07",
+    "front": "Yellow temporary and white lines disagree?",
+    "back": "Follow the yellow temporary markings.",
+    "tags": [
+      "markings"
+    ]
+  },
+  {
+    "id": "signs-f044",
+    "topic": "signs",
+    "lesson": "signs-l08",
+    "front": "When may you pass an amber light?",
+    "back": "Only when you cannot reasonably stop safely.",
+    "tags": [
+      "signals"
+    ]
+  },
+  {
+    "id": "signs-f045",
+    "topic": "signs",
+    "lesson": "signs-l08",
+    "front": "White arrow above a motorway lane?",
+    "back": "Warning that a red cross follows: change lane.",
+    "tags": [
+      "signals"
+    ]
+  },
+  {
+    "id": "signs-f046",
+    "topic": "signs",
+    "lesson": "signs-l08",
+    "front": "Flashing amber traffic lights: who has priority?",
+    "back": "Signs and markings decide; without them, the basic rules.",
+    "tags": [
+      "signals"
+    ]
+  },
+  {
+    "id": "signs-f047",
+    "topic": "signs",
+    "lesson": "signs-l08",
+    "front": "Officer with both arms stretched sideways: who stops?",
+    "back": "Traffic in front of and behind the officer.",
+    "tags": [
+      "signals"
+    ]
+  },
+  {
+    "id": "signs-f048",
+    "topic": "signs",
+    "lesson": "signs-l08",
+    "front": "Officer's flat hand moving up and down?",
+    "back": "Slow down.",
+    "tags": [
+      "signals"
+    ]
+  }
+]

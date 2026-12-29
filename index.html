@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Voorrang · Dutch driving theory</title>
+  <meta name="description" content="Unofficial study app for the Dutch car theory exam (CBR, category B) in English.">
+  <meta name="theme-color" content="#F8F5EE">
+  <meta name="color-scheme" content="light dark">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Voorrang">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='9.5' y='9.5' width='29' height='29' rx='5' transform='rotate(45 24 24)' fill='%23fff' stroke='%2314213A' stroke-width='2'/%3E%3Crect x='15' y='15' width='18' height='18' rx='2.5' transform='rotate(45 24 24)' fill='%23F7B500'/%3E%3Crect x='19.5' y='19.5' width='9' height='9' rx='1.5' transform='rotate(45 24 24)' fill='%23F26B21'/%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/overpass-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <script>
+    // Resolve the theme before first paint (no flash). Mirrors applyAppearance() in js/app.js.
+    (function () {
+      try {
+        var fx = /[?&]fixture=1/.test(location.search) || sessionStorage.getItem('voorrang:fixture') === '1';
+        var st = (JSON.parse(localStorage.getItem(fx ? 'voorrang:v1:fixture' : 'voorrang:v1') || '{}').settings) || {};
+        var theme = st.theme === 'light' || st.theme === 'dark' ? st.theme : (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+        if (st.reducedMotion) document.documentElement.dataset.motion = 'reduce';
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    })();
+  </script>
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#view">Skip to content</a>
+  <div id="app" class="app">
+    <header id="topbar" class="appbar" hidden></header>
+    <main id="view" class="view" tabindex="-1">
+      <div class="splash">
+        <div class="splash__inner">
+          <div class="brand">
+            <svg class="logo" viewBox="0 0 48 48" width="44" height="44" aria-hidden="true"><rect x="9.5" y="9.5" width="29" height="29" rx="5" transform="rotate(45 24 24)" fill="#fff" stroke="#14213A" stroke-width="2"/><rect x="15" y="15" width="18" height="18" rx="2.5" transform="rotate(45 24 24)" fill="#F7B500"/><rect x="19.5" y="19.5" width="9" height="9" rx="1.5" transform="rotate(45 24 24)" fill="#F26B21"/></svg>
+            <span class="brand__word">Voorrang</span>
+          </div>
+          <noscript>This app needs JavaScript. Please switch it on in your browser.</noscript>
+        </div>
+      </div>
+    </main>
+    <div id="dock" class="dock">
+      <div id="miniplayer"></div>
+      <nav id="nav" class="tabs" aria-label="Main" hidden></nav>
+    </div>
+  </div>
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>

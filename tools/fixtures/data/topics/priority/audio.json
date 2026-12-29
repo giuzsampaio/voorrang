@@ -1,0 +1,28 @@
+{
+  "topic": "priority",
+  "episodes": [
+    {
+      "id": "priority-a01",
+      "kind": "briefing",
+      "title": "Test episode",
+      "summary": "Short test.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Welcome back. Today, who goes first."
+        },
+        {
+          "v": "B",
+          "text": "Tell me."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Drivers from the right."
+        }
+      ]
+    }
+  ]
+}

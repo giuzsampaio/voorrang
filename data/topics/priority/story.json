@@ -1,0 +1,466 @@
+{
+  "topic": "priority",
+  "chapter": 2,
+  "title": "The Utrecht standoff",
+  "location": "Utrecht",
+  "teaser": "A quiet Utrecht street, no signs anywhere, and a cyclist called Sjoerd who is very sure of himself.",
+  "scenes": [
+    {
+      "id": "priority-s01",
+      "narration": [
+        "Truus, Annie's orange DAF 66, coughs her way into Utrecht. You are at the wheel. Annie sits beside you with an *appeltaart* tin on her lap. \"Today is priority,\" she says. \"Many people who already drive stumble here. It is not that they know less. They know something else.\" She points ahead. A narrow crossroads, brick paving, no signs, no paint. From your right comes a young man on a heavy delivery bicycle, whistling."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {},
+            "E": {},
+            "S": {},
+            "W": {}
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "N"
+            },
+            {
+              "id": "B",
+              "kind": "bicycle",
+              "from": "E",
+              "to": "W"
+            }
+          ],
+          "alt": "Crossroads without signs or markings. You (car A) come from the south and go straight on. Cyclist B comes from the east, your right, and goes straight on."
+        }
+      },
+      "choice": {
+        "prompt": "No signs, no markings. What do you do?",
+        "options": [
+          {
+            "text": "Drive on: a car goes before a bicycle.",
+            "correct": false,
+            "outcome": "The bicycle misses Truus by a few centimetres. At an equal junction every driver from the right goes first, and a cyclist is a driver."
+          },
+          {
+            "text": "Wait and let the cyclist go first.",
+            "correct": true,
+            "outcome": "The young man touches his cap and rides on. At an equal junction you give priority to all drivers from the right, cyclists and moped riders included."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s02",
+      "narration": [
+        "The cyclist stops anyway. \"Sjoerd,\" he says, and shakes your hand through the window. \"Courier. I was in the right, you know.\" Annie nods sadly. \"He usually is.\" Sjoerd rides along beside you to the next corner. There a side street ends at your road. It is a T-junction without signs. A small van waits in the side street on your right. It wants to turn left. You want to drive straight on."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {},
+            "E": {},
+            "S": {}
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "N"
+            },
+            {
+              "id": "B",
+              "kind": "van",
+              "from": "E",
+              "to": "S"
+            }
+          ],
+          "alt": "T-junction without signs. You (car A) come from the south and go straight on. Van B comes from the side road in the east, your right, and turns left towards the south."
+        }
+      },
+      "choice": {
+        "prompt": "Who goes first?",
+        "options": [
+          {
+            "text": "The van: it comes from your right.",
+            "correct": true,
+            "outcome": "The van turns in front of you. A T-junction without signs is an equal junction, so the driver from the right goes first, even from a road that ends."
+          },
+          {
+            "text": "You: your road goes on and his ends.",
+            "correct": false,
+            "outcome": "The van driver brakes hard and says something in pure Utrecht dialect. Dutch law has no rule that the road which ends must wait."
+          },
+          {
+            "text": "You: you go straight on and he turns.",
+            "correct": false,
+            "outcome": "Annie covers her eyes. Straight on goes before turning only for road users on the same road. The van is on another road, so right goes first."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s03",
+      "narration": [
+        "\"Trams next,\" says Annie, with real pleasure. You reach a crossroads near the station. There are no signs, no shark's teeth and no lights. A yellow and white tram rolls towards the junction from your left. Its driver does not look like a man who plans to stop. \"From the left,\" you say. \"So he waits for me.\" Annie opens the cake tin, looks inside, and closes it again. \"Are you sure?\""
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {},
+            "E": {},
+            "S": {},
+            "W": {}
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "N"
+            },
+            {
+              "id": "B",
+              "kind": "tram",
+              "from": "W",
+              "to": "E"
+            }
+          ],
+          "alt": "Crossroads without signs, markings or lights. You (car A) come from the south and go straight on. Tram B comes from the west, your left, and goes straight on."
+        }
+      },
+      "choice": {
+        "prompt": "A tram from the left at an equal junction. What now?",
+        "options": [
+          {
+            "text": "Let the tram go first.",
+            "correct": true,
+            "outcome": "The tram passes with a friendly bell. At an equal junction all drivers give priority to a tram, from the left, from the right, and also when it turns."
+          },
+          {
+            "text": "Drive on: it comes from your left.",
+            "correct": false,
+            "outcome": "The bell is not friendly at all. A tram is the written exception to right goes first. Only signs, shark's teeth or lights can take its priority away."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s04",
+      "narration": [
+        "A wider road. White triangles are painted across your lane, and there is a triangle sign with its point down. You slow down. Annie tells you about the shark's teeth. \"They point at the one who must wait. They work even when some clever student has stolen the sign.\" On the crossing road, a moped approaches from the left. From the right, far away, you see nothing yet. The moped rider is looking at his phone holder, not at you."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {
+              "signs": [
+                "B6"
+              ],
+              "sharkTeeth": true
+            },
+            "S": {
+              "signs": [
+                "B6"
+              ],
+              "sharkTeeth": true
+            },
+            "W": {
+              "priority": true
+            },
+            "E": {
+              "priority": true
+            }
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "N"
+            },
+            {
+              "id": "B",
+              "kind": "moped",
+              "from": "W",
+              "to": "E"
+            }
+          ],
+          "alt": "Crossroads. You (car A) come from the south, with a give-way sign and shark's teeth. Moped B comes from the west, your left, on the priority road and goes straight on."
+        }
+      },
+      "choice": {
+        "prompt": "You have shark's teeth. The moped comes from your left.",
+        "options": [
+          {
+            "text": "Drive on: traffic from the left waits.",
+            "correct": false,
+            "outcome": "The moped swerves around your bumper. Signs and markings go above right goes first. With shark's teeth you wait for all drivers on the crossing road."
+          },
+          {
+            "text": "Wait until the moped has passed.",
+            "correct": true,
+            "outcome": "The moped buzzes past. Shark's teeth and the give-way sign mean: give priority to drivers on the crossing road, from both sides."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s05",
+      "narration": [
+        "Lunch is a bag of warm *stroopwafels*. Then comes the part Annie calls the graveyard of foreign licences. You want to turn right. A red cycle track runs beside your lane, and Sjoerd is back on it, just behind your right shoulder, riding straight on. Your light is green. So is his. \"Green for me,\" you say, and your hand is already on the steering wheel. Annie says nothing. That is worse than anything she could say."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "S": {
+              "light": "green"
+            },
+            "N": {
+              "light": "green"
+            },
+            "E": {
+              "light": "red"
+            },
+            "W": {
+              "light": "red"
+            }
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "E"
+            },
+            {
+              "id": "B",
+              "kind": "bicycle",
+              "from": "S",
+              "to": "N"
+            }
+          ],
+          "alt": "Crossroads with traffic lights; your light is green. You (car A) come from the south and turn right. Cyclist B comes from the south too, on your right, and goes straight on."
+        }
+      },
+      "choice": {
+        "prompt": "You turn right, Sjoerd goes straight on. Who goes first?",
+        "options": [
+          {
+            "text": "Look over your shoulder and let Sjoerd pass.",
+            "correct": true,
+            "outcome": "Sjoerd waves without looking back. When you turn, traffic beside or close behind you on the same road that goes straight on goes first, also with green."
+          },
+          {
+            "text": "Indicate and turn: he can see your light.",
+            "correct": false,
+            "outcome": "Sjoerd stops with his front wheel against your door. An indicator tells others your plan. It gives you no priority over traffic that goes straight on."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s06",
+      "narration": [
+        "In a residential street you come to the end of an *erf*, a home zone. You have been creeping past flower pots and chalk drawings. Ahead is a normal street, but the pavement of that street runs straight across your way out, with sloping kerb stones on both sides. A car comes from your left. You are coming from its right, you think. Annie starts to hum."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "W": {},
+            "E": {},
+            "S": {
+              "surface": "exit",
+              "signs": [
+                "G6"
+              ]
+            }
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "E"
+            },
+            {
+              "id": "B",
+              "kind": "car",
+              "from": "W",
+              "to": "E"
+            }
+          ],
+          "alt": "You (car A) leave a home zone through an exit construction, where the pavement continues across. Car B comes from the west, your left, on the street."
+        }
+      },
+      "choice": {
+        "prompt": "You leave through an exit construction. Who goes first?",
+        "options": [
+          {
+            "text": "You: the car from the left must wait.",
+            "correct": false,
+            "outcome": "The other driver stands on his horn. The pavement runs across your road, so you are leaving an exit. That is a special manoeuvre and you wait for everyone."
+          },
+          {
+            "text": "All other traffic, pedestrians included.",
+            "correct": true,
+            "outcome": "You let the car and a woman with a pushchair go first. Leaving an exit is a special manoeuvre: all traffic on the road and the pavement goes before you."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s07",
+      "narration": [
+        "A roundabout on the edge of town. Every entry has shark's teeth. You wait, you enter, you drive round, you indicate right. \"Beautiful,\" says Annie. At your exit there is a zebra crossing, and a man with a dog stands at the kerb, one foot lifted. Behind you a taxi is very close. The man has not yet touched the white stripes. The taxi driver hopes that you will keep going."
+      ],
+      "media": {
+        "scene": {
+          "center": "roundabout",
+          "arms": {
+            "N": {
+              "signs": [
+                "B6"
+              ],
+              "sharkTeeth": true
+            },
+            "E": {
+              "signs": [
+                "B6"
+              ],
+              "sharkTeeth": true,
+              "zebra": true
+            },
+            "S": {
+              "signs": [
+                "B6"
+              ],
+              "sharkTeeth": true
+            },
+            "W": {
+              "signs": [
+                "B6"
+              ],
+              "sharkTeeth": true
+            }
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "E"
+            },
+            {
+              "id": "B",
+              "kind": "pedestrian",
+              "cross": "E",
+              "walk": "N"
+            }
+          ],
+          "alt": "Roundabout. You (car A) leave at the eastern exit. Pedestrian B is about to step onto the zebra crossing across that exit."
+        }
+      },
+      "choice": {
+        "prompt": "He is about to step onto the zebra crossing. What do you do?",
+        "options": [
+          {
+            "text": "Stop before the crossing and let him cross.",
+            "correct": true,
+            "outcome": "The man nods, the dog does not. Drivers must let pedestrians go first who are crossing or are clearly about to cross a zebra crossing."
+          },
+          {
+            "text": "Drive on: he is not on the stripes yet.",
+            "correct": false,
+            "outcome": "The man steps back in fright. You do not wait for his foot to touch the paint. Being clearly about to cross is enough."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s08",
+      "narration": [
+        "Late afternoon. Your light turns green. From the right you hear a two-tone siren and see blue light flashing against the shop windows. A fire engine is coming fast towards the red light on the crossing road. \"I have green,\" you say slowly. You already know that this is not the whole story. Annie holds the cake tin with both hands, to be safe."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "S": {
+              "light": "green"
+            },
+            "N": {
+              "light": "green"
+            },
+            "E": {
+              "light": "red"
+            },
+            "W": {
+              "light": "red"
+            }
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "N"
+            },
+            {
+              "id": "B",
+              "kind": "fire",
+              "from": "E",
+              "to": "W",
+              "signals": true
+            }
+          ],
+          "alt": "Crossroads with lights. You (car A) have green. Fire engine B comes from your right with blue lights and siren, against a red light."
+        }
+      },
+      "choice": {
+        "prompt": "Green for you, blue lights and siren from the right.",
+        "options": [
+          {
+            "text": "Drive on: the fire engine has red.",
+            "correct": false,
+            "outcome": "The fire engine stops with a long blast of its horn. All road users must let a priority vehicle go first, also when their own light is green."
+          },
+          {
+            "text": "Wait and let the fire engine pass.",
+            "correct": true,
+            "outcome": "It roars through. Blue flashing lights together with the two-tone siren make it a priority vehicle, and its driver may pass red when the job requires it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s09",
+      "narration": [
+        "On the way out of Utrecht you give Annie a summary. Officer, lights, signs, rules. Right goes first, except for sand and trams. Turning waits for straight on. Exits wait for everyone. Annie listens to the end, then cuts a very thin slice of *appeltaart* and hands it to you. \"That is not winning,\" she says. \"That is a sample.\" Sjoerd rides past, takes a second slice through the window, and is technically in the right: she did offer."
+      ]
+    }
+  ],
+  "debrief": [
+    "Work from the top: instructions, traffic lights, signs and markings, then the general rules.",
+    "Equal junction: drivers from the right go first, cyclists too. Unpaved waits for paved, everyone waits for the tram.",
+    "When you turn, traffic on the same road that goes straight on goes first, pedestrians included. Trams are not bound by turning rules.",
+    "Exits and other special manoeuvres wait for all traffic.",
+    "Zebra crossings count from the moment someone is clearly about to cross. Blue lights plus siren beat your green light."
+  ]
+}

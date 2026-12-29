@@ -1,0 +1,735 @@
+{
+  "topic": "basics",
+  "title": "Road users, road layout & positioning",
+  "intro": "The words and places in this topic decide many questions in every other topic. Know who counts as a driver and which strip of road is whose.",
+  "lessons": [
+    {
+      "id": "basics-l01",
+      "title": "Who is who on the road",
+      "minutes": 5,
+      "summary": "Every road user except a pedestrian is a driver.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Many exam questions turn on one word. Dutch traffic law gives words a fixed meaning, and that meaning is often wider or narrower than in daily English.\n\nStart with the widest group. A **road user** is anyone who takes part in traffic: pedestrians, cyclists, moped riders, people in cars and trams, horse riders, people leading cattle and drivers of wagons."
+        },
+        {
+          "type": "rule",
+          "title": "Driver",
+          "md": "A **driver** is every road user **except** a pedestrian. A cyclist, a horse rider, a tram driver and a farmer leading cows are all drivers.",
+          "ref": "RVV 1990 art. 1"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Word",
+            "What it includes",
+            "What it leaves out"
+          ],
+          "rows": [
+            [
+              "Road user",
+              "Everyone in traffic",
+              "Nobody"
+            ],
+            [
+              "Driver",
+              "All road users except pedestrians",
+              "Pedestrians"
+            ],
+            [
+              "Vehicle",
+              "Bicycles, mopeds, invalid carriages, motor vehicles, trams, wagons",
+              "Horses and other animals"
+            ],
+            [
+              "Motor vehicle",
+              "Cars, motorcycles, lorries, buses",
+              "Trams, mopeds, e-bikes up to 25 km/h, invalid carriages"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "When you are a pedestrian",
+          "md": "Pedestrian rules apply to someone who **pushes** a bicycle or moped, to people on skates, and to drivers of invalid carriages on the pavement or on a pedestrian crossing.",
+          "ref": "RVV 1990 art. 2"
+        },
+        {
+          "type": "trap",
+          "title": "Driver does not mean motorist",
+          "md": "When a rule says \"drivers\", for example priority to the right, it includes cyclists and horse riders. When it says \"road users\", it also includes pedestrians. When it says \"motor vehicles\", it leaves out mopeds.",
+          "trap": "driver-vs-road-user"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Walk it, and you are a walker.** Get off and push: you are a pedestrian. Get on and ride: you are a driver again."
+        },
+        {
+          "type": "abroad",
+          "md": "In many countries \"driver\" means the person at a steering wheel. Forget that here."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "weggebruiker",
+              "en": "road user"
+            },
+            {
+              "nl": "bestuurder",
+              "en": "driver: any road user except a pedestrian"
+            },
+            {
+              "nl": "voetganger",
+              "en": "pedestrian"
+            },
+            {
+              "nl": "motorvoertuig",
+              "en": "motor vehicle"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "basics-q001",
+        "basics-q002",
+        "basics-q003",
+        "basics-q004",
+        "basics-q005",
+        "basics-q007",
+        "basics-q008",
+        "basics-q011"
+      ]
+    },
+    {
+      "id": "basics-l02",
+      "title": "Mopeds, e-bikes and small vehicles",
+      "minutes": 5,
+      "summary": "The plate colour and the path sign decide where a two-wheeler rides.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Several things look like a scooter or a bicycle but are different in law. Learn to tell them apart, because their place on the road and their speed differ."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Type",
+            "Plate",
+            "Built for",
+            "Where"
+          ],
+          "rows": [
+            [
+              "E-bike (pedal help)",
+              "None",
+              "25 km/h",
+              "Like a bicycle"
+            ],
+            [
+              "*Snorfiets* (light moped)",
+              "Blue",
+              "25 km/h",
+              "Mostly like a bicycle"
+            ],
+            [
+              "*Bromfiets* (moped)",
+              "Yellow",
+              "45 km/h",
+              "Cycle/moped path, else carriageway"
+            ],
+            [
+              "Speed pedelec",
+              "Yellow",
+              "45 km/h",
+              "Like a moped"
+            ],
+            [
+              "*Brommobiel* (microcar)",
+              "Yellow",
+              "45 km/h",
+              "Carriageway, like a car"
+            ]
+          ]
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "G11",
+            "G12a",
+            "G13"
+          ],
+          "md": "**G11** mandatory cycle path: cyclists and light mopeds. **G12a** cycle/moped path: mopeds use it too. **G13** optional path: cyclists may use it; a light moped with a petrol engine only with the engine off."
+        },
+        {
+          "type": "rule",
+          "title": "Speeds and helmets",
+          "md": "A moped may ride 45 km/h on the carriageway. On a cycle/moped path the limit is 30 km/h inside a built-up area and 40 km/h outside. A helmet is compulsory for moped, speed pedelec and, since 1 January 2023, light moped riders.",
+          "ref": "RVV 1990 art. 20, 21 and 60"
+        },
+        {
+          "type": "rule",
+          "title": "Invalid carriages",
+          "md": "Drivers of invalid carriages may choose pavement, footpath, cycle path, cycle/moped path or carriageway. On the pavement the limit is 6 km/h.",
+          "ref": "RVV 1990 art. 7 and 20"
+        },
+        {
+          "type": "trap",
+          "title": "A sub-plate can move the light moped",
+          "md": "In some places a sub-plate under the cycle path sign sends light mopeds to the carriageway. Read what is under the sign.",
+          "trap": "exception-word"
+        },
+        {
+          "type": "text",
+          "md": "Ask two questions in the exam: **what is it**, and **which path or road is it on**? The plate answers the first. Blue means light moped, yellow means moped, speed pedelec or microcar. An e-bike with pedal help up to 25 km/h has no plate at all and follows every rule for bicycles.\n\nAs a car driver this matters because you must know where these road users will appear: beside you on a cycle path, or right in front of you on the carriageway."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "bromfiets",
+              "en": "moped with a yellow plate"
+            },
+            {
+              "nl": "snorfiets",
+              "en": "light moped with a blue plate"
+            },
+            {
+              "nl": "brommobiel",
+              "en": "microcar"
+            },
+            {
+              "nl": "fietspad",
+              "en": "cycle path"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "basics-q012",
+        "basics-q013",
+        "basics-q015",
+        "basics-q016",
+        "basics-q017",
+        "basics-q018",
+        "basics-q019",
+        "basics-q021"
+      ]
+    },
+    {
+      "id": "basics-l03",
+      "title": "The parts of the road",
+      "minutes": 5,
+      "summary": "Know which strip is meant for whom before you touch a line.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The **road** is everything, including paths and verges. The **carriageway** (*rijbaan*) is the part for vehicles. A **lane** (*rijstrook*) is one strip of the carriageway, wide enough for a car.\n\nA **cycle lane** is painted on the carriageway with a bicycle symbol. A **cycle path** is separate from the carriageway."
+        },
+        {
+          "type": "rule",
+          "title": "Cycle lanes",
+          "md": "**Continuous line:** only cyclists, light mopeds and invalid carriages. **Broken line:** others may use it if they do not hinder cyclists. Never stop in a cycle lane.",
+          "ref": "RVV 1990 art. 10, 23 and 76"
+        },
+        {
+          "type": "rule",
+          "title": "Bus lanes",
+          "md": "**BUS:** scheduled buses, coaches and trams. **LIJNBUS:** only scheduled buses and trams. Taxis and others need a sign that allows them.",
+          "ref": "RVV 1990 art. 81"
+        },
+        {
+          "type": "rule",
+          "title": "People on foot and on horseback",
+          "md": "Pedestrians use the pavement or footpath; if there is none, the cycle path; then the verge or edge of the carriageway. Riders use the bridle path, else the verge or carriageway.",
+          "ref": "RVV 1990 art. 4 and 8"
+        },
+        {
+          "type": "text",
+          "md": "The **hard shoulder** (*vluchtstrook*) is for emergencies only. On some motorways it opens as a **rush-hour lane** (*spitsstrook*), shown by signs above or beside the road."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "C23-01",
+            "C23-03"
+          ],
+          "md": "Rush-hour lane open, and rush-hour lane closed."
+        },
+        {
+          "type": "trap",
+          "title": "Lane or path",
+          "md": "A cycle *lane* is part of the carriageway, a cycle *path* is not. A question about one does not answer the other.",
+          "trap": "who-is-who"
+        },
+        {
+          "type": "text",
+          "md": "Look at the picture strip by strip: pavement, cycle path, verge, lanes, lines. Exam pictures often hang on one small detail, such as whether a line beside the bicycle symbol is **broken** or **continuous**, or which word is painted in the bus lane.\n\nPeople with skates and other aids that are not vehicles may use the cycle path or the pavement. Drivers of cars and motorcycles do not get the verge as an extra lane: they drive on the carriageway."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "rijbaan",
+              "en": "carriageway"
+            },
+            {
+              "nl": "rijstrook",
+              "en": "traffic lane"
+            },
+            {
+              "nl": "fietsstrook",
+              "en": "cycle lane"
+            },
+            {
+              "nl": "berm",
+              "en": "verge"
+            },
+            {
+              "nl": "vluchtstrook",
+              "en": "hard shoulder"
+            },
+            {
+              "nl": "spitsstrook",
+              "en": "rush-hour lane"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "basics-q025",
+        "basics-q026",
+        "basics-q027",
+        "basics-q028",
+        "basics-q029",
+        "basics-q033",
+        "basics-q035",
+        "basics-q036"
+      ]
+    },
+    {
+      "id": "basics-l04",
+      "title": "Keep right, queues and merging",
+      "minutes": 4,
+      "summary": "Keep as far right as you can unless you have a reason.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Your normal place is on the right. You leave it to overtake, to pre-sort, in a queue or on a roundabout. This also applies in town: there is no free choice of lane."
+        },
+        {
+          "type": "rule",
+          "title": "Keep right",
+          "md": "Drivers must keep as far to the right as possible. In a queue on a carriageway with several lanes your way you need not, and you may pass on the right.",
+          "ref": "RVV 1990 art. 3 and 13"
+        },
+        {
+          "type": "rule",
+          "title": "Arrows and junctions",
+          "md": "At a junction you must follow the arrow of your lane. Never drive onto a junction if you cannot get off it, even on green.",
+          "ref": "RVV 1990 art. 14 and 78"
+        },
+        {
+          "type": "rule",
+          "title": "Lines and striped areas",
+          "md": "Do not cross a continuous line. With a double line you may cross only from the broken side. Do not drive on striped areas or dividers.",
+          "ref": "RVV 1990 art. 76 and 77"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "L5"
+          ],
+          "md": "Your lane is ending. Use it until it ends, then take turns (*ritsen*, zip merging)."
+        },
+        {
+          "type": "trap",
+          "title": "Zipping gives no right",
+          "md": "Zipping is polite and helps the queue, but the law still says that the driver who changes lanes gives way.",
+          "trap": "priority-illusion"
+        },
+        {
+          "type": "abroad",
+          "md": "Some countries let you stay in any lane in town. Here you move back to the right when it is free."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Right unless there is a reason:** overtake, pre-sort, queue, roundabout."
+        },
+        {
+          "type": "text",
+          "md": "Keeping right is not about your speed. Even if you drive at the limit, you move back when the right lane is free. In a **queue** things change: you may stay where you are, and the right lane may move faster than the left one.\n\nWhen lanes split before a junction, look early at the arrows and the signs above the road. Choose your lane while the lines are still broken. Too late? Do not swerve across a continuous line: follow your lane and find another way."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "file",
+              "en": "traffic jam or queue"
+            },
+            {
+              "nl": "ritsen",
+              "en": "zip merging"
+            },
+            {
+              "nl": "voorsorteren",
+              "en": "get into the correct lane or position"
+            },
+            {
+              "nl": "rijstrook",
+              "en": "lane"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "basics-q037",
+        "basics-q038",
+        "basics-q039",
+        "basics-q040",
+        "basics-q041",
+        "basics-q042",
+        "basics-q043",
+        "basics-q047"
+      ]
+    },
+    {
+      "id": "basics-l05",
+      "title": "Turning, signalling and roundabouts",
+      "minutes": 5,
+      "summary": "Take up your position early, signal, and pick your lane before the roundabout.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A good turn starts well before the junction: mirrors, blind spot, signal, position."
+        },
+        {
+          "type": "rule",
+          "title": "Where to be",
+          "md": "**Right turn:** move to the right side as soon as possible. **Left turn:** move close to the middle of the road. **Left turn on a one-way road:** keep as far left as possible.",
+          "ref": "RVV 1990 art. 17"
+        },
+        {
+          "type": "rule",
+          "title": "Signal",
+          "md": "Signal when you turn, change lanes, move sideways, pull away, overtake, and join or leave a main carriageway.",
+          "ref": "RVV 1990 art. 17 and 55"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "D1",
+            "D2",
+            "D5"
+          ],
+          "md": "**D1** roundabout, follow the arrows (anticlockwise). **D2** pass on the side shown. **D5** turn the way shown."
+        },
+        {
+          "type": "rule",
+          "title": "Roundabouts",
+          "md": "On a roundabout you may use a lane other than the right one and pass on the right. Signal right when you leave.",
+          "ref": "RVV 1990 art. 47, 48 and 55"
+        },
+        {
+          "type": "text",
+          "md": "A **turbo roundabout** has separate lanes with continuous or raised lines. Choose your lane before you enter and stay in it."
+        },
+        {
+          "type": "trap",
+          "title": "D2 is not D5",
+          "md": "A diagonal arrow on a traffic island means pass that side. It does not make you turn.",
+          "trap": "sign-lookalike"
+        },
+        {
+          "type": "abroad",
+          "md": "Coming from left-hand traffic? Roundabouts here go anticlockwise. Coming from free-for-all roundabouts? Do not cross continuous lines."
+        },
+        {
+          "type": "text",
+          "md": "The reason behind the positions is simple. A car that is well to the right before a right turn leaves no surprise gap for a cyclist. A car that waits close to the middle before a left turn lets others pass on the right.\n\nYou may pass a driver on the right when that driver has moved to the left and signals left. Signals do not give you any priority: they only tell others what you plan to do.\n\nOn a roundabout with two lanes, watch for drivers in the inner lane who cross your lane to leave."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "rotonde",
+              "en": "roundabout"
+            },
+            {
+              "nl": "richtingaanwijzer",
+              "en": "indicator"
+            },
+            {
+              "nl": "eenrichtingsweg",
+              "en": "one-way road"
+            },
+            {
+              "nl": "afslaan",
+              "en": "to turn off"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "basics-q048",
+        "basics-q049",
+        "basics-q050",
+        "basics-q051",
+        "basics-q053",
+        "basics-q055",
+        "basics-q057",
+        "basics-q058"
+      ]
+    },
+    {
+      "id": "basics-l06",
+      "title": "What beats what",
+      "minutes": 4,
+      "summary": "Officer, then lights, then signs, then general rules.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Two instructions often clash on purpose in exam pictures. There is a fixed order."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Rank",
+            "What",
+            "Beats"
+          ],
+          "rows": [
+            [
+              "1",
+              "Instructions from authorised persons",
+              "Everything below"
+            ],
+            [
+              "2",
+              "Traffic lights",
+              "Priority signs"
+            ],
+            [
+              "3",
+              "Traffic signs and markings",
+              "General rules"
+            ],
+            [
+              "4",
+              "General rules, such as priority to the right",
+              "Nothing above"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Instructions",
+          "md": "Follow police officers, military police and recognisable traffic controllers. Their instruction beats lights, signs and rules. This is for all road users.",
+          "ref": "RVV 1990 art. 82 to 84"
+        },
+        {
+          "type": "rule",
+          "title": "Lights, signs, temporary marks",
+          "md": "Traffic lights beat priority signs. Signs beat general rules. Temporary road markings, usually yellow, beat the normal markings when they clash.",
+          "ref": "RVV 1990 art. 63, 63a and 64"
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {
+                "light": "flashing-amber"
+              },
+              "E": {
+                "light": "flashing-amber"
+              },
+              "S": {
+                "light": "flashing-amber",
+                "signs": [
+                  "B6"
+                ],
+                "sharkTeeth": true
+              },
+              "W": {
+                "light": "flashing-amber"
+              }
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "N"
+              },
+              {
+                "id": "B",
+                "kind": "car",
+                "from": "W",
+                "to": "E"
+              }
+            ],
+            "alt": "Crossroads with flashing amber lights. You come from the south with a give-way sign and shark's teeth. Car B comes from the west."
+          },
+          "md": "The lights flash amber, so the signs count again: you give way."
+        },
+        {
+          "type": "trap",
+          "title": "Green is not a command from the officer",
+          "md": "If an officer says stop while your light is green, you stop.",
+          "trap": "rule-hierarchy"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Person, Light, Sign, Rule.** Read the picture in that order."
+        },
+        {
+          "type": "text",
+          "md": "Read each exam picture from the top of this ladder. Is there a person giving instructions? Then nothing else matters. Are there working traffic lights? Then ignore the give-way signs for the moment. No lights, or lights that only flash amber? Look for signs, shark's teeth and markings. Nothing at all? Then the general rules apply.\n\nInstructions also come from a police vehicle that shows *stop* in red letters, and from the escort of a rail vehicle with a red flag or red light. All road users, pedestrians too, must obey these."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "verkeersregelaar",
+              "en": "traffic controller"
+            },
+            {
+              "nl": "verkeerslicht",
+              "en": "traffic light"
+            },
+            {
+              "nl": "verkeersbord",
+              "en": "traffic sign"
+            },
+            {
+              "nl": "haaientanden",
+              "en": "shark's teeth: give-way triangles on the road"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "basics-q059",
+        "basics-q060",
+        "basics-q061",
+        "basics-q062",
+        "basics-q063",
+        "basics-q065",
+        "basics-q066",
+        "basics-q067"
+      ]
+    },
+    {
+      "id": "basics-l07",
+      "title": "Built-up areas, erf, motorways and columns",
+      "minutes": 5,
+      "summary": "Each kind of road has its own access rules and limits.",
+      "blocks": [
+        {
+          "type": "sign",
+          "codes": [
+            "H1",
+            "H2"
+          ],
+          "md": "Start and end of a built-up area. Inside it, motor vehicles drive at most 50 km/h unless signed otherwise."
+        },
+        {
+          "type": "rule",
+          "title": "The erf",
+          "md": "In an *erf* (home zone) drive at most **15 km/h**. Pedestrians may use the full width. Park only in marked parking places.",
+          "ref": "RVV 1990 art. 44 to 46"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "G5",
+            "G1",
+            "G3"
+          ],
+          "md": "Home zone, motorway (*autosnelweg*) and expressway (*autoweg*)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Road",
+            "Who may use it"
+          ],
+          "rows": [
+            [
+              "Motorway",
+              "Drivers of vehicles that can go faster than 60 km/h"
+            ],
+            [
+              "Expressway",
+              "Drivers of vehicles that can go faster than 50 km/h"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "On both",
+          "md": "No U-turns, no reversing, no stopping on the carriageway. Use the hard shoulder only in emergencies.",
+          "ref": "RVV 1990 art. 42 and 43"
+        },
+        {
+          "type": "rule",
+          "title": "Columns and processions",
+          "md": "Never cut across a military column or a motorised funeral procession. A military column starts with a blue flag and ends with a green flag.",
+          "ref": "RVV 1990 art. 16; rules on military column markings"
+        },
+        {
+          "type": "trap",
+          "title": "50 or 60",
+          "md": "The motorway number is 60, the expressway number is 50. The speed limit is a different thing again.",
+          "trap": "number-swap"
+        },
+        {
+          "type": "text",
+          "md": "Walkers in a column, march or funeral procession may use the carriageway."
+        },
+        {
+          "type": "text",
+          "md": "A **built-up area** (*bebouwde kom*) starts and ends at its own signs with the place name, not where the houses start. A home zone, the *erf*, looks like a space for people: cars are guests there.\n\nThe access rules for motorways and expressways look at the vehicle, not at the driver's mood. Pedestrians, cyclists and mopeds are never allowed.\n\nMilitary columns and funeral processions count as one unit. A gap inside them is not for you."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "bebouwde kom",
+              "en": "built-up area"
+            },
+            {
+              "nl": "erf",
+              "en": "home zone"
+            },
+            {
+              "nl": "autosnelweg",
+              "en": "motorway"
+            },
+            {
+              "nl": "autoweg",
+              "en": "expressway"
+            },
+            {
+              "nl": "rouwstoet",
+              "en": "funeral procession"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "basics-q069",
+        "basics-q070",
+        "basics-q072",
+        "basics-q073",
+        "basics-q075",
+        "basics-q076",
+        "basics-q078",
+        "basics-q079"
+      ]
+    }
+  ]
+}

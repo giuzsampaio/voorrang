@@ -1,0 +1,1570 @@
+[
+  {
+    "code": "A1",
+    "series": "A",
+    "file": "assets/signs/A1.svg",
+    "name": "Maximum speed limit",
+    "meaning": "You may not drive faster than the number shown, in km/h (here 50). It is a legal limit, not advice.",
+    "nl": "Maximumsnelheid",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-50"
+    ],
+    "tip": "If a vehicle class has a lower legal limit (e.g. car with trailer: 90), that lower limit still applies, even when the sign shows more.",
+    "exam": 3
+  },
+  {
+    "code": "A1-30",
+    "series": "A",
+    "file": "assets/signs/A1-30.svg",
+    "name": "Speed limit 30 km/h",
+    "meaning": "You may not drive faster than 30 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
+    "nl": "Maximumsnelheid 30 km per uur",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-50"
+    ],
+    "tip": "A single round 30 sign is not a 30 zone: a zone board (with the word ZONE) holds for the whole area until the end-of-zone board.",
+    "exam": 3
+  },
+  {
+    "code": "A1-30zone",
+    "series": "A",
+    "file": "assets/signs/A1-30zone.svg",
+    "name": "30 km/h zone",
+    "meaning": "Start of a zone with a 30 km/h limit. The limit applies on every road in the zone until the end-of-zone board.",
+    "nl": "Zone met maximumsnelheid van 30 km per uur",
+    "shape": "rectangle",
+    "confusedWith": [
+      "A1-30",
+      "G5",
+      "A1-60zone"
+    ],
+    "tip": "Turning into another street does not end the limit. A 30 zone is not a home zone (erf), and priority to the right usually applies unless signs say otherwise.",
+    "exam": 3
+  },
+  {
+    "code": "A1-30zoneEnd",
+    "series": "A",
+    "file": "assets/signs/A1-30zoneEnd.svg",
+    "name": "End of 30 km/h zone",
+    "meaning": "The 30 km/h zone ends here. The normal limit for the road applies again (50 km/h for motor vehicles in a built-up area).",
+    "nl": "Einde zone met maximumsnelheid van 30 km per uur",
+    "shape": "rectangle",
+    "confusedWith": [
+      "A1-30zone",
+      "A2"
+    ],
+    "tip": "Greyed-out symbol with black bars means \"end\". The new limit depends on where you are, not automatically 50.",
+    "exam": 2
+  },
+  {
+    "code": "A1-50",
+    "series": "A",
+    "file": "assets/signs/A1-50.svg",
+    "name": "Speed limit 50 km/h",
+    "meaning": "You may not drive faster than 50 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
+    "nl": "Maximumsnelheid 50 km per uur",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-30"
+    ],
+    "tip": "50 is already the general limit for motor vehicles in a built-up area; on a road outside town the sign lowers the limit from 80 or more.",
+    "exam": 3
+  },
+  {
+    "code": "A1-60",
+    "series": "A",
+    "file": "assets/signs/A1-60.svg",
+    "name": "Speed limit 60 km/h",
+    "meaning": "You may not drive faster than 60 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
+    "nl": "Maximumsnelheid 60 km per uur",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-50"
+    ],
+    "tip": "Typical for rural access roads. The general limit outside built-up areas is 80 km/h, so without this sign or a 60 zone you may not assume 60.",
+    "exam": 2
+  },
+  {
+    "code": "A1-60zone",
+    "series": "A",
+    "file": "assets/signs/A1-60zone.svg",
+    "name": "60 km/h zone",
+    "meaning": "Start of a zone with a 60 km/h limit, usually on rural roads. It applies on all roads in the zone until the end-of-zone board.",
+    "nl": "Zone met maximumsnelheid van 60 km per uur",
+    "shape": "rectangle",
+    "confusedWith": [
+      "A1-60",
+      "A1-30zone"
+    ],
+    "tip": "The sign is not repeated at each junction: the 60 km/h limit keeps applying after you turn, as long as you stay in the zone.",
+    "exam": 2
+  },
+  {
+    "code": "A1-70",
+    "series": "A",
+    "file": "assets/signs/A1-70.svg",
+    "name": "Speed limit 70 km/h",
+    "meaning": "You may not drive faster than 70 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
+    "nl": "Maximumsnelheid 70 km per uur",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-50"
+    ],
+    "tip": "Used to lower the limit outside, or raise it inside, a built-up area. A car is bound by it in both cases.",
+    "exam": 2
+  },
+  {
+    "code": "A1-80",
+    "series": "A",
+    "file": "assets/signs/A1-80.svg",
+    "name": "Speed limit 80 km/h",
+    "meaning": "You may not drive faster than 80 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
+    "nl": "Maximumsnelheid 80 km per uur",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-50"
+    ],
+    "tip": "80 is the general limit on ordinary roads outside built-up areas; main highways are 100 and motorways 130 unless signed lower.",
+    "exam": 2
+  },
+  {
+    "code": "A1-100",
+    "series": "A",
+    "file": "assets/signs/A1-100.svg",
+    "name": "Speed limit 100 km/h",
+    "meaning": "You may not drive faster than 100 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
+    "nl": "Maximumsnelheid 100 km per uur",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-50"
+    ],
+    "tip": "100 is the general limit on a main highway (autoweg); on motorways it often appears with a sub-plate giving the hours it applies.",
+    "exam": 2
+  },
+  {
+    "code": "A1-120",
+    "series": "A",
+    "file": "assets/signs/A1-120.svg",
+    "name": "Speed limit 120 km/h",
+    "meaning": "You may not drive faster than 120 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
+    "nl": "Maximumsnelheid 120 km per uur",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-50"
+    ],
+    "tip": "A posted 120 does not help a car with trailer: its own limit of 90 km/h (up to 3500 kg trailer) still applies.",
+    "exam": 1
+  },
+  {
+    "code": "A1-130",
+    "series": "A",
+    "file": "assets/signs/A1-130.svg",
+    "name": "Speed limit 130 km/h",
+    "meaning": "You may not drive faster than 130 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
+    "nl": "Maximumsnelheid 130 km per uur",
+    "shape": "circle",
+    "confusedWith": [
+      "A4",
+      "A2",
+      "A1-50"
+    ],
+    "tip": "130 is the highest general limit, only on motorways. Check sub-plates: many stretches allow it only at certain hours.",
+    "exam": 1
+  },
+  {
+    "code": "A2",
+    "series": "A",
+    "file": "assets/signs/A2.svg",
+    "name": "End of speed limit",
+    "meaning": "The posted speed limit ends here. The general limit for the road and your vehicle applies again.",
+    "nl": "Einde maximumsnelheid",
+    "shape": "circle",
+    "confusedWith": [
+      "F8",
+      "A1",
+      "A5"
+    ],
+    "tip": "It does not mean unlimited speed: 50 in built-up areas, 80 on ordinary roads, 100 on main highways, 130 on motorways for a car.",
+    "exam": 3
+  },
+  {
+    "code": "A3",
+    "series": "A",
+    "file": "assets/signs/A3.svg",
+    "name": "Electronic speed limit",
+    "meaning": "Speed limit shown on an electronic panel (here 70). It is a compulsory maximum for the road or lane it applies to.",
+    "nl": "Maximumsnelheid op een elektronisch signaleringsbord",
+    "shape": "square",
+    "confusedWith": [
+      "A1",
+      "F9",
+      "A4"
+    ],
+    "tip": "If a fixed sign and an electronic panel show different limits, the lowest one applies.",
+    "exam": 2
+  },
+  {
+    "code": "A4",
+    "series": "A",
+    "file": "assets/signs/A4.svg",
+    "name": "Advisory speed",
+    "meaning": "Recommended speed (here 50 km/h), for example before a bend. It is advice: driving faster is not by itself a speeding offence, if you can still stop in time.",
+    "nl": "Adviessnelheid",
+    "shape": "square",
+    "confusedWith": [
+      "A1",
+      "A5",
+      "A1-50"
+    ],
+    "tip": "Blue square = advice, red circle = legal limit. You must still adapt your speed to what you can see and stop within that distance.",
+    "exam": 3
+  },
+  {
+    "code": "A5",
+    "series": "A",
+    "file": "assets/signs/A5.svg",
+    "name": "End of advisory speed",
+    "meaning": "The recommended speed ends here. The legal limits stay as they were.",
+    "nl": "Einde adviessnelheid",
+    "shape": "square",
+    "confusedWith": [
+      "A2",
+      "A4",
+      "G4"
+    ],
+    "tip": "It only cancels advice; it does not change any speed limit.",
+    "exam": 2
+  },
+  {
+    "code": "B1",
+    "series": "B",
+    "file": "assets/signs/B1.svg",
+    "name": "Priority road",
+    "meaning": "You are on a priority road: drivers joining or crossing it from side roads must give you priority, until the end-of-priority-road sign.",
+    "nl": "Voorrangsweg",
+    "shape": "diamond",
+    "confusedWith": [
+      "B2",
+      "B3"
+    ],
+    "tip": "Outside built-up areas you may not park on the carriageway of a priority road. When turning off you must still let traffic going straight on the same road go first.",
+    "exam": 3
+  },
+  {
+    "code": "B2",
+    "series": "B",
+    "file": "assets/signs/B2.svg",
+    "name": "End of priority road",
+    "meaning": "The priority road ends here. At the following junctions the normal rules apply, such as priority to traffic from the right, unless signs or markings say otherwise.",
+    "nl": "Einde voorrangsweg",
+    "shape": "diamond",
+    "confusedWith": [
+      "B1",
+      "F8",
+      "A2"
+    ],
+    "tip": "People keep driving as if they have priority. After this sign, expect to give way to drivers from the right.",
+    "exam": 3
+  },
+  {
+    "code": "B3",
+    "series": "B",
+    "file": "assets/signs/B3.svg",
+    "name": "Priority at next crossroads",
+    "meaning": "At the coming crossroads drivers from both side roads must give you priority.",
+    "nl": "Voorrangskruispunt",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "B4",
+      "B5",
+      "J8",
+      "B1"
+    ],
+    "tip": "It covers that junction only, not the whole road. Thick line = you, thin line = the road that must give way.",
+    "exam": 3
+  },
+  {
+    "code": "B4",
+    "series": "B",
+    "file": "assets/signs/B4.svg",
+    "name": "Priority over side road from left",
+    "meaning": "At the coming junction drivers from the side road on the left must give you priority.",
+    "nl": "Voorrangskruispunt (zijweg links)",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "B5",
+      "B3",
+      "J8"
+    ],
+    "tip": "Read which side the thin line is on. The sign is valid for that one junction.",
+    "exam": 2
+  },
+  {
+    "code": "B5",
+    "series": "B",
+    "file": "assets/signs/B5.svg",
+    "name": "Priority over side road from right",
+    "meaning": "At the coming junction drivers from the side road on the right must give you priority.",
+    "nl": "Voorrangskruispunt (zijweg rechts)",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "B4",
+      "B3",
+      "J8"
+    ],
+    "tip": "This overrides priority to the right at that junction: the driver coming from your right has to wait.",
+    "exam": 3
+  },
+  {
+    "code": "B6",
+    "series": "B",
+    "file": "assets/signs/B6.svg",
+    "name": "Give way",
+    "meaning": "Give priority to all drivers on the road you are joining or crossing, including cyclists and moped riders. Stop only if needed.",
+    "nl": "Verleen voorrang aan bestuurders op de kruisende weg",
+    "shape": "triangle-down",
+    "confusedWith": [
+      "B7",
+      "J37"
+    ],
+    "tip": "No obligation to stop. \"Drivers\" includes cyclists and horse riders but not pedestrians.",
+    "exam": 3
+  },
+  {
+    "code": "B7",
+    "series": "B",
+    "file": "assets/signs/B7.svg",
+    "name": "Stop and give way",
+    "meaning": "You must come to a complete stop and then give priority to all drivers on the road you are joining or crossing.",
+    "nl": "Stop; verleen voorrang aan bestuurders op de kruisende weg",
+    "shape": "octagon",
+    "confusedWith": [
+      "B6",
+      "F10"
+    ],
+    "tip": "You must stop even if the road is clearly empty, at the stop line if there is one. Slowly rolling through is an offence.",
+    "exam": 3
+  },
+  {
+    "code": "C1",
+    "series": "C",
+    "file": "assets/signs/C1.svg",
+    "name": "Closed in both directions",
+    "meaning": "Road closed in both directions to vehicles, horse riders and people leading animals or cattle. Cars and bicycles may not enter.",
+    "nl": "Gesloten in beide richtingen voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+    "shape": "circle",
+    "confusedWith": [
+      "C2",
+      "C12",
+      "F10"
+    ],
+    "tip": "Bicycles are vehicles too, so cyclists must get off and walk. Pedestrians may pass. Check sub-plates for exceptions.",
+    "exam": 3
+  },
+  {
+    "code": "C2",
+    "series": "C",
+    "file": "assets/signs/C2.svg",
+    "name": "No entry",
+    "meaning": "No entry from this side for vehicles, horse riders and people leading animals or cattle.",
+    "nl": "Eenrichtingsweg, in deze richting gesloten voor voertuigen, ruiters en geleiders van rij- of trekdieren of vee",
+    "shape": "circle",
+    "confusedWith": [
+      "C1",
+      "F10"
+    ],
+    "tip": "Traffic may still come towards you from the other end. A sub-plate often exempts cyclists, so expect them head-on.",
+    "exam": 3
+  },
+  {
+    "code": "C3",
+    "series": "C",
+    "file": "assets/signs/C3.svg",
+    "name": "One-way road (ahead)",
+    "meaning": "You are on or entering a one-way road; traffic moves in the direction of the arrow.",
+    "nl": "Eenrichtingsweg",
+    "shape": "square",
+    "confusedWith": [
+      "D4",
+      "C4",
+      "L8"
+    ],
+    "tip": "Blue square informs (one-way); blue circle with the same arrow (D4) orders you to go straight on.",
+    "exam": 3
+  },
+  {
+    "code": "C4",
+    "series": "C",
+    "file": "assets/signs/C4.svg",
+    "name": "One-way road (arrow sideways)",
+    "meaning": "The road you are about to reach is one-way in the direction of the arrow.",
+    "nl": "Eenrichtingsweg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "C3",
+      "D5"
+    ],
+    "tip": "Placed facing the junction: you may only turn in the arrow direction, but cyclists may be exempted and come from the other side.",
+    "exam": 2
+  },
+  {
+    "code": "C5",
+    "series": "C",
+    "file": "assets/signs/C5.svg",
+    "name": "Entry permitted, two-way traffic",
+    "meaning": "Entry is permitted; expect traffic in both directions.",
+    "nl": "Inrijden toegestaan",
+    "shape": "square",
+    "confusedWith": [
+      "F6",
+      "J29"
+    ],
+    "tip": "Both arrows are white: nobody gets priority. With one red arrow it is F6, which gives you priority over oncoming traffic.",
+    "exam": 1
+  },
+  {
+    "code": "C6",
+    "series": "C",
+    "file": "assets/signs/C6.svg",
+    "name": "No motor vehicles over two wheels",
+    "meaning": "No access for motor vehicles with more than two wheels, such as cars and vans. Two-wheeled motorcycles may enter.",
+    "nl": "Gesloten voor motorvoertuigen op meer dan twee wielen",
+    "shape": "circle",
+    "confusedWith": [
+      "C12",
+      "C11",
+      "G3"
+    ],
+    "tip": "The car symbol does not mean \"all motor vehicles\": motorcycles, mopeds and bicycles may still pass.",
+    "exam": 3
+  },
+  {
+    "code": "C7",
+    "series": "C",
+    "file": "assets/signs/C7.svg",
+    "name": "No lorries",
+    "meaning": "No access for goods vehicles (lorries).",
+    "nl": "Gesloten voor vrachtauto's",
+    "shape": "circle",
+    "confusedWith": [
+      "C7b",
+      "C7a"
+    ],
+    "tip": "A van with a permitted maximum weight up to 3500 kg is not a lorry, and a car (B licence) is not affected.",
+    "exam": 2
+  },
+  {
+    "code": "C7a",
+    "series": "C",
+    "file": "assets/signs/C7a.svg",
+    "name": "No buses",
+    "meaning": "Closed to buses.",
+    "nl": "Gesloten voor autobussen",
+    "shape": "circle",
+    "confusedWith": [
+      "C7b",
+      "C7"
+    ],
+    "tip": "Only buses are excluded; cars and lorries are not affected by this sign.",
+    "exam": 1
+  },
+  {
+    "code": "C7b",
+    "series": "C",
+    "file": "assets/signs/C7b.svg",
+    "name": "No buses or lorries",
+    "meaning": "Closed to buses and lorries.",
+    "nl": "Gesloten voor autobussen en vrachtauto's",
+    "shape": "circle",
+    "confusedWith": [
+      "C7",
+      "C7a"
+    ],
+    "tip": "Two symbols, two categories. Cars and vans may still enter.",
+    "exam": 1
+  },
+  {
+    "code": "C8",
+    "series": "C",
+    "file": "assets/signs/C8.svg",
+    "name": "No slow motor vehicles (25 km/h)",
+    "meaning": "No access for motor vehicles that cannot or may not go faster than 25 km/h, such as tractors.",
+    "nl": "Gesloten voor motorvoertuigen die niet sneller kunnen of mogen rijden dan 25 km/h",
+    "shape": "circle",
+    "confusedWith": [
+      "C9"
+    ],
+    "tip": "The tractor symbol covers all slow motor vehicles, not only tractors. It does not affect your car.",
+    "exam": 2
+  },
+  {
+    "code": "C9",
+    "series": "C",
+    "file": "assets/signs/C9.svg",
+    "name": "No slow traffic, cyclists or mopeds",
+    "meaning": "No access for riders, cattle, wagons, motor vehicles limited to 25 km/h or less, microcars, bicycles, mopeds and invalid carriages.",
+    "nl": "Gesloten voor ruiters, vee, wagens, motorvoertuigen die niet sneller kunnen of mogen rijden dan 25 km/h, brommobielen, fietsen, bromfietsen en gehandicaptenvoertuigen",
+    "shape": "circle",
+    "confusedWith": [
+      "C8",
+      "C15"
+    ],
+    "tip": "Ordinary cars and motorcycles may enter; the microcar (45 km/h car) may not.",
+    "exam": 2
+  },
+  {
+    "code": "C10",
+    "series": "C",
+    "file": "assets/signs/C10.svg",
+    "name": "No motor vehicles with trailer",
+    "meaning": "No access for motor vehicles towing a trailer.",
+    "nl": "Gesloten voor motorvoertuigen met aanhangwagen",
+    "shape": "circle",
+    "confusedWith": [
+      "C7",
+      "C12"
+    ],
+    "tip": "This includes your car with even a small trailer or a caravan.",
+    "exam": 2
+  },
+  {
+    "code": "C11",
+    "series": "C",
+    "file": "assets/signs/C11.svg",
+    "name": "No motorcycles",
+    "meaning": "No access for motorcycles.",
+    "nl": "Gesloten voor motorfietsen",
+    "shape": "circle",
+    "confusedWith": [
+      "C13",
+      "C12"
+    ],
+    "tip": "A rider with a helmet means motorcycle. The moped symbol (no rider) is C13.",
+    "exam": 2
+  },
+  {
+    "code": "C12",
+    "series": "C",
+    "file": "assets/signs/C12.svg",
+    "name": "No motor vehicles",
+    "meaning": "No access for any motor vehicle: cars, motorcycles and other motor vehicles.",
+    "nl": "Gesloten voor alle motorvoertuigen",
+    "shape": "circle",
+    "confusedWith": [
+      "C6",
+      "C1",
+      "C11"
+    ],
+    "tip": "Mopeds and bicycles are not \"motor vehicles\" in the regulations, so they may enter.",
+    "exam": 3
+  },
+  {
+    "code": "C13",
+    "series": "C",
+    "file": "assets/signs/C13.svg",
+    "name": "No mopeds",
+    "meaning": "No access for mopeds, motor-assisted bicycles (snorfiets) or motor-powered invalid carriages.",
+    "nl": "Gesloten voor bromfietsen en gehandicaptenvoertuigen met in werking zijnde motor",
+    "shape": "circle",
+    "confusedWith": [
+      "C11",
+      "C15",
+      "G12a"
+    ],
+    "tip": "The symbol without a rider is a moped. Ordinary bicycles may still pass.",
+    "exam": 2
+  },
+  {
+    "code": "C14",
+    "series": "C",
+    "file": "assets/signs/C14.svg",
+    "name": "No cycling",
+    "meaning": "No access for bicycles or non-motorised invalid carriages.",
+    "nl": "Gesloten voor fietsen en voor gehandicaptenvoertuigen zonder motor",
+    "shape": "circle",
+    "confusedWith": [
+      "C15",
+      "G11"
+    ],
+    "tip": "Red ring with bicycle forbids cycling; blue disc with bicycle (G11) makes the path compulsory.",
+    "exam": 2
+  },
+  {
+    "code": "C15",
+    "series": "C",
+    "file": "assets/signs/C15.svg",
+    "name": "No bicycles or mopeds",
+    "meaning": "No access for bicycles, mopeds and invalid carriages.",
+    "nl": "Gesloten voor fietsen, bromfietsen en gehandicaptenvoertuigen",
+    "shape": "circle",
+    "confusedWith": [
+      "C14",
+      "C13",
+      "G12a"
+    ],
+    "tip": "Do not confuse with G12a, the blue disc that sends cyclists and mopeds onto that path.",
+    "exam": 2
+  },
+  {
+    "code": "C16",
+    "series": "C",
+    "file": "assets/signs/C16.svg",
+    "name": "No pedestrians",
+    "meaning": "No access for pedestrians.",
+    "nl": "Gesloten voor voetgangers",
+    "shape": "circle",
+    "confusedWith": [
+      "G7",
+      "J23"
+    ],
+    "tip": "It applies to people on foot, including someone pushing a bicycle, and not to vehicles.",
+    "exam": 2
+  },
+  {
+    "code": "C17",
+    "series": "C",
+    "file": "assets/signs/C17.svg",
+    "name": "Maximum vehicle length",
+    "meaning": "No access for vehicles or combinations longer, including the load, than shown (here 10 m).",
+    "nl": "Gesloten voor voertuigen en samenstellen van voertuigen die, met inbegrip van de lading, langer zijn dan op het bord is aangegeven",
+    "shape": "circle",
+    "confusedWith": [
+      "C18",
+      "C19"
+    ],
+    "tip": "Car plus caravan counts as one combination, and the load sticking out counts too.",
+    "exam": 2
+  },
+  {
+    "code": "C18",
+    "series": "C",
+    "file": "assets/signs/C18.svg",
+    "name": "Maximum vehicle width",
+    "meaning": "No access for vehicles wider, including the load, than shown (here 2.3 m).",
+    "nl": "Gesloten voor voertuigen die, met inbegrip van de lading, breder zijn dan op het bord is aangegeven",
+    "shape": "circle",
+    "confusedWith": [
+      "C19",
+      "C17"
+    ],
+    "tip": "Arrowheads at the left and right = width; at top and bottom = height. Load and mirrors on your caravan matter.",
+    "exam": 2
+  },
+  {
+    "code": "C19",
+    "series": "C",
+    "file": "assets/signs/C19.svg",
+    "name": "Maximum vehicle height",
+    "meaning": "No access for vehicles higher, including the load, than shown (here 3.1 m).",
+    "nl": "Gesloten voor voertuigen die, met inbegrip van de lading, hoger zijn dan op het bord is aangegeven",
+    "shape": "circle",
+    "confusedWith": [
+      "C18",
+      "C17"
+    ],
+    "tip": "Arrowheads top and bottom = height. Count a roof box or bicycles on the roof.",
+    "exam": 3
+  },
+  {
+    "code": "C20",
+    "series": "C",
+    "file": "assets/signs/C20.svg",
+    "name": "Maximum axle load",
+    "meaning": "No access for vehicles with an axle load greater than shown (here 4.8 t).",
+    "nl": "Gesloten voor voertuigen waarvan de aslast hoger is dan op het bord is aangegeven",
+    "shape": "circle",
+    "confusedWith": [
+      "C21"
+    ],
+    "tip": "It is the weight on one axle, not the total weight (C21).",
+    "exam": 1
+  },
+  {
+    "code": "C21",
+    "series": "C",
+    "file": "assets/signs/C21.svg",
+    "name": "Maximum total weight",
+    "meaning": "No access for vehicles or combinations with a total weight greater than shown (here 5.4 t).",
+    "nl": "Gesloten voor voertuigen en samenstellen van voertuigen waarvan de totaalmassa hoger is dan op het bord is aangegeven",
+    "shape": "circle",
+    "confusedWith": [
+      "C20"
+    ],
+    "tip": "For a combination, car and trailer weights are added together.",
+    "exam": 2
+  },
+  {
+    "code": "C22",
+    "series": "C",
+    "file": "assets/signs/C22.svg",
+    "name": "No hazardous-substance transport",
+    "meaning": "No access for vehicles carrying hazardous substances.",
+    "nl": "Gesloten voor voertuigen met bepaalde gevaarlijke stoffen",
+    "shape": "circle",
+    "confusedWith": [
+      "C7",
+      "K14"
+    ],
+    "tip": "The red panel on the vehicle symbol marks dangerous goods; it is not about lorries in general.",
+    "exam": 1
+  },
+  {
+    "code": "C22a",
+    "series": "C",
+    "file": "assets/signs/C22a.svg",
+    "name": "Environmental zone",
+    "meaning": "Environmental zone: closed to motor vehicles that do not meet the emission requirements of article 86d. Sub-plates show which vehicles and emission classes are affected.",
+    "nl": "Gesloten voor motorvoertuigen die niet voldoen aan de eisen van artikel 86d (milieuzone)",
+    "shape": "circle",
+    "confusedWith": [
+      "C22b",
+      "C1"
+    ],
+    "tip": "The rule targets diesel vehicles, including diesel passenger cars; it is not only about lorries. Read the sub-plate.",
+    "exam": 2
+  },
+  {
+    "code": "C22b",
+    "series": "C",
+    "file": "assets/signs/C22b.svg",
+    "name": "End of environmental zone",
+    "meaning": "The environmental-zone closure ends here.",
+    "nl": "Einde milieuzone",
+    "shape": "circle",
+    "confusedWith": [
+      "C22a",
+      "F8"
+    ],
+    "tip": "Grey lettering with three black bars means the restriction ends.",
+    "exam": 1
+  },
+  {
+    "code": "C23-01",
+    "series": "C",
+    "file": "assets/signs/C23-01.svg",
+    "name": "Rush-hour lane open",
+    "meaning": "The hard shoulder is open as a rush-hour lane and may be driven on.",
+    "nl": "Spitsstrook open",
+    "shape": "rectangle",
+    "confusedWith": [
+      "C23-02",
+      "C23-03"
+    ],
+    "tip": "You may only use the shoulder as a lane while the sign shows it open.",
+    "exam": 2
+  },
+  {
+    "code": "C23-02",
+    "series": "C",
+    "file": "assets/signs/C23-02.svg",
+    "name": "Clear the rush-hour lane",
+    "meaning": "The rush-hour lane is about to close: leave it and merge to the left.",
+    "nl": "Spitsstrook vrijmaken",
+    "shape": "rectangle",
+    "confusedWith": [
+      "C23-01",
+      "C23-03"
+    ],
+    "tip": "The bent arrow means move out of that lane now; do not stay until it is crossed out.",
+    "exam": 2
+  },
+  {
+    "code": "C23-03",
+    "series": "C",
+    "file": "assets/signs/C23-03.svg",
+    "name": "Rush-hour lane closed",
+    "meaning": "The rush-hour lane is closed; it is a hard shoulder again.",
+    "nl": "Spitsstrook dicht",
+    "shape": "rectangle",
+    "confusedWith": [
+      "C23-01",
+      "C23-02"
+    ],
+    "tip": "Red line through the lane: driving there is forbidden, it is for emergencies only.",
+    "exam": 2
+  },
+  {
+    "code": "D1",
+    "series": "D",
+    "file": "assets/signs/D1.svg",
+    "name": "Roundabout: follow the direction",
+    "meaning": "Roundabout: you must drive round it in the direction of the arrows (anticlockwise).",
+    "nl": "Rotonde; verplichte rijrichting",
+    "shape": "circle",
+    "confusedWith": [
+      "J9"
+    ],
+    "tip": "D1 alone gives no priority. Who goes first depends on give-way signs or shark's teeth; without them, traffic from the right has priority.",
+    "exam": 3
+  },
+  {
+    "code": "D2",
+    "series": "D",
+    "file": "assets/signs/D2.svg",
+    "name": "Pass on the indicated side",
+    "meaning": "All drivers must pass the sign on the side the arrow points to (right as shown; left if the arrow is mirrored).",
+    "nl": "Gebod voor alle bestuurders het bord voorbij te gaan aan de zijde die de pijl aangeeft",
+    "shape": "circle",
+    "confusedWith": [
+      "D3",
+      "D5"
+    ],
+    "tip": "The slanting arrow is not a \"turn here\" order: it tells you which side of the obstacle to pass.",
+    "exam": 3
+  },
+  {
+    "code": "D3",
+    "series": "D",
+    "file": "assets/signs/D3.svg",
+    "name": "Pass on either side",
+    "meaning": "You may pass the sign or obstacle on either side.",
+    "nl": "Bord mag aan beide zijden worden voorbijgegaan",
+    "shape": "circle",
+    "confusedWith": [
+      "D2",
+      "D7"
+    ],
+    "tip": "Arrows pointing down = pass either side; D7 with arrows up and outward means turn left or right.",
+    "exam": 2
+  },
+  {
+    "code": "D4",
+    "series": "D",
+    "file": "assets/signs/D4.svg",
+    "name": "Straight ahead only",
+    "meaning": "You must drive straight ahead.",
+    "nl": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven (rechtdoor)",
+    "shape": "circle",
+    "confusedWith": [
+      "C3",
+      "D6"
+    ],
+    "tip": "Blue circle = order. The blue square with the same arrow (C3) only says the road is one-way.",
+    "exam": 3
+  },
+  {
+    "code": "D5",
+    "series": "D",
+    "file": "assets/signs/D5.svg",
+    "name": "Turn right only",
+    "meaning": "You must follow the direction shown: turn right (a mirrored sign means turn left).",
+    "nl": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven (rechtsaf)",
+    "shape": "circle",
+    "confusedWith": [
+      "C4",
+      "D2"
+    ],
+    "tip": "Check sub-plates: cyclists or buses are often exempted and may go other ways.",
+    "exam": 3
+  },
+  {
+    "code": "D6",
+    "series": "D",
+    "file": "assets/signs/D6.svg",
+    "name": "Straight ahead or turn right",
+    "meaning": "You must take one of the shown directions: straight ahead or right (mirrored: left).",
+    "nl": "Gebod tot het volgen van een van de rijrichtingen die op het bord zijn aangegeven (rechtdoor of rechtsaf)",
+    "shape": "circle",
+    "confusedWith": [
+      "D7",
+      "D4"
+    ],
+    "tip": "What is not drawn is forbidden: no left turn and no U-turn.",
+    "exam": 2
+  },
+  {
+    "code": "D7",
+    "series": "D",
+    "file": "assets/signs/D7.svg",
+    "name": "Turn left or right",
+    "meaning": "You must turn either left or right.",
+    "nl": "Gebod tot het volgen van een van de rijrichtingen die op het bord zijn aangegeven (linksaf of rechtsaf)",
+    "shape": "circle",
+    "confusedWith": [
+      "D6",
+      "D3"
+    ],
+    "tip": "Straight ahead is not allowed, even if a road or drive continues there.",
+    "exam": 2
+  },
+  {
+    "code": "D8",
+    "series": "D",
+    "file": "assets/signs/D8.svg",
+    "name": "Make the U-turn shown",
+    "meaning": "You must follow the direction shown by the arrow: turn back.",
+    "nl": "Gebod tot het volgen van de rijrichting die op het bord is aangegeven (keren)",
+    "shape": "circle",
+    "confusedWith": [
+      "F7",
+      "D5"
+    ],
+    "tip": "Blue means you must; the red-ring version (F7) means U-turns are forbidden.",
+    "exam": 1
+  },
+  {
+    "code": "E1",
+    "series": "E",
+    "file": "assets/signs/E1.svg",
+    "name": "No parking",
+    "meaning": "No parking on the side of the road where the sign stands. Stopping to let passengers in or out, or to load and unload goods, is allowed.",
+    "nl": "Parkeerverbod",
+    "shape": "circle",
+    "confusedWith": [
+      "E2",
+      "E1-zone"
+    ],
+    "tip": "One bar = no parking, cross = no stopping. Waiting for someone who is not getting in right now counts as parking.",
+    "exam": 3
+  },
+  {
+    "code": "E1-zone",
+    "series": "E",
+    "file": "assets/signs/E1-zone.svg",
+    "name": "No-parking zone",
+    "meaning": "Start of a zone where parking is prohibited. The ban applies throughout the zone until the end-of-zone board.",
+    "nl": "Parkeerverbodzone",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E1",
+      "E10",
+      "E1-zoneEnd"
+    ],
+    "tip": "It is not limited to one street or one side. Designated parking spaces inside the zone may still be used.",
+    "exam": 2
+  },
+  {
+    "code": "E1-zoneEnd",
+    "series": "E",
+    "file": "assets/signs/E1-zoneEnd.svg",
+    "name": "End of no-parking zone",
+    "meaning": "The no-parking zone ends here.",
+    "nl": "Einde parkeerverbodzone",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E1-zone",
+      "E11"
+    ],
+    "tip": "Normal parking rules still apply, e.g. no parking within 5 metres of a junction.",
+    "exam": 1
+  },
+  {
+    "code": "E2",
+    "series": "E",
+    "file": "assets/signs/E2.svg",
+    "name": "No stopping",
+    "meaning": "No stopping on the side of the road where the sign stands, not even briefly to drop someone off or unload.",
+    "nl": "Verbod stil te staan",
+    "shape": "circle",
+    "confusedWith": [
+      "E1"
+    ],
+    "tip": "Standing still because traffic forces you to is allowed. The sign says nothing about the other side of the road.",
+    "exam": 3
+  },
+  {
+    "code": "E3",
+    "series": "E",
+    "file": "assets/signs/E3.svg",
+    "name": "No parking of bicycles and mopeds",
+    "meaning": "Do not park bicycles or mopeds here.",
+    "nl": "Verbod fietsen en bromfietsen te plaatsen",
+    "shape": "circle",
+    "confusedWith": [
+      "E1",
+      "C15"
+    ],
+    "tip": "It is about leaving bicycles and mopeds standing, not about riding past, and not about cars.",
+    "exam": 1
+  },
+  {
+    "code": "E4",
+    "series": "E",
+    "file": "assets/signs/E4.svg",
+    "name": "Parking area",
+    "meaning": "Parking area. A sub-plate may limit the days or hours, or how you must park.",
+    "nl": "Parkeergelegenheid",
+    "shape": "square",
+    "confusedWith": [
+      "E8",
+      "E9"
+    ],
+    "tip": "Times on the lower section apply to the permission or ban shown. If bays are marked, park only inside them.",
+    "exam": 2
+  },
+  {
+    "code": "E5",
+    "series": "E",
+    "file": "assets/signs/E5.svg",
+    "name": "Taxi rank",
+    "meaning": "Parking place reserved for taxis.",
+    "nl": "Taxistandplaats",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E8",
+      "E9"
+    ],
+    "tip": "You may not park here with a private car, but stopping briefly to let a passenger out is not parking.",
+    "exam": 1
+  },
+  {
+    "code": "E6",
+    "series": "E",
+    "file": "assets/signs/E6.svg",
+    "name": "Disabled parking",
+    "meaning": "Parking place for disabled drivers or passengers with a disabled parking card; it can be reserved for one registration.",
+    "nl": "Gehandicaptenparkeerplaats",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E8",
+      "E9"
+    ],
+    "tip": "Without a valid card you may not park here, not even for a minute while staying in the car.",
+    "exam": 2
+  },
+  {
+    "code": "E7",
+    "series": "E",
+    "file": "assets/signs/E7.svg",
+    "name": "Loading and unloading bay",
+    "meaning": "Space reserved for immediately loading and unloading goods.",
+    "nl": "Gelegenheid bestemd voor het onmiddellijk laden en lossen van goederen",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E8",
+      "E4"
+    ],
+    "tip": "Parking is forbidden here. Unloading must go on continuously; letting passengers in or out is also not parking.",
+    "exam": 3
+  },
+  {
+    "code": "E8",
+    "series": "E",
+    "file": "assets/signs/E8.svg",
+    "name": "Parking for the shown vehicle type",
+    "meaning": "Parking only for the category or group of vehicles shown (here passenger cars).",
+    "nl": "Parkeergelegenheid alleen bestemd voor de op het bord aangegeven voertuigcategorie of groep voertuigen",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E4",
+      "E9"
+    ],
+    "tip": "If your vehicle is not the category on the sign, you may not park there.",
+    "exam": 2
+  },
+  {
+    "code": "E9",
+    "series": "E",
+    "file": "assets/signs/E9.svg",
+    "name": "Permit holders only",
+    "meaning": "Parking only for holders of a permit for these spaces.",
+    "nl": "Parkeergelegenheid alleen bestemd voor vergunninghouders",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E8",
+      "E6"
+    ],
+    "tip": "\"Vergunninghouders\" means permit holders: a visitor without that permit may not park.",
+    "exam": 2
+  },
+  {
+    "code": "E10",
+    "series": "E",
+    "file": "assets/signs/E10.svg",
+    "name": "Parking disc zone",
+    "meaning": "Start of a parking disc zone. Park only in marked spaces or at a blue line; at a blue line a motor vehicle with more than two wheels needs a visible disc.",
+    "nl": "Parkeerschijfzone",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E11",
+      "E4",
+      "E1-zone"
+    ],
+    "tip": "Parking elsewhere in the zone is forbidden. The arrival time may be rounded up to the next hour or half hour.",
+    "exam": 3
+  },
+  {
+    "code": "E11",
+    "series": "E",
+    "file": "assets/signs/E11.svg",
+    "name": "End of parking disc zone",
+    "meaning": "The parking disc zone ends here.",
+    "nl": "Einde parkeerschijfzone",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E10",
+      "E1-zoneEnd"
+    ],
+    "tip": "Grey with black bars means the zone is over; no disc is needed beyond it.",
+    "exam": 1
+  },
+  {
+    "code": "E12",
+    "series": "E",
+    "file": "assets/signs/E12.svg",
+    "name": "Park and ride",
+    "meaning": "Parking for people transferring to public transport (P+R).",
+    "nl": "Parkeergelegenheid ten behoeve van overstappers op het openbaar vervoer",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E13",
+      "E4"
+    ],
+    "tip": "It is meant for transferring to public transport, not for ordinary long-stay parking.",
+    "exam": 2
+  },
+  {
+    "code": "E13",
+    "series": "E",
+    "file": "assets/signs/E13.svg",
+    "name": "Carpool parking",
+    "meaning": "Parking for people who share a car.",
+    "nl": "Parkeergelegenheid ten behoeve van carpoolers",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E12",
+      "E4"
+    ],
+    "tip": "Intended only for car sharers, not for anyone visiting the area.",
+    "exam": 2
+  },
+  {
+    "code": "F1",
+    "series": "F",
+    "file": "assets/signs/F1.svg",
+    "name": "No overtaking",
+    "meaning": "Motor vehicles may not overtake one another.",
+    "nl": "Verbod voor motorvoertuigen om elkaar in te halen",
+    "shape": "circle",
+    "confusedWith": [
+      "F3",
+      "F2"
+    ],
+    "tip": "You may still overtake cyclists and mopeds: they are not motor vehicles.",
+    "exam": 3
+  },
+  {
+    "code": "F2",
+    "series": "F",
+    "file": "assets/signs/F2.svg",
+    "name": "End of no-overtaking zone",
+    "meaning": "The overtaking ban for motor vehicles ends here.",
+    "nl": "Einde verbod voor motorvoertuigen om elkaar in te halen",
+    "shape": "circle",
+    "confusedWith": [
+      "F1",
+      "F4",
+      "F8"
+    ],
+    "tip": "The end of a ban is no promise it is safe: the normal overtaking rules still apply.",
+    "exam": 2
+  },
+  {
+    "code": "F3",
+    "series": "F",
+    "file": "assets/signs/F3.svg",
+    "name": "No overtaking by lorries",
+    "meaning": "Lorries may not overtake other motor vehicles.",
+    "nl": "Verbod voor vrachtauto's om motorvoertuigen in te halen",
+    "shape": "circle",
+    "confusedWith": [
+      "F1",
+      "F4"
+    ],
+    "tip": "The ban is on the lorry (red). As a car driver you may overtake the lorry.",
+    "exam": 3
+  },
+  {
+    "code": "F4",
+    "series": "F",
+    "file": "assets/signs/F4.svg",
+    "name": "End of lorry overtaking ban",
+    "meaning": "The zone where lorries may not overtake ends here.",
+    "nl": "Einde verbod voor vrachtauto's om motorvoertuigen in te halen",
+    "shape": "circle",
+    "confusedWith": [
+      "F2",
+      "F3"
+    ],
+    "tip": "From here lorries may pull out again, so expect them in the left lane.",
+    "exam": 1
+  },
+  {
+    "code": "F5",
+    "series": "F",
+    "file": "assets/signs/F5.svg",
+    "name": "Give way to oncoming traffic",
+    "meaning": "You may not proceed if traffic is coming from the other direction: it goes first.",
+    "nl": "Verbod voor bestuurders door te gaan bij nadering van verkeer uit tegengestelde richting",
+    "shape": "circle",
+    "confusedWith": [
+      "F6",
+      "C5",
+      "J29"
+    ],
+    "tip": "The red arrow is your direction: you wait. Round red sign = order, blue square F6 = you have priority.",
+    "exam": 3
+  },
+  {
+    "code": "F6",
+    "series": "F",
+    "file": "assets/signs/F6.svg",
+    "name": "Priority over oncoming traffic",
+    "meaning": "Oncoming drivers must let you go first at this narrow section.",
+    "nl": "Bestuurders uit tegengestelde richting moeten verkeer dat van deze richting nadert voor laten gaan",
+    "shape": "square",
+    "confusedWith": [
+      "F5",
+      "C5"
+    ],
+    "tip": "The white arrow is you, the red one must wait. Still check that the other driver really stops.",
+    "exam": 3
+  },
+  {
+    "code": "F7",
+    "series": "F",
+    "file": "assets/signs/F7.svg",
+    "name": "No U-turns",
+    "meaning": "U-turns are forbidden.",
+    "nl": "Keerverbod",
+    "shape": "circle",
+    "confusedWith": [
+      "D8"
+    ],
+    "tip": "Turning left at a junction is still allowed; only turning back is banned.",
+    "exam": 2
+  },
+  {
+    "code": "F8",
+    "series": "F",
+    "file": "assets/signs/F8.svg",
+    "name": "End of all restrictions",
+    "meaning": "All prohibitions imposed by earlier traffic signs end here.",
+    "nl": "Einde van alle door verkeersborden aangegeven verboden",
+    "shape": "circle",
+    "confusedWith": [
+      "A2",
+      "F9",
+      "F2"
+    ],
+    "tip": "General rules remain: the legal speed limit for the road, and the rules on parking and priority, still apply.",
+    "exam": 2
+  },
+  {
+    "code": "F9",
+    "series": "F",
+    "file": "assets/signs/F9.svg",
+    "name": "End of electronic restrictions",
+    "meaning": "All prohibitions and advice shown on electronic panels end here.",
+    "nl": "Einde van alle op een elektronisch signaleringsbord aangegeven verboden en adviezen",
+    "shape": "square",
+    "confusedWith": [
+      "F8",
+      "A3"
+    ],
+    "tip": "It cancels the panels only; fixed signs and legal limits still apply.",
+    "exam": 2
+  },
+  {
+    "code": "F10",
+    "series": "F",
+    "file": "assets/signs/F10.svg",
+    "name": "Stop (checkpoint or official)",
+    "meaning": "You must stop. The sign may say to whom it applies and why, for example police or customs.",
+    "nl": "Stop; in het bord kan worden aangegeven door wie of waarom het wordt toegepast",
+    "shape": "circle",
+    "confusedWith": [
+      "B7",
+      "C2",
+      "C1"
+    ],
+    "tip": "It is not the B7 junction stop sign. A traffic warden may also use this model as a hand-held stop signal.",
+    "exam": 1
+  },
+  {
+    "code": "G1",
+    "series": "G",
+    "file": "assets/signs/G1.svg",
+    "name": "Motorway",
+    "meaning": "Start of a motorway. Only drivers of vehicles able to drive faster than 60 km/h may use it. No stopping, reversing or U-turns.",
+    "nl": "Autosnelweg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "G3",
+      "G2"
+    ],
+    "tip": "The threshold is \"more than 60 km/h\" for a motorway and \"more than 50 km/h\" for a main highway.",
+    "exam": 3
+  },
+  {
+    "code": "G2",
+    "series": "G",
+    "file": "assets/signs/G2.svg",
+    "name": "End of motorway",
+    "meaning": "The motorway ends here; the rules of the next road apply.",
+    "nl": "Einde autosnelweg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "G1",
+      "G4"
+    ],
+    "tip": "Reduce speed: the motorway limit and rules no longer apply beyond this sign.",
+    "exam": 2
+  },
+  {
+    "code": "G3",
+    "series": "G",
+    "file": "assets/signs/G3.svg",
+    "name": "Main highway (autoweg)",
+    "meaning": "Start of a main highway. Only drivers of vehicles able to drive faster than 50 km/h may use it. The general limit is 100 km/h.",
+    "nl": "Autoweg",
+    "shape": "square",
+    "confusedWith": [
+      "G1",
+      "C6",
+      "G4"
+    ],
+    "tip": "White car on blue = autoweg; the same car in a red ring (C6) is a ban. No stopping, U-turns or reversing here.",
+    "exam": 3
+  },
+  {
+    "code": "G4",
+    "series": "G",
+    "file": "assets/signs/G4.svg",
+    "name": "End of main highway",
+    "meaning": "The main highway ends here.",
+    "nl": "Einde autoweg",
+    "shape": "square",
+    "confusedWith": [
+      "G3",
+      "G2",
+      "A5"
+    ],
+    "tip": "Without further signs you are then on an ordinary road, 80 km/h outside built-up areas.",
+    "exam": 2
+  },
+  {
+    "code": "G5",
+    "series": "G",
+    "file": "assets/signs/G5.svg",
+    "name": "Home zone (erf)",
+    "meaning": "Start of a home zone (erf). Drive no faster than 15 km/h; pedestrians may use the full width of the road.",
+    "nl": "Erf",
+    "shape": "rectangle",
+    "confusedWith": [
+      "G6",
+      "A1-30zone"
+    ],
+    "tip": "Motor vehicles may only park in spaces marked with a P. The limit is 15 km/h, not 30.",
+    "exam": 3
+  },
+  {
+    "code": "G6",
+    "series": "G",
+    "file": "assets/signs/G6.svg",
+    "name": "End of home zone",
+    "meaning": "The home zone ends here.",
+    "nl": "Einde erf",
+    "shape": "rectangle",
+    "confusedWith": [
+      "G5"
+    ],
+    "tip": "Leaving an erf is often built as an exit: then you give way to all other road users.",
+    "exam": 2
+  },
+  {
+    "code": "G7",
+    "series": "G",
+    "file": "assets/signs/G7.svg",
+    "name": "Footpath",
+    "meaning": "Path for pedestrians.",
+    "nl": "Voetpad",
+    "shape": "circle",
+    "confusedWith": [
+      "C16",
+      "G8"
+    ],
+    "tip": "A blue disc with people reserves the path for them; you may not drive or park on it.",
+    "exam": 2
+  },
+  {
+    "code": "G8",
+    "series": "G",
+    "file": "assets/signs/G8.svg",
+    "name": "End of footpath",
+    "meaning": "The footpath ends here.",
+    "nl": "Einde voetpad",
+    "shape": "circle",
+    "confusedWith": [
+      "G7"
+    ],
+    "tip": "The red slash means \"end of\", not \"no pedestrians\" (that is C16).",
+    "exam": 1
+  },
+  {
+    "code": "G9",
+    "series": "G",
+    "file": "assets/signs/G9.svg",
+    "name": "Bridle path",
+    "meaning": "Path for horse riders, who must use it.",
+    "nl": "Ruiterpad",
+    "shape": "circle",
+    "confusedWith": [
+      "G10"
+    ],
+    "tip": "Not for cars or cyclists; riders use the roadside only where the path is interrupted.",
+    "exam": 1
+  },
+  {
+    "code": "G10",
+    "series": "G",
+    "file": "assets/signs/G10.svg",
+    "name": "End of bridle path",
+    "meaning": "The bridle path ends here.",
+    "nl": "Einde ruiterpad",
+    "shape": "circle",
+    "confusedWith": [
+      "G9"
+    ],
+    "tip": "Expect horses joining the road or its verge after this point.",
+    "exam": 1
+  },
+  {
+    "code": "G11",
+    "series": "G",
+    "file": "assets/signs/G11.svg",
+    "name": "Compulsory cycle path",
+    "meaning": "Mandatory cycle path: cyclists must use it.",
+    "nl": "Verplicht fietspad",
+    "shape": "circle",
+    "confusedWith": [
+      "G12a",
+      "G13",
+      "C14"
+    ],
+    "tip": "Riders of ordinary mopeds (yellow plate) may not use it; 25 km/h mopeds (blue plate) follow the bicycle rules unless stated otherwise.",
+    "exam": 3
+  },
+  {
+    "code": "G12",
+    "series": "G",
+    "file": "assets/signs/G12.svg",
+    "name": "End of compulsory cycle path",
+    "meaning": "The mandatory cycle path ends here.",
+    "nl": "Einde verplicht fietspad",
+    "shape": "circle",
+    "confusedWith": [
+      "G11",
+      "G12b"
+    ],
+    "tip": "Cyclists join the carriageway after this, so look for them.",
+    "exam": 2
+  },
+  {
+    "code": "G12a",
+    "series": "G",
+    "file": "assets/signs/G12a.svg",
+    "name": "Cycle and moped path",
+    "meaning": "Path for cyclists and moped riders, who must use it.",
+    "nl": "Fiets/bromfietspad",
+    "shape": "circle",
+    "confusedWith": [
+      "G11",
+      "C15"
+    ],
+    "tip": "Mopeds belong here, not on the road. On this path the moped limit is 30 km/h in a built-up area and 40 km/h outside.",
+    "exam": 3
+  },
+  {
+    "code": "G12b",
+    "series": "G",
+    "file": "assets/signs/G12b.svg",
+    "name": "End of cycle and moped path",
+    "meaning": "The cycle and moped path ends here.",
+    "nl": "Einde fiets/bromfietspad",
+    "shape": "circle",
+    "confusedWith": [
+      "G12a",
+      "G12"
+    ],
+    "tip": "Cyclists and moped riders move onto the road: allow room for them.",
+    "exam": 1
+  },
+  {
+    "code": "G13",
+    "series": "G",
+    "file": "assets/signs/G13.svg",
+    "name": "Optional cycle path",
+    "meaning": "Cycle path that cyclists may use but do not have to.",
+    "nl": "Onverplicht fietspad",
+    "shape": "rectangle",
+    "confusedWith": [
+      "G11",
+      "G14"
+    ],
+    "tip": "A snorfiets (motor-assisted bicycle) with a combustion engine may use it only with the engine off.",
+    "exam": 2
+  },
+  {
+    "code": "G14",
+    "series": "G",
+    "file": "assets/signs/G14.svg",
+    "name": "End of optional cycle path",
+    "meaning": "The optional cycle path ends here.",
+    "nl": "Einde onverplicht fietspad",
+    "shape": "rectangle",
+    "confusedWith": [
+      "G13",
+      "H2"
+    ],
+    "tip": "Do not mistake it for H2: it says \"fietspad\", not a place name.",
+    "exam": 1
+  },
+  {
+    "code": "H1",
+    "series": "H",
+    "file": "assets/signs/H1.svg",
+    "name": "Start of built-up area",
+    "meaning": "Start of a built-up area (with the place name). The built-up rules apply, including 50 km/h for motor vehicles unless signed otherwise.",
+    "nl": "Bebouwde kom",
+    "shape": "rectangle",
+    "confusedWith": [
+      "H2"
+    ],
+    "tip": "This blue place-name sign lowers the limit to 50 by itself: no round 50 sign is needed.",
+    "exam": 3
+  },
+  {
+    "code": "H2",
+    "series": "H",
+    "file": "assets/signs/H2.svg",
+    "name": "End of built-up area",
+    "meaning": "The built-up area ends here; rules for roads outside built-up areas apply.",
+    "nl": "Einde bebouwde kom",
+    "shape": "rectangle",
+    "confusedWith": [
+      "H1",
+      "G14"
+    ],
+    "tip": "On an ordinary road the limit becomes 80 km/h, unless a sign or zone says otherwise.",
+    "exam": 3
+  }
+]

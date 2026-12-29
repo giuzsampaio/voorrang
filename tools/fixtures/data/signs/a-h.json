@@ -1,0 +1,62 @@
+[
+  {
+    "code": "B1",
+    "series": "B",
+    "file": "tools/fixtures/signs/B1.svg",
+    "name": "Priority road",
+    "meaning": "Priority road.",
+    "nl": "Priority road",
+    "shape": "diamond",
+    "confusedWith": [],
+    "tip": "Fixture sign.",
+    "exam": 3
+  },
+  {
+    "code": "B6",
+    "series": "B",
+    "file": "tools/fixtures/signs/B6.svg",
+    "name": "Give way",
+    "meaning": "Give way.",
+    "nl": "Give way",
+    "shape": "triangle-down",
+    "confusedWith": [],
+    "tip": "Fixture sign.",
+    "exam": 3
+  },
+  {
+    "code": "B7",
+    "series": "B",
+    "file": "tools/fixtures/signs/B7.svg",
+    "name": "Stop and give way",
+    "meaning": "Stop and give way.",
+    "nl": "Stop and give way",
+    "shape": "octagon",
+    "confusedWith": [],
+    "tip": "Fixture sign.",
+    "exam": 3
+  },
+  {
+    "code": "C1",
+    "series": "C",
+    "file": "tools/fixtures/signs/C1.svg",
+    "name": "Closed both directions",
+    "meaning": "Closed both directions.",
+    "nl": "Closed both directions",
+    "shape": "circle",
+    "confusedWith": [],
+    "tip": "Fixture sign.",
+    "exam": 3
+  },
+  {
+    "code": "C2",
+    "series": "C",
+    "file": "tools/fixtures/signs/C2.svg",
+    "name": "No entry",
+    "meaning": "No entry.",
+    "nl": "No entry",
+    "shape": "circle",
+    "confusedWith": [],
+    "tip": "Fixture sign.",
+    "exam": 3
+  }
+]

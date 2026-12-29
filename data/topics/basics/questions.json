@@ -1,0 +1,1987 @@
+[
+  {
+    "id": "basics-q001",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "single",
+    "prompt": "Who are 'drivers' according to Dutch traffic law?",
+    "options": [
+      "All road users except pedestrians",
+      "Only people who drive a motor vehicle",
+      "All road users, pedestrians too"
+    ],
+    "answer": 0,
+    "explanation": "The law calls every road user a driver, except pedestrians. So cyclists, moped riders, horse riders and tram drivers are drivers too. 'Only motor vehicles' is what the word means in many other countries, but not here.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "driver-vs-road-user",
+    "trapNote": "In everyday English a driver sits in a car; in Dutch law a cyclist is a driver too.",
+    "difficulty": 1,
+    "tags": [
+      "definition",
+      "driver"
+    ]
+  },
+  {
+    "id": "basics-q002",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "yesno",
+    "prompt": "Is she a driver according to the law?",
+    "context": "A woman rides a horse on the carriageway.",
+    "answer": true,
+    "explanation": "Horse riders are road users and they are not pedestrians, so they are drivers. The horse is not a vehicle, but that does not matter. Rules written for drivers, such as priority to the right, apply to her as well.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "who-is-who",
+    "trapNote": "No vehicle, but still a driver: the definition is about the person, not about wheels.",
+    "difficulty": 1,
+    "tags": [
+      "definition",
+      "horse-rider"
+    ]
+  },
+  {
+    "id": "basics-q003",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "single",
+    "prompt": "Which rules apply to him?",
+    "context": "A man walks along the road and pushes his bicycle.",
+    "options": [
+      "The rules for cyclists",
+      "The rules for drivers, because a bicycle is a vehicle",
+      "The rules for pedestrians"
+    ],
+    "answer": 2,
+    "explanation": "A person who pushes a bicycle or a moped follows the rules for pedestrians. He is a cyclist, and so a driver, only while he rides. The bicycle is a vehicle, but he is not driving it now.",
+    "rule": "RVV 1990 art. 2",
+    "trap": "driver-vs-road-user",
+    "trapNote": "The bicycle makes you think 'cyclist', but pushing it makes him a pedestrian.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "pedestrian",
+      "bicycle"
+    ]
+  },
+  {
+    "id": "basics-q004",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "multi",
+    "prompt": "Which of these people are drivers? Choose all that apply.",
+    "options": [
+      "A tram driver",
+      "A woman pushing a pram",
+      "A boy on roller skates",
+      "A cyclist",
+      "A farmer leading two cows along the road"
+    ],
+    "answer": [
+      0,
+      3,
+      4
+    ],
+    "explanation": "Cyclists, tram drivers and people who lead cattle are road users who are not pedestrians, so they are drivers. A woman with a pram is a pedestrian. Skaters follow the rules for pedestrians.",
+    "rule": "RVV 1990 art. 1 and 2",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Driver does not mean 'has an engine': it means every road user who is not a pedestrian.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "driver",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "basics-q005",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "pick",
+    "prompt": "Tap the road user who is not a driver.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "W"
+          },
+          {
+            "id": "C",
+            "kind": "horse",
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "id": "D",
+            "kind": "pedestrian",
+            "cross": "W",
+            "walk": "N"
+          },
+          {
+            "id": "E",
+            "kind": "moped",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and go straight on. Cyclist B comes from the east. Horse rider C comes from the north. Pedestrian D walks across the west arm. Moped rider E comes from the west."
+      }
+    },
+    "answer": "D",
+    "explanation": "Drivers are all road users except pedestrians. The cyclist, the horse rider and the moped rider are drivers, just like you. Only the pedestrian is not a driver.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "driver-vs-road-user",
+    "trapNote": "The horse rider and the cyclist may feel like 'non-drivers', but only the pedestrian is one.",
+    "difficulty": 1,
+    "tags": [
+      "definition",
+      "driver",
+      "scene"
+    ]
+  },
+  {
+    "id": "basics-q006",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "single",
+    "prompt": "Which of these is not a vehicle according to the law?",
+    "options": [
+      "An invalid carriage",
+      "A horse",
+      "A tram",
+      "A bicycle"
+    ],
+    "answer": 1,
+    "explanation": "Vehicles are bicycles, mopeds, invalid carriages, motor vehicles, trams and wagons. A horse is an animal, not a vehicle, although its rider is a driver. A tram is a vehicle, even though it is not a motor vehicle.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "negation",
+    "trapNote": "The question asks which one is NOT a vehicle.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "vehicle"
+    ]
+  },
+  {
+    "id": "basics-q007",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "pick",
+    "prompt": "Which of the other road users drives a motor vehicle? Tap it.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "tram",
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "id": "C",
+            "kind": "moped",
+            "from": "E",
+            "to": "W"
+          },
+          {
+            "id": "D",
+            "kind": "motorcycle",
+            "from": "W",
+            "to": "E"
+          },
+          {
+            "id": "E",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "N"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south. Tram B comes from the north. Moped C comes from the east. Motorcycle D comes from the west. Cyclist E comes from the east and turns right to the north."
+      }
+    },
+    "answer": "D",
+    "explanation": "Motor vehicles are all motorised vehicles that do not run on rails, except mopeds, bicycles with pedal assistance and invalid carriages. The tram runs on rails and the moped is a category of its own. Only the motorcycle is a motor vehicle.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "who-is-who",
+    "trapNote": "Tram and moped both have a motor, but neither is a 'motor vehicle' in the law.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "motor-vehicle",
+      "scene"
+    ]
+  },
+  {
+    "id": "basics-q008",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "yesno",
+    "prompt": "May the moped rider ride on past this sign?",
+    "context": "This sign closes the road to motor vehicles. A rider on a moped with a yellow plate arrives.",
+    "media": {
+      "sign": "C12"
+    },
+    "answer": true,
+    "explanation": "In Dutch law a moped is not a motor vehicle, so this sign does not apply to it. The sign stops cars, motorcycles, lorries and other motor vehicles. A microcar is different: the rules for motor vehicles apply to it, so it must stay out.",
+    "rule": "RVV 1990 art. 1 and 2a; sign C12",
+    "trap": "who-is-who",
+    "trapNote": "A moped has an engine, but the law does not count it as a motor vehicle.",
+    "difficulty": 3,
+    "tags": [
+      "sign",
+      "moped",
+      "motor-vehicle"
+    ]
+  },
+  {
+    "id": "basics-q009",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "single",
+    "prompt": "Which rules apply to him there?",
+    "context": "A man rides his mobility scooter (scootmobiel) on the pavement.",
+    "options": [
+      "The rules for cyclists",
+      "The rules for moped riders",
+      "The rules for pedestrians"
+    ],
+    "answer": 2,
+    "explanation": "A mobility scooter is an invalid carriage. Its driver may choose the pavement, and there the rules for pedestrians apply to him, also on a pedestrian crossing. On a cycle path or on the carriageway he counts as a driver.",
+    "rule": "RVV 1990 art. 2 and 7",
+    "trap": "who-is-who",
+    "trapNote": "The same person changes legal role with the part of the road he uses.",
+    "difficulty": 2,
+    "tags": [
+      "invalid-carriage",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "basics-q010",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "single",
+    "prompt": "Who must obey this signal?",
+    "context": "A police officer stands on a junction and gives a stop signal.",
+    "options": [
+      "Only drivers of motor vehicles",
+      "All road users, pedestrians too",
+      "Only drivers"
+    ],
+    "answer": 1,
+    "explanation": "The duty to follow instructions is written for road users, and pedestrians are road users. Only rules written for 'drivers' leave pedestrians out. So everybody who gets the signal must stop.",
+    "rule": "RVV 1990 art. 82",
+    "trap": "driver-vs-road-user",
+    "trapNote": "'Road users' is the widest group: it always includes pedestrians.",
+    "difficulty": 2,
+    "tags": [
+      "road-user",
+      "police",
+      "instructions"
+    ]
+  },
+  {
+    "id": "basics-q011",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "yesno",
+    "prompt": "Does the rule 'priority to the right' oblige you to let him go first?",
+    "context": "You approach a junction without signs or markings. From the right comes a man on foot who pushes a moped with a flat tyre.",
+    "answer": false,
+    "explanation": "Priority to the right is a rule between drivers. A person who pushes a moped follows the rules for pedestrians, so this rule does not apply to him. Of course you still may not put him in danger.",
+    "rule": "RVV 1990 art. 2 and 15",
+    "trap": "driver-vs-road-user",
+    "trapNote": "He has a moped with him, but on foot he is not a driver.",
+    "difficulty": 3,
+    "tags": [
+      "pedestrian",
+      "moped",
+      "priority-to-the-right"
+    ]
+  },
+  {
+    "id": "basics-q012",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "single",
+    "prompt": "Which colour is the number plate of a light moped (snorfiets)?",
+    "options": [
+      "Blue",
+      "Yellow",
+      "White"
+    ],
+    "answer": 0,
+    "explanation": "A light moped has a blue plate and a top speed of 25 km/h. A yellow moped plate means a moped, a speed pedelec or a microcar, built for 45 km/h. The plate tells you where the rider must ride.",
+    "rule": "RVV 1990 art. 2b; Rijksoverheid (rules for light mopeds)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "light-moped",
+      "number-plate"
+    ]
+  },
+  {
+    "id": "basics-q013",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "number",
+    "prompt": "What is the maximum design speed of a light moped (snorfiets, blue plate)?",
+    "answer": 25,
+    "unit": "km/h",
+    "explanation": "A light moped is built for at most 25 km/h. A moped with a yellow plate is built for at most 45 km/h. The exam likes to swap these two numbers.",
+    "rule": "RVV 1990 art. 1 and 22",
+    "trap": "number-swap",
+    "trapNote": "25 belongs to the blue plate, 45 to the yellow plate.",
+    "difficulty": 1,
+    "tags": [
+      "light-moped",
+      "speed"
+    ]
+  },
+  {
+    "id": "basics-q014",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "number",
+    "prompt": "What is the maximum speed for this moped on the carriageway?",
+    "context": "A moped rider (yellow plate) rides on the carriageway.",
+    "answer": 45,
+    "unit": "km/h",
+    "explanation": "On the carriageway mopeds may ride at most 45 km/h, inside and outside built-up areas. On a cycle/moped path the limit is lower: 30 km/h inside built-up areas and 40 km/h outside.",
+    "rule": "RVV 1990 art. 20, 21 and 22",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "moped",
+      "speed"
+    ]
+  },
+  {
+    "id": "basics-q015",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "number",
+    "prompt": "What is the maximum speed for the moped on this path?",
+    "context": "A moped rider uses the path with this sign inside a built-up area.",
+    "media": {
+      "sign": "G12a"
+    },
+    "answer": 30,
+    "unit": "km/h",
+    "explanation": "On a cycle/moped path inside built-up areas, mopeds may ride at most 30 km/h. Outside built-up areas the limit on such a path is 40 km/h. The 45 km/h limit is only for the carriageway.",
+    "rule": "RVV 1990 art. 20; sign G12a",
+    "trap": "number-swap",
+    "trapNote": "30, 40 and 45 all belong to the moped; the place decides which one.",
+    "difficulty": 2,
+    "tags": [
+      "moped",
+      "speed",
+      "cycle-path",
+      "sign"
+    ]
+  },
+  {
+    "id": "basics-q016",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "multi",
+    "prompt": "Who must use this path? Choose all that apply.",
+    "context": "This sign stands at the start of a path next to the road.",
+    "media": {
+      "sign": "G11"
+    },
+    "options": [
+      "Riders of speed pedelecs",
+      "Cyclists",
+      "Riders of light mopeds (blue plate)",
+      "Riders of mopeds (yellow plate)"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "The round blue sign with only a bicycle marks a mandatory cycle path. It is for cyclists and for light mopeds, which follow the rules for cyclists. Mopeds and speed pedelecs are not allowed on it: they use the carriageway here.",
+    "rule": "RVV 1990 art. 2b, 5 and 6; sign G11",
+    "trap": "sign-lookalike",
+    "trapNote": "No moped on the sign means no mopeds on the path.",
+    "difficulty": 3,
+    "tags": [
+      "cycle-path",
+      "moped",
+      "light-moped",
+      "sign"
+    ]
+  },
+  {
+    "id": "basics-q017",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "single",
+    "prompt": "On which of these paths is a speed pedelec allowed?",
+    "context": "Three different paths each have one of these signs.",
+    "media": {
+      "signs": [
+        "G11",
+        "G12a",
+        "G13"
+      ]
+    },
+    "options": [
+      "The path with the rectangular sign 'fietspad'",
+      "The path with the round sign showing a bicycle and a moped",
+      "The path with the round sign showing only a bicycle"
+    ],
+    "answer": 1,
+    "explanation": "A speed pedelec is legally a moped. It must use the cycle/moped path, shown by the round sign with a bicycle and a moped. On paths meant only for bicycles, mandatory or optional, it is not allowed.",
+    "rule": "RVV 1990 art. 6; signs G11, G12a and G13; Rijksoverheid (rules for speed pedelecs)",
+    "trap": "who-is-who",
+    "trapNote": "It looks like a bicycle, but the law treats a speed pedelec as a moped.",
+    "difficulty": 3,
+    "tags": [
+      "speed-pedelec",
+      "cycle-path",
+      "sign"
+    ]
+  },
+  {
+    "id": "basics-q018",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "yesno",
+    "prompt": "May he ride on this path with the engine running?",
+    "context": "A rider on a light moped with a petrol engine wants to use the path with this sign.",
+    "media": {
+      "sign": "G13"
+    },
+    "answer": false,
+    "explanation": "This sign marks an optional cycle path. Cyclists may use it. Riders of light mopeds with a combustion engine may use it only with the engine switched off, and mopeds may not use it at all.",
+    "rule": "RVV 1990 art. 5; sign G13",
+    "trap": "exception-word",
+    "trapNote": "Light mopeds are allowed here only under a condition: engine off.",
+    "difficulty": 3,
+    "tags": [
+      "light-moped",
+      "cycle-path",
+      "sign"
+    ]
+  },
+  {
+    "id": "basics-q019",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "multi",
+    "prompt": "Who must wear a helmet? Choose all that apply.",
+    "options": [
+      "The rider of a light moped",
+      "The rider of a speed pedelec",
+      "The rider of an e-bike with pedal assistance up to 25 km/h",
+      "The rider of a moped"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "A helmet is compulsory on a moped, on a speed pedelec and, since 1 January 2023, on a light moped. An e-bike with pedal assistance up to 25 km/h is legally a bicycle, and cyclists have no helmet duty.",
+    "rule": "RVV 1990 art. 60 (as changed on 1 January 2023); Rijksoverheid (helmet duty)",
+    "trap": "who-is-who",
+    "trapNote": "Old knowledge says 'no helmet on a light moped'; that changed in 2023.",
+    "difficulty": 3,
+    "tags": [
+      "helmet",
+      "light-moped",
+      "speed-pedelec",
+      "e-bike"
+    ]
+  },
+  {
+    "id": "basics-q020",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "single",
+    "prompt": "Where must a microcar drive?",
+    "context": "A microcar (brommobiel) with a yellow moped plate drives in front of you.",
+    "options": [
+      "On the cycle/moped path, like a moped",
+      "On the cycle/moped path, but only inside built-up areas",
+      "On the carriageway, like a car"
+    ],
+    "answer": 2,
+    "explanation": "A microcar is legally a moped with more than two wheels and a body, but the rules for motor vehicles apply to it. So it drives on the carriageway and never on a cycle path or pavement. Its top speed is 45 km/h, so be patient behind it.",
+    "rule": "RVV 1990 art. 1 and 2a; Rijksoverheid (rules for microcars)",
+    "trap": "who-is-who",
+    "trapNote": "Moped plate, but car rules.",
+    "difficulty": 2,
+    "tags": [
+      "microcar",
+      "carriageway"
+    ]
+  },
+  {
+    "id": "basics-q021",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "single",
+    "prompt": "Where may she drive?",
+    "context": "A woman drives a small closed invalid carriage with an engine.",
+    "options": [
+      "On the pavement only",
+      "On the pavement, footpath, cycle path or carriageway: she may choose",
+      "On the carriageway only, because the vehicle has an engine",
+      "On the cycle path only"
+    ],
+    "answer": 1,
+    "explanation": "Drivers of invalid carriages may choose between the pavement, the footpath, the cycle path, the cycle/moped path and the carriageway. On the pavement the limit is 6 km/h.",
+    "rule": "RVV 1990 art. 7 and 20",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "invalid-carriage",
+      "road-position"
+    ]
+  },
+  {
+    "id": "basics-q022",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "yesno",
+    "prompt": "Is this e-bike a moped according to the law?",
+    "context": "A woman rides an e-bike. The motor helps only while she pedals and stops helping at 25 km/h.",
+    "answer": false,
+    "explanation": "A bicycle with pedal assistance up to 25 km/h is simply a bicycle: no plate, no licence and no helmet duty. Only a fast e-bike that assists up to 45 km/h, the speed pedelec, is legally a moped.",
+    "rule": "RVV 1990 art. 1; Rijksoverheid (rules for e-bikes)",
+    "trap": "who-is-who",
+    "trapNote": "E-bike and speed pedelec look alike, but only the speed pedelec is a moped.",
+    "difficulty": 1,
+    "tags": [
+      "e-bike",
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-q023",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "single",
+    "prompt": "Where does the rider of a light moped ride here?",
+    "context": "In a city, a sub-plate under the sign for a mandatory cycle path shows that light mopeds must use the carriageway.",
+    "options": [
+      "On the carriageway",
+      "On the cycle path, because he follows the rules for cyclists",
+      "On the path or the carriageway: he may choose"
+    ],
+    "answer": 0,
+    "explanation": "Normally light mopeds follow the rules for cyclists and use the cycle path. A road authority can send them to the carriageway with a sub-plate, as happens in Amsterdam. A sign with its sub-plate goes above the general rule.",
+    "rule": "RVV 1990 art. 5 and 63; Rijksoverheid (rules for light mopeds)",
+    "trap": "exception-word",
+    "trapNote": "The sub-plate changes the normal place of the light moped.",
+    "difficulty": 3,
+    "tags": [
+      "light-moped",
+      "sub-plate",
+      "carriageway"
+    ]
+  },
+  {
+    "id": "basics-q024",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "type": "yesno",
+    "prompt": "Is riding side by side allowed for them?",
+    "context": "Two riders on light mopeds (blue plates) ride next to each other on the cycle path.",
+    "answer": false,
+    "explanation": "Cyclists may ride two abreast. The law says clearly that this does not apply to riders of light mopeds, although they follow most other rules for cyclists. Moped riders may not ride side by side either.",
+    "rule": "RVV 1990 art. 2b and 3",
+    "trap": "exception-word",
+    "trapNote": "Light mopeds follow the cyclists' rules 'unless otherwise stated', and here it is stated otherwise.",
+    "difficulty": 3,
+    "tags": [
+      "light-moped",
+      "two-abreast"
+    ]
+  },
+  {
+    "id": "basics-q025",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "single",
+    "prompt": "What is the carriageway?",
+    "options": [
+      "Everything between the buildings, pavements included",
+      "Only the lane you are driving in",
+      "The part of the road meant for vehicles, not counting footpaths and cycle or moped paths"
+    ],
+    "answer": 2,
+    "explanation": "The carriageway (*rijbaan*) is the part meant for vehicles. Footpaths and cycle or moped paths are not part of it. The road is wider: it also includes pavements, paths and verges.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "who-is-who",
+    "trapNote": "Road, carriageway and lane are three different sizes.",
+    "difficulty": 1,
+    "tags": [
+      "definition",
+      "carriageway"
+    ]
+  },
+  {
+    "id": "basics-q026",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "multi",
+    "prompt": "Which are part of the carriageway? Choose all that apply.",
+    "options": [
+      "A bus lane marked BUS",
+      "The pavement",
+      "A cycle lane marked with a bicycle symbol",
+      "A separate cycle path next to the road"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "A cycle lane and a bus lane are divisions of the carriageway, marked with lines and a symbol or word. A cycle path and a pavement are separate parts of the road and do not belong to the carriageway.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "who-is-who",
+    "trapNote": "Cycle lane and cycle path sound the same but are different things.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "cycle-lane",
+      "bus-lane"
+    ]
+  },
+  {
+    "id": "basics-q027",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "yesno",
+    "prompt": "May you drive on this cycle lane to get past the waiting car?",
+    "context": "The car in front of you waits to turn left. On your right is a cycle lane with a continuous line.",
+    "answer": false,
+    "explanation": "A cycle lane with a continuous line is closed to other road users. Only cyclists and drivers of invalid carriages may use it, and light mopeds follow the cyclists' rules. A short detour is still not allowed.",
+    "rule": "RVV 1990 art. 10 and 76",
+    "trap": "looks-safe",
+    "trapNote": "The empty cycle lane looks like free space, but the line forbids it.",
+    "difficulty": 1,
+    "tags": [
+      "cycle-lane",
+      "continuous-line"
+    ]
+  },
+  {
+    "id": "basics-q028",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "yesno",
+    "prompt": "May you drive partly on this cycle lane to make room for an oncoming lorry, without hindering cyclists?",
+    "context": "The cycle lane has a broken line. No cyclist is near.",
+    "answer": true,
+    "explanation": "A cycle lane with a broken line may be used by other drivers when needed, as long as cyclists are not hindered or endangered. With a continuous line this would be forbidden. Stopping or waiting in any cycle lane is never allowed.",
+    "rule": "RVV 1990 art. 10, 23 and 76",
+    "trap": "picture-detail",
+    "trapNote": "Broken or continuous: the line decides.",
+    "difficulty": 3,
+    "tags": [
+      "cycle-lane",
+      "broken-line"
+    ]
+  },
+  {
+    "id": "basics-q029",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "single",
+    "prompt": "Who may use this lane?",
+    "context": "A lane is marked with the word 'BUS' on the road surface. There are no sub-plates.",
+    "options": [
+      "Only scheduled buses of public transport",
+      "Scheduled buses, coaches and trams",
+      "Scheduled buses, taxis and motorcycles",
+      "Every driver when there is a traffic jam"
+    ],
+    "answer": 1,
+    "explanation": "A lane marked BUS is for scheduled buses, coaches and trams. A lane marked LIJNBUS is stricter: scheduled buses and trams only. Taxis may use it only if a sign says so, and a traffic jam does not open it.",
+    "rule": "RVV 1990 art. 81",
+    "trap": "home-country-habit",
+    "trapNote": "In some countries taxis or motorcycles may use bus lanes; here that needs a sign.",
+    "difficulty": 3,
+    "tags": [
+      "bus-lane"
+    ]
+  },
+  {
+    "id": "basics-q030",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "yesno",
+    "prompt": "May a tourist coach use this lane?",
+    "context": "The lane is marked 'LIJNBUS'.",
+    "answer": false,
+    "explanation": "'LIJNBUS' means line bus: only scheduled public transport buses and trams. A coach may use a lane marked 'BUS', but not one marked 'LIJNBUS'.",
+    "rule": "RVV 1990 art. 81",
+    "trap": "exception-word",
+    "trapNote": "One extra part of the word removes the coaches.",
+    "difficulty": 3,
+    "tags": [
+      "bus-lane",
+      "coach"
+    ]
+  },
+  {
+    "id": "basics-q031",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "single",
+    "prompt": "What is the hard shoulder of a motorway for?",
+    "options": [
+      "A short rest or a phone call",
+      "Overtaking a slow queue on the right",
+      "Emergencies only, unless it is open as a rush-hour lane"
+    ],
+    "answer": 2,
+    "explanation": "The hard shoulder (*vluchtstrook*) is for emergencies. You may only drive on it when it is opened as a rush-hour lane. Resting or phoning is not an emergency.",
+    "rule": "RVV 1990 art. 1 and 43",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "hard-shoulder",
+      "motorway"
+    ]
+  },
+  {
+    "id": "basics-q032",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "yesno",
+    "prompt": "May you drive in the lane on the far right now?",
+    "context": "You drive on a motorway and see this sign above the road or beside it.",
+    "media": {
+      "sign": "C23-01"
+    },
+    "answer": true,
+    "explanation": "With this sign the hard shoulder is open as a rush-hour lane (*spitsstrook*). Then it is a normal traffic lane. When the sign says clear the lane or closed, you must not use it.",
+    "rule": "RVV 1990 art. 1 and 43; sign C23-01",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "rush-hour-lane",
+      "sign"
+    ]
+  },
+  {
+    "id": "basics-q033",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "single",
+    "prompt": "Where must a pedestrian walk here?",
+    "context": "A road has no pavement and no footpath, but it does have a cycle path.",
+    "options": [
+      "In the verge, because pedestrians may never use a cycle path",
+      "On the cycle path",
+      "In the middle of the carriageway"
+    ],
+    "answer": 1,
+    "explanation": "Pedestrians use the pavement or footpath. If there is none, they use the cycle path or cycle/moped path. Only if that is missing too do they use the verge or the outer edge of the carriageway.",
+    "rule": "RVV 1990 art. 4",
+    "trap": "absolute-words",
+    "trapNote": "The cycle path is not always closed to people on foot.",
+    "difficulty": 2,
+    "tags": [
+      "pedestrian",
+      "cycle-path"
+    ]
+  },
+  {
+    "id": "basics-q034",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "yesno",
+    "prompt": "May he skate on the cycle path, although there is also a pavement?",
+    "context": "A man on inline skates chooses the cycle path.",
+    "answer": true,
+    "explanation": "People who move with something that is not a vehicle, such as skates, may use the cycle path, cycle/moped path, pavement or footpath. They go on the road only when none of these exist.",
+    "rule": "RVV 1990 art. 2 and 4",
+    "trap": "home-country-habit",
+    "trapNote": "Skaters follow pedestrian rules but have more places to go.",
+    "difficulty": 3,
+    "tags": [
+      "pedestrian",
+      "skates"
+    ]
+  },
+  {
+    "id": "basics-q035",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "single",
+    "prompt": "Where must she ride here?",
+    "context": "A woman rides a horse on a road without a bridle path.",
+    "options": [
+      "In the verge or on the carriageway",
+      "On the cycle path",
+      "On the pavement"
+    ],
+    "answer": 0,
+    "explanation": "Horse riders use the bridle path. Where there is no bridle path, they use the verge or the carriageway. Cycle paths and pavements are not for horses.",
+    "rule": "RVV 1990 art. 8",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "horse-rider"
+    ]
+  },
+  {
+    "id": "basics-q036",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "type": "pick",
+    "prompt": "Tap the road user who is on the wrong part of the road.",
+    "context": "The east arm is a path for bicycles only. The moped has a yellow plate.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {
+            "surface": "cyclepath"
+          },
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "moped",
+            "from": "E",
+            "to": "W"
+          },
+          {
+            "id": "C",
+            "kind": "bicycle",
+            "from": "W",
+            "to": "E"
+          },
+          {
+            "id": "D",
+            "kind": "car",
+            "from": "N",
+            "to": "S"
+          }
+        ],
+        "alt": "Crossroads. The east arm is a cycle path, meant only for bicycles. You (car A) come from the south. Moped B (yellow plate) rides on the cycle path from the east. Cyclist C comes from the west and goes onto the cycle path. Car D comes from the north."
+      }
+    },
+    "answer": "B",
+    "explanation": "A moped with a yellow plate may only use a cycle/moped path or the carriageway. It is not allowed on a path for bicycles only. The cyclist belongs there.",
+    "rule": "RVV 1990 art. 5 and 6",
+    "trap": "who-is-who",
+    "trapNote": "Moped and bicycle look alike in the picture, but their places differ.",
+    "difficulty": 2,
+    "tags": [
+      "moped",
+      "cycle-path",
+      "scene"
+    ]
+  },
+  {
+    "id": "basics-q037",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "single",
+    "prompt": "What is the basic rule for your place on the road?",
+    "options": [
+      "Drive in the middle of your lane on any lane you like",
+      "Stay in the lane with the least traffic",
+      "Keep as far to the right as possible"
+    ],
+    "answer": 2,
+    "explanation": "Drivers must keep as far right as possible. You leave the right side only for a reason such as overtaking, pre-sorting, a queue or a roundabout. There is no free choice of lane.",
+    "rule": "RVV 1990 art. 3",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "keep-right"
+    ]
+  },
+  {
+    "id": "basics-q038",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "yesno",
+    "prompt": "May you stay in the left lane here?",
+    "context": "In town there are two lanes in your direction. The right lane is empty. You do not turn left soon and you are not overtaking.",
+    "answer": false,
+    "explanation": "Keeping right applies inside built-up areas too. The road is free, so you must move to the right lane. Some countries allow a free choice of lane in town, the Netherlands does not have such a rule.",
+    "rule": "RVV 1990 art. 3",
+    "trap": "home-country-habit",
+    "trapNote": "Free lane choice in town is a habit from abroad.",
+    "difficulty": 2,
+    "tags": [
+      "keep-right",
+      "built-up-area"
+    ]
+  },
+  {
+    "id": "basics-q039",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "single",
+    "prompt": "May you pass the cars in the left lane on the right?",
+    "context": "On a motorway all lanes move slowly in a traffic jam. Your right lane moves a bit faster.",
+    "options": [
+      "Yes, but only if you do not exceed 30 km/h",
+      "Yes, because traffic is queuing",
+      "No, overtaking on the right is always forbidden"
+    ],
+    "answer": 1,
+    "explanation": "In a queue with several lanes in one direction you need not keep right, and you may pass on the right. Outside a queue, overtaking is normally done on the left. The law names no speed for this.",
+    "rule": "RVV 1990 art. 13",
+    "trap": "absolute-words",
+    "trapNote": "'Always forbidden' is too strong: queues are an exception.",
+    "difficulty": 3,
+    "tags": [
+      "queue",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "basics-q040",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "single",
+    "prompt": "What should you do?",
+    "context": "Your lane ends ahead and traffic in both lanes is slow.",
+    "media": {
+      "sign": "L5"
+    },
+    "options": [
+      "Drive to the end of the lane, then merge in turn with the other lane",
+      "Merge as early as possible, even far before the lane ends",
+      "Stop at the end and wait until the whole left lane has passed"
+    ],
+    "answer": 0,
+    "explanation": "Zip merging (*ritsen*) means using both lanes up to the point where one ends, then taking turns. It keeps the queue short. You still change lane carefully, because the driver who moves over gives way.",
+    "rule": "RVV 1990 art. 54; Rijksoverheid and ANWB advice on zipping",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "zip-merging",
+      "queue"
+    ]
+  },
+  {
+    "id": "basics-q041",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "yesno",
+    "prompt": "Does your lane ending give you priority over the car beside you?",
+    "context": "Your lane ends and you want to move left.",
+    "answer": false,
+    "explanation": "Changing lanes is a special manoeuvre, so you must give way to the other traffic. Zipping is a courtesy that others are asked to show you. It does not give you a right to push in.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "Zipping feels like a right, but the merging driver gives way.",
+    "difficulty": 2,
+    "tags": [
+      "merging",
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "basics-q042",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "yesno",
+    "prompt": "May you drive onto the junction now?",
+    "context": "Your light is green. Traffic beyond the junction stands still and there is no room for your car.",
+    "answer": false,
+    "explanation": "You must not block a junction. If you cannot clear it, wait before it, even when your light is green. A green light allows you to go, it does not oblige you to.",
+    "rule": "RVV 1990 art. 14",
+    "trap": "may-vs-must",
+    "trapNote": "Green means you may, not that you must.",
+    "difficulty": 1,
+    "tags": [
+      "junction",
+      "queue"
+    ]
+  },
+  {
+    "id": "basics-q043",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "single",
+    "prompt": "You drive in the lane with an arrow to the right. What may you do at the junction?",
+    "options": [
+      "Go straight on if nobody is near",
+      "Choose again, because arrows are only advice",
+      "Only turn right"
+    ],
+    "answer": 2,
+    "explanation": "At a junction you must follow the direction of the arrow in your lane. If you chose the wrong lane, turn right and find another way. The arrows are an obligation, not advice.",
+    "rule": "RVV 1990 art. 78",
+    "trap": "may-vs-must",
+    "trapNote": "Lane arrows oblige you.",
+    "difficulty": 1,
+    "tags": [
+      "lane-arrows",
+      "pre-sorting"
+    ]
+  },
+  {
+    "id": "basics-q044",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "yesno",
+    "prompt": "May you drive over this striped area to reach your exit lane sooner?",
+    "context": "A hatched (striped) area separates your lane from the exit lane.",
+    "answer": false,
+    "explanation": "Diagonally striped areas and dividers are not for driving. You change lane where the lines allow it. A rush-hour lane or a bus lane that runs across such an area is a special exception.",
+    "rule": "RVV 1990 art. 77",
+    "trap": "looks-safe",
+    "trapNote": "The empty striped area looks usable.",
+    "difficulty": 1,
+    "tags": [
+      "hatched-area",
+      "markings"
+    ]
+  },
+  {
+    "id": "basics-q045",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "single",
+    "prompt": "When may you cross this line?",
+    "context": "A double line: one continuous, one broken.",
+    "options": [
+      "When the continuous line is on your side",
+      "When the broken line is on your side",
+      "Never, a double line can never be crossed"
+    ],
+    "answer": 1,
+    "explanation": "With a continuous and a broken line side by side, you may cross from the side of the broken line. From the side of the continuous line you may not. A single continuous line between lanes may not be crossed at all.",
+    "rule": "RVV 1990 art. 76",
+    "trap": "picture-detail",
+    "trapNote": "Look which line is on your side.",
+    "difficulty": 3,
+    "tags": [
+      "continuous-line",
+      "markings"
+    ]
+  },
+  {
+    "id": "basics-q046",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "single",
+    "prompt": "What does a continuous line between your lane and oncoming traffic mean?",
+    "options": [
+      "Do not cross it and do not drive to the left of it",
+      "You may cross it to overtake if the road is clear",
+      "It only marks the middle, it has no legal force"
+    ],
+    "answer": 0,
+    "explanation": "A continuous line may not be crossed, and you may not drive left of it. A clear road does not change that. Broken lines may be crossed.",
+    "rule": "RVV 1990 art. 76",
+    "trap": "looks-safe",
+    "trapNote": "A clear road does not make crossing legal.",
+    "difficulty": 1,
+    "tags": [
+      "continuous-line",
+      "markings"
+    ]
+  },
+  {
+    "id": "basics-q047",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "type": "multi",
+    "prompt": "In which situations may you leave the right side of the carriageway? Choose all that apply.",
+    "options": [
+      "You overtake",
+      "You are in a queue on a road with several lanes your way",
+      "The left lane is smoother",
+      "You pre-sort to turn left"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Turning left, overtaking and queues are accepted reasons. Roundabouts are another. Comfort is not a reason: a smoother left lane does not release you from keeping right.",
+    "rule": "RVV 1990 art. 3, 11, 13 and 17",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "keep-right",
+      "lanes"
+    ]
+  },
+  {
+    "id": "basics-q048",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "single",
+    "prompt": "Where should you place your car before turning right?",
+    "options": [
+      "Wherever you are, as long as you signal",
+      "As far to the right of the carriageway as you can, in good time",
+      "In the middle of the road, to make the turn wider"
+    ],
+    "answer": 1,
+    "explanation": "Before turning right you move to the right side of the carriageway as soon as you can. This also stops cyclists and mopeds from getting inside you by surprise. Signalling alone is not enough.",
+    "rule": "RVV 1990 art. 17",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "turning",
+      "pre-sorting"
+    ]
+  },
+  {
+    "id": "basics-q049",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "single",
+    "prompt": "Where do you pre-sort to turn left from this road?",
+    "context": "You are on a one-way road and want to turn left.",
+    "media": {
+      "sign": "C3"
+    },
+    "options": [
+      "At the far left side of the carriageway",
+      "Close to the middle, just right of the centre",
+      "At the right side, then cross in the junction"
+    ],
+    "answer": 0,
+    "explanation": "On a one-way road you keep as far left as possible before turning left, because there is no oncoming traffic. On a two-way road you move close to the middle instead.",
+    "rule": "RVV 1990 art. 17",
+    "trap": "scope",
+    "trapNote": "The rule for left turns differs on one-way roads.",
+    "difficulty": 3,
+    "tags": [
+      "one-way",
+      "turning-left"
+    ]
+  },
+  {
+    "id": "basics-q050",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "single",
+    "prompt": "Where do you pre-sort to turn left on a two-way road without lanes?",
+    "options": [
+      "On the far left side of the road",
+      "At the right kerb until the junction",
+      "Close to the middle of the road"
+    ],
+    "answer": 2,
+    "explanation": "To turn left you take a position close to the middle of the road. The left half belongs to oncoming traffic. Only on a one-way road do you move all the way left.",
+    "rule": "RVV 1990 art. 17",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "turning-left",
+      "pre-sorting"
+    ]
+  },
+  {
+    "id": "basics-q051",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "yesno",
+    "prompt": "Must you signal before you change lanes on an empty road?",
+    "answer": true,
+    "explanation": "Drivers of motor vehicles must signal when changing lanes or moving sideways. The law makes no exception for an empty road. Mirrors and a look over the shoulder come on top of the signal.",
+    "rule": "RVV 1990 art. 55",
+    "trap": "looks-safe",
+    "trapNote": "No traffic in sight does not remove the duty.",
+    "difficulty": 1,
+    "tags": [
+      "signalling",
+      "lane-change"
+    ]
+  },
+  {
+    "id": "basics-q052",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "multi",
+    "prompt": "When must you signal with your indicator? Choose all that apply.",
+    "options": [
+      "When you change lanes",
+      "When you pull away from the side of the road",
+      "When you brake for a red light",
+      "When you turn off"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Indicators show a change of direction: turning, changing lanes, pulling away, overtaking and joining or leaving a main carriageway. Braking is shown by your brake lights, not by indicators.",
+    "rule": "RVV 1990 art. 17 and 55",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "signalling"
+    ]
+  },
+  {
+    "id": "basics-q053",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "yesno",
+    "prompt": "Is signalling required when you leave a roundabout?",
+    "media": {
+      "sign": "D1"
+    },
+    "answer": true,
+    "explanation": "Leaving a roundabout is turning off, so you signal right. This tells waiting traffic and cyclists where you are going. Signalling is not only for ordinary junctions.",
+    "rule": "RVV 1990 art. 17 and 55; ANWB (roundabouts)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "roundabout",
+      "signalling"
+    ]
+  },
+  {
+    "id": "basics-q054",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "single",
+    "prompt": "May you overtake on the right on this roundabout?",
+    "context": "A large roundabout has two lanes. The car in the inner lane drives slower than you.",
+    "options": [
+      "Yes, overtaking on the right is allowed there",
+      "No, overtaking on the right is never allowed",
+      "Only if the other car is standing still"
+    ],
+    "answer": 0,
+    "explanation": "On a roundabout with more than one lane you may also use a lane other than the right one, and you may pass on the right. Watch for drivers who cross your lane to leave.",
+    "rule": "RVV 1990 art. 47 and 48",
+    "trap": "absolute-words",
+    "trapNote": "The keep-left-to-overtake rule has exceptions.",
+    "difficulty": 2,
+    "tags": [
+      "roundabout",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "basics-q055",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "single",
+    "prompt": "What must you do on a roundabout with separate lanes marked by continuous lines (turbo roundabout)?",
+    "media": {
+      "sign": "L4"
+    },
+    "options": [
+      "Change lanes freely while you are on it",
+      "Enter in the right lane, then cross to the inner lane",
+      "Choose the correct lane before you enter and stay in it"
+    ],
+    "answer": 2,
+    "explanation": "On a turbo roundabout the arrows show which lane leads where, and continuous or raised lines keep the lanes apart. Choose before you enter. You may not cross a continuous line.",
+    "rule": "RVV 1990 art. 76 and 78",
+    "trap": "home-country-habit",
+    "trapNote": "On many foreign roundabouts you can change lanes inside.",
+    "difficulty": 2,
+    "tags": [
+      "roundabout",
+      "turbo",
+      "lanes"
+    ]
+  },
+  {
+    "id": "basics-q056",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "yesno",
+    "prompt": "Must you drive around this roundabout anticlockwise?",
+    "media": {
+      "sign": "D1"
+    },
+    "answer": true,
+    "explanation": "The round blue sign with arrows means you follow the direction of the arrows. In the Netherlands you drive on the right, so you go round anticlockwise. Turning left directly is not allowed.",
+    "rule": "Sign D1; RVV 1990 art. 62",
+    "trap": "home-country-habit",
+    "trapNote": "In left-hand traffic countries roundabouts turn the other way.",
+    "difficulty": 1,
+    "tags": [
+      "roundabout",
+      "sign"
+    ]
+  },
+  {
+    "id": "basics-q057",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "single",
+    "prompt": "A sign with an arrow to the right stands on a traffic island in front of you. What must you do?",
+    "media": {
+      "sign": "D2"
+    },
+    "options": [
+      "Turn right at the next junction",
+      "Pass the island on the right side",
+      "Pass it on either side"
+    ],
+    "answer": 1,
+    "explanation": "The round blue sign with one diagonal arrow means all drivers must pass on the side the arrow points to. It says nothing about turning. A sign with arrows to both sides means either side is allowed.",
+    "rule": "Sign D2; RVV 1990 art. 62",
+    "trap": "sign-lookalike",
+    "trapNote": "D2 keeps you on one side; D5 makes you turn.",
+    "difficulty": 2,
+    "tags": [
+      "mandatory-sign",
+      "position"
+    ]
+  },
+  {
+    "id": "basics-q058",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "type": "pick",
+    "prompt": "Which car breaks the signalling rule? Tap it.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "N",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "W",
+            "to": "S",
+            "indicator": "none"
+          }
+        ],
+        "alt": "Crossroads. You (car A) come from the north and turn left to the east. Car B comes from the west and turns right into the south arm but shows no indicator."
+      }
+    },
+    "answer": "B",
+    "explanation": "Drivers must signal before turning, and car B turns right without its indicator. Your own car shows the signal for your left turn.",
+    "rule": "RVV 1990 art. 17",
+    "trap": "picture-detail",
+    "trapNote": "The missing indicator is the only fault in the picture.",
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "signalling",
+      "scene"
+    ]
+  },
+  {
+    "id": "basics-q059",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "Your light is green, but a police officer signals you to stop.",
+    "options": [
+      "Stop, as the officer says",
+      "Drive on, because the light is green",
+      "Drive on slowly and watch the officer"
+    ],
+    "answer": 0,
+    "explanation": "Instructions from authorised persons come before traffic lights, signs and rules. The green light no longer counts. Slowly driving on is still ignoring the instruction.",
+    "rule": "RVV 1990 art. 82 and 84",
+    "trap": "rule-hierarchy",
+    "trapNote": "The officer beats the light.",
+    "difficulty": 1,
+    "tags": [
+      "hierarchy",
+      "police"
+    ]
+  },
+  {
+    "id": "basics-q060",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "multi",
+    "prompt": "Which statements about what comes first are true? Choose all that apply.",
+    "options": [
+      "A traffic sign beats a general traffic rule",
+      "A general rule beats a sign",
+      "An officer's instruction beats a traffic light",
+      "A traffic light beats a priority sign"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "The order is: authorised persons, then traffic lights over priority signs, then signs over general rules. A general rule such as priority to the right applies only when nothing higher says otherwise.",
+    "rule": "RVV 1990 art. 63, 64 and 84",
+    "trap": "rule-hierarchy",
+    "trapNote": "General rules are at the bottom.",
+    "difficulty": 3,
+    "tags": [
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "basics-q061",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "single",
+    "prompt": "Which counts for priority at this junction?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "light": "green"
+          },
+          "E": {
+            "light": "red"
+          },
+          "S": {
+            "light": "green",
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "W": {
+            "light": "red"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads with working traffic lights. You (car A) come from the south, your light is green, and there is also a give-way sign and shark's teeth on your side. Car B comes from the east at a red light."
+      }
+    },
+    "options": [
+      "Priority to the right",
+      "The traffic lights",
+      "The shark's teeth and B6 sign"
+    ],
+    "answer": 1,
+    "explanation": "Traffic lights take precedence over signs that regulate priority. So while the lights work, the B6 sign and shark's teeth do not count. They take over again when the lights are off or flash amber.",
+    "rule": "RVV 1990 art. 64",
+    "trap": "rule-hierarchy",
+    "trapNote": "The teeth are real, but the light wins.",
+    "difficulty": 3,
+    "tags": [
+      "hierarchy",
+      "traffic-lights",
+      "scene"
+    ]
+  },
+  {
+    "id": "basics-q062",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "yesno",
+    "prompt": "Must you give way to traffic from the side here?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "light": "flashing-amber"
+          },
+          "E": {
+            "light": "flashing-amber"
+          },
+          "S": {
+            "light": "flashing-amber",
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "W": {
+            "light": "flashing-amber"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads where every traffic light flashes amber. You (car A) come from the south, on a side with a give-way sign and shark's teeth. Car B comes from the west."
+      }
+    },
+    "answer": true,
+    "explanation": "Flashing amber means the lights give no priority. The signs and markings count again, and yours show give way. Slow down and check.",
+    "rule": "RVV 1990 art. 64 and 75; sign B6",
+    "trap": "rule-hierarchy",
+    "trapNote": "Flashing amber hands priority back to the signs.",
+    "difficulty": 2,
+    "tags": [
+      "traffic-lights",
+      "flashing-amber",
+      "scene"
+    ]
+  },
+  {
+    "id": "basics-q063",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "single",
+    "prompt": "Which line do you follow?",
+    "context": "At road works, temporary yellow lines cross the old white lines.",
+    "options": [
+      "The yellow markings",
+      "The white markings",
+      "Either one, you may choose"
+    ],
+    "answer": 0,
+    "explanation": "Temporary markings on the road surface come before the other markings when they conflict. At road works these are usually yellow. The old white lines then do not count.",
+    "rule": "RVV 1990 art. 63a",
+    "trap": "rule-hierarchy",
+    "trapNote": "The temporary marking wins.",
+    "difficulty": 1,
+    "tags": [
+      "temporary-markings",
+      "road-works"
+    ]
+  },
+  {
+    "id": "basics-q064",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "single",
+    "prompt": "A sign says you may not do something that the general rule allows. What counts?",
+    "options": [
+      "The general rule",
+      "Whichever is older",
+      "The sign"
+    ],
+    "answer": 2,
+    "explanation": "Signs take priority over traffic rules where the two clash. This is why a sign can reverse the normal rule, for example on priority or parking.",
+    "rule": "RVV 1990 art. 63",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "hierarchy",
+      "signs"
+    ]
+  },
+  {
+    "id": "basics-q065",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "A traffic controller in a recognisable uniform directs you against a sign.",
+    "options": [
+      "Wait for a police officer to confirm it",
+      "Follow the traffic controller's signal",
+      "Follow the traffic sign only, he is not a police officer"
+    ],
+    "answer": 1,
+    "explanation": "Instructions of traffic controllers who can be recognised as such must be followed, and instructions come before signs. They are not only for police officers.",
+    "rule": "RVV 1990 art. 82 and 84",
+    "trap": "who-is-who",
+    "trapNote": "Authorised traffic controllers count as well.",
+    "difficulty": 2,
+    "tags": [
+      "traffic-controller",
+      "instructions"
+    ]
+  },
+  {
+    "id": "basics-q066",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "yesno",
+    "prompt": "Must you stop for this signal from the escort of a rail vehicle?",
+    "context": "A person walking with a freight train in a street holds up a red flag.",
+    "answer": true,
+    "explanation": "Road users must stop when an escort of a rail vehicle shows a stop sign, a red flag or a red light. Rail vehicles cannot brake or swerve like you.",
+    "rule": "RVV 1990 art. 82",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "rail-vehicle",
+      "instructions"
+    ]
+  },
+  {
+    "id": "basics-q067",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "yesno",
+    "prompt": "May you go on a green light when a police car shows red 'STOP POLICE' in its sign?",
+    "answer": false,
+    "explanation": "A police vehicle that shows the word stop in red letters orders you to stop. That is an instruction, and it beats the green light.",
+    "rule": "RVV 1990 art. 83 and 84",
+    "trap": "rule-hierarchy",
+    "trapNote": "The police display is above the light.",
+    "difficulty": 1,
+    "tags": [
+      "police",
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "basics-q068",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "type": "single",
+    "prompt": "What happens to the rule of priority to the right when a sign gives you priority?",
+    "media": {
+      "sign": "B3"
+    },
+    "options": [
+      "The sign overrules it",
+      "The rule still applies to cyclists from the right",
+      "Both apply, so you wait anyway"
+    ],
+    "answer": 0,
+    "explanation": "A traffic sign beats the general rule. On a priority road, drivers from side roads, cyclists included, must give way.",
+    "rule": "RVV 1990 art. 63 and 15",
+    "trap": "rule-hierarchy",
+    "trapNote": "The sign changes the basic rule.",
+    "difficulty": 2,
+    "tags": [
+      "hierarchy",
+      "priority-signs"
+    ]
+  },
+  {
+    "id": "basics-q069",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "single",
+    "prompt": "What starts at this sign?",
+    "media": {
+      "sign": "H1"
+    },
+    "options": [
+      "A home zone where you drive at most 15 km/h",
+      "A 30 km/h zone",
+      "The built-up area: 50 km/h for motor vehicles unless signed otherwise"
+    ],
+    "answer": 2,
+    "explanation": "This sign with the place name marks the start of a built-up area. The limit becomes 50 km/h unless another sign gives a different one. A 30 km/h zone has its own sign.",
+    "rule": "RVV 1990 art. 20; sign H1",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "built-up-area",
+      "sign"
+    ]
+  },
+  {
+    "id": "basics-q070",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "number",
+    "prompt": "What is the maximum speed in this area?",
+    "media": {
+      "sign": "G5"
+    },
+    "answer": 15,
+    "unit": "km/h",
+    "explanation": "This is the sign for an *erf* (home zone). Drivers may not drive faster than 15 km/h. Old books sometimes say walking pace; the law now names 15.",
+    "rule": "RVV 1990 art. 45; sign G5",
+    "trap": "number-swap",
+    "trapNote": "15 km/h, not 30.",
+    "difficulty": 1,
+    "tags": [
+      "erf",
+      "speed",
+      "sign"
+    ]
+  },
+  {
+    "id": "basics-q071",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "yesno",
+    "prompt": "May the children play across the whole width of this street?",
+    "context": "Children play in a street that starts with this sign.",
+    "media": {
+      "sign": "G5"
+    },
+    "answer": true,
+    "explanation": "In a home zone pedestrians may use the full width of the road. You drive at most 15 km/h and keep watching. A car does not have more right to the middle of the street.",
+    "rule": "RVV 1990 art. 44 and 45; sign G5",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "erf",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "basics-q072",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "single",
+    "prompt": "Where may you park in a home zone?",
+    "media": {
+      "sign": "G5"
+    },
+    "options": [
+      "Only on the left side",
+      "Only in spaces marked for parking, such as with a P",
+      "Anywhere you do not block others"
+    ],
+    "answer": 1,
+    "explanation": "In a home zone motor vehicles may park only in parking places shown by a sign or by a P. Free space at the side is not enough.",
+    "rule": "RVV 1990 art. 46",
+    "trap": "home-country-habit",
+    "trapNote": "A quiet street still has no free parking.",
+    "difficulty": 2,
+    "tags": [
+      "erf",
+      "parking"
+    ]
+  },
+  {
+    "id": "basics-q073",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "number",
+    "prompt": "A vehicle may use a motorway only if it can and may go faster than what speed?",
+    "media": {
+      "sign": "G1"
+    },
+    "answer": 60,
+    "unit": "km/h",
+    "explanation": "Motorways are only for vehicles that can go faster than 60 km/h. So a moped, a microcar and most tractors stay off. Expressways use 50 km/h.",
+    "rule": "RVV 1990 art. 42; sign G1",
+    "trap": "number-swap",
+    "trapNote": "60 is the motorway, 50 is the expressway.",
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "access"
+    ]
+  },
+  {
+    "id": "basics-q074",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "number",
+    "prompt": "An expressway (autoweg) is open only to drivers of vehicles that can go faster than what speed?",
+    "media": {
+      "sign": "G3"
+    },
+    "answer": 50,
+    "unit": "km/h",
+    "explanation": "On an expressway your vehicle must be able to go faster than 50 km/h. Motorways require more than 60 km/h. Both exclude cyclists, mopeds and pedestrians.",
+    "rule": "RVV 1990 art. 42; sign G3",
+    "trap": "number-swap",
+    "trapNote": "Swapping 50 and 60 is the trap.",
+    "difficulty": 2,
+    "tags": [
+      "expressway",
+      "access"
+    ]
+  },
+  {
+    "id": "basics-q075",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "multi",
+    "prompt": "Who may NOT use this road? Choose all that apply.",
+    "media": {
+      "sign": "G1"
+    },
+    "options": [
+      "A motorcycle",
+      "A pedestrian",
+      "A moped with a yellow plate",
+      "A microcar"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "This is a motorway sign. Only drivers of vehicles able to go faster than 60 km/h may use it. Mopeds and microcars reach at most 45 km/h, and pedestrians are not drivers. A motorcycle may use it.",
+    "rule": "RVV 1990 art. 42; sign G1",
+    "trap": "negation",
+    "trapNote": "The question asks who may NOT.",
+    "difficulty": 3,
+    "tags": [
+      "motorway",
+      "access"
+    ]
+  },
+  {
+    "id": "basics-q076",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "yesno",
+    "prompt": "May you make a U-turn on an expressway if nobody is coming?",
+    "media": {
+      "sign": "G3"
+    },
+    "answer": false,
+    "explanation": "You may not make a U-turn or reverse on a motorway or an expressway. You may not stop on the carriageway there either. Take the next exit instead.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "looks-safe",
+    "trapNote": "An empty road does not make it legal.",
+    "difficulty": 1,
+    "tags": [
+      "expressway",
+      "u-turn"
+    ]
+  },
+  {
+    "id": "basics-q077",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "yesno",
+    "prompt": "May you cut through this column between two of its vehicles?",
+    "context": "A column of army lorries crosses your junction. There is a large gap between two of them.",
+    "answer": false,
+    "explanation": "Road users may not cut across military columns or motorised funeral processions. Wait until the whole column has passed, even if there is a gap.",
+    "rule": "RVV 1990 art. 16",
+    "trap": "priority-illusion",
+    "trapNote": "Your green light or priority does not allow you in.",
+    "difficulty": 1,
+    "tags": [
+      "military-convoy",
+      "procession"
+    ]
+  },
+  {
+    "id": "basics-q078",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "single",
+    "prompt": "How do you recognise the last vehicle of a military column?",
+    "options": [
+      "A blue flag",
+      "A red flag",
+      "A green flag"
+    ],
+    "answer": 2,
+    "explanation": "The first vehicle of a military column carries a blue flag and the last one a green flag. Columns also drive with their lights on. Wait until the green flag has passed.",
+    "rule": "Regeling herkenningstekens militaire colonne (2025)",
+    "trap": "number-swap",
+    "trapNote": "Blue leads, green closes.",
+    "difficulty": 2,
+    "tags": [
+      "military-convoy"
+    ]
+  },
+  {
+    "id": "basics-q079",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "single",
+    "prompt": "What must a pedestrian do when a motorised funeral procession is driving over the zebra crossing?",
+    "media": {
+      "sign": "L2"
+    },
+    "options": [
+      "Cross between two cars if they drive slowly",
+      "Wait: the procession may not be cut across",
+      "Cross, because pedestrians always go first on a zebra"
+    ],
+    "answer": 1,
+    "explanation": "Road users, pedestrians too, may not cut across a motorised funeral procession. Drivers in the procession also do not have to give way at pedestrian crossings.",
+    "rule": "RVV 1990 art. 16 and 49",
+    "trap": "absolute-words",
+    "trapNote": "Zebra crossings do not always give pedestrians priority.",
+    "difficulty": 3,
+    "tags": [
+      "procession",
+      "zebra"
+    ]
+  },
+  {
+    "id": "basics-q080",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "type": "single",
+    "prompt": "A group of walkers marches in a procession along a country road. Where may they walk?",
+    "options": [
+      "On the carriageway",
+      "Only in the verge",
+      "Only on a cycle path"
+    ],
+    "answer": 0,
+    "explanation": "Pedestrians may use the carriageway if they walk in a column, a march or a funeral procession. They then follow the rules for wagons.",
+    "rule": "RVV 1990 art. 2 and 9",
+    "trap": "absolute-words",
+    "trapNote": "Pedestrians are not always banned from the carriageway.",
+    "difficulty": 2,
+    "tags": [
+      "pedestrian",
+      "procession"
+    ]
+  }
+]

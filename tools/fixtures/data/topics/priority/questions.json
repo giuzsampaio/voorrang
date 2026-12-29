@@ -1,0 +1,219 @@
+[
+  {
+    "id": "priority-q001",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "type": "single",
+    "prompt": "You approach an equal junction. Who goes first?",
+    "context": "There are no signs or markings.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Equal crossroads. You (car A) come from the south and go straight on. Cyclist B comes from your right and goes straight on."
+      }
+    },
+    "options": [
+      "The cyclist",
+      "You",
+      "Whoever arrives fastest"
+    ],
+    "answer": 0,
+    "explanation": "Every driver coming from the right goes first. A cyclist is a driver, so you wait.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "driver-vs-road-user",
+    "difficulty": 2,
+    "tags": [
+      "fixture"
+    ],
+    "trapNote": "A car does not outrank a bicycle."
+  },
+  {
+    "id": "priority-q002",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "type": "yesno",
+    "prompt": "Do you have to give priority to a pedestrian coming from the right?",
+    "answer": false,
+    "explanation": "Priority to the right is a rule between drivers. A pedestrian is not a driver.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "driver-vs-road-user",
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ],
+    "trapNote": "Road user and driver are different words."
+  },
+  {
+    "id": "priority-q003",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "type": "multi",
+    "prompt": "Which of these are drivers? Choose all that apply.",
+    "options": [
+      "A cyclist",
+      "A rider on a horse",
+      "A person walking",
+      "A passenger"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "Cyclists and horse riders are drivers. A person walking is not.",
+    "rule": "RVV 1990 art. 15",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ]
+  },
+  {
+    "id": "priority-q004",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "type": "number",
+    "prompt": "Within how many metres of a junction is parking forbidden?",
+    "unit": "m",
+    "answer": 5,
+    "explanation": "You may not park at a junction or within 5 metres of it.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "number-swap",
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ],
+    "trapNote": "5 metres is not 12 metres."
+  },
+  {
+    "id": "priority-q005",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "type": "pick",
+    "prompt": "Which road user must wait?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Equal crossroads. You (car A) come from the south and go straight on. Cyclist B comes from your right and goes straight on."
+      }
+    },
+    "answer": "A",
+    "explanation": "B comes from your right on an equal junction, so you wait.",
+    "rule": "RVV 1990 art. 15",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ]
+  },
+  {
+    "id": "priority-q006",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "type": "order",
+    "prompt": "In which order do these road users go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Equal crossroads. You (car A) come from the south and go straight on. Cyclist B comes from your right and goes straight on."
+      }
+    },
+    "answer": [
+      "B",
+      "A"
+    ],
+    "explanation": "The cyclist comes from your right and goes first.",
+    "rule": "RVV 1990 art. 15",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ]
+  },
+  {
+    "id": "priority-q007",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "type": "single",
+    "prompt": "What does this sign tell you to do?",
+    "media": {
+      "sign": "B6"
+    },
+    "options": [
+      "Stop, always",
+      "Give way",
+      "Go before others"
+    ],
+    "answer": 1,
+    "explanation": "You give priority to drivers on the road you join or cross. You only have to stop if needed.",
+    "rule": "RVV 1990 Appendix 1",
+    "trap": "sign-lookalike",
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ],
+    "trapNote": "Give way is not stop."
+  }
+]

@@ -1,0 +1,1342 @@
+[
+  {
+    "code": "J1",
+    "series": "J",
+    "file": "assets/signs/J1.svg",
+    "name": "Uneven road",
+    "meaning": "The road surface ahead is uneven or damaged. Slow down and keep a firm grip on the wheel.",
+    "nl": "Slecht wegdek",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J38"
+    ],
+    "tip": "J1 shows several bumps (bad surface); J38 shows one bump, a deliberate speed hump.",
+    "exam": 1
+  },
+  {
+    "code": "J2",
+    "series": "J",
+    "file": "assets/signs/J2.svg",
+    "name": "Bend to the right",
+    "meaning": "A bend to the right is coming. Reduce speed before the bend and stay on your own side of the road.",
+    "nl": "Bocht naar rechts",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J3",
+      "J4"
+    ],
+    "tip": "Read the arrow from bottom to top: its tip shows which way the road goes.",
+    "exam": 1
+  },
+  {
+    "code": "J3",
+    "series": "J",
+    "file": "assets/signs/J3.svg",
+    "name": "Bend to the left",
+    "meaning": "A bend to the left is coming. Reduce speed before the bend and do not cut the corner.",
+    "nl": "Bocht naar links",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J2",
+      "J5"
+    ],
+    "tip": "Read the shape from bottom to top: its tip shows which way the road goes.",
+    "exam": 1
+  },
+  {
+    "code": "J4",
+    "series": "J",
+    "file": "assets/signs/J4.svg",
+    "name": "Double bend, first to the right",
+    "meaning": "Two or more bends follow each other, the first one to the right. Slow down and keep your speed low until you are through.",
+    "nl": "S-bocht(en), eerste bocht naar rechts",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J5",
+      "J2"
+    ],
+    "tip": "Only the first bend counts for left or right: follow the line from the bottom upwards.",
+    "exam": 2
+  },
+  {
+    "code": "J5",
+    "series": "J",
+    "file": "assets/signs/J5.svg",
+    "name": "Double bend, first to the left",
+    "meaning": "Two or more bends follow each other, the first one to the left. Slow down and keep your speed low until you are through.",
+    "nl": "S-bocht(en), eerste bocht naar links",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J4",
+      "J3"
+    ],
+    "tip": "Only the first bend counts for left or right: follow the line from the bottom upwards.",
+    "exam": 2
+  },
+  {
+    "code": "J6",
+    "series": "J",
+    "file": "assets/signs/J6.svg",
+    "name": "Steep hill upward",
+    "meaning": "A steep climb is coming, with the gradient shown as a percentage. Change down in time and expect slow lorries.",
+    "nl": "Steile helling",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J7"
+    ],
+    "tip": "Read the slope from left to right: rising means uphill. The percentage is the height gained per 100 m.",
+    "exam": 1
+  },
+  {
+    "code": "J7",
+    "series": "J",
+    "file": "assets/signs/J7.svg",
+    "name": "Steep hill downward",
+    "meaning": "A steep descent is coming. Select a low gear before you start down and use the engine to brake.",
+    "nl": "Gevaarlijke daling",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J6"
+    ],
+    "tip": "Read from left to right: falling means downhill, where engine braking is the right answer, not coasting.",
+    "exam": 2
+  },
+  {
+    "code": "J8",
+    "series": "J",
+    "file": "assets/signs/J8.svg",
+    "name": "Dangerous crossroads",
+    "meaning": "A dangerous junction is coming. Slow down and apply the normal priority rules: without other signs or markings, give way to drivers from the right.",
+    "nl": "Gevaarlijk kruispunt",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "B3",
+      "B4",
+      "B5"
+    ],
+    "tip": "J8 gives you no priority at all; priority to the right still applies. B3 (cross with a thick upright) does give priority.",
+    "exam": 3
+  },
+  {
+    "code": "J9",
+    "series": "J",
+    "file": "assets/signs/J9.svg",
+    "name": "Roundabout ahead",
+    "meaning": "You are approaching a roundabout. Adjust your speed and check the signs and shark's teeth at the entrance to see who has priority.",
+    "nl": "Rotonde",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "D1"
+    ],
+    "tip": "This triangle only warns. The blue D1 orders the direction, and priority on the roundabout comes from separate B signs or markings.",
+    "exam": 3
+  },
+  {
+    "code": "J10",
+    "series": "J",
+    "file": "assets/signs/J10.svg",
+    "name": "Level crossing with barriers ahead",
+    "meaning": "A level crossing with barriers or gates is coming. Slow down and only drive on if you can clear the crossing completely.",
+    "nl": "Overweg met overwegbomen",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J11"
+    ],
+    "tip": "The fence means barriers; the steam locomotive (J11) means there are none.",
+    "exam": 3
+  },
+  {
+    "code": "J11",
+    "series": "J",
+    "file": "assets/signs/J11.svg",
+    "name": "Level crossing without barriers ahead",
+    "meaning": "A level crossing without barriers or gates is coming. Approach so that you can stop, and look and listen for trains.",
+    "nl": "Overweg zonder overwegbomen",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J10",
+      "J14"
+    ],
+    "tip": "A steam locomotive does not mean a heritage railway: it means an unguarded crossing for any train.",
+    "exam": 3
+  },
+  {
+    "code": "J12",
+    "series": "J",
+    "file": "assets/signs/J12.svg",
+    "name": "Level crossing, single track",
+    "meaning": "You are at a level crossing with one railway track. Stop before the crossing if a train is coming or the lights flash; never stop on the track.",
+    "nl": "Overweg met enkel spoor",
+    "shape": "cross",
+    "confusedWith": [
+      "J13",
+      "J11"
+    ],
+    "tip": "One cross means one track. This sign stands at the crossing itself, not in advance of it.",
+    "exam": 3
+  },
+  {
+    "code": "J13",
+    "series": "J",
+    "file": "assets/signs/J13.svg",
+    "name": "Level crossing, two or more tracks",
+    "meaning": "You are at a level crossing with two or more tracks. After one train has passed, check that no train is coming on another track.",
+    "nl": "Overweg met twee of meer sporen",
+    "shape": "cross",
+    "confusedWith": [
+      "J12"
+    ],
+    "tip": "A double cross means more tracks: a second train may follow from the other direction.",
+    "exam": 3
+  },
+  {
+    "code": "J14",
+    "series": "J",
+    "file": "assets/signs/J14.svg",
+    "name": "Tram crossing ahead",
+    "meaning": "A tramway crosses or joins your road ahead. Look out for trams and do not stop on the rails.",
+    "nl": "Tram(kruising)",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "L3c",
+      "J11"
+    ],
+    "tip": "At equal junctions drivers give way to trams, even from the left; B6, B7 or traffic lights can change that.",
+    "exam": 3
+  },
+  {
+    "code": "J15",
+    "series": "J",
+    "file": "assets/signs/J15.svg",
+    "name": "Opening or swing bridge",
+    "meaning": "A movable bridge is coming. Be prepared to stop for the lights or barriers, and never drive onto the bridge if you might have to stop on it.",
+    "nl": "Beweegbare brug",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J26"
+    ],
+    "tip": "The raised deck means the bridge can open; a car falling into water (J26) means an unprotected quayside.",
+    "exam": 2
+  },
+  {
+    "code": "J16",
+    "series": "J",
+    "file": "assets/signs/J16.svg",
+    "name": "Road works ahead",
+    "meaning": "Road works are coming. Slow down, obey temporary signs and markings and watch for people working on the road.",
+    "nl": "Werk in uitvoering",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J1"
+    ],
+    "tip": "Temporary yellow signs and markings at road works override the normal ones.",
+    "exam": 2
+  },
+  {
+    "code": "J17",
+    "series": "J",
+    "file": "assets/signs/J17.svg",
+    "name": "Road narrows on both sides",
+    "meaning": "The carriageway becomes narrower from both sides. Slow down and adjust your position in good time.",
+    "nl": "Rijbaanversmalling aan beide zijden",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J18",
+      "J19"
+    ],
+    "tip": "The narrowing sign itself gives nobody priority; look for F5 or F6 for that.",
+    "exam": 2
+  },
+  {
+    "code": "J18",
+    "series": "J",
+    "file": "assets/signs/J18.svg",
+    "name": "Road narrows on the right",
+    "meaning": "The carriageway becomes narrower on the right. Be ready to move left and give way to oncoming traffic if there is not enough room.",
+    "nl": "Rijbaanversmalling rechts",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J19",
+      "J17"
+    ],
+    "tip": "The line with the kink is the side that moves in: here the right-hand line.",
+    "exam": 2
+  },
+  {
+    "code": "J19",
+    "series": "J",
+    "file": "assets/signs/J19.svg",
+    "name": "Road narrows on the left",
+    "meaning": "The carriageway becomes narrower on the left. Keep well to the right and expect oncoming traffic to move towards your side.",
+    "nl": "Rijbaanversmalling links",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J18",
+      "J17"
+    ],
+    "tip": "The line with the kink is the side that moves in: here the left-hand line.",
+    "exam": 2
+  },
+  {
+    "code": "J20",
+    "series": "J",
+    "file": "assets/signs/J20.svg",
+    "name": "Slippery road",
+    "meaning": "The road may be slippery. Slow down, keep more distance and avoid sudden braking and steering.",
+    "nl": "Slipgevaar",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J36"
+    ],
+    "tip": "J20 is about the road surface in general; the snowflake (J36) warns specifically of ice or snow.",
+    "exam": 3
+  },
+  {
+    "code": "J21",
+    "series": "J",
+    "file": "assets/signs/J21.svg",
+    "name": "Children",
+    "meaning": "Children may be crossing, for example near a school. Slow down and be ready to stop.",
+    "nl": "Kinderen",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J22",
+      "J23",
+      "L2"
+    ],
+    "tip": "Two running children do not mark a pedestrian crossing and do not by themselves create priority.",
+    "exam": 2
+  },
+  {
+    "code": "J22",
+    "series": "J",
+    "file": "assets/signs/J22.svg",
+    "name": "Pedestrian crossing ahead",
+    "meaning": "A pedestrian crossing is coming. Slow down so that you can give way to anyone crossing or clearly waiting to cross.",
+    "nl": "Voetgangersoversteekplaats",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "L2",
+      "J23",
+      "J21"
+    ],
+    "tip": "The red triangle J22 warns in advance; the blue square L2 marks the crossing itself. Do not overtake directly before or on it.",
+    "exam": 3
+  },
+  {
+    "code": "J23",
+    "series": "J",
+    "file": "assets/signs/J23.svg",
+    "name": "Pedestrians",
+    "meaning": "Pedestrians may be on or near the road. Watch out for them and adjust your speed.",
+    "nl": "Voetgangers",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J22",
+      "J21"
+    ],
+    "tip": "No zebra stripes under the figure means there is no crossing here, only a warning.",
+    "exam": 2
+  },
+  {
+    "code": "J24",
+    "series": "J",
+    "file": "assets/signs/J24.svg",
+    "name": "Cyclists and moped riders",
+    "meaning": "Watch out for cyclists and moped riders, for example where they cross or join the road.",
+    "nl": "Fietsers en bromfietsers",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "G11",
+      "G12a",
+      "C14"
+    ],
+    "tip": "Only a bicycle is shown, but the warning covers moped riders too.",
+    "exam": 3
+  },
+  {
+    "code": "J25",
+    "series": "J",
+    "file": "assets/signs/J25.svg",
+    "name": "Loose chippings",
+    "meaning": "There are loose stones on the road. Slow down and keep your distance to avoid damage and skidding.",
+    "nl": "Losliggende stenen",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J20"
+    ],
+    "tip": "Lower your speed and increase your distance: stones thrown up by tyres can break windscreens.",
+    "exam": 2
+  },
+  {
+    "code": "J26",
+    "series": "J",
+    "file": "assets/signs/J26.svg",
+    "name": "Quayside or river bank",
+    "meaning": "The road runs along or ends at water without protection. Drive carefully, especially in the dark or fog.",
+    "nl": "Kade of rivieroever",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J15"
+    ],
+    "tip": "This is about driving into the water, not about a ferry or a bridge.",
+    "exam": 1
+  },
+  {
+    "code": "J27",
+    "series": "J",
+    "file": "assets/signs/J27.svg",
+    "name": "Wild animals",
+    "meaning": "Large wild animals such as deer may cross. Slow down, especially at dusk and at night.",
+    "nl": "Groot wild",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J28"
+    ],
+    "tip": "A leaping deer means wild animals; the standing cow (J28) means farm livestock.",
+    "exam": 2
+  },
+  {
+    "code": "J28",
+    "series": "J",
+    "file": "assets/signs/J28.svg",
+    "name": "Livestock",
+    "meaning": "Cattle or other livestock may be on the road. Slow down and be prepared to stop.",
+    "nl": "Vee",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J27"
+    ],
+    "tip": "Expect mud on the road as well as animals.",
+    "exam": 1
+  },
+  {
+    "code": "J29",
+    "series": "J",
+    "file": "assets/signs/J29.svg",
+    "name": "Two-way traffic",
+    "meaning": "You will meet oncoming traffic, for example after a one-way or divided section. Keep to the right and overtake only when safe.",
+    "nl": "Tegemoetkomend verkeer",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "F5",
+      "F6"
+    ],
+    "tip": "Equal black arrows are only a warning; the arrows in F5 and F6 are about priority at a narrow passage.",
+    "exam": 3
+  },
+  {
+    "code": "J30",
+    "series": "J",
+    "file": "assets/signs/J30.svg",
+    "name": "Low-flying aircraft",
+    "meaning": "Aircraft may pass low over the road. Do not let the noise or sight startle or distract you.",
+    "nl": "Laagvliegende vliegtuigen",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "G3"
+    ],
+    "tip": "It does not mean an airport exit and you do not have to stop.",
+    "exam": 1
+  },
+  {
+    "code": "J31",
+    "series": "J",
+    "file": "assets/signs/J31.svg",
+    "name": "Side winds",
+    "meaning": "Strong crosswinds are likely. Hold the wheel firmly and slow down, especially with a trailer or caravan and when passing lorries.",
+    "nl": "Zijwind",
+    "shape": "triangle-up",
+    "confusedWith": [],
+    "tip": "Gusts hit hardest when you leave the shelter of a lorry, bridge or noise barrier.",
+    "exam": 2
+  },
+  {
+    "code": "J32",
+    "series": "J",
+    "file": "assets/signs/J32.svg",
+    "name": "Traffic lights ahead",
+    "meaning": "Traffic lights are coming. Be ready to stop, particularly where you might not expect them.",
+    "nl": "Verkeerslichten",
+    "shape": "triangle-up",
+    "confusedWith": [],
+    "tip": "When the lights are out or flashing amber, signs, markings and the normal priority rules apply.",
+    "exam": 2
+  },
+  {
+    "code": "J33",
+    "series": "J",
+    "file": "assets/signs/J33.svg",
+    "name": "Queues likely",
+    "meaning": "Traffic jams often form here. Slow down in time and keep your distance.",
+    "nl": "File",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J35"
+    ],
+    "tip": "The row of cars warns of stationary traffic, not of a no-overtaking rule.",
+    "exam": 2
+  },
+  {
+    "code": "J34",
+    "series": "J",
+    "file": "assets/signs/J34.svg",
+    "name": "Danger of accidents",
+    "meaning": "Accidents happen here, or there has been one ahead. Slow down and be extra alert.",
+    "nl": "Ongeval",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J20"
+    ],
+    "tip": "An overturned car means accident, not a slippery road (J20 shows skid tracks).",
+    "exam": 2
+  },
+  {
+    "code": "J35",
+    "series": "J",
+    "file": "assets/signs/J35.svg",
+    "name": "Poor visibility (snow, rain or fog)",
+    "meaning": "Visibility may be reduced by snow, rain or fog. Slow down so that you can stop within the distance you can see, and use the right lights.",
+    "nl": "Slecht zicht door sneeuw, regen of mist",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J36",
+      "J33"
+    ],
+    "tip": "Rear fog lights are for fog or snow with visibility below 50 m, not for rain.",
+    "exam": 2
+  },
+  {
+    "code": "J36",
+    "series": "J",
+    "file": "assets/signs/J36.svg",
+    "name": "Risk of ice or snow",
+    "meaning": "The road may be icy or snowy. Drive gently, brake early and keep much more distance.",
+    "nl": "IJzel of sneeuw",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J20",
+      "J35"
+    ],
+    "tip": "Braking distance on ice is many times longer than on a dry road; bridges freeze first.",
+    "exam": 2
+  },
+  {
+    "code": "J37",
+    "series": "J",
+    "file": "assets/signs/J37.svg",
+    "name": "Other danger (see sub-plate)",
+    "meaning": "General danger warning; the kind of danger is shown on the plate beneath. Read the plate and adjust your driving.",
+    "nl": "Gevaar (zie onderbord)",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "OB-let-op"
+    ],
+    "tip": "The exclamation mark says nothing by itself: the answer is on the sub-plate.",
+    "exam": 3
+  },
+  {
+    "code": "J38",
+    "series": "J",
+    "file": "assets/signs/J38.svg",
+    "name": "Road hump",
+    "meaning": "A speed hump or raised section is coming. Slow down before you reach it.",
+    "nl": "Verkeersdrempel",
+    "shape": "triangle-up",
+    "confusedWith": [
+      "J1"
+    ],
+    "tip": "One smooth hump is J38; a series of bumps is J1.",
+    "exam": 2
+  },
+  {
+    "code": "J39",
+    "series": "J",
+    "file": "assets/signs/J39.svg",
+    "name": "Retractable bollard ahead",
+    "meaning": "A bollard that can rise from the road regulates access here. Do not follow the vehicle in front through unless your own access is allowed.",
+    "nl": "Beweegbare paal in de rijbaan",
+    "shape": "triangle-up",
+    "confusedWith": [],
+    "tip": "Tailgating through is the trap: the bollard can rise under your car.",
+    "exam": 1
+  },
+  {
+    "code": "K1",
+    "series": "K",
+    "file": "assets/signs/K1.svg",
+    "name": "Motorway route sign (low level)",
+    "meaning": "Low-level motorway sign showing main and intermediate destinations with distances and the motorway number.",
+    "nl": "Lage wegwijzer op autosnelweg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K4"
+    ],
+    "tip": "A red A-number is a motorway; a yellow N-number is a non-motorway road.",
+    "exam": 1
+  },
+  {
+    "code": "K2",
+    "series": "K",
+    "file": "assets/signs/K2.svg",
+    "name": "Motorway exit advance sign",
+    "meaning": "Announces a motorway exit, with the distance, exit number, destinations reached from it, airport direction and road numbers.",
+    "nl": "Vooraankondiging afrit autosnelweg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K3",
+      "K4"
+    ],
+    "tip": "The top destination is the name of the exit.",
+    "exam": 2
+  },
+  {
+    "code": "K3",
+    "series": "K",
+    "file": "assets/signs/K3.svg",
+    "name": "Motorway service area exit",
+    "meaning": "Exit to a service area, showing its name and symbols for the facilities available.",
+    "nl": "Aanduiding verzorgingsplaats",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K2",
+      "E4"
+    ],
+    "tip": "The P on this blue sign announces a service area; it is not the E4 parking sign.",
+    "exam": 2
+  },
+  {
+    "code": "K4",
+    "series": "K",
+    "file": "assets/signs/K4.svg",
+    "name": "Overhead motorway lane signs",
+    "meaning": "Signs above the motorway showing which lanes to use for through traffic and for the exit, with motorway and European route numbers.",
+    "nl": "Bovenwegwijzer op autosnelweg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K11",
+      "K1"
+    ],
+    "tip": "Choose your lane early from the arrows; green E-numbers are European routes.",
+    "exam": 2
+  },
+  {
+    "code": "K5",
+    "series": "K",
+    "file": "assets/signs/K5.svg",
+    "name": "Advance route sign, non-motorway",
+    "meaning": "Advance sign before a junction showing destinations, road numbers, a viaduct symbol and an industrial estate.",
+    "nl": "Voorwegwijzer (niet-autosnelweg)",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K10",
+      "K9"
+    ],
+    "tip": "Use the diagram to pick your direction before you reach the junction.",
+    "exam": 1
+  },
+  {
+    "code": "K6",
+    "series": "K",
+    "file": "assets/signs/K6.svg",
+    "name": "Direction finger posts",
+    "meaning": "Pointer signs on non-motorway roads showing intermediate destinations and road numbers.",
+    "nl": "Wegwijzer (niet-autosnelweg)",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K7"
+    ],
+    "tip": "Blue signs are for general traffic; white signs with red lettering are for cyclists and mopeds.",
+    "exam": 1
+  },
+  {
+    "code": "K7",
+    "series": "K",
+    "file": "assets/signs/K7.svg",
+    "name": "Cycle route finger posts",
+    "meaning": "Finger posts for cyclists and moped riders with local and intermediate destinations, distances and cycle route numbers.",
+    "nl": "Wegwijzer voor fietsers en bromfietsers",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K8",
+      "K6"
+    ],
+    "tip": "Red lettering on white means a cycle signpost: it is not an instruction for cars.",
+    "exam": 1
+  },
+  {
+    "code": "K8",
+    "series": "K",
+    "file": "assets/signs/K8.svg",
+    "name": "Cycle signpost with alternative route",
+    "meaning": "Signpost for cyclists and moped riders; an alternative route to a destination is shown in italics.",
+    "nl": "Wegwijzer (brom)fietsers met alternatieve route",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K7"
+    ],
+    "tip": "Italics mark the alternative route, not a closed road.",
+    "exam": 1
+  },
+  {
+    "code": "K9",
+    "series": "K",
+    "file": "assets/signs/K9.svg",
+    "name": "Diversion advance sign",
+    "meaning": "Advance sign on a non-motorway road showing an alternative route where the normal route is not available.",
+    "nl": "Voorwegwijzer met omleiding",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K5"
+    ],
+    "tip": "A crossed-out destination cannot be reached that way: follow the yellow diversion.",
+    "exam": 2
+  },
+  {
+    "code": "K10",
+    "series": "K",
+    "file": "assets/signs/K10.svg",
+    "name": "Advance route sign in built-up area",
+    "meaning": "Advance sign in town showing an intermediate destination, local destinations, sights, facilities and route numbers.",
+    "nl": "Voorwegwijzer binnen de bebouwde kom",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K5",
+      "K12"
+    ],
+    "tip": "A number marked with \"s\" is a city route, not a motorway.",
+    "exam": 1
+  },
+  {
+    "code": "K11",
+    "series": "K",
+    "file": "assets/signs/K11.svg",
+    "name": "Lane signs on non-motorway road",
+    "meaning": "Shows which lane to use on a non-motorway main road, with destinations, road numbers and the way to a motorway.",
+    "nl": "Beslissingswegwijzer (niet-autosnelweg)",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K4",
+      "L4"
+    ],
+    "tip": "Sort into the correct lane before the solid line starts; do not cross it to correct a mistake.",
+    "exam": 2
+  },
+  {
+    "code": "K12",
+    "series": "K",
+    "file": "assets/signs/K12.svg",
+    "name": "District names signpost",
+    "meaning": "Local signpost in a built-up area showing the way to named districts.",
+    "nl": "Wijkwegwijzer met wijknamen",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K13"
+    ],
+    "tip": "These are neighbourhoods inside the town, not separate places with their own speed limits.",
+    "exam": 1
+  },
+  {
+    "code": "K13",
+    "series": "K",
+    "file": "assets/signs/K13.svg",
+    "name": "District numbers signpost",
+    "meaning": "Local signpost in a built-up area showing the way to numbered districts.",
+    "nl": "Wijkwegwijzer met wijknummers",
+    "shape": "rectangle",
+    "confusedWith": [
+      "K12"
+    ],
+    "tip": "The large numbers are district numbers, not speed limits or road numbers.",
+    "exam": 1
+  },
+  {
+    "code": "K14",
+    "series": "K",
+    "file": "assets/signs/K14.svg",
+    "name": "Route for hazardous materials",
+    "meaning": "Marks the route to be used by vehicles carrying hazardous materials.",
+    "nl": "Route voor het vervoer van gevaarlijke stoffen",
+    "shape": "rectangle",
+    "confusedWith": [
+      "C22"
+    ],
+    "tip": "This orange sign shows the route dangerous goods should follow; C22 bans them.",
+    "exam": 2
+  },
+  {
+    "code": "L1",
+    "series": "L",
+    "file": "assets/signs/L1.svg",
+    "name": "Height of underpass",
+    "meaning": "Shows the clearance height of an underpass or tunnel. Do not enter with a vehicle or load that is higher.",
+    "nl": "Hoogte onderdoorgang",
+    "shape": "rectangle",
+    "confusedWith": [
+      "C19"
+    ],
+    "tip": "Include roof box, bikes and load in your height. The round red C19 is the prohibition; L1 is the blue version at the structure.",
+    "exam": 2
+  },
+  {
+    "code": "L2",
+    "series": "L",
+    "file": "assets/signs/L2.svg",
+    "name": "Pedestrian crossing",
+    "meaning": "Marks a pedestrian crossing. Give way to pedestrians and invalid carriages that are crossing or clearly waiting to cross.",
+    "nl": "Voetgangersoversteekplaats",
+    "shape": "square",
+    "confusedWith": [
+      "J22",
+      "J23"
+    ],
+    "tip": "Do not overtake directly before or on the crossing, and do not stop on it or within 5 m of it.",
+    "exam": 3
+  },
+  {
+    "code": "L3",
+    "series": "L",
+    "file": "assets/signs/L3.svg",
+    "name": "Bus/tram stop travel information",
+    "meaning": "Timetable and line information at a bus or tram stop.",
+    "nl": "Halte met reisinformatie",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L3a",
+      "L3b",
+      "L3c"
+    ],
+    "tip": "You may stop near a bus stop (within 12 m if unmarked) only to let passengers get in or out.",
+    "exam": 1
+  },
+  {
+    "code": "L3a",
+    "series": "L",
+    "file": "assets/signs/L3a.svg",
+    "name": "Tram and bus stop",
+    "meaning": "Marks a stop used by both trams and buses. Do not stop there except to let passengers board or alight.",
+    "nl": "Tram- en bushalte",
+    "shape": "square",
+    "confusedWith": [
+      "L3b",
+      "L3c"
+    ],
+    "tip": "Where there are no markings, the stopping ban reaches 12 m from the stop sign.",
+    "exam": 2
+  },
+  {
+    "code": "L3b",
+    "series": "L",
+    "file": "assets/signs/L3b.svg",
+    "name": "Bus stop",
+    "meaning": "Marks a bus stop. Do not stop there except to let passengers board or alight.",
+    "nl": "Bushalte",
+    "shape": "square",
+    "confusedWith": [
+      "L3a",
+      "L3c"
+    ],
+    "tip": "Picking up or dropping off is allowed, waiting or parking is not. In built-up areas let a signalling bus pull out.",
+    "exam": 3
+  },
+  {
+    "code": "L3c",
+    "series": "L",
+    "file": "assets/signs/L3c.svg",
+    "name": "Tram stop",
+    "meaning": "Marks a tram stop. Watch for passengers crossing to and from the tram.",
+    "nl": "Tramhalte",
+    "shape": "square",
+    "confusedWith": [
+      "L3a",
+      "L3b",
+      "J14"
+    ],
+    "tip": "The blue square marks a stop; the red triangle with a tram (J14) warns of a crossing tramway.",
+    "exam": 2
+  },
+  {
+    "code": "L4",
+    "series": "L",
+    "file": "assets/signs/L4.svg",
+    "name": "Get in lane",
+    "meaning": "Shows the directions of the lanes ahead. Move into the lane for your direction in good time.",
+    "nl": "Voorsorteren",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L5",
+      "L6",
+      "L7"
+    ],
+    "tip": "You must follow the arrow of the lane you are in once the line beside you is solid.",
+    "exam": 2
+  },
+  {
+    "code": "L5",
+    "series": "L",
+    "file": "assets/signs/L5.svg",
+    "name": "End of lane",
+    "meaning": "A lane is about to end. Merge into the next lane in good time.",
+    "nl": "Einde rijstrook",
+    "shape": "square",
+    "confusedWith": [
+      "L6",
+      "L4"
+    ],
+    "tip": "The bending arrow joins the others: merging is a lane change, so you give way to traffic already in that lane.",
+    "exam": 3
+  },
+  {
+    "code": "L6",
+    "series": "L",
+    "file": "assets/signs/L6.svg",
+    "name": "Lane fork (extra lane)",
+    "meaning": "The road splits or an extra lane branches off. Choose the lane for your direction in good time.",
+    "nl": "Splitsing van rijstroken",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L5",
+      "L4"
+    ],
+    "tip": "Here the arrow bends away from the others (a new lane); in L5 it bends towards them (the lane ends).",
+    "exam": 2
+  },
+  {
+    "code": "L7",
+    "series": "L",
+    "file": "assets/signs/L7.svg",
+    "name": "Number of through lanes",
+    "meaning": "Shows how many lanes continue straight on.",
+    "nl": "Aantal doorgaande rijstroken",
+    "shape": "square",
+    "confusedWith": [
+      "L4",
+      "L5"
+    ],
+    "tip": "On a motorway keep as far right as possible, however many lanes there are.",
+    "exam": 1
+  },
+  {
+    "code": "L8",
+    "series": "L",
+    "file": "assets/signs/L8.svg",
+    "name": "No through road",
+    "meaning": "The road is a dead end for vehicles.",
+    "nl": "Doodlopende weg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L9",
+      "C2"
+    ],
+    "tip": "It is not a prohibition: you may drive in. Pedestrians or cyclists may still be able to continue.",
+    "exam": 2
+  },
+  {
+    "code": "L9",
+    "series": "L",
+    "file": "assets/signs/L9.svg",
+    "name": "No through road ahead (advance)",
+    "meaning": "Advance notice that the side road shown is a dead end for vehicles.",
+    "nl": "Vooraanduiding doodlopende weg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L8"
+    ],
+    "tip": "The red bar shows which branch is the dead end; the road you are on continues.",
+    "exam": 1
+  },
+  {
+    "code": "L10",
+    "series": "L",
+    "file": "assets/signs/L10.svg",
+    "name": "Advance information for a direction",
+    "meaning": "Announces that the sign shown, here a lorry ban, applies to the direction indicated by the arrow.",
+    "nl": "Vooraanduiding verkeersinformatie richting",
+    "shape": "square",
+    "confusedWith": [
+      "L11",
+      "L12"
+    ],
+    "tip": "The restriction is on the side road, not on the road straight ahead.",
+    "exam": 2
+  },
+  {
+    "code": "L11",
+    "series": "L",
+    "file": "assets/signs/L11.svg",
+    "name": "Applies only to the lane(s) shown",
+    "meaning": "The sign shown on the panel applies only to the lane or lanes indicated.",
+    "nl": "Informatie geldt voor aangegeven rijstroken",
+    "shape": "square",
+    "confusedWith": [
+      "L12",
+      "L10"
+    ],
+    "tip": "Only the lane carrying the round sign is restricted; the other lanes are free.",
+    "exam": 2
+  },
+  {
+    "code": "L12",
+    "series": "L",
+    "file": "assets/signs/L12.svg",
+    "name": "Applies only to the lane below",
+    "meaning": "The sign on the panel applies only to the single lane indicated by the arrow.",
+    "nl": "Informatie geldt voor aangegeven rijstrook",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L11",
+      "C18"
+    ],
+    "tip": "A 2 m width limit is often for one lane at road works: a wider car must use another lane.",
+    "exam": 2
+  },
+  {
+    "code": "L13",
+    "series": "L",
+    "file": "assets/signs/L13.svg",
+    "name": "Tunnel",
+    "meaning": "A traffic tunnel begins, with its length shown. Use your lights and do not stop in the tunnel.",
+    "nl": "Verkeerstunnel",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L1"
+    ],
+    "tip": "Stopping in a tunnel is not allowed except in an emergency.",
+    "exam": 2
+  },
+  {
+    "code": "L14",
+    "series": "L",
+    "file": "assets/signs/L14.svg",
+    "name": "Hard shoulder / emergency lay-by",
+    "meaning": "Shows a hard shoulder or refuge where you may stop in an emergency only.",
+    "nl": "Vluchthaven",
+    "shape": "square",
+    "confusedWith": [
+      "L15"
+    ],
+    "tip": "A phone call, a map check or a rest is not an emergency.",
+    "exam": 2
+  },
+  {
+    "code": "L15",
+    "series": "L",
+    "file": "assets/signs/L15.svg",
+    "name": "Lay-by with SOS phone and extinguisher",
+    "meaning": "Emergency lay-by equipped with an emergency telephone and a fire extinguisher.",
+    "nl": "Vluchthaven met noodtelefoon en brandblusser",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L14",
+      "L18"
+    ],
+    "tip": "The letters SOS add a phone and extinguisher to the plain lay-by sign. Emergencies only.",
+    "exam": 2
+  },
+  {
+    "code": "L16",
+    "series": "L",
+    "file": "assets/signs/L16.svg",
+    "name": "Emergency telephone",
+    "meaning": "An emergency telephone is located here.",
+    "nl": "Noodtelefoon",
+    "shape": "square",
+    "confusedWith": [
+      "L17",
+      "L18"
+    ],
+    "tip": "In a tunnel or on a motorway the emergency phone tells the control room exactly where you are.",
+    "exam": 1
+  },
+  {
+    "code": "L17",
+    "series": "L",
+    "file": "assets/signs/L17.svg",
+    "name": "Fire extinguisher",
+    "meaning": "A fire extinguisher is located here.",
+    "nl": "Brandblusapparaat",
+    "shape": "square",
+    "confusedWith": [
+      "L16",
+      "L18"
+    ],
+    "tip": "This marks equipment, not a no-parking area for the fire brigade.",
+    "exam": 1
+  },
+  {
+    "code": "L18",
+    "series": "L",
+    "file": "assets/signs/L18.svg",
+    "name": "Emergency phone and extinguisher",
+    "meaning": "Both an emergency telephone and a fire extinguisher are located here.",
+    "nl": "Noodtelefoon en brandblusapparaat",
+    "shape": "rectangle",
+    "confusedWith": [
+      "L16",
+      "L17",
+      "L15"
+    ],
+    "tip": "Both symbols together: phone and extinguisher at the same spot.",
+    "exam": 1
+  },
+  {
+    "code": "L19",
+    "series": "L",
+    "file": "assets/signs/L19.svg",
+    "name": "Emergency exit directions",
+    "meaning": "Shows the direction and distance to the nearest and next emergency exit, typically in a tunnel.",
+    "nl": "Dichtstbijzijnde uitgang en afstand",
+    "shape": "rectangle",
+    "confusedWith": [],
+    "tip": "In a tunnel fire leave the car, keep the keys in it and walk to an exit.",
+    "exam": 2
+  },
+  {
+    "code": "OB-uitgezonderd-fiets",
+    "series": "OB",
+    "file": "assets/signs/OB-uitgezonderd-fiets.svg",
+    "name": "Except bicycles",
+    "meaning": "The sign above does not apply to cyclists.",
+    "nl": "Uitgezonderd fietsers",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-uitgezonderd-fiets-bromfiets",
+      "C2"
+    ],
+    "tip": "Under C2 or a one-way sign, expect cyclists to come towards you.",
+    "exam": 3
+  },
+  {
+    "code": "OB-uitgezonderd-fiets-bromfiets",
+    "series": "OB",
+    "file": "assets/signs/OB-uitgezonderd-fiets-bromfiets.svg",
+    "name": "Except bicycles and mopeds",
+    "meaning": "The sign above does not apply to cyclists and moped riders.",
+    "nl": "Uitgezonderd fietsers en bromfietsers",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-uitgezonderd-fiets"
+    ],
+    "tip": "Check which pictograms are on the plate: with only a bicycle, mopeds are not exempt.",
+    "exam": 3
+  },
+  {
+    "code": "OB-bestemmingsverkeer",
+    "series": "OB",
+    "file": "assets/signs/OB-bestemmingsverkeer.svg",
+    "name": "Except destination traffic",
+    "meaning": "The sign above does not apply to traffic with a destination in the closed road or area.",
+    "nl": "Uitgezonderd bestemmingsverkeer",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-laden-lossen",
+      "OB-vergunninghouders"
+    ],
+    "tip": "Driving through as a short cut is not destination traffic.",
+    "exam": 3
+  },
+  {
+    "code": "OB-laden-lossen",
+    "series": "OB",
+    "file": "assets/signs/OB-laden-lossen.svg",
+    "name": "Except loading and unloading",
+    "meaning": "The sign above does not apply while you are loading or unloading goods.",
+    "nl": "Uitgezonderd laden en lossen",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-bestemmingsverkeer"
+    ],
+    "tip": "Loading means moving goods without delay; going shopping or waiting does not count.",
+    "exam": 2
+  },
+  {
+    "code": "OB-vergunninghouders",
+    "series": "OB",
+    "file": "assets/signs/OB-vergunninghouders.svg",
+    "name": "Permit holders only",
+    "meaning": "The parking place is reserved for vehicles with a permit.",
+    "nl": "Vergunninghouders",
+    "shape": "rectangle",
+    "confusedWith": [
+      "E9",
+      "OB-bestemmingsverkeer"
+    ],
+    "tip": "Without a permit you may not park, but stopping briefly to let someone in or out is not parking.",
+    "exam": 2
+  },
+  {
+    "code": "OB-afstand",
+    "series": "OB",
+    "file": "assets/signs/OB-afstand.svg",
+    "name": "Distance to the hazard or rule",
+    "meaning": "What the sign above announces begins at the distance shown, here 200 m ahead.",
+    "nl": "Afstandsaanduiding",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-lengte"
+    ],
+    "tip": "\"200 m\" is where it starts; arrows around a distance give the length over which it lasts.",
+    "exam": 2
+  },
+  {
+    "code": "OB-lengte",
+    "series": "OB",
+    "file": "assets/signs/OB-lengte.svg",
+    "name": "Applies over the length shown",
+    "meaning": "The sign above applies over the stretch shown, here the next 2 km.",
+    "nl": "Over de aangegeven lengte",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-afstand"
+    ],
+    "tip": "With the arrows the figure is a length, not the distance to the start.",
+    "exam": 2
+  },
+  {
+    "code": "OB-tijd",
+    "series": "OB",
+    "file": "assets/signs/OB-tijd.svg",
+    "name": "Applies only at these times",
+    "meaning": "The sign above applies only on the days and hours shown, here Monday to Friday 7-9 h and 16-18 h.",
+    "nl": "Venstertijden",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-nat-wegdek"
+    ],
+    "tip": "Outside these times, including weekends here, the sign above does not apply.",
+    "exam": 3
+  },
+  {
+    "code": "OB-nat-wegdek",
+    "series": "OB",
+    "file": "assets/signs/OB-nat-wegdek.svg",
+    "name": "Applies on a wet road",
+    "meaning": "The sign above applies when the road surface is wet.",
+    "nl": "Bij nat wegdek",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-tijd",
+      "J20"
+    ],
+    "tip": "A wet surface counts even when it has stopped raining.",
+    "exam": 2
+  },
+  {
+    "code": "OB-let-op",
+    "series": "OB",
+    "file": "assets/signs/OB-let-op.svg",
+    "name": "Pay attention",
+    "meaning": "Draws extra attention to the sign above or to a changed situation.",
+    "nl": "Let op",
+    "shape": "rectangle",
+    "confusedWith": [
+      "J37"
+    ],
+    "tip": "It adds a warning only; it does not change who has priority.",
+    "exam": 1
+  },
+  {
+    "code": "OB-pijl-links",
+    "series": "OB",
+    "file": "assets/signs/OB-pijl-links.svg",
+    "name": "Applies to the left",
+    "meaning": "The sign above applies in the direction of the arrow: to the left.",
+    "nl": "Geldt in de richting van de pijl (links)",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-pijl-rechts",
+      "OB-pijl-beide"
+    ],
+    "tip": "With parking signs the arrow shows on which side of the sign the rule applies.",
+    "exam": 2
+  },
+  {
+    "code": "OB-pijl-rechts",
+    "series": "OB",
+    "file": "assets/signs/OB-pijl-rechts.svg",
+    "name": "Applies to the right",
+    "meaning": "The sign above applies in the direction of the arrow: to the right.",
+    "nl": "Geldt in de richting van de pijl (rechts)",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-pijl-links",
+      "OB-pijl-beide"
+    ],
+    "tip": "With parking signs the arrow shows on which side of the sign the rule applies.",
+    "exam": 2
+  },
+  {
+    "code": "OB-pijl-beide",
+    "series": "OB",
+    "file": "assets/signs/OB-pijl-beide.svg",
+    "name": "Applies in both directions",
+    "meaning": "The sign above applies on both sides, to the left and to the right of the sign.",
+    "nl": "Geldt in beide richtingen",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-pijl-links",
+      "OB-pijl-rechts"
+    ],
+    "tip": "You are in the middle of the zone: parking just before the sign is covered too.",
+    "exam": 2
+  },
+  {
+    "code": "OB-voorrang-bocht",
+    "series": "OB",
+    "file": "assets/signs/OB-voorrang-bocht.svg",
+    "name": "Priority road bends",
+    "meaning": "The thick line shows the course of the priority road; the thin lines are side roads that must give way.",
+    "nl": "Verloop van de voorrangsweg",
+    "shape": "rectangle",
+    "confusedWith": [
+      "B1",
+      "J2",
+      "J3"
+    ],
+    "tip": "If you follow the bend you keep priority but use your indicator; going straight on means leaving the priority road.",
+    "exam": 3
+  },
+  {
+    "code": "OB-fietsers-beide-richtingen",
+    "series": "OB",
+    "file": "assets/signs/OB-fietsers-beide-richtingen.svg",
+    "name": "Cyclists from both directions",
+    "meaning": "Cyclists and moped riders may cross from the left and from the right.",
+    "nl": "Fietsers en bromfietsers uit beide richtingen",
+    "shape": "rectangle",
+    "confusedWith": [
+      "J24"
+    ],
+    "tip": "Look both ways, even on a one-way road or a cycle path beside it.",
+    "exam": 3
+  },
+  {
+    "code": "OB-vrachtauto",
+    "series": "OB",
+    "file": "assets/signs/OB-vrachtauto.svg",
+    "name": "Lorries",
+    "meaning": "The sign above concerns lorries; read it together with that sign.",
+    "nl": "Vrachtauto's",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-aanhanger",
+      "C7"
+    ],
+    "tip": "Check for the word \"uitgezonderd\": without it the plate limits the rule to lorries.",
+    "exam": 2
+  },
+  {
+    "code": "OB-aanhanger",
+    "series": "OB",
+    "file": "assets/signs/OB-aanhanger.svg",
+    "name": "Trailers",
+    "meaning": "The sign above concerns vehicles with a trailer; read it together with that sign.",
+    "nl": "Aanhangwagens",
+    "shape": "rectangle",
+    "confusedWith": [
+      "OB-vrachtauto"
+    ],
+    "tip": "Your car with a small trailer or caravan counts as a vehicle with a trailer.",
+    "exam": 2
+  }
+]

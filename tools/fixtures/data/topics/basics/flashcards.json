@@ -1,0 +1,33 @@
+[
+  {
+    "id": "basics-f001",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Who counts as a driver?",
+    "back": "Every road user except a pedestrian.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-f002",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "What are haaientanden?",
+    "back": "Shark's teeth: you must give priority.",
+    "sign": "B6",
+    "tags": [
+      "marking"
+    ]
+  },
+  {
+    "id": "basics-f003",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Walking pace in an erf means at most?",
+    "back": "15 km/h.",
+    "tags": [
+      "number"
+    ]
+  }
+]

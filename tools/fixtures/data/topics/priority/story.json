@@ -1,0 +1,70 @@
+{
+  "topic": "priority",
+  "chapter": 2,
+  "title": "The Utrecht standoff",
+  "location": "Utrecht",
+  "teaser": "Annie, a cyclist and a junction with no signs.",
+  "scenes": [
+    {
+      "id": "priority-s01",
+      "narration": [
+        "Truus rattles towards a quiet crossroads in Utrecht. Annie folds her arms and waits. A cyclist appears on your right."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {},
+            "E": {},
+            "S": {},
+            "W": {}
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "N"
+            },
+            {
+              "id": "B",
+              "kind": "bicycle",
+              "from": "E",
+              "to": "W"
+            }
+          ],
+          "alt": "Equal crossroads. You (car A) come from the south and go straight on. Cyclist B comes from your right and goes straight on."
+        }
+      },
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Wait for the cyclist.",
+            "correct": true,
+            "outcome": "Annie nods. Every driver from the right goes first."
+          },
+          {
+            "text": "Drive on.",
+            "correct": false,
+            "outcome": "Sjoerd brakes hard. A cyclist is a driver too."
+          }
+        ]
+      }
+    },
+    {
+      "id": "priority-s02",
+      "narration": [
+        "Annie pours coffee from a flask and says nothing about the pie."
+      ],
+      "media": {
+        "sign": "B6"
+      }
+    }
+  ],
+  "debrief": [
+    "Right goes first.",
+    "Cyclists are drivers."
+  ]
+}

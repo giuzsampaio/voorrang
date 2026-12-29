@@ -1,0 +1,770 @@
+{
+  "topic": "signs",
+  "title": "Signs, markings & signals",
+  "intro": "Signs decide many exam questions, and the look-alikes and small plates decide the hard ones.",
+  "lessons": [
+    {
+      "id": "signs-l01",
+      "title": "Read a sign before you read the symbol",
+      "minutes": 4,
+      "summary": "Shape and colour tell you the family; the small plate tells you who and when.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Dutch signs come in families. Sort the sign by **shape and colour** first. Then read the symbol, and then the small plate under it."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Look",
+            "Family"
+          ],
+          "rows": [
+            [
+              "Round, red ring",
+              "Ban: not allowed, or no entry"
+            ],
+            [
+              "Round, blue",
+              "Order: you must (but check for a red ring or line)"
+            ],
+            [
+              "Triangle, point up",
+              "Warning"
+            ],
+            [
+              "Triangle, point down",
+              "Give way"
+            ],
+            [
+              "Blue rectangle",
+              "Information"
+            ]
+          ]
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "B6",
+            "J8"
+          ],
+          "md": "Same shape and colours. Only the one pointing **down** gives you a duty."
+        },
+        {
+          "type": "rule",
+          "title": "Who wins",
+          "md": "An officer beats everything. Traffic lights beat priority signs. Signs and markings beat the general rules.",
+          "ref": "RVV 1990 art. 63, 64 and 84"
+        },
+        {
+          "type": "rule",
+          "title": "Plates and zones",
+          "md": "A plate with only symbols means the sign is **only** for those shown. With *uitgezonderd* (except), it is **not** for those shown. A sign with the word **ZONE** works in the whole area until the end-of-zone sign.",
+          "ref": "RVV 1990 art. 66 and 67"
+        },
+        {
+          "type": "trap",
+          "title": "Blue is not always an order",
+          "md": "No parking and no stopping signs are blue inside, but their red ring makes them bans. A blue **square** with a speed is only advice.",
+          "trap": "may-vs-must"
+        },
+        {
+          "type": "text",
+          "md": "In the exam the picture is often clear and the catch sits in one detail. Use a fixed routine. First the **shape**: round, triangle or rectangle. Then the **colour**: red ring, blue or yellow. Then the **symbol**: which vehicle or action is drawn. Finally the **plate**: who, when, where or how far.\n\nAfter that, ask two questions. *Is this for me?* A sign with a lorry may not concern your car at all. *Does it still apply?* Look for an end sign, a zone board or a time on the plate. Yellow temporary signs and markings at road works also count, even when they look less official than the permanent ones."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "uitgezonderd",
+              "en": "except"
+            },
+            {
+              "nl": "ma t/m vr",
+              "en": "Monday up to and including Friday"
+            },
+            {
+              "nl": "bij nat wegdek",
+              "en": "when the road is wet"
+            },
+            {
+              "nl": "zone",
+              "en": "area: valid until the end-of-zone sign"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "signs-q001",
+        "signs-q002",
+        "signs-q003",
+        "signs-q004",
+        "signs-q005",
+        "signs-q006",
+        "signs-q007",
+        "signs-q008"
+      ]
+    },
+    {
+      "id": "signs-l02",
+      "title": "Closed roads: who may not enter",
+      "minutes": 4,
+      "summary": "A red ring bans what is drawn, but some symbols cover more (or less) than they show.",
+      "blocks": [
+        {
+          "type": "sign",
+          "codes": [
+            "C1",
+            "C2"
+          ],
+          "md": "Empty ring: closed **both ways**. White bar on red: no entry **from this side**, so expect traffic towards you."
+        },
+        {
+          "type": "rule",
+          "title": "Vehicles",
+          "md": "Bicycles are vehicles. A closed-road sign for all vehicles also stops cyclists. Someone pushing a bicycle counts as a pedestrian.",
+          "ref": "RVV 1990 art. 1 and 2"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Picture",
+            "Who is banned"
+          ],
+          "rows": [
+            [
+              "Car",
+              "Motor vehicles with more than two wheels"
+            ],
+            [
+              "Motorcycle and car",
+              "All motor vehicles (mopeds are not motor vehicles)"
+            ],
+            [
+              "Lorry",
+              "Goods vehicles over 3,500 kg"
+            ],
+            [
+              "Car with caravan or trailer",
+              "Motor vehicles towing a trailer"
+            ],
+            [
+              "Tractor",
+              "Motor vehicles that cannot go faster than 25 km/h"
+            ]
+          ]
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "C17",
+            "C18",
+            "C19",
+            "C21"
+          ],
+          "md": "Length, width, height and total mass. A **combination** counts as one, load included."
+        },
+        {
+          "type": "trap",
+          "title": "Motor vehicle",
+          "md": "In Dutch law a moped is **not** a motor vehicle. A motorcycle and a tractor are.",
+          "trap": "who-is-who"
+        },
+        {
+          "type": "text",
+          "md": "Exceptions come on plates. **Uitgezonderd bestemmingsverkeer** lets in traffic with a destination there, not short cuts.\n\nEmission zones: since 2026 the Netherlands uses one new sign for environmental and zero-emission zones, with plates that say which vehicles may enter. Older pictures show the previous design."
+        },
+        {
+          "type": "text",
+          "md": "How to tackle a closed-road question: first find out which vehicle **you** have in the question. It is not always a car. You may be a cyclist, a moped rider or a driver with a trailer. Then check whether that vehicle is in the drawn group, and read the plate last.\n\nA red ring with only a bicycle bans cycling. With a moped it bans mopeds. With both, it bans both. A walking figure bans pedestrians. A red panel on a lorry marks dangerous goods. None of these stops a passenger car. The sign for slow traffic shows many small symbols, and a car is not one of them."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "bestemmingsverkeer",
+              "en": "destination traffic"
+            },
+            {
+              "nl": "vrachtauto",
+              "en": "lorry"
+            },
+            {
+              "nl": "milieuzone",
+              "en": "environmental zone"
+            },
+            {
+              "nl": "eenrichtingsweg",
+              "en": "one-way road"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "signs-q010",
+        "signs-q011",
+        "signs-q012",
+        "signs-q013",
+        "signs-q014",
+        "signs-q016",
+        "signs-q017",
+        "signs-q020"
+      ]
+    },
+    {
+      "id": "signs-l03",
+      "title": "Orders: overtaking, narrow roads and directions",
+      "minutes": 4,
+      "summary": "Read exactly who is banned and which way the order points.",
+      "blocks": [
+        {
+          "type": "sign",
+          "codes": [
+            "F1",
+            "F3"
+          ],
+          "md": "Two cars: motor vehicles may not overtake each other. Red lorry: only **lorries** are banned from overtaking."
+        },
+        {
+          "type": "rule",
+          "title": "No overtaking",
+          "md": "Under the general ban you may still overtake road users that are not motor vehicles, such as cyclists and mopeds.",
+          "ref": "RVV 1990 Appendix 1 (F1)"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "F5",
+            "F6"
+          ],
+          "md": "Round with red ring: **you wait**. Blue square: oncoming traffic waits for you."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "D4",
+            "C3"
+          ],
+          "md": "Round blue arrow: you **must** go that way. Square blue arrow: it informs you of a one-way road."
+        },
+        {
+          "type": "rule",
+          "title": "End signs",
+          "md": "End of all restrictions removes bans from earlier signs. The general rules, such as the normal speed limit, remain. If a fixed and an electronic sign show different speeds, the lowest counts.",
+          "ref": "RVV 1990 art. 63b, Appendix 1 (F8)"
+        },
+        {
+          "type": "trap",
+          "title": "No U-turn is not no left turn",
+          "md": "The U-turn ban still lets you turn left into a side road. A roundabout sign gives an order about direction, not priority.",
+          "trap": "home-country-habit"
+        },
+        {
+          "type": "abroad",
+          "md": "A struck-through speed sign does not mean unlimited speed. You return to the general limit for that road and vehicle."
+        },
+        {
+          "type": "text",
+          "md": "Arrow questions reward calm reading. A round blue arrow pointing straight up orders straight on. Arrows to two sides give you a choice between those two only. A direction that is not drawn is not allowed. An arrow pointing down and to one side tells you on which side to pass an island.\n\nWith overtaking signs, look for **who** is banned and **whom** they may not pass. Stationary obstacles are not overtaking: passing a parked car is a different action. A sign that ends a ban is not a promise that overtaking is safe. You still need a clear view and enough room."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "einde",
+              "en": "end"
+            },
+            {
+              "nl": "inhalen",
+              "en": "overtaking"
+            },
+            {
+              "nl": "rechtdoor",
+              "en": "straight ahead"
+            },
+            {
+              "nl": "rotonde",
+              "en": "roundabout"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "signs-q021",
+        "signs-q022",
+        "signs-q023",
+        "signs-q024",
+        "signs-q025",
+        "signs-q027",
+        "signs-q028",
+        "signs-q030"
+      ]
+    },
+    {
+      "id": "signs-l04",
+      "title": "Parking and stopping signs",
+      "minutes": 4,
+      "summary": "Stopping, parking and waiting for traffic are three different things.",
+      "blocks": [
+        {
+          "type": "sign",
+          "codes": [
+            "E1",
+            "E2"
+          ],
+          "md": "One stripe: no **parking**. Cross: no **stopping**."
+        },
+        {
+          "type": "rule",
+          "title": "Definitions",
+          "md": "Parking is leaving your vehicle standing, except for the time needed to let people in or out, or to load or unload goods, straight away. Waiting for a friend is parking.",
+          "ref": "RVV 1990 art. 1"
+        },
+        {
+          "type": "rule",
+          "title": "One side only",
+          "md": "The no parking and no stopping signs apply to the side of the road where they stand. Parking stays allowed in places made for it, also inside a no-parking zone.",
+          "ref": "RVV 1990 art. 65"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "E10",
+            "E4",
+            "E7"
+          ],
+          "md": "Parking disc zone, parking place, loading place."
+        },
+        {
+          "type": "text",
+          "md": "In a **parking disc zone** you may park only in marked places or at a blue line. Set the arrival time; you may round up to the next half hour or hour. Days and hours on a plate limit when the rule works."
+        },
+        {
+          "type": "trap",
+          "title": "Traffic stops you",
+          "md": "Standing in a queue or at a red light next to a no-stopping sign is allowed. You did not choose to stop.",
+          "trap": "stop-vs-park"
+        },
+        {
+          "type": "text",
+          "md": "For each parking question, decide first what the driver is doing. Is the car standing still because of **traffic**? That is not forbidden by these signs. Is someone getting in or out **straight away**, or are goods being loaded without delay? That is stopping. Anything else is **parking**.\n\nThen read the sign and the plate. A place with a P can be limited to one group: taxis, permit holders, disabled drivers or a type of vehicle drawn on the sign. A plate with days and hours tells you when the permission or limit works. An arrow on a plate shows in which direction along the road the rule applies."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "vergunninghouders",
+              "en": "permit holders"
+            },
+            {
+              "nl": "laden en lossen",
+              "en": "loading and unloading"
+            },
+            {
+              "nl": "za / zo",
+              "en": "Saturday / Sunday"
+            },
+            {
+              "nl": "parkeerschijf",
+              "en": "parking disc"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "signs-q031",
+        "signs-q032",
+        "signs-q033",
+        "signs-q034",
+        "signs-q035",
+        "signs-q036",
+        "signs-q037",
+        "signs-q040"
+      ]
+    },
+    {
+      "id": "signs-l05",
+      "title": "Areas, paths and places",
+      "minutes": 4,
+      "summary": "The sign at the start of an area or path changes the rules until its end sign.",
+      "blocks": [
+        {
+          "type": "sign",
+          "codes": [
+            "H1",
+            "H2"
+          ],
+          "md": "A place name starts the built-up area: 50 km/h for motor vehicles without any number. The crossed-out name ends it."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "G1",
+            "G3"
+          ],
+          "md": "Motorway: vehicles able to go faster than **60** km/h. Main highway (*autoweg*): faster than **50** km/h."
+        },
+        {
+          "type": "rule",
+          "title": "Home zone",
+          "md": "In an *erf* pedestrians may use the whole road. Drive at most **15 km/h** and park only in places marked P.",
+          "ref": "RVV 1990 art. 44 to 46"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "G11",
+            "G12a",
+            "G13",
+            "G7"
+          ],
+          "md": "Compulsory cycle path, cycle and moped path, optional cycle path, footpath."
+        },
+        {
+          "type": "rule",
+          "title": "Crossings and stops",
+          "md": "Give way to people crossing or clearly waiting at a zebra crossing. No stopping on it or within 5 m. At a bus stop without markings, do not stop within 12 m, except for passengers.",
+          "ref": "RVV 1990 art. 23 and 49"
+        },
+        {
+          "type": "trap",
+          "title": "Information is not a ban",
+          "md": "A no-through-road sign is only information. You may drive in.",
+          "trap": "sign-lookalike"
+        },
+        {
+          "type": "text",
+          "md": "Area signs work like a door. You step into a set of rules at the start and leave it at the end sign. Inside a built-up area a signalling bus must be given room to leave its stop. Outside it, that duty does not exist.\n\nLeaving an erf you often drive over an exit across the pavement. Then you give way to all other road users. A red diagonal line or grey symbol usually means **end of**: end of motorway, end of built-up area, end of cycle path. It does not ban what is drawn.\n\nInformation signs, the blue rectangles, help you choose: a dead end, a lane that ends, a tunnel or an emergency bay. An emergency bay is only for emergencies."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "woonerf",
+              "en": "home zone: walking space for all"
+            },
+            {
+              "nl": "fietspad",
+              "en": "cycle path"
+            },
+            {
+              "nl": "bromfiets",
+              "en": "moped"
+            },
+            {
+              "nl": "doodlopende weg",
+              "en": "dead-end road"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "signs-q041",
+        "signs-q042",
+        "signs-q044",
+        "signs-q045",
+        "signs-q046",
+        "signs-q048",
+        "signs-q050",
+        "signs-q089"
+      ]
+    },
+    {
+      "id": "signs-l06",
+      "title": "Warnings and their look-alikes",
+      "minutes": 4,
+      "summary": "A warning gives you time to act; it rarely gives anyone priority.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A red triangle pointing up **warns**. It tells you to adjust your speed and be ready. The exclamation mark needs its plate."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "B3",
+            "J8"
+          ],
+          "md": "Thick line: side roads must give you priority. Plain cross: only a warning, so give way to the right."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "J10",
+            "J11",
+            "J12",
+            "J13"
+          ],
+          "md": "Fence: barriers. Steam engine: **no** barriers. Single cross: one track. Double cross: two or more."
+        },
+        {
+          "type": "rule",
+          "title": "Level crossings",
+          "md": "Give priority to rail vehicles. Do not drive onto the crossing unless you can clear it completely.",
+          "ref": "RVV 1990 art. 15a"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "J1",
+            "J38",
+            "J22",
+            "J37"
+          ],
+          "md": "Uneven road, speed hump, crossing ahead, other danger."
+        },
+        {
+          "type": "trap",
+          "title": "Warning is not permission",
+          "md": "A warning about a junction gives you no priority. White flashing lights at a crossing do not let you queue on the rails.",
+          "trap": "priority-illusion"
+        },
+        {
+          "type": "text",
+          "md": "On plates, a plain distance such as 200 m tells you where the danger **starts**. Arrows with a distance show **how long** it lasts. Signs with a blue background give information: in tunnels, look for the way to emergency exits."
+        },
+        {
+          "type": "text",
+          "md": "Use a warning to decide three things: what may appear, what you must be able to do, and where. Children, animals or cyclists mean lower your speed and be ready to stop. Slippery road, ice or loose stones mean more distance and gentle steering. Side wind means both hands on the wheel, especially near lorries.\n\nThe narrow-road warnings show which side moves in: the line with the bend. They give nobody priority. Equal arrows pointing up and down warn of two-way traffic. A tram warning reminds you that drivers give way to trams at junctions without other rules, even a tram from the left."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "overweg",
+              "en": "level crossing"
+            },
+            {
+              "nl": "let op",
+              "en": "look out"
+            },
+            {
+              "nl": "drempel",
+              "en": "speed hump"
+            },
+            {
+              "nl": "slipgevaar",
+              "en": "danger of skidding"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "signs-q052",
+        "signs-q053",
+        "signs-q054",
+        "signs-q055",
+        "signs-q056",
+        "signs-q057",
+        "signs-q058",
+        "signs-q061"
+      ]
+    },
+    {
+      "id": "signs-l07",
+      "title": "Road markings",
+      "minutes": 4,
+      "summary": "Lines and paint are orders too.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Continuous lines",
+          "md": "Do not cross them, and do not drive left of one that separates the two directions. You **may** cross if a broken line is on your side, or to reach or leave a hard shoulder, refuge or rush-hour lane beside your lane.",
+          "ref": "RVV 1990 art. 76"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Marking",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Striped area",
+              "Do not drive on it"
+            ],
+            [
+              "Lane arrows",
+              "Follow your arrow at the junction"
+            ],
+            [
+              "Stop line",
+              "Stop behind it when you must stop"
+            ],
+            [
+              "Shark's teeth",
+              "Give way"
+            ],
+            [
+              "BUS",
+              "Scheduled buses, coaches, trams"
+            ],
+            [
+              "LIJNBUS",
+              "Scheduled buses and trams"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Yellow kerb lines",
+          "md": "Continuous yellow: **no stopping**. Broken yellow: **no parking**, short stops are allowed.",
+          "ref": "RVV 1990 art. 23 and 24"
+        },
+        {
+          "type": "rule",
+          "title": "Cycle lanes",
+          "md": "A cycle lane with a continuous line is for cyclists and invalid carriages only. Never stop in any cycle lane.",
+          "ref": "RVV 1990 art. 10 and 23"
+        },
+        {
+          "type": "text",
+          "md": "Long white dashes with short gaps are usually a **warning line**: a continuous line or hazard is coming. Yellow temporary markings at road works come before the normal white ones."
+        },
+        {
+          "type": "trap",
+          "title": "Empty is not open",
+          "md": "A clear road or empty lane does not cancel a line, hatching or cycle lane.",
+          "trap": "looks-safe"
+        },
+        {
+          "type": "text",
+          "md": "The exam shows markings in pictures, so look at the road surface, not only at the signs. Check the colour first: **yellow** at the kerb is about stopping and parking, yellow lines on the road at works are temporary guidance. Then check whether a line is **continuous** or **broken**, and on which side.\n\nDouble lines follow the same idea. Two continuous lines may not be crossed from either side. With one continuous and one broken line, only the driver on the broken side may cross. A continuous line does not stop you from turning where the line is interrupted."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "haaientanden",
+              "en": "shark's teeth"
+            },
+            {
+              "nl": "stopstreep",
+              "en": "stop line"
+            },
+            {
+              "nl": "verdrijvingsvlak",
+              "en": "hatched area"
+            },
+            {
+              "nl": "fietsstrook",
+              "en": "cycle lane"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "signs-q063",
+        "signs-q064",
+        "signs-q065",
+        "signs-q066",
+        "signs-q068",
+        "signs-q069",
+        "signs-q071",
+        "signs-q072"
+      ]
+    },
+    {
+      "id": "signs-l08",
+      "title": "Lights, lane signals and officers",
+      "minutes": 4,
+      "summary": "Know who overrules whom, and which signal is yours.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Three colours",
+          "md": "Green: go. Amber: stop, unless you cannot stop safely. Red: stop. An arrow counts only for its direction. Flashing amber: danger, take care, so signs and markings decide priority.",
+          "ref": "RVV 1990 art. 68 and 75"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Signal",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Green arrow or speed above lane",
+              "Lane open"
+            ],
+            [
+              "White arrow above lane",
+              "Red cross coming: move over"
+            ],
+            [
+              "Red cross",
+              "Lane closed"
+            ],
+            [
+              "White bars and dots",
+              "Trams, scheduled buses, their bus lane"
+            ],
+            [
+              "Flashing red at rail crossing",
+              "Stop"
+            ],
+            [
+              "Red light at a bridge",
+              "Stop"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Officer signals: a **raised arm** means stop. **Arms stretched sideways** stop traffic in front of and behind the officer. One arm moving up and down: slow down. A traffic controller may hold a round stop sign."
+        },
+        {
+          "type": "rule",
+          "title": "Officers first",
+          "md": "Instructions of police, military police and authorised traffic controllers come before lights, signs and rules.",
+          "ref": "RVV 1990 art. 82 to 84"
+        },
+        {
+          "type": "trap",
+          "title": "Green but stop",
+          "md": "A green light means nothing if an officer tells you to stop.",
+          "trap": "rule-hierarchy"
+        },
+        {
+          "type": "abroad",
+          "md": "A plate can let cyclists turn right past a red light. They must then give way. Car drivers get no such general right."
+        },
+        {
+          "type": "text",
+          "md": "When a picture shows several controls, work from the top of the ladder. Is there an officer giving a signal? Follow it. If not, are the traffic lights working in colour? Then they decide, and priority signs wait. If the lights are off or flashing amber, look at signs and markings. Without those, use the basic rules.\n\nAt a level crossing, flashing **red** means stop. Flashing **white** means no train is approaching, but you still need room to clear the rails. A red light at a bridge means stop, also when the bridge still looks closed."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "rechtsaf vrij",
+              "en": "right turn free"
+            },
+            {
+              "nl": "verkeerslicht",
+              "en": "traffic light"
+            },
+            {
+              "nl": "verkeersregelaar",
+              "en": "traffic controller"
+            },
+            {
+              "nl": "spitsstrook",
+              "en": "rush-hour lane"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "signs-q075",
+        "signs-q076",
+        "signs-q077",
+        "signs-q078",
+        "signs-q079",
+        "signs-q081",
+        "signs-q083",
+        "signs-q084"
+      ]
+    }
+  ]
+}

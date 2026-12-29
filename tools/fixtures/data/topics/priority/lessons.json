@@ -1,0 +1,142 @@
+{
+  "topic": "priority",
+  "title": "Priority & junctions",
+  "intro": "Test content.",
+  "lessons": [
+    {
+      "id": "priority-l01",
+      "title": "Priority to the right",
+      "minutes": 3,
+      "summary": "Every driver from the right goes first.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "At a junction without signs, **priority to the right** applies.\n\nIt covers *all* drivers."
+        },
+        {
+          "type": "rule",
+          "title": "Priority to the right",
+          "md": "At a junction, drivers give priority to drivers coming from their right.\n\n- Trams are an exception\n- Unpaved roads give way to paved roads",
+          "ref": "RVV 1990 art. 15"
+        },
+        {
+          "type": "trap",
+          "title": "A bicycle counts",
+          "md": "Many foreigners think a car goes before a bicycle. It does not.",
+          "trap": "driver-vs-road-user"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Right is might**, even on two wheels."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "B6",
+            "B7"
+          ],
+          "md": "Give way, and stop and give way."
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {},
+              "E": {},
+              "S": {},
+              "W": {}
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "N"
+              },
+              {
+                "id": "B",
+                "kind": "bicycle",
+                "from": "E",
+                "to": "W"
+              }
+            ],
+            "alt": "Equal crossroads. You (car A) come from the south and go straight on. Cyclist B comes from your right and goes straight on."
+          },
+          "md": "You wait for cyclist **B**."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Where",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Built-up area",
+              "50 km/h"
+            ],
+            [
+              "Outside built-up area",
+              "80 km/h"
+            ],
+            [
+              "Home zone (*erf*)",
+              "15 km/h"
+            ]
+          ]
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "haaientanden",
+              "en": "shark's teeth: give-way triangles on the road"
+            },
+            {
+              "nl": "voorrang",
+              "en": "priority, right of way"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "In many countries the bigger road wins. In the Netherlands, look for signs first."
+        }
+      ],
+      "quiz": [
+        "priority-q001",
+        "priority-q002",
+        "priority-q003",
+        "priority-q004",
+        "priority-q005",
+        "priority-q006",
+        "priority-q007"
+      ]
+    },
+    {
+      "id": "priority-l02",
+      "title": "Priority signs and shark's teeth",
+      "minutes": 3,
+      "summary": "Signs beat the general rule.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Priority to the right",
+          "md": "At a junction, drivers give priority to drivers coming from their right.\n\n- Trams are an exception\n- Unpaved roads give way to paved roads",
+          "ref": "RVV 1990 art. 15"
+        },
+        {
+          "type": "trap",
+          "title": "A bicycle counts",
+          "md": "Many foreigners think a car goes before a bicycle. It does not.",
+          "trap": "driver-vs-road-user"
+        }
+      ],
+      "quiz": [
+        "priority-q007"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1894 @@
+[
+  {
+    "id": "hazards-q001",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive at 30 km/h in a residential street with parked cars on both sides. About 15 metres ahead a football rolls into the road from between two cars.",
+    "options": [
+      "Brake",
+      "Ease off the accelerator",
+      "Carry on at the same speed"
+    ],
+    "answer": 0,
+    "explanation": "A ball is very often followed by a child, and at 15 metres you have no time to wait and see. This is a concrete, immediate danger, so you brake. Only easing off would fit a situation that is still unclear and further away.",
+    "rule": "RVV 1990 art. 19; Road Traffic Act 1994 art. 5",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "brake-ease-carry",
+      "children",
+      "clues"
+    ]
+  },
+  {
+    "id": "hazards-q002",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive at 80 km/h on a dry road outside the built-up area. Two cyclists ride on a separate cycle path behind a wide grass verge. There are no side roads. An oncoming car keeps to its own lane.",
+    "options": [
+      "Brake",
+      "Ease off the accelerator",
+      "Carry on at the same speed"
+    ],
+    "answer": 2,
+    "explanation": "Nothing in this scene concerns you: the cyclists are separated from the carriageway and nobody can cross your path. Braking or easing off for no reason only surprises the driver behind you. The exam also expects you to recognise when there is no hazard.",
+    "rule": "CBR (hazard and insight questions)",
+    "trap": "picture-detail",
+    "trapNote": "The detail is the grass verge: the cyclists are on a separate path, so the right answer is to do nothing.",
+    "difficulty": 3,
+    "tags": [
+      "brake-ease-carry",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "hazards-q003",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "yesno",
+    "prompt": "You have priority, but the other driver is clearly not going to stop. Must you still do what you can to avoid a collision?",
+    "context": "You drive on a priority road. A car from a side road rolls over the shark's teeth without slowing down.",
+    "answer": true,
+    "explanation": "Yes. Every road user must avoid causing danger, so you brake even when the priority rules are on your side. 'I am in the right, so I drive on' is exactly the mistake this question tests: priority is something you are given, not something you take.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": "priority-illusion",
+    "trapNote": "Being in the right does not allow you to drive into a crash that you could avoid.",
+    "difficulty": 2,
+    "tags": [
+      "defensive-driving",
+      "priority"
+    ]
+  },
+  {
+    "id": "hazards-q004",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "single",
+    "prompt": "How do you check that your following distance is safe on a dry road?",
+    "options": [
+      "Keep 1 second in town and on motorways, and 2 seconds only in rain",
+      "Stay close enough to read the number plate of the car ahead",
+      "Count at least 2 seconds between the car ahead passing a fixed point and you passing it",
+      "Leave room for exactly one car, whatever your speed"
+    ],
+    "answer": 2,
+    "explanation": "The 2-second rule works at every speed: the faster you go, the more metres you cover in 2 seconds. One second or one car length is far too little to react and brake. In rain, fog or on a slippery road you need clearly more than 2 seconds.",
+    "rule": "CBR; ANWB advice (2-second rule)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "following-distance"
+    ]
+  },
+  {
+    "id": "hazards-q005",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "single",
+    "prompt": "What is the safest reaction?",
+    "context": "You drive at 80 km/h outside the built-up area. In your mirror you see a van following very close behind you.",
+    "options": [
+      "Brake sharply for a moment to make the van drop back",
+      "Drive faster than the limit to get away from the van",
+      "Leave more room to the vehicle in front of you, so that you never have to brake hard"
+    ],
+    "answer": 2,
+    "explanation": "You cannot control the van, but you can control the space in front of you. With a bigger gap ahead you can brake gently, and that gives the van driver more time to react. A warning brake or speeding adds danger and breaks the rules yourself.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "tailgating",
+      "mirrors",
+      "following-distance"
+    ]
+  },
+  {
+    "id": "hazards-q006",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "multi",
+    "prompt": "Which clues tell you that a parked car may pull out or that a door may open? Choose all that apply.",
+    "options": [
+      "The front wheels are turned towards the road",
+      "The car has a foreign number plate",
+      "The brake lights or reversing lights are on",
+      "Someone is sitting in the driver's seat"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Turned wheels, a person at the wheel and lights that come on all show that the car is about to move or that a door may open. A foreign plate tells you nothing about what the car will do next. When you see such clues, ease off and leave more room beside the car.",
+    "rule": "CBR (hazard and insight questions)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "clues",
+      "parked-cars"
+    ]
+  },
+  {
+    "id": "hazards-q007",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive at 100 km/h on a motorway with a 2-second gap. About 150 metres ahead all lanes are standing still and several cars have their hazard lights on.",
+    "options": [
+      "Brake",
+      "Ease off the accelerator",
+      "Carry on at the same speed"
+    ],
+    "answer": 0,
+    "explanation": "The traffic ahead is stationary, so you are certain that you must stop: that is a reason to brake now, firmly and in good time. Only easing off is for situations that are still unclear, and nothing is unclear here. Check your mirror as you brake, because the driver behind may react late.",
+    "rule": "RVV 1990 art. 19",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "brake-ease-carry",
+      "motorway",
+      "queue"
+    ]
+  },
+  {
+    "id": "hazards-q008",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive at 50 km/h on a priority road. About 80 metres ahead a car rolls slowly towards the shark's teeth of a side road on your right. Its driver is looking the other way.",
+    "options": [
+      "Brake",
+      "Ease off the accelerator",
+      "Carry on at the same speed"
+    ],
+    "answer": 1,
+    "explanation": "The car should give way, but its driver has not looked at you yet, so the situation is unclear. Ease off and be ready to brake; at 80 metres there is no need to brake hard yet. Carrying on because you have priority is the trap: you only have priority when the other driver gives it to you.",
+    "rule": "Road Traffic Act 1994 art. 5; RVV 1990 art. 80",
+    "trap": "priority-illusion",
+    "trapNote": "Shark's teeth for the other driver do not guarantee that he has seen you.",
+    "difficulty": 3,
+    "tags": [
+      "brake-ease-carry",
+      "priority",
+      "defensive-driving"
+    ]
+  },
+  {
+    "id": "hazards-q009",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "yesno",
+    "prompt": "Is it allowed to keep driving at 80 km/h here, because that is the speed limit?",
+    "context": "At night you drive on an unlit 80 km/h road with dipped headlights. At 80 km/h you could not stop within the stretch of road that your headlights light up.",
+    "answer": false,
+    "explanation": "No. You must always be able to stop within the distance you can see to be clear, whatever the limit says. A speed limit is a maximum for good conditions, not a target. In the dark your safe speed is set by how far your headlights reach.",
+    "rule": "RVV 1990 art. 19",
+    "trap": "looks-safe",
+    "trapNote": "A legal speed is not the same as a safe speed: the limit is only a maximum.",
+    "difficulty": 2,
+    "tags": [
+      "night",
+      "speed",
+      "visibility"
+    ]
+  },
+  {
+    "id": "hazards-q010",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "type": "single",
+    "prompt": "Your light is green. What do you do?",
+    "context": "An ambulance with blue flashing lights and a two-tone siren approaches from your left.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "light": "green"
+          },
+          "E": {
+            "light": "red"
+          },
+          "S": {
+            "light": "green"
+          },
+          "W": {
+            "light": "red"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "ambulance",
+            "from": "W",
+            "to": "E",
+            "signals": true
+          }
+        ],
+        "alt": "Crossroads with traffic lights. Your light (south arm) is green; the lights for the east and west arms are red. You (car A) come from the south and want to go straight on to the north. Ambulance B, with blue flashing lights and siren on, comes from the west (your left) and goes straight on to the east, across your path."
+      }
+    },
+    "options": [
+      "Accelerate to clear the junction before the ambulance arrives",
+      "Drive on: a green light means you may go",
+      "Stop before the junction and let the ambulance pass"
+    ],
+    "answer": 2,
+    "explanation": "All road users must give priority to an emergency vehicle that uses blue flashing lights and its siren, also when their own light is green. The ambulance may carefully pass its red light, so your green light does not protect you. Racing across in front of it is the most dangerous choice.",
+    "rule": "RVV 1990 art. 50",
+    "trap": "priority-illusion",
+    "trapNote": "A green light gives you no priority over a vehicle with blue lights and siren.",
+    "difficulty": 3,
+    "tags": [
+      "emergency-vehicle",
+      "traffic-lights"
+    ]
+  },
+  {
+    "id": "hazards-q011",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "order",
+    "prompt": "In which order may these three go?",
+    "context": "The lights are green for you, for cyclist B beside you and for oncoming car C. You turn right, B goes straight on, and C turns left into the same road as you.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "light": "green"
+          },
+          "E": {
+            "light": "red"
+          },
+          "S": {
+            "light": "green"
+          },
+          "W": {
+            "light": "red"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "C",
+            "kind": "car",
+            "from": "N",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads with traffic lights. The lights for the south and north arms are green; the lights for the east and west arms are red. You (car A) come from the south and turn right, into the east arm. Cyclist B rides beside you on your right, also coming from the south, and goes straight on to the north. Car C comes towards you from the north and turns left, also into the east arm."
+      }
+    },
+    "answer": [
+      "B",
+      "A",
+      "C"
+    ],
+    "explanation": "Cyclist B goes straight on on the same road, beside you, so you let B go before you turn. Car C turns left and must wait for oncoming traffic that goes straight on (B) and for oncoming traffic that turns right (you). A green light or a bigger vehicle does not change this order.",
+    "rule": "RVV 1990 art. 18",
+    "trap": "priority-illusion",
+    "trapNote": "Green for everyone means the turning rules decide, and the cyclist beside you goes first.",
+    "difficulty": 3,
+    "tags": [
+      "cyclist",
+      "turning",
+      "blind-spot"
+    ]
+  },
+  {
+    "id": "hazards-q012",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "single",
+    "prompt": "What must you still do just before you turn right?",
+    "context": "You want to turn right in town. You have indicated and checked your interior mirror and your right door mirror.",
+    "options": [
+      "Look over your right shoulder for cyclists and mopeds beside you",
+      "Nothing more: the mirrors show everything beside the car",
+      "Swing a little to the left first to make the turn easier",
+      "Sound the horn briefly to warn cyclists"
+    ],
+    "answer": 0,
+    "explanation": "Next to the car is an area that the mirrors do not show: the blind spot. A cyclist or moped rider there is going straight on and goes first, so you look over your shoulder just before you steer. Swinging left first opens a gap that invites cyclists to ride up on your right.",
+    "rule": "RVV 1990 art. 18",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "blind-spot",
+      "turning",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "hazards-q013",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "yesno",
+    "prompt": "Does Dutch traffic law set a fixed minimum distance in metres that you must keep when you overtake a cyclist?",
+    "answer": false,
+    "explanation": "No. Unlike Belgium or Spain, the Netherlands has no legal figure in metres (state of law: 2026). The rule is general: you may not cause danger or hindrance, so you overtake only when you can leave plenty of room, and otherwise you stay behind. Do not confuse a rule you know from another country with Dutch law.",
+    "rule": "RVV 1990 art. 11; Road Traffic Act 1994 art. 5",
+    "trap": "home-country-habit",
+    "trapNote": "A legal passing distance from another country is not a Dutch rule; here the test is 'no danger, no hindrance'.",
+    "difficulty": 3,
+    "tags": [
+      "cyclist",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "hazards-q014",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "yesno",
+    "prompt": "Two cyclists ride side by side on the road in front of you. Is that allowed?",
+    "answer": true,
+    "explanation": "Yes: cyclists may ride two abreast. So you cannot expect them to move into single file for you; you wait for a safe moment to overtake. The rule does not apply to riders of light mopeds, who must ride behind each other.",
+    "rule": "RVV 1990 art. 3",
+    "trap": "home-country-habit",
+    "trapNote": "In many countries cycling side by side is banned or frowned upon; in the Netherlands it is a legal right.",
+    "difficulty": 1,
+    "tags": [
+      "cyclist",
+      "two-abreast"
+    ]
+  },
+  {
+    "id": "hazards-q015",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "yesno",
+    "prompt": "Is it forbidden by law to overtake cyclists in this street?",
+    "context": "You drive in a street with red asphalt and a sign with the text 'fietsstraat - auto te gast'. Two cyclists ride ahead of you. There are no other signs.",
+    "answer": false,
+    "explanation": "No. A fietsstraat has no special legal status of its own and the sign is not an official traffic sign, so the normal rules apply (state of law: 2026). Overtaking is allowed only if you can do it safely, with plenty of room. In practice you are the guest here, and staying behind is usually the sensible choice.",
+    "rule": "RVV 1990 art. 11; Road Traffic Act 1994 art. 5",
+    "trap": "looks-safe",
+    "trapNote": "Legal and sensible are two different questions: overtaking is not banned here, but it is rarely the safe choice.",
+    "difficulty": 3,
+    "tags": [
+      "fietsstraat",
+      "cyclist",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "hazards-q016",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "single",
+    "prompt": "Who goes first?",
+    "context": "You drive on a fietsstraat with red asphalt. You reach a junction without any signs or markings. A car comes from the right.",
+    "options": [
+      "The car from the right",
+      "You: a fietsstraat is always a priority road",
+      "Whoever reaches the junction first"
+    ],
+    "answer": 0,
+    "explanation": "Red asphalt and the name fietsstraat give no priority. Without signs or markings this is an equal junction, so the driver from the right goes first. Many fietsstraten do have priority signs, but then it is the sign that decides, not the colour of the road.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "priority-illusion",
+    "trapNote": "The look of a road (red, wide, busy with bicycles) never gives priority; only signs and markings do.",
+    "difficulty": 2,
+    "tags": [
+      "fietsstraat",
+      "equal-junction"
+    ]
+  },
+  {
+    "id": "hazards-q017",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive at 50 km/h. A cyclist rides ahead of you on a cycle lane. A little further on, a delivery van is parked on the cycle lane. The cyclist looks over her left shoulder.",
+    "options": [
+      "Ease off and stay behind her until she has passed the van",
+      "Carry on at 50 km/h: she has to wait for a gap before she moves out",
+      "Sound the horn and accelerate past before she moves out"
+    ],
+    "answer": 0,
+    "explanation": "The look over her shoulder tells you she is about to move out around the van. Give her the room: ease off and stay behind. She ought to wait for a gap, but counting on that with a cyclist beside your car is how crashes happen, and you must avoid danger.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": "looks-safe",
+    "trapNote": "Being able to insist on your place in the lane is not the same as being safe: predict the swerve and make room.",
+    "difficulty": 3,
+    "tags": [
+      "cyclist",
+      "clues",
+      "anticipation"
+    ]
+  },
+  {
+    "id": "hazards-q018",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "number",
+    "prompt": "Up to what speed may the motor of an ordinary e-bike (a bicycle with pedal assistance) help the rider?",
+    "answer": 25,
+    "unit": "km/h",
+    "explanation": "The assistance of an ordinary e-bike fades out and stops at 25 km/h; by law it is a bicycle. The 45 km/h figure belongs to the speed pedelec, which is a moped by law. Remember both numbers: even at 25 km/h an e-bike reaches you sooner than a normal bicycle would.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "number-swap",
+    "trapNote": "25 km/h (e-bike) and 45 km/h (speed pedelec) are easy to swap.",
+    "difficulty": 1,
+    "tags": [
+      "e-bike",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "hazards-q019",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "single",
+    "prompt": "What is the safest way to open your door?",
+    "context": "You have parked on the right-hand side of a busy street. Cyclists ride past on the driver's side of your car.",
+    "options": [
+      "Open the door fast, so that it is open for the shortest possible time",
+      "Switch on the hazard lights and then open the door fully",
+      "Check the mirror, look over your shoulder, then open the door a little at first"
+    ],
+    "answer": 2,
+    "explanation": "A door that swings open in front of a cyclist causes serious crashes, and the person who opens it is responsible. Look in the mirror and over your shoulder first; reaching for the handle with your right hand turns your body, so you look automatically. Hazard lights or speed do not replace looking.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "doors",
+      "cyclist",
+      "parking"
+    ]
+  },
+  {
+    "id": "hazards-q020",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "multi",
+    "prompt": "You follow a child of about seven who is cycling on the road. What should you expect? Choose all that apply.",
+    "options": [
+      "Poor judgement of your speed and distance",
+      "Wobbling when the child sets off or looks back",
+      "A sudden swerve without looking behind",
+      "A clear arm signal before every change of direction"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Young children are still learning to steer, look and judge traffic at the same time, so they swerve, wobble and misjudge speed. A reliable arm signal is exactly what you cannot count on. Stay well back and overtake only with a lot of room.",
+    "rule": "CBR; SWOV (children in traffic)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "children",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "hazards-q021",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "There are no signs or markings. Cyclist B is a child of about eight who comes from your left, looks back at a friend and does not slow down.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs or markings (an equal junction). You (car A) come from the south and go straight on to the north. Cyclist B, a child of about eight, comes from the west (your left) and goes straight on to the east, across your path, without slowing down."
+      }
+    },
+    "options": [
+      "Sound the horn and carry on at the same speed",
+      "Carry on: traffic from the left must give way to you",
+      "Brake and let the child cross first"
+    ],
+    "answer": 2,
+    "explanation": "By the rules the child should give way, because you come from the right. But the child has not seen you and is not slowing down, so there is immediate danger and you brake. You must avoid a collision even when you have priority, and with children you never count on correct behaviour.",
+    "rule": "Road Traffic Act 1994 art. 5; RVV 1990 art. 15",
+    "trap": "looks-safe",
+    "trapNote": "Having priority does not make it safe to take it, least of all from a child.",
+    "difficulty": 3,
+    "tags": [
+      "children",
+      "cyclist",
+      "defensive-driving"
+    ]
+  },
+  {
+    "id": "hazards-q022",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "type": "single",
+    "prompt": "What is this vehicle by law?",
+    "context": "A rider on what looks like a sporty bicycle overtakes a moped. The 'bicycle' has a yellow number plate and a mirror, and the rider wears a helmet.",
+    "options": [
+      "A bicycle with pedal assistance",
+      "A moped: it is a speed pedelec",
+      "A light moped"
+    ],
+    "answer": 1,
+    "explanation": "A speed pedelec assists up to 45 km/h and follows the rules for mopeds: yellow plate, helmet, and not on the ordinary cycle path. An ordinary e-bike has no number plate and stops assisting at 25 km/h. A light moped has a blue plate.",
+    "rule": "Rijksoverheid (speed pedelec rules); RVV 1990 art. 1",
+    "trap": "who-is-who",
+    "trapNote": "It looks like a bicycle, but the yellow plate makes it a moped with moped speeds.",
+    "difficulty": 2,
+    "tags": [
+      "speed-pedelec",
+      "moped"
+    ]
+  },
+  {
+    "id": "hazards-q023",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "type": "number",
+    "prompt": "What is the maximum speed for a speed pedelec on the carriageway?",
+    "answer": 45,
+    "unit": "km/h",
+    "explanation": "A speed pedelec counts as a moped, and mopeds may do at most 45 km/h on the carriageway. On a cycle/moped path the limit is lower: 30 km/h inside and 40 km/h outside built-up areas. Do not mix this up with the 25 km/h of an ordinary e-bike or a light moped.",
+    "rule": "RVV 1990 art. 20-22",
+    "trap": "number-swap",
+    "trapNote": "25 is the figure for e-bikes and light mopeds; the speed pedelec's figure is 45.",
+    "difficulty": 1,
+    "tags": [
+      "speed-pedelec",
+      "speed-limit"
+    ]
+  },
+  {
+    "id": "hazards-q024",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "type": "single",
+    "prompt": "You want to turn left. What do you do?",
+    "context": "Oncoming rider B looks like a cyclist sitting upright, but B has a yellow number plate and wears a helmet: a speed pedelec. B is about 50 metres away.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "moped",
+            "from": "N",
+            "to": "S"
+          }
+        ],
+        "alt": "Crossroads without signs. You (car A) come from the south and want to turn left, into the west arm. Rider B comes towards you from the north and goes straight on to the south. B is a speed pedelec (drawn as a moped): it looks like a bicycle but has a yellow number plate, and it is about 50 metres away."
+      }
+    },
+    "options": [
+      "Wait until B has passed, then turn",
+      "Turn now: B must slow down for traffic that is already turning",
+      "Turn now: a bicycle needs plenty of time to cover 50 metres"
+    ],
+    "answer": 0,
+    "explanation": "B goes straight on on the same road, so B goes first when you turn left. A speed pedelec can do up to 45 km/h and then covers 50 metres in about 4 seconds, far sooner than its bicycle looks suggest. Judging by looks instead of speed is the classic mistake here.",
+    "rule": "RVV 1990 art. 18",
+    "trap": "who-is-who",
+    "trapNote": "A rider who looks like a cyclist may be a moped doing 45 km/h.",
+    "difficulty": 3,
+    "tags": [
+      "speed-pedelec",
+      "turning",
+      "anticipation"
+    ]
+  },
+  {
+    "id": "hazards-q025",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "type": "number",
+    "prompt": "A moped rides on a cycle/moped path inside a built-up area. What is its maximum speed there?",
+    "answer": 30,
+    "unit": "km/h",
+    "explanation": "On a cycle/moped path mopeds may do 30 km/h inside built-up areas and 40 km/h outside them. The well-known 45 km/h applies only on the carriageway. So the same moped has three different limits, depending on where it rides.",
+    "rule": "RVV 1990 art. 20",
+    "trap": "scope",
+    "trapNote": "The limit depends on where the moped rides: path or carriageway, inside or outside the built-up area.",
+    "difficulty": 2,
+    "tags": [
+      "moped",
+      "speed-limit"
+    ]
+  },
+  {
+    "id": "hazards-q026",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "type": "single",
+    "prompt": "This sign stands next to the road in a built-up area. Where must you expect mopeds with a yellow plate?",
+    "media": {
+      "sign": "G11"
+    },
+    "options": [
+      "On this cycle path",
+      "On the carriageway, among the cars",
+      "On the pavement"
+    ],
+    "answer": 1,
+    "explanation": "The round blue sign with only a bicycle marks a compulsory cycle path: for cyclists and, normally, light mopeds. Mopeds with a yellow plate may use only a cycle/moped path, whose sign shows a bicycle and a moped. Where there is no such path, they ride on the carriageway with you.",
+    "rule": "RVV 1990 art. 5 and 6",
+    "trap": "sign-lookalike",
+    "trapNote": "The cycle-path sign and the cycle/moped-path sign differ only by the small moped symbol.",
+    "difficulty": 2,
+    "tags": [
+      "moped",
+      "cycle-path",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q027",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "type": "yesno",
+    "prompt": "A microcar (a small covered vehicle, maximum 45 km/h) drives ahead of you on a 60 km/h road. Is it allowed to use the carriageway?",
+    "answer": true,
+    "explanation": "Yes. A microcar is technically a moped with more than two wheels, but the rules for motor vehicles apply to it, so it drives on the carriageway and not on the cycle path. It is slow, so expect to catch it up quickly. It is not allowed on motorways and expressways.",
+    "rule": "RVV 1990 art. 2a and 42",
+    "trap": "who-is-who",
+    "trapNote": "It is registered as a moped but must behave like a car: carriageway, not cycle path.",
+    "difficulty": 2,
+    "tags": [
+      "microcar",
+      "slow-vehicle"
+    ]
+  },
+  {
+    "id": "hazards-q028",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "type": "yesno",
+    "prompt": "May every electric scooter (e-step) that is sold in shops be ridden on Dutch public roads?",
+    "answer": false,
+    "explanation": "No. Only models approved by the vehicle authority RDW may be used, and since 1 July 2025 they need a number plate. Approved e-scooters ride on the cycle path at no more than 25 km/h. Many unapproved ones are still around, so expect them on cycle paths anyway.",
+    "rule": "Rijksoverheid (special mopeds, rules since 1 July 2025)",
+    "trap": "absolute-words",
+    "trapNote": "The word 'every' makes it false: only approved models with a number plate are legal.",
+    "difficulty": 2,
+    "tags": [
+      "e-scooter",
+      "cycle-path"
+    ]
+  },
+  {
+    "id": "hazards-q029",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "type": "single",
+    "prompt": "Is the rider doing something wrong?",
+    "context": "In Amsterdam a scooter with a blue number plate rides on the carriageway between the cars. Next to the road is a compulsory cycle path. A sub-plate under its sign shows that light mopeds must use the carriageway.",
+    "options": [
+      "No: the sub-plate sends light mopeds to the carriageway here",
+      "Yes: light mopeds may never mix with cars",
+      "Yes: light mopeds must always use the cycle path"
+    ],
+    "answer": 0,
+    "explanation": "Normally a light moped follows the rules for cyclists and uses the cycle path. But a road authority can decide, with a sub-plate under the cycle-path sign, that light mopeds must use the carriageway; Amsterdam and Utrecht do this. In such streets you share your lane with scooters that do 25 km/h.",
+    "rule": "RVV 1990 art. 2b and 5",
+    "trap": "exception-word",
+    "trapNote": "'Always' ignores the sub-plate: one small plate moves light mopeds to the carriageway.",
+    "difficulty": 3,
+    "tags": [
+      "light-moped",
+      "sub-plate"
+    ]
+  },
+  {
+    "id": "hazards-q030",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "single",
+    "prompt": "What must you do?",
+    "context": "You approach a zebra crossing. Pedestrian B stands at the kerb on your right, facing the road, clearly waiting to cross.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {
+            "zebra": true
+          },
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "S",
+            "walk": "W"
+          }
+        ],
+        "alt": "Crossroads. You (car A) come from the south and go straight on. A zebra crossing lies across the south arm, in front of you, before the junction. Pedestrian B stands at the kerb on your right-hand side of the zebra crossing, facing the road, and wants to walk across to the left (west). There are no traffic lights."
+      }
+    },
+    "options": [
+      "Carry on: the pedestrian is not on the crossing yet",
+      "Slow down a little and sound the horn",
+      "Stop and let the pedestrian cross"
+    ],
+    "answer": 2,
+    "explanation": "At a zebra crossing you must give way to pedestrians who are crossing and also to those who are obviously waiting to cross. So you do not wait until a foot is on the stripes. In several other countries the duty starts only when the pedestrian steps out; not here.",
+    "rule": "RVV 1990 art. 49",
+    "trap": "home-country-habit",
+    "trapNote": "'Obviously waiting to cross' is enough in the Netherlands; the pedestrian need not be on the zebra yet.",
+    "difficulty": 1,
+    "tags": [
+      "zebra",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "hazards-q031",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "yesno",
+    "prompt": "May you drive past the stopped car?",
+    "context": "You drive towards a zebra crossing on a road with two lanes in your direction. The car in the other lane has stopped just before the crossing.",
+    "answer": false,
+    "explanation": "No. You may not overtake a vehicle directly before or on a pedestrian crossing, and the stopped car is probably waiting for someone you cannot see yet. Carrying on because your own lane looks empty is the dangerous choice.",
+    "rule": "RVV 1990 art. 12 and 49",
+    "trap": "looks-safe",
+    "trapNote": "Your lane looks free, but the stopped car hides the person who is crossing.",
+    "difficulty": 2,
+    "tags": [
+      "zebra",
+      "pedestrian",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "hazards-q032",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "single",
+    "prompt": "Your light has just turned green. What do you do?",
+    "context": "An old man with a walking stick is still halfway across the road in front of you. He walks slowly and with difficulty.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "light": "green"
+          },
+          "E": {
+            "light": "red"
+          },
+          "S": {
+            "light": "green"
+          },
+          "W": {
+            "light": "red"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "S",
+            "walk": "E"
+          }
+        ],
+        "alt": "Crossroads with traffic lights. Your light (south arm) has just turned green. You (car A) come from the south. Pedestrian B, an old man with a walking stick, is still halfway across your arm, walking slowly from your left to your right."
+      }
+    },
+    "options": [
+      "Drive round behind him while he walks on",
+      "Wait calmly until he has crossed",
+      "Give a short sound of the horn so that he hurries"
+    ],
+    "answer": 1,
+    "explanation": "Drivers must always let people who move with difficulty go first, and a green light does not allow you to endanger anyone. Driving round him or using the horn can startle him or make him step back into your path.",
+    "rule": "RVV 1990 art. 49 and 28; Road Traffic Act 1994 art. 5",
+    "trap": "priority-illusion",
+    "trapNote": "Green lets you go, but not through a person who is still crossing.",
+    "difficulty": 2,
+    "tags": [
+      "elderly",
+      "pedestrian",
+      "traffic-lights"
+    ]
+  },
+  {
+    "id": "hazards-q033",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive at 30 km/h past a parked ice-cream van on a summer afternoon. Children stand around it. None of them is on the road yet.",
+    "options": [
+      "Brake",
+      "Ease off the accelerator",
+      "Carry on at the same speed"
+    ],
+    "answer": 1,
+    "explanation": "A child may run out from behind the van with no warning, so the situation can develop at any moment. Ease off and be ready to brake. Braking to a stop is not needed while nobody moves towards the road, and carrying on leaves too little time.",
+    "rule": "RVV 1990 art. 19; Road Traffic Act 1994 art. 5",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "brake-ease-carry",
+      "children"
+    ]
+  },
+  {
+    "id": "hazards-q034",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "yesno",
+    "prompt": "Must you stop and wait until the tram has left?",
+    "context": "A tram stands at a raised platform between the rails and your lane. Passengers get on and off from the platform. Nobody is on your lane or waiting to cross it.",
+    "media": {
+      "sign": "L3c"
+    },
+    "answer": false,
+    "explanation": "No. Passengers board from the platform, so you are not passing on a side where they step into your lane. Drive past calmly and be ready to brake, because someone may run across to catch the tram.",
+    "rule": "RVV 1990 art. 52",
+    "trap": "picture-detail",
+    "trapNote": "The platform is the detail: without it you would have to let passengers cross your lane first.",
+    "difficulty": 2,
+    "tags": [
+      "tram",
+      "tram-stop",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "hazards-q035",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "yesno",
+    "prompt": "Does the special rule that you must let a bus pull out from its stop also apply here?",
+    "context": "Outside the built-up area a bus at a stop switches on its left indicator.",
+    "answer": false,
+    "explanation": "No. The duty to give a signalling bus the chance to leave its stop applies only inside built-up areas. Outside them the bus driver is making a special manoeuvre and must give way to you. Drive defensively all the same: ease off, because the bus may pull out anyway.",
+    "rule": "RVV 1990 art. 56 and 54",
+    "trap": "scope",
+    "trapNote": "The bus rule is limited to built-up areas.",
+    "difficulty": 3,
+    "tags": [
+      "bus",
+      "bus-stop",
+      "built-up-area"
+    ]
+  },
+  {
+    "id": "hazards-q036",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive at 50 km/h in town. On your side a bus stands at a stop with no indicator on. Passengers have just got off, and you cannot see what is happening in front of the bus.",
+    "options": [
+      "Brake",
+      "Ease off the accelerator",
+      "Carry on at the same speed"
+    ],
+    "answer": 1,
+    "explanation": "The bus hides part of the road, and passengers often cross in front of it without looking. Nothing has happened yet, so the situation is unclear: ease off and be ready to brake. Braking hard is not needed while nobody is in sight, and carrying on at 50 km/h leaves you no time if someone appears.",
+    "rule": "RVV 1990 art. 19",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "brake-ease-carry",
+      "bus",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "hazards-q037",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "single",
+    "prompt": "You see this sign in a 30 km/h street just before school starts. What do you do?",
+    "media": {
+      "sign": "J21"
+    },
+    "options": [
+      "Keep driving at 30 km/h: the sign only gives information",
+      "Slow down further and be ready to stop",
+      "Stop at the sign and wait for a crossing patrol"
+    ],
+    "answer": 1,
+    "explanation": "The warning sign with two children tells you that children may suddenly be on the road, and the time of day makes that very likely. A warning sign asks you to adapt your driving, not just to know something. There is no duty to stop at the sign itself.",
+    "rule": "RVV 1990 art. 19; sign J21",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "children",
+      "school",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q038",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "multi",
+    "prompt": "Which pedestrians must you always let cross, also where there is no zebra crossing? Choose all that apply.",
+    "options": [
+      "A jogger who is in a hurry",
+      "An elderly person who walks with great difficulty behind a walking frame",
+      "A delivery worker who carries a parcel",
+      "A blind person with a white cane with red rings"
+    ],
+    "answer": [
+      1,
+      3
+    ],
+    "explanation": "The rule names blind people with a white cane with red rings and all other people who move with difficulty: they always go first. A jogger or a delivery worker has no such right away from a zebra crossing. Of course you still brake for anyone who steps out.",
+    "rule": "RVV 1990 art. 49",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "pedestrian",
+      "disability",
+      "elderly"
+    ]
+  },
+  {
+    "id": "hazards-q039",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "type": "single",
+    "prompt": "Which of these signs warns you in advance that a pedestrian crossing is coming?",
+    "media": {
+      "signs": [
+        "J22",
+        "L2"
+      ]
+    },
+    "options": [
+      "The triangle with the red edge",
+      "The blue square sign",
+      "Neither: both stand at the crossing itself"
+    ],
+    "answer": 0,
+    "explanation": "Triangular signs with a red edge are warning signs: they stand some distance before the hazard. The blue square sign marks the place of the crossing itself. After the triangle you ease off and look for people near the kerb; at the blue sign you must be ready to stop.",
+    "rule": "RVV 1990 Appendix 1 (signs J22 and L2)",
+    "trap": "sign-lookalike",
+    "trapNote": "Both signs show a person on a zebra crossing; the shape tells you 'coming up' or 'here'.",
+    "difficulty": 1,
+    "tags": [
+      "zebra",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q040",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "pick",
+    "prompt": "There are no signs or markings. Who goes last?",
+    "context": "Tram B comes from your left. Cyclist C comes from your right.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "tram",
+            "from": "W",
+            "to": "E"
+          },
+          {
+            "id": "C",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads without signs or markings (an equal junction). You (car A) come from the south and go straight on to the north. Tram B comes from the west (your left) and goes straight on to the east. Cyclist C comes from the east (your right) and goes straight on to the west. Both cross your path."
+      }
+    },
+    "answer": "A",
+    "explanation": "At a junction without signs all drivers give way to a tram, even when it comes from the left. Cyclist C comes from your right and is a driver, so C also goes before you. You wait for both.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "who-is-who",
+    "trapNote": "A tram is the exception to priority from the right, and a cyclist counts as a driver.",
+    "difficulty": 3,
+    "tags": [
+      "tram",
+      "equal-junction",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "hazards-q041",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "yesno",
+    "prompt": "May you overtake a moving tram on the right?",
+    "answer": true,
+    "explanation": "Yes. Overtaking is normally done on the left, but trams may be overtaken on the right, because the rails often lie in the middle of the road. Watch out at tram stops: there you must let passengers get on and off before you pass.",
+    "rule": "RVV 1990 art. 11",
+    "trap": "home-country-habit",
+    "trapNote": "'Never overtake on the right' is too strong here: trams are an exception.",
+    "difficulty": 2,
+    "tags": [
+      "tram",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "hazards-q042",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "A long lorry in front of you indicates right, but first moves towards the left of the lane. On its right there is now room for a car.",
+    "options": [
+      "Stay behind the lorry until it has turned",
+      "Drive up on its right: the gap shows that it is going left after all",
+      "Sound the horn: the indicator must be a mistake"
+    ],
+    "answer": 0,
+    "explanation": "A long vehicle swings out to the left to get its trailer round a right-hand corner. The gap on the right is exactly where the trailer will come, and it lies in the driver's blind spot. Believe the indicator, not the gap.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": "picture-detail",
+    "trapNote": "The indicator is the detail that counts; the lorry's position on the road misleads you.",
+    "difficulty": 3,
+    "tags": [
+      "lorry",
+      "blind-spot",
+      "turning"
+    ]
+  },
+  {
+    "id": "hazards-q043",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "multi",
+    "prompt": "Where are the blind spots of a lorry? Choose all that apply.",
+    "options": [
+      "Directly in front of the cab",
+      "On the road far ahead of the lorry",
+      "Directly behind the vehicle",
+      "Along the right-hand side of the cab"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "A lorry driver sits high up, so the area beside the cab on the right, the strip just in front of the cab and the area directly behind the vehicle are hidden. Far ahead the driver sees better than you do. Never stay next to a lorry at a junction.",
+    "rule": "Rijksoverheid (blind spot advice)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "lorry",
+      "blind-spot"
+    ]
+  },
+  {
+    "id": "hazards-q044",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "On an 80 km/h road you catch up with a tractor pulling a wide trailer. It slows down near a field entrance on the left. Because of the trailer you cannot see its indicators.",
+    "options": [
+      "Stay behind: it may be about to turn left into the field",
+      "Flash your headlights and overtake",
+      "Overtake now, while it is slow"
+    ],
+    "answer": 0,
+    "explanation": "A tractor that slows down near a field entrance is a strong clue that it will turn, and the trailer may hide its indicators. If you overtake now, you may be beside it when it swings left. Its low speed makes overtaking look easy, and that is exactly the trap.",
+    "rule": "Road Traffic Act 1994 art. 5; RVV 1990 art. 19",
+    "trap": "looks-safe",
+    "trapNote": "Overtaking is not forbidden here, but the clues tell you it is not safe.",
+    "difficulty": 2,
+    "tags": [
+      "tractor",
+      "overtaking",
+      "clues"
+    ]
+  },
+  {
+    "id": "hazards-q045",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "yesno",
+    "prompt": "Does a flashing amber light on a tractor or a road-works vehicle give that vehicle priority?",
+    "answer": false,
+    "explanation": "No. Amber flashing lights only warn you of a special or dangerous situation, such as a slow or wide vehicle. Only vehicles of the emergency services that use blue flashing lights together with the siren are priority vehicles.",
+    "rule": "RVV 1990 art. 29, 30 and 50",
+    "trap": "priority-illusion",
+    "trapNote": "A flashing light looks official, but amber gives no priority; only blue with siren does.",
+    "difficulty": 2,
+    "tags": [
+      "tractor",
+      "amber-light",
+      "priority"
+    ]
+  },
+  {
+    "id": "hazards-q046",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "yesno",
+    "prompt": "May the rider of this cargo bike use the carriageway instead of the cycle path?",
+    "context": "A cargo bike with three wheels and two children in the front is 0.90 metres wide. There is a compulsory cycle path next to the road.",
+    "answer": true,
+    "explanation": "Yes. A bicycle with more than two wheels that is wider than 0.75 metres, load included, may use the carriageway. So do not treat this rider as a mistake: keep your distance and overtake only with plenty of room.",
+    "rule": "RVV 1990 art. 5",
+    "trap": "exception-word",
+    "trapNote": "The duty to use the cycle path has an exception for wide bicycles with more than two wheels.",
+    "difficulty": 3,
+    "tags": [
+      "cargo-bike",
+      "cyclist",
+      "cycle-path"
+    ]
+  },
+  {
+    "id": "hazards-q047",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "single",
+    "prompt": "How do you pass two horse riders on a narrow country road?",
+    "options": [
+      "Sound the horn in good time so that the horses hear you",
+      "Slow right down, pass wide and be ready to stop",
+      "Pass quickly so that you are next to the horses only briefly"
+    ],
+    "answer": 1,
+    "explanation": "Horses take fright easily: noise and speed can make them jump into your path. Pass slowly with a lot of room, or wait if there is none. The horn is only for emergencies and is the worst thing to use near a horse.",
+    "rule": "Road Traffic Act 1994 art. 5; RVV 1990 art. 28",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "horse",
+      "passing"
+    ]
+  },
+  {
+    "id": "hazards-q048",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "At dusk you drive at 80 km/h through a wood and pass this sign. Far ahead a deer crosses the road and disappears between the trees.",
+    "media": {
+      "sign": "J27"
+    },
+    "options": [
+      "Slow down: more animals may follow",
+      "Carry on at 80 km/h: the deer has gone",
+      "Switch on main beam and sound the horn all the way through the wood"
+    ],
+    "answer": 0,
+    "explanation": "Deer often cross in groups, so one animal is a warning that more may come. Slow down so that you can brake in a straight line; swerving at speed usually ends against a tree or oncoming traffic. Carrying on because the road looks empty again is the tempting mistake.",
+    "rule": "RVV 1990 art. 19; ANWB advice (wild animals)",
+    "trap": "looks-safe",
+    "trapNote": "An empty road after one deer feels safe, but the first animal is the warning for the next.",
+    "difficulty": 2,
+    "tags": [
+      "wild-animals",
+      "dusk",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q049",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "Heavy rain on the motorway. At 100 km/h the steering suddenly feels very light and the car seems to float. Your car has a manual gearbox.",
+    "options": [
+      "Ease off the accelerator, press the clutch and keep the steering wheel straight",
+      "Steer firmly towards the hard shoulder",
+      "Brake hard to get the speed down quickly"
+    ],
+    "answer": 0,
+    "explanation": "This is aquaplaning: the tyres ride on a film of water and have no grip. Take the drive off the wheels gently and keep them pointing straight until the tyres bite again. Braking or steering hard does nothing while you float, and it throws the car sideways the moment the grip returns.",
+    "rule": "ANWB advice (aquaplaning); RVV 1990 art. 19",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "aquaplaning",
+      "rain"
+    ]
+  },
+  {
+    "id": "hazards-q050",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "multi",
+    "prompt": "What makes aquaplaning more likely? Choose all that apply.",
+    "options": [
+      "Water standing in ruts in the road",
+      "A higher speed",
+      "Driving with dipped headlights on",
+      "Tyres with little tread left"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "The tread has to push the water away. The faster you drive, the less time it has, and a worn tyre moves less water. Ruts collect deep water exactly where your wheels run. Headlights have nothing to do with grip, although you do need them in heavy rain.",
+    "rule": "ANWB advice (aquaplaning)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "aquaplaning",
+      "rain",
+      "tyres"
+    ]
+  },
+  {
+    "id": "hazards-q051",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "number",
+    "prompt": "In fog or snowfall you may use the rear fog lamp only when visibility is less than how many metres?",
+    "answer": 50,
+    "unit": "m",
+    "explanation": "The rear fog lamp is very bright and dazzles the drivers behind you, so it is only for fog or snowfall with less than 50 metres of visibility. Switch it off as soon as you can see further. Front fog lamps have no figure in metres: they are for seriously reduced visibility.",
+    "rule": "RVV 1990 art. 34",
+    "trap": "number-swap",
+    "trapNote": "It is 50 metres, not 100 or 200: the rear fog lamp has a strict limit.",
+    "difficulty": 1,
+    "tags": [
+      "fog",
+      "rear-fog-lamp"
+    ]
+  },
+  {
+    "id": "hazards-q052",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "yesno",
+    "prompt": "May you switch on the rear fog lamp?",
+    "context": "On the motorway heavy rain and spray reduce your visibility to about 40 metres.",
+    "answer": false,
+    "explanation": "No. The rear fog lamp is allowed only in fog or snowfall with visibility under 50 metres, not in rain, however heavy. On a wet road its glare is even worse for the drivers behind you. Use dipped headlights, slow down and leave more distance.",
+    "rule": "RVV 1990 art. 34",
+    "trap": "exception-word",
+    "trapNote": "'Only in fog or snowfall': rain is not on the list, even with the same poor visibility.",
+    "difficulty": 3,
+    "tags": [
+      "rain",
+      "rear-fog-lamp",
+      "visibility"
+    ]
+  },
+  {
+    "id": "hazards-q053",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "number",
+    "prompt": "The small posts beside a motorway help you to judge how far you can see in fog. How many metres are they apart?",
+    "answer": 100,
+    "unit": "m",
+    "explanation": "Hectometre posts stand every 100 metres. If you cannot see the next post, your visibility is under 100 metres and your speed must come down a lot. The posts also carry the road number and the position that you give when you call for help.",
+    "rule": "Rijksoverheid (hectometre posts)",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "fog",
+      "motorway",
+      "visibility"
+    ]
+  },
+  {
+    "id": "hazards-q054",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "single",
+    "prompt": "Which rule decides your speed?",
+    "context": "Thick fog on a motorway where the limit is 100 km/h. You can see about 50 metres.",
+    "options": [
+      "You must be able to stop within the distance you can see to be clear",
+      "Stay close to the tail lights ahead, so that you do not lose them",
+      "100 km/h is fine as long as your fog lamps are on"
+    ],
+    "answer": 0,
+    "explanation": "With 50 metres of view you may drive only as fast as lets you stop within those 50 metres, which is far below the limit. Lamps make you visible; they do not shorten your stopping distance. Hanging on to tail lights puts you too close to brake when that car stops.",
+    "rule": "RVV 1990 art. 19",
+    "trap": "looks-safe",
+    "trapNote": "The limit and your fog lamps make 100 km/h look legal, but in this visibility it is neither safe nor allowed.",
+    "difficulty": 2,
+    "tags": [
+      "fog",
+      "speed",
+      "visibility"
+    ]
+  },
+  {
+    "id": "hazards-q055",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "single",
+    "prompt": "When do you expect the strongest sideways push?",
+    "context": "A strong wind blows from the right. You pass this sign and start to overtake a lorry on the motorway.",
+    "media": {
+      "sign": "J31"
+    },
+    "options": [
+      "While you are level with the middle of the lorry",
+      "Only if you brake while you overtake",
+      "At the moment you come out from the shelter of the lorry"
+    ],
+    "answer": 2,
+    "explanation": "Beside the lorry you are sheltered; as you pass its front, the wind hits you again all at once. Hold the wheel with both hands and expect it. The same happens after a viaduct, a gap between buildings or a row of trees.",
+    "rule": "RVV 1990 art. 19; sign J31",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "wind",
+      "lorry",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q056",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "single",
+    "prompt": "Why is this situation dangerous for you?",
+    "context": "The low evening sun shines from directly behind you. You see the road ahead perfectly. An oncoming car waits to turn left across your lane.",
+    "options": [
+      "The oncoming driver cannot see your brake lights",
+      "Low sun makes the road surface slippery",
+      "The oncoming driver looks into the sun and may not see you"
+    ],
+    "answer": 2,
+    "explanation": "When the sun is behind you, everyone who faces you is dazzled: the driver waiting to turn may simply not see your car. Ease off and be ready for that car to turn across you. Your own clear view makes the situation feel safer than it is.",
+    "rule": "ANWB advice (low sun); Road Traffic Act 1994 art. 5",
+    "trap": "looks-safe",
+    "trapNote": "You see well, so it feels safe; the danger is that others cannot see you.",
+    "difficulty": 3,
+    "tags": [
+      "low-sun",
+      "visibility",
+      "anticipation"
+    ]
+  },
+  {
+    "id": "hazards-q057",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "At night on an unlit road an oncoming car does not dip its headlights. You are dazzled.",
+    "options": [
+      "Switch on your main beam so that the other driver dips",
+      "Keep your speed and look at the lights to judge where the car is",
+      "Slow down and look towards the right-hand side of your own lane"
+    ],
+    "answer": 2,
+    "explanation": "Looking into the lights blinds you for seconds afterwards. Keep your eyes on your own side of the road, away from the lamps, and reduce your speed, because you must be able to stop within what you can still see. Dazzling the other driver back means two blind drivers approaching each other.",
+    "rule": "RVV 1990 art. 19 and 32; ANWB advice (dazzle)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "night",
+      "dazzle"
+    ]
+  },
+  {
+    "id": "hazards-q058",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "type": "single",
+    "prompt": "Where do you expect ice first?",
+    "context": "A clear, cold night after a wet evening. The road looks dry and you pass this sign.",
+    "media": {
+      "sign": "J36"
+    },
+    "options": [
+      "On stretches that have just been gritted",
+      "On bridges and viaducts",
+      "In tunnels"
+    ],
+    "answer": 1,
+    "explanation": "A bridge deck is cooled from above and from below, so it drops below freezing before the rest of the road, and moisture freezes on it first. Tunnels stay warmer, and salt lowers the freezing point. Cross bridges without braking or steering sharply.",
+    "rule": "Rijkswaterstaat (winter road information); sign J36",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "ice",
+      "bridge",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q059",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You wait at a level crossing without barriers. A train has just passed, but the red lights are still flashing.",
+    "options": [
+      "Drive on slowly and look both ways",
+      "Wait until the red lights stop flashing",
+      "Drive on: the train has passed"
+    ],
+    "answer": 1,
+    "explanation": "A flashing red light at a level crossing means stop, for as long as it flashes. If it continues after a train has passed, a second train is coming, often from the other direction. Your own look to the left and right does not replace the signal.",
+    "rule": "RVV 1990 art. 71 and 15a",
+    "trap": "picture-detail",
+    "trapNote": "The detail is the light, not the train: red still flashing means another train.",
+    "difficulty": 3,
+    "tags": [
+      "level-crossing",
+      "lights"
+    ]
+  },
+  {
+    "id": "hazards-q060",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "After this sign you reach a level crossing. The barriers are open and no lights flash, but beyond the crossing traffic is queuing. There is no room for your car on the other side.",
+    "media": {
+      "sign": "J10"
+    },
+    "options": [
+      "Follow the car in front as closely as possible",
+      "Wait before the crossing until there is room for your car beyond it",
+      "Drive onto the crossing and wait there: no lights are flashing"
+    ],
+    "answer": 1,
+    "explanation": "You may drive onto a level crossing only if you can cross it completely and leave it clear. Lights that are off now can start within seconds, and then you are trapped between the barriers. Standing still on a level crossing is forbidden in any case.",
+    "rule": "RVV 1990 art. 15a and 23",
+    "trap": "looks-safe",
+    "trapNote": "No red light does not make it safe: the question is whether you can clear the crossing.",
+    "difficulty": 2,
+    "tags": [
+      "level-crossing",
+      "queue",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q061",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "Your car stalls on a level crossing. The lights start to flash and the barriers come down. The engine starts again, but the barrier in front of you is now closed.",
+    "options": [
+      "Get out and try to lift the barrier by hand",
+      "Stay in the car and sound the horn until someone comes",
+      "Drive on at once, through the barrier if necessary"
+    ],
+    "answer": 2,
+    "explanation": "Get off the track immediately. Rail manager ProRail advises drivers who are trapped to drive on: the barrier is made to give way or break, and that is nothing compared with a collision with a train. If the car will not move at all, everyone gets out, moves well away from the track and calls 112.",
+    "rule": "ProRail advice; RVV 1990 art. 15a",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "level-crossing",
+      "emergency"
+    ]
+  },
+  {
+    "id": "hazards-q062",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "After this sign red lights start to flash at a bridge. The barriers are still up and the bridge is still closed. You are about 60 metres away and drive at 50 km/h.",
+    "media": {
+      "sign": "J15"
+    },
+    "options": [
+      "Stop before the lights",
+      "Drive on quickly while the barriers are still up",
+      "Drive on if no boat is in sight"
+    ],
+    "answer": 0,
+    "explanation": "A red or flashing red light at a bridge means stop, exactly like a red traffic light. The barriers follow a few seconds later, and after that the bridge starts to move. Whether you can see a boat does not matter.",
+    "rule": "RVV 1990 art. 72",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "bridge",
+      "lights",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q063",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "At road works a temporary traffic light shows green for you. A traffic controller in reflective clothing stands in the road and holds up a stop sign towards you.",
+    "media": {
+      "sign": "J16"
+    },
+    "options": [
+      "Stop: the controller's instruction comes first",
+      "Drive on: a traffic light outranks a person",
+      "Drive on slowly past the controller"
+    ],
+    "answer": 0,
+    "explanation": "Instructions from authorised people, including recognisable traffic controllers, take precedence over traffic lights, signs and rules. The controller can see something the light cannot, for example a machine reversing into the road. So you stop, even on green.",
+    "rule": "RVV 1990 art. 82 and 84",
+    "trap": "rule-hierarchy",
+    "trapNote": "The order of authority is: a person giving instructions, then lights, then signs, then the general rules.",
+    "difficulty": 2,
+    "tags": [
+      "road-works",
+      "traffic-controller",
+      "signs"
+    ]
+  },
+  {
+    "id": "hazards-q064",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "Traffic in a tunnel comes to a stop. Ahead of you smoke is coming from a vehicle, and it is getting thicker.",
+    "options": [
+      "Stay in the car with the windows closed until the smoke clears",
+      "Leave your car and walk to the nearest emergency exit, away from the smoke",
+      "Turn round and drive back to the entrance"
+    ],
+    "answer": 1,
+    "explanation": "Smoke in a tunnel is immediate danger, and it spreads fast. Road authority Rijkswaterstaat tells you to leave the car and escape on foot through the emergency doors. Turning round blocks the tunnel for others and for the fire service, and waiting in the car costs the minutes you need.",
+    "rule": "Rijkswaterstaat advice (tunnels)",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "tunnel",
+      "fire",
+      "emergency"
+    ]
+  },
+  {
+    "id": "hazards-q065",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "multi",
+    "prompt": "Your car breaks down on a motorway and you reach the hard shoulder. What do you do? Choose all that apply.",
+    "options": [
+      "Wait behind the crash barrier or far into the verge",
+      "Stand behind the car to warn other traffic",
+      "Let everyone get out on the right-hand side",
+      "Wait in the car with your seat belts on",
+      "Switch on the hazard warning lights"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "The hard shoulder is not a safe place: stationary cars there are regularly hit. Make the car visible, get everybody out on the side away from the traffic and wait behind the barrier. Sitting in the car or standing behind it keeps you exactly where a drifting vehicle would strike.",
+    "rule": "Rijkswaterstaat advice (breakdown)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "breakdown",
+      "motorway",
+      "hard-shoulder"
+    ]
+  },
+  {
+    "id": "hazards-q066",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "number",
+    "prompt": "At about what distance from your vehicle must a warning triangle be placed?",
+    "answer": 30,
+    "unit": "m",
+    "explanation": "The triangle goes on the road about 30 metres from the vehicle, clearly visible and facing the traffic for which your vehicle is a danger. Place it only if you can do so safely. If your hazard warning lights are on, the triangle is not compulsory.",
+    "rule": "RVV 1990 art. 58",
+    "trap": "number-swap",
+    "trapNote": "About 30 metres is the Dutch figure; other countries use other distances.",
+    "difficulty": 2,
+    "tags": [
+      "breakdown",
+      "warning-triangle"
+    ]
+  },
+  {
+    "id": "hazards-q067",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "yesno",
+    "prompt": "Are you obliged to place a warning triangle as well?",
+    "context": "At night your car has broken down in a dangerous spot just after a bend. Your hazard warning lights are working and switched on.",
+    "answer": false,
+    "explanation": "No. A stationary vehicle that is a danger must be marked with a warning triangle, unless the hazard warning lights are shown. Placing a triangle as well is allowed and can be wise after a bend, but it is not a duty. In the Netherlands you are not even obliged to carry one.",
+    "rule": "RVV 1990 art. 58",
+    "trap": "may-vs-must",
+    "trapNote": "You may place a triangle; you must do so only if your hazard lights are not on.",
+    "difficulty": 3,
+    "tags": [
+      "breakdown",
+      "warning-triangle",
+      "hazard-lights"
+    ]
+  },
+  {
+    "id": "hazards-q068",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "type": "single",
+    "prompt": "Whom do you call?",
+    "context": "Your car has stopped with engine trouble on the hard shoulder of a motorway. Nobody is hurt, and you all stand behind the crash barrier.",
+    "options": [
+      "The emergency number 112",
+      "Your breakdown service",
+      "Nobody: a road inspector will come by sooner or later"
+    ],
+    "answer": 1,
+    "explanation": "112 is for acute danger: injuries, fire, or a car stranded in a running lane. Here everyone is safe, so you call your breakdown service and give the road number and the figures on the nearest hectometre post. Waiting without calling leaves you beside the motorway far longer than needed.",
+    "rule": "Rijkswaterstaat advice (breakdown)",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "breakdown",
+      "motorway",
+      "emergency-number"
+    ]
+  },
+  {
+    "id": "hazards-q069",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "type": "single",
+    "prompt": "What really helps?",
+    "context": "After three hours on the motorway you keep yawning, and twice you have drifted onto the lane line.",
+    "options": [
+      "Stop at the next parking area and take a short sleep",
+      "Drive a little faster so that you arrive sooner",
+      "Open the window and turn up the radio"
+    ],
+    "answer": 0,
+    "explanation": "You show clear signs of fatigue, and the only real cure for sleepiness is sleep: stop somewhere safe and nap for about 20 minutes, or let someone else drive. Fresh air and loud music feel helpful for a few minutes, but they do not make you less sleepy. The hard shoulder is not a place to rest.",
+    "rule": "SWOV; ANWB advice (fatigue)",
+    "trap": "looks-safe",
+    "trapNote": "Fresh air and music feel like a solution, but they only hide the sleepiness for a moment.",
+    "difficulty": 1,
+    "tags": [
+      "fatigue",
+      "motorway"
+    ]
+  },
+  {
+    "id": "hazards-q070",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "type": "multi",
+    "prompt": "Which are warning signs of fatigue behind the wheel? Choose all that apply.",
+    "options": [
+      "Trouble keeping your eyes open",
+      "Losing concentration, for example missing your exit",
+      "A sudden feeling of hunger",
+      "Yawning again and again"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Repeated yawning, heavy eyelids and lapses of attention are the classic signals; drifting in your lane usually follows. Hunger is not a sign of sleepiness. When the signals appear, you are already driving worse than you think, so plan a stop at once.",
+    "rule": "SWOV (fatigue research)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "fatigue"
+    ]
+  },
+  {
+    "id": "hazards-q071",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "type": "yesno",
+    "prompt": "Calling hands-free is legal while you drive. Does that mean it does not distract you?",
+    "answer": false,
+    "explanation": "No. The law only forbids holding a phone or other electronic device while you drive. A hands-free call still takes part of your attention away from the road, so you notice hazards later. In busy or difficult traffic, keep calls short or let them wait.",
+    "rule": "RVV 1990 art. 61a; SWOV (distraction)",
+    "trap": "looks-safe",
+    "trapNote": "Allowed is not the same as safe: the hands are free, the mind is not.",
+    "difficulty": 1,
+    "tags": [
+      "distraction",
+      "phone"
+    ]
+  },
+  {
+    "id": "hazards-q072",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "type": "single",
+    "prompt": "What is the best choice?",
+    "context": "You drive at 50 km/h in busy town traffic. Your phone sits in a holder on the dashboard. A message arrives and the screen lights up.",
+    "options": [
+      "Take the phone in your hand and hold it high, so that you still see the road",
+      "Read it quickly: a phone in a holder may be operated",
+      "Leave it until you have stopped somewhere safe"
+    ],
+    "answer": 2,
+    "explanation": "Holding the phone while you drive is forbidden. Tapping a phone in a holder is not, but reading takes your eyes off the road for seconds, and at 50 km/h you cover about 14 metres every second. In busy traffic the only safe choice is to let the message wait.",
+    "rule": "RVV 1990 art. 61a; Road Traffic Act 1994 art. 5",
+    "trap": "looks-safe",
+    "trapNote": "The holder makes it legal, not safe: eyes off the road is the real danger.",
+    "difficulty": 2,
+    "tags": [
+      "distraction",
+      "phone"
+    ]
+  },
+  {
+    "id": "hazards-q073",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "type": "single",
+    "prompt": "What is the best reaction?",
+    "context": "A driver cuts in just in front of you and then brakes sharply to annoy you.",
+    "options": [
+      "Stay calm, drop back and let it go",
+      "Overtake him and do the same to him",
+      "Flash your headlights and use the horn to show that he is wrong"
+    ],
+    "answer": 0,
+    "explanation": "You cannot educate an aggressive driver from behind the wheel; you can only take the danger away by making space. Light and sound signals are meant for warning of danger, not for comment, and they feed the conflict. Paying him back makes you just as dangerous.",
+    "rule": "Road Traffic Act 1994 art. 5; RVV 1990 art. 28",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "aggression",
+      "emotions"
+    ]
+  },
+  {
+    "id": "hazards-q074",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You are driving three friends to a concert and you are late. They urge you to drive faster and to go through an amber light.",
+    "options": [
+      "Do what the majority in the car wants",
+      "Keep to a safe speed: as the driver you are responsible",
+      "Speed up a little to keep everyone happy"
+    ],
+    "answer": 1,
+    "explanation": "The driver alone is responsible for how the car is driven; passengers do not share your fine, your licence or your guilt after a crash. Group pressure and hurry are well-known causes of risky driving. Say calmly that you drive your own way, and arrive a few minutes later.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "peer-pressure",
+      "passengers"
+    ]
+  },
+  {
+    "id": "hazards-q075",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "type": "yesno",
+    "prompt": "You have driven for 15 years without a crash. Does that experience allow you to keep a shorter following distance safely?",
+    "answer": false,
+    "explanation": "No. Experience helps you to spot hazards earlier, but it does not shorten your reaction time or your braking distance. Experienced drivers tend to overestimate themselves, and habits from another country do not always fit Dutch traffic. The 2-second rule is the same for everyone.",
+    "rule": "CBR; Road Traffic Act 1994 art. 5",
+    "trap": "home-country-habit",
+    "trapNote": "Years of driving elsewhere build confidence, not shorter stopping distances.",
+    "difficulty": 2,
+    "tags": [
+      "overconfidence",
+      "following-distance"
+    ]
+  }
+]

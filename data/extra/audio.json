@@ -1,0 +1,1023 @@
+{
+  "topic": "extra",
+  "episodes": [
+    {
+      "id": "extra-a01",
+      "kind": "briefing",
+      "title": "The sixteen traps",
+      "summary": "How exam questions try to catch you, and the counter-move for each trick.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Sit down. Today we are not learning new rules. We are learning how a question can trick you when you already know the rule."
+        },
+        {
+          "v": "B",
+          "text": "That sounds unfair. If I know the rule, I pass."
+        },
+        {
+          "v": "A",
+          "text": "That is what most people think on the way in. On the way out they say the questions were strange. They were not strange. There are sixteen tricks, and they come back again and again."
+        },
+        {
+          "v": "B",
+          "text": "Sixteen. All right. Start with the first."
+        },
+        {
+          "v": "A",
+          "text": "May and must. One small word. May you do something means: is it allowed. Must you means: is it an obligation. Take the rear fog lamp. In fog with less than 50 metres of view you may use it. Nothing says you must."
+        },
+        {
+          "v": "B",
+          "text": "So I listen for the verb."
+        },
+        {
+          "v": "A",
+          "text": "Always. Permission, duty or ban. Decide which one they ask before you look at the answers."
+        },
+        {
+          "v": "B",
+          "text": "Number two."
+        },
+        {
+          "v": "A",
+          "text": "Stopping and parking. In the Netherlands these are different things, and there is a third: standing still because traffic makes you. A queue or a red light is never an offence."
+        },
+        {
+          "v": "B",
+          "text": "And stopping?"
+        },
+        {
+          "v": "A",
+          "text": "Stopping is a short halt you choose. Letting someone get in or out, or loading and unloading straight away. Anything longer is parking, even with the engine running and you behind the wheel. So waiting for a friend at a no parking sign is not allowed."
+        },
+        {
+          "v": "B",
+          "text": "Three. I can guess. Overtaking."
+        },
+        {
+          "v": "A",
+          "text": "Overtaking and passing. You overtake someone who is moving in your direction. You pass something that stands still. You may not overtake just before a zebra crossing, but driving past a parked van there is not overtaking."
+        },
+        {
+          "v": "B",
+          "text": "But I still cannot see who is behind the van."
+        },
+        {
+          "v": "A",
+          "text": "Exactly, so you crawl. Fourth trick: driver and road user. Everyone on the road is a road user. A driver is every road user except a pedestrian."
+        },
+        {
+          "v": "B",
+          "text": "So a cyclist is a driver."
+        },
+        {
+          "v": "A",
+          "text": "A cyclist, a horse rider, a tram driver, a person leading a horse on foot. All drivers. Someone pushing a bicycle is a pedestrian. Priority to the right works between drivers."
+        },
+        {
+          "v": "B",
+          "text": "Five."
+        },
+        {
+          "v": "A",
+          "text": "The exception word. Except, unless, only. On a sign you often see it on the small plate underneath. The Dutch word is uitgezonderd. A no entry sign with a bicycle below that word lets cyclists come towards you."
+        },
+        {
+          "v": "B",
+          "text": "And mopeds?"
+        },
+        {
+          "v": "A",
+          "text": "Only if the plate shows a moped too. Read the small plate first, then the big sign."
+        },
+        {
+          "v": "B",
+          "text": "Six."
+        },
+        {
+          "v": "A",
+          "text": "The hidden not. Is it forbidden to hold your phone while your car stands still at a red light?"
+        },
+        {
+          "v": "B",
+          "text": "No. The ban counts while you drive."
+        },
+        {
+          "v": "A",
+          "text": "Good. You had to answer no to a question about something being forbidden. Turn such questions into a plain sentence first: they ask if there is a ban."
+        },
+        {
+          "v": "B",
+          "text": "Seven."
+        },
+        {
+          "v": "A",
+          "text": "Always and never. These words are often too strong. A tram does not always go first, because signs and lights bind tram drivers too. Pedestrians on a zebra crossing do not go before an ambulance with blue lights and siren."
+        },
+        {
+          "v": "B",
+          "text": "So always means false."
+        },
+        {
+          "v": "A",
+          "text": "No, and that is the trap inside the trap. Instructions from a police officer really do always go above lights, signs and rules. Look for one counter example. If you cannot find one, it may be true."
+        },
+        {
+          "v": "B",
+          "text": "Eight."
+        },
+        {
+          "v": "A",
+          "text": "The swapped number. 5 metres at a junction and at a zebra crossing. 12 metres at a bus stop sign without lines. 30 metres for the warning triangle. The wrong answers are real numbers from another rule."
+        },
+        {
+          "v": "B",
+          "text": "How do I keep them apart?"
+        },
+        {
+          "v": "A",
+          "text": "Never learn a bare number. Say the whole phrase: 5 metres from a junction."
+        },
+        {
+          "v": "B",
+          "text": "Nine."
+        },
+        {
+          "v": "A",
+          "text": "Look alike signs. A square blue sign with an arrow means a one way road. A round blue sign with an arrow orders you to go that way. Read the shape first, then the colour, then the symbol."
+        },
+        {
+          "v": "B",
+          "text": "And red round signs forbid."
+        },
+        {
+          "v": "A",
+          "text": "Yes. Round with a red edge forbids, round blue gives an order, a triangle warns, and square blue mostly informs."
+        },
+        {
+          "v": "B",
+          "text": "Ten."
+        },
+        {
+          "v": "A",
+          "text": "Who is who. A moped is not a motor vehicle in the traffic rules. A speed pedelec is legally a moped. A tractor is a motor vehicle. A microcar follows the car rules but may not go faster than 45 kilometres per hour."
+        },
+        {
+          "v": "B",
+          "text": "So at a sign that closes the road to motor vehicles, the moped may go on?"
+        },
+        {
+          "v": "A",
+          "text": "It may. The tractor may not. Name the class of vehicle before you apply the rule."
+        },
+        {
+          "v": "B",
+          "text": "Eleven."
+        },
+        {
+          "v": "A",
+          "text": "Legal is not the same as wise. You have priority, and the other car is not stopping. What do you do?"
+        },
+        {
+          "v": "B",
+          "text": "I brake. I do not insist."
+        },
+        {
+          "v": "A",
+          "text": "Right. When the question asks what you do, choose the safe behaviour. When it asks what is allowed, answer the law."
+        },
+        {
+          "v": "B",
+          "text": "Twelve."
+        },
+        {
+          "v": "A",
+          "text": "The priority illusion. A wide road, a big lorry, going straight on, a road that ends at yours. None of these gives priority. Only instructions, lights, signs, markings and the legal rules do."
+        },
+        {
+          "v": "B",
+          "text": "Even a small brick street from the right?"
+        },
+        {
+          "v": "A",
+          "text": "Even then. Bricks are paved. Only an unpaved road, like a sand track, loses against a paved one."
+        },
+        {
+          "v": "B",
+          "text": "Thirteen."
+        },
+        {
+          "v": "A",
+          "text": "The habit from home. You have driven for years, and your hands answer before your head. No turning right on red here. Cyclists beside you go first when you turn. A pedestrian who waits at a zebra crossing already counts."
+        },
+        {
+          "v": "B",
+          "text": "So when it feels obvious, I should be careful."
+        },
+        {
+          "v": "A",
+          "text": "Ask yourself which Dutch rule you are using. Fourteen: the detail in the picture. Shark's teeth on the road, a sand surface, a pavement that runs across a side street, a plate under a sign, your speed on the dashboard."
+        },
+        {
+          "v": "B",
+          "text": "How do I avoid missing them?"
+        },
+        {
+          "v": "A",
+          "text": "Scan in the same order every time. Place, lights, signs, road surface, then the people."
+        },
+        {
+          "v": "B",
+          "text": "Fifteen."
+        },
+        {
+          "v": "A",
+          "text": "Where and for whom. You must let a bus leave its stop, but only in a built up area. The parking ban on the carriageway of a priority road counts only outside built up areas. A rule can be true and still not apply here."
+        },
+        {
+          "v": "B",
+          "text": "And the last one."
+        },
+        {
+          "v": "A",
+          "text": "Which rule wins. Instructions first, then traffic lights, then signs and markings, then the general rules. Lights that are dark or flashing amber hand the job back to the signs."
+        },
+        {
+          "v": "B",
+          "text": "That is all sixteen."
+        },
+        {
+          "v": "B",
+          "text": "Wait. Test me first. I want to see whether I can spot them."
+        },
+        {
+          "v": "A",
+          "text": "Gladly. You reach a sign that forbids overtaking, and there is a slow tractor in front of you. May you go past it?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. The tractor is moving, so that is overtaking, and a tractor is a motor vehicle."
+        },
+        {
+          "v": "A",
+          "text": "Two traps in one question: overtaking against passing, and who is who. Next. At a bus stop with lines on the road, may you stop to let your friend out?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes, if she gets out at once and I do not hinder a bus."
+        },
+        {
+          "v": "A",
+          "text": "The ban is real, and it has its own exception. Next. The lights flash amber and there are shark's teeth in front of you. A car comes from the left."
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "I wait. Flashing amber only warns, so the shark's teeth count again."
+        },
+        {
+          "v": "A",
+          "text": "Which rule wins. Next. A plate under a no parking sign shows Monday to Friday, 9 to 6. It is Saturday."
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "I may park, unless something else forbids it."
+        },
+        {
+          "v": "A",
+          "text": "Good. Next. A narrow sand track on your right, and a tractor comes out of it."
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The tractor waits. Unpaved gives way to paved, even from the right."
+        },
+        {
+          "v": "A",
+          "text": "And if that side road is made of bricks?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Then it is paved, and the tractor goes first."
+        },
+        {
+          "v": "A",
+          "text": "One word changed and the answer turned round. That is how these questions work, and that is why you read every word."
+        },
+        {
+          "v": "A",
+          "text": "Now here is the short version. Look at the verb, the vehicle, the place and the exception. Check those four and most traps fall apart."
+        },
+        {
+          "v": "B",
+          "text": "Verb, vehicle, place, exception."
+        },
+        {
+          "v": "A",
+          "text": "Good. Now you are allowed a piece of pie. Allowed, mind you. Not obliged."
+        }
+      ]
+    },
+    {
+      "id": "extra-a02",
+      "kind": "recall",
+      "title": "Numbers you must know",
+      "summary": "Rapid recall of the legal numbers, with a short reason for each.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Numbers you must know. I ask, you answer in the pause, then you hear the answer with a reason. Ready?"
+        },
+        {
+          "v": "B",
+          "text": "Ready."
+        },
+        {
+          "v": "A",
+          "text": "What is the speed limit for cars in a built up area, without other signs?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "50 kilometres per hour. It is the general limit inside built up areas."
+        },
+        {
+          "v": "A",
+          "text": "And outside built up areas, on an ordinary road?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "80 kilometres per hour. Higher limits belong to expressways and motorways."
+        },
+        {
+          "v": "A",
+          "text": "On an expressway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "100 kilometres per hour. That is the road with the sign showing a car on blue."
+        },
+        {
+          "v": "A",
+          "text": "On a motorway during the day, from 6 in the morning until 7 in the evening?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "100 kilometres per hour. That daytime limit applies on almost all motorways."
+        },
+        {
+          "v": "A",
+          "text": "What is the highest speed any Dutch motorway allows?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "130 kilometres per hour, and only where the signs allow it."
+        },
+        {
+          "v": "A",
+          "text": "Your car pulls a light trailer on the motorway. Maximum speed?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "90 kilometres per hour, for a trailer of up to 3500 kilograms."
+        },
+        {
+          "v": "A",
+          "text": "And the limit for a lorry?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "80 kilometres per hour, on motorways too."
+        },
+        {
+          "v": "A",
+          "text": "How fast may you drive in a home zone, an erf?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "15 kilometres per hour. People may walk and play on the whole street."
+        },
+        {
+          "v": "A",
+          "text": "A moped on the carriageway: maximum speed?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "45 kilometres per hour. That is also the limit built into the machine."
+        },
+        {
+          "v": "A",
+          "text": "A moped on a cycle and moped path inside a built up area?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "30 kilometres per hour. Outside built up areas the path allows 40."
+        },
+        {
+          "v": "A",
+          "text": "How close to a junction may you park?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Not closer than 5 metres. The corner must stay clear and visible."
+        },
+        {
+          "v": "A",
+          "text": "How close to a zebra crossing may you stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Not within 5 metres. A stopped car hides the person who is about to cross."
+        },
+        {
+          "v": "A",
+          "text": "A bus stop sign without lines on the road. Where may you not stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Within 12 metres of the sign. Letting a passenger in or out at once is the exception."
+        },
+        {
+          "v": "A",
+          "text": "Where do you put the warning triangle?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "About 30 metres from your car, facing the traffic that is coming towards the danger."
+        },
+        {
+          "v": "A",
+          "text": "From what visibility may you use the rear fog lamp?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "When fog or snow cuts it to less than 50 metres. Not in rain."
+        },
+        {
+          "v": "A",
+          "text": "Towing: how far apart may the two vehicles be at most?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "5 metres. A longer gap invites someone to pass between them."
+        },
+        {
+          "v": "A",
+          "text": "On a motorway with 3 lanes or more, from what length must your car and trailer stay out of the far left lane?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "When the combination is longer than 7 metres. Then you use the 2 right hand lanes."
+        },
+        {
+          "v": "A",
+          "text": "To use a motorway, your vehicle must be able to go faster than what speed?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "60 kilometres per hour. Slow vehicles would be a danger there."
+        },
+        {
+          "v": "A",
+          "text": "And for an expressway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "50 kilometres per hour."
+        },
+        {
+          "v": "A",
+          "text": "Alcohol limit for an experienced driver, in the blood?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "0.5 promille. That is half a gram of alcohol per litre of blood."
+        },
+        {
+          "v": "A",
+          "text": "For a novice driver?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "0.2 promille. The limit is lower while you lack experience."
+        },
+        {
+          "v": "A",
+          "text": "How long are you usually a novice, after your first licence?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "5 years. A licence from another country counts for this too."
+        },
+        {
+          "v": "A",
+          "text": "A child under 18 needs a child seat when shorter than what?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "1 metre and 35 centimetres. The rule uses height, not age."
+        },
+        {
+          "v": "A",
+          "text": "Minimum tread depth of a car tyre?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "1.6 millimetres. Less grip means a longer stop on a wet road."
+        },
+        {
+          "v": "A",
+          "text": "Inside a built up area or outside: where does the law make you let a bus leave its stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Inside only. Outside, the bus waits for you."
+        },
+        {
+          "v": "A",
+          "text": "The speed limit sign beside the motorway shows 80, and the electronic sign above your lane shows 100. What is your limit?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "80 kilometres per hour. When two speed signs disagree, the lowest one applies."
+        },
+        {
+          "v": "A",
+          "text": "A car with a heavy trailer of more than 3500 kilograms. Maximum speed on the motorway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "80 kilometres per hour. Only trailers up to 3500 kilograms may do 90."
+        },
+        {
+          "v": "A",
+          "text": "Your trailer weighs at most 750 kilograms when fully loaded. May you tow it with an ordinary car licence?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. A light trailer of up to 750 kilograms is always allowed with licence B."
+        },
+        {
+          "v": "A",
+          "text": "And with a heavier trailer on licence B, what is the limit for car and trailer together?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "3500 kilograms, counted as the maximum permitted weights. Above that you need more than a plain B licence."
+        },
+        {
+          "v": "A",
+          "text": "A tractor without any special rule. What is its basic maximum speed?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "25 kilometres per hour. So expect to meet slow vehicles on ordinary roads."
+        },
+        {
+          "v": "A",
+          "text": "A microcar. How fast may it go?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "45 kilometres per hour. That is why it stays off expressways and motorways."
+        },
+        {
+          "v": "A",
+          "text": "A light moped with a blue plate is built for how fast?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "25 kilometres per hour. It follows the rules for cyclists, unless a rule says otherwise."
+        },
+        {
+          "v": "A",
+          "text": "From what age may an experienced person guide a 17 year old learner who has passed the test?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "From 27 years. The guide must also have had a car licence for at least 5 years."
+        },
+        {
+          "v": "A",
+          "text": "How many scored questions are in your theory exam?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "50 questions, in 30 minutes. There are also 2 trial questions that do not count."
+        },
+        {
+          "v": "A",
+          "text": "How many must be correct?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "44. So you have room for 6 mistakes."
+        },
+        {
+          "v": "A",
+          "text": "And how long does a passed theory exam stay valid?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "1 and a half years. Pass the practical test within that time."
+        },
+        {
+          "v": "A",
+          "text": "Well done. Play this again tomorrow, and answer before the voice does."
+        }
+      ]
+    },
+    {
+      "id": "extra-a03",
+      "kind": "briefing",
+      "title": "The night before",
+      "summary": "A calm recap of the rules that matter most and your exam day routine.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "It is the evening before. Put the books down. We are not cramming tonight. We are going to walk calmly through the things that earn the most points."
+        },
+        {
+          "v": "B",
+          "text": "I have a feeling I have forgotten everything."
+        },
+        {
+          "v": "A",
+          "text": "That feeling is normal, and it is wrong. Listen and notice how much you can finish before I do. We start with the ladder."
+        },
+        {
+          "v": "B",
+          "text": "The priority ladder."
+        },
+        {
+          "v": "A",
+          "text": "First, instructions from a police officer or traffic controller."
+        },
+        {
+          "v": "B",
+          "text": "Then a police car, ambulance or fire engine with blue flashing lights and siren. Everyone lets it pass."
+        },
+        {
+          "v": "A",
+          "text": "Then working traffic lights. Then signs and markings, such as shark's teeth."
+        },
+        {
+          "v": "B",
+          "text": "Then a special manoeuvre or an exit. The one who does it waits for everyone."
+        },
+        {
+          "v": "A",
+          "text": "After that, unpaved waits for paved. The tram goes first. And only then, right goes before left."
+        },
+        {
+          "v": "B",
+          "text": "And turning."
+        },
+        {
+          "v": "A",
+          "text": "When you turn, traffic on your road that goes straight on goes first, also cyclists and pedestrians. When you turn left, an oncoming car that turns right goes first as well. Lights do not cancel any of that."
+        },
+        {
+          "v": "B",
+          "text": "What is a special manoeuvre again?"
+        },
+        {
+          "v": "A",
+          "text": "Pulling away, reversing, leaving or entering an exit, a U-turn, joining or leaving a motorway, and changing lanes. Whoever does one lets all other traffic go first."
+        },
+        {
+          "v": "B",
+          "text": "Except the bus in town."
+        },
+        {
+          "v": "A",
+          "text": "Well remembered. Inside a built up area you let a signalling bus leave its stop. Outside it, the bus waits."
+        },
+        {
+          "v": "B",
+          "text": "Roundabouts."
+        },
+        {
+          "v": "A",
+          "text": "A roundabout has no magic of its own. Signs and shark's teeth give priority to traffic on the roundabout. Without them, right goes before left. And leaving a roundabout is turning right, so watch the cyclists and pedestrians who go on."
+        },
+        {
+          "v": "B",
+          "text": "Zebra crossings."
+        },
+        {
+          "v": "A",
+          "text": "You let people go first who are crossing or clearly about to cross. A person with a white cane with red rings goes first everywhere. Do not stop your car on the crossing or within 5 metres of it."
+        },
+        {
+          "v": "B",
+          "text": "Now stopping and parking."
+        },
+        {
+          "v": "A",
+          "text": "Waiting for traffic is always fine. Stopping is a short halt to let people in or out, or to load or unload straight away. The rest is parking. A blue sign with one red stripe forbids parking. A red cross forbids stopping."
+        },
+        {
+          "v": "B",
+          "text": "And the yellow lines."
+        },
+        {
+          "v": "A",
+          "text": "Broken yellow line: no parking. Continuous yellow line: no stopping. No parking within 5 metres of a junction, or in front of an exit, or on the carriageway of a priority road outside a built up area."
+        },
+        {
+          "v": "B",
+          "text": "Speeds."
+        },
+        {
+          "v": "A",
+          "text": "You say them."
+        },
+        {
+          "v": "B",
+          "text": "50 in a built up area. 80 outside. 100 on an expressway. On the motorway 100 by day, and up to 130 where signs allow. 15 in a home zone. 90 with a light trailer."
+        },
+        {
+          "v": "A",
+          "text": "And one rule above all the numbers. You must always be able to stop within the distance you can see is clear. In fog, the sign is not your friend. Your eyes are."
+        },
+        {
+          "v": "B",
+          "text": "Motorways."
+        },
+        {
+          "v": "A",
+          "text": "No stopping, no reversing and no U-turns. The hard shoulder is for emergencies only. Join from the slip road by letting the traffic on the motorway go first. With 3 lanes or more, a combination longer than 7 metres stays in the 2 right hand lanes."
+        },
+        {
+          "v": "B",
+          "text": "And a breakdown there?"
+        },
+        {
+          "v": "A",
+          "text": "Get the car as far to the side as you can, switch on your hazard lights, and get yourself and your passengers to a safe place behind the barrier if there is one. The law asks for a warning triangle unless your hazard lights flash. Never risk your life to place it."
+        },
+        {
+          "v": "B",
+          "text": "Trams and buses."
+        },
+        {
+          "v": "A",
+          "text": "A tram goes first where nothing else is arranged. You may overtake a tram on the right. If a tram or bus stands at a stop and people get in or out on your side, you give them the chance to do so."
+        },
+        {
+          "v": "B",
+          "text": "Cyclists and mopeds."
+        },
+        {
+          "v": "A",
+          "text": "Treat them as full drivers. Before you turn right, check your mirror and your blind spot. Before you open your door, look behind you. Where there is no cycle and moped path, expect mopeds on the road in front of you."
+        },
+        {
+          "v": "B",
+          "text": "Level crossings."
+        },
+        {
+          "v": "A",
+          "text": "Trains go first. Never drive onto a crossing until you can leave it completely. A flashing red light means stop."
+        },
+        {
+          "v": "B",
+          "text": "Military columns."
+        },
+        {
+          "v": "A",
+          "text": "Do not cut through a military column or a funeral procession. Wait until the last vehicle has passed."
+        },
+        {
+          "v": "B",
+          "text": "And signs with words I do not know?"
+        },
+        {
+          "v": "A",
+          "text": "Uitgezonderd means except. Alleen means only. Bestemmingsverkeer means traffic with a destination there. Vergunninghouders are permit holders."
+        },
+        {
+          "v": "B",
+          "text": "Lights."
+        },
+        {
+          "v": "A",
+          "text": "Dipped headlights at night and in poor visibility. Main beam only at night, with nobody coming and nobody close in front. Front fog lamps in fog, snow or heavy rain that seriously limits your view. Rear fog lamp only in fog or snow below 50 metres."
+        },
+        {
+          "v": "B",
+          "text": "And the horn?"
+        },
+        {
+          "v": "A",
+          "text": "Only to warn of danger. No friendly flashes and no angry ones."
+        },
+        {
+          "v": "B",
+          "text": "Drink and phone."
+        },
+        {
+          "v": "A",
+          "text": "0.5 promille, or 0.2 for a novice in the first 5 years. No phone in your hand while you drive. At a red light, standing still, the ban does not apply, but I would leave it in your bag."
+        },
+        {
+          "v": "B",
+          "text": "And if I see an accident?"
+        },
+        {
+          "v": "A",
+          "text": "Make the place safe, call 112, help the injured where you can. And never leave the scene of an accident you are part of before your identity is known and the injured are cared for."
+        },
+        {
+          "v": "B",
+          "text": "Now the exam itself."
+        },
+        {
+          "v": "A",
+          "text": "50 scored questions and 2 trial ones, 30 minutes, 44 to pass. You can go back, skip and flag. Answer what you know first. Keep a few minutes for the flags."
+        },
+        {
+          "v": "B",
+          "text": "And if I doubt an answer?"
+        },
+        {
+          "v": "A",
+          "text": "Change it only if you can name the rule. A nervous feeling is not a rule. And never leave a question empty."
+        },
+        {
+          "v": "B",
+          "text": "What should I do tonight?"
+        },
+        {
+          "v": "A",
+          "text": "Check your identity card or passport. It must be valid and original. Find your reservation number. Look up the route to the exam centre and plan to arrive 15 minutes early. Then sleep. A tired brain reads may as must."
+        },
+        {
+          "v": "B",
+          "text": "What if I fail?"
+        },
+        {
+          "v": "A",
+          "text": "Then you book again, and the result tells you which subjects cost you points. You may look briefly at your wrong answers right after the exam, so use that moment. But I do not plan on it. Neither should you."
+        },
+        {
+          "v": "B",
+          "text": "And during the exam, if one question shakes me?"
+        },
+        {
+          "v": "A",
+          "text": "Flag it and move on. One strange question is worth 1 point. Do not let it spoil the next 5. Breathe out, look at the new picture, and start fresh."
+        },
+        {
+          "v": "B",
+          "text": "And tomorrow morning?"
+        },
+        {
+          "v": "A",
+          "text": "Eat something. Do not learn new things in the waiting room. Say the ladder once: instructions, sirens, lights, signs, manoeuvre, unpaved, tram, right, turn."
+        },
+        {
+          "v": "B",
+          "text": "Instructions, sirens, lights, signs, manoeuvre, unpaved, tram, right, turn."
+        },
+        {
+          "v": "A",
+          "text": "There you are. You know more than you think. At the screen, read the last sentence twice, look at the whole picture, and drive the car in your head the way a calm, polite person would."
+        },
+        {
+          "v": "B",
+          "text": "Are you sure about your bet?"
+        },
+        {
+          "v": "A",
+          "text": "I am starting to worry about my pie. Go to bed."
+        }
+      ]
+    }
+  ]
+}

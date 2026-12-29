@@ -1,0 +1,194 @@
+[
+  {
+    "id": "may-vs-must",
+    "name": "May vs must",
+    "nl": "mag / moet",
+    "how": "The question asks whether something is allowed, but your head answers whether it is compulsory, or the other way round. Many Dutch rules only give permission: you may overtake a tram on the right, you may use fog lamps, you may use an optional cycle path. Others are duties, such as stopping at amber when you safely can.",
+    "beat": "Underline the verb in the last sentence: may, must, should or allowed. Then ask yourself: is this a permission, a duty or a ban? Answer only that.",
+    "examples": [
+      "The light turns amber and you can still stop safely. May you drive on?",
+      "Thick fog, you can see 40 metres. Are you obliged to switch on your rear fog lamp, or only allowed to?",
+      "A blue square sign shows 60. Must you keep to 60 km/h, or is it advice?"
+    ]
+  },
+  {
+    "id": "stop-vs-park",
+    "name": "Stopping vs parking",
+    "nl": "stilstaan / parkeren",
+    "how": "Dutch law knows three kinds of standing still. Waiting because traffic forces you (a red light, a queue) is never an offence. Stopping (*stilstaan*) is a short halt you choose, to let someone in or out or to load or unload at once. Everything longer is parking (*parkeren*), even if you stay behind the wheel with the engine running.",
+    "beat": "Ask: why does the car stand still, and for how long? Then match the sign or line: E1 and a broken yellow line ban parking only; E2 and a continuous yellow line ban stopping too.",
+    "examples": [
+      "At a no-parking sign you wait in the car, engine running, for a friend who is still indoors. Allowed?",
+      "You are in a queue next to a no-stopping sign. Are you breaking the rule?",
+      "May you let a passenger out next to a broken yellow line? And next to a continuous one?"
+    ]
+  },
+  {
+    "id": "overtake-vs-pass",
+    "name": "Overtaking vs passing",
+    "nl": "inhalen / voorbijgaan",
+    "how": "Overtaking (*inhalen*) means going past a road user who is moving in your direction. Going past something that stands still, such as a parked van or road works, is passing (*voorbijgaan*). Overtaking bans (sign F1, just before a zebra crossing) do not forbid passing a parked vehicle. And sign F1 only stops motor vehicles from overtaking each other.",
+    "beat": "First decide: is the other one moving or parked, and is it a motor vehicle? Only then apply the overtaking rule. Remember the legal cases of overtaking on the right: trams, queues, a left-turner in position, roundabouts.",
+    "examples": [
+      "After a no-overtaking sign you catch up with a tractor at 25 km/h. May you overtake it?",
+      "A delivery van is parked just before a zebra crossing. May you drive past it?",
+      "A tram drives in the middle of the road. On which side may you overtake it?"
+    ]
+  },
+  {
+    "id": "driver-vs-road-user",
+    "name": "Driver vs road user",
+    "nl": "bestuurder / weggebruiker",
+    "how": "A road user is everyone on the road. A driver (*bestuurder*) is every road user except a pedestrian: cyclists, moped riders, horse riders and tram drivers are all drivers. Priority to the right and shark's teeth work between drivers only. Other rules name all road users or all traffic, and then pedestrians count too: emergency vehicles, special manoeuvres, turning.",
+    "beat": "Check which word the rule uses. 'Give priority' (*voorrang verlenen*) is owed to drivers. 'Let go first' (*voor laten gaan*) can also protect pedestrians. A person walking with a bicycle is a pedestrian.",
+    "examples": [
+      "At an equal junction a horse rider comes from your right. Who goes first?",
+      "You turn right. A pedestrian walking straight on crosses the side road. Must you wait?",
+      "A pedestrian is on a zebra crossing and an ambulance with siren and blue lights approaches. Who waits?"
+    ]
+  },
+  {
+    "id": "exception-word",
+    "name": "The exception word",
+    "nl": "uitgezonderd / behalve / alleen",
+    "how": "One small word turns the rule around: except, unless, only. On the road it is a sub-plate under a sign: *uitgezonderd* (except), *alleen* (only), days and hours. In the law it is a clause: a warning triangle is needed unless your hazard lights flash; you may not cross a continuous line unless there is a broken line on your side.",
+    "beat": "Read the plate under the sign before the sign itself, and say the rule to yourself as 'X, except when Y'. If you cannot name the exception, look at the picture again.",
+    "examples": [
+      "A no-entry sign has a plate 'uitgezonderd' with a bicycle. What can come towards you in that street?",
+      "No parking, with a plate 'ma t/m vr 9-18 h'. It is Saturday morning. May you park?",
+      "You break down at night and your hazard lights flash. Does the law still demand a warning triangle?"
+    ]
+  },
+  {
+    "id": "negation",
+    "name": "The hidden 'not'",
+    "nl": "niet / verboden / geen",
+    "how": "The question contains not, never, no or forbidden, so the right answer is the opposite of your first reflex. 'Is it forbidden to…?' needs Yes when the thing is not allowed. 'Where may you not park?' asks for the bad place. Double negatives are the worst: 'It is not allowed to drive on without stopping. Correct?'",
+    "beat": "Turn the question into a plain sentence before you answer: 'So they ask whether it is allowed.' On yes/no questions, say the full sentence in your head: 'Yes, it is forbidden.'",
+    "examples": [
+      "Is it forbidden to hold your phone while your car stands still at a red light?",
+      "Which of these is NOT a special manoeuvre: reversing, changing lanes, or turning right at a junction?",
+      "At a stop sign it is not allowed to drive on without stopping, even when the junction is empty. Is that correct?"
+    ]
+  },
+  {
+    "id": "absolute-words",
+    "name": "Always, never, all",
+    "nl": "altijd / nooit / alle",
+    "how": "Statements with always, never, all or every are usually too strong, because most Dutch rules have exceptions: trams do not always go first, pedestrians on a zebra crossing do not go before an ambulance with siren and blue lights. But a few absolutes are true: instructions always go above signs, and you must always be able to stop within the distance you can see.",
+    "beat": "Hunt for one counter-example. If you find one, the absolute statement is false. If the law itself uses the absolute (instructions, being able to stop in the distance you can see), it is true.",
+    "examples": [
+      "Does a tram always go first at a junction?",
+      "Do pedestrians on a zebra crossing always go first?",
+      "Do instructions from a police officer always go above traffic lights?"
+    ]
+  },
+  {
+    "id": "number-swap",
+    "name": "The swapped number",
+    "nl": "5 m / 12 m, 0,2‰ / 0,5‰",
+    "how": "The wrong options are real numbers from another rule. 5 metres belongs to junctions and zebra crossings, 12 metres to bus stops, 30 metres to the warning triangle, 50 metres to the rear fog lamp. 0.2 promille is for novice drivers, 0.5 for experienced ones. 90 km/h is for a car with a trailer, 80 for lorries.",
+    "beat": "Learn every number together with its rule and its unit, as one phrase: 'five metres from a junction'. In the exam, say the phrase before you look at the options or type the number.",
+    "examples": [
+      "How many metres from a junction must you stay when you park?",
+      "What is the alcohol limit for a driver who got a first licence 3 years ago?",
+      "What is your maximum speed on a motorway with a caravan behind your car?"
+    ]
+  },
+  {
+    "id": "sign-lookalike",
+    "name": "Look-alike signs",
+    "nl": "C1 / C2, E1 / E2, G11 / G12a / G13",
+    "how": "Two signs look almost the same but mean different things. The square blue arrow (C3) says one-way road; the round blue arrow (D4) only says you must go straight on. One red stripe (E1) bans parking; a red cross (E2) bans stopping. A bicycle alone (G11) is a cycle path; a bicycle with a moped (G12a) is a cycle and moped path.",
+    "beat": "Read a sign in three steps: shape, colour, symbol. Round with a red edge forbids, round blue orders, square blue informs, a triangle warns. Then look for the one detail that is different.",
+    "examples": [
+      "Which blue arrow sign tells you that you are in a one-way road: the square one or the round one?",
+      "Behind which sign can vehicles still drive out towards you: the white disc with red edge, or the red disc with white bar?",
+      "On which path must a moped rider ride: bicycle sign, bicycle-and-moped sign, or the word 'fietspad'?"
+    ]
+  },
+  {
+    "id": "who-is-who",
+    "name": "Who is who",
+    "nl": "bromfiets / snorfiets / speed-pedelec / brommobiel",
+    "how": "The answer depends on the legal class of a vehicle. A moped (*bromfiets*, yellow plate, 45 km/h) is not a motor vehicle. A light moped (*snorfiets*, blue plate, 25 km/h) follows the rules for cyclists. A speed pedelec is a moped. A microcar (*brommobiel*) follows the rules for motor vehicles but may not go faster than 45 km/h. A tractor is a motor vehicle. A tram is a vehicle with its own priority rule.",
+    "beat": "Name the class before you apply the rule: 'that is a moped, so not a motor vehicle'. Use plate colour and the words in the question as clues.",
+    "examples": [
+      "A sign closes the road to motor vehicles. May a moped rider go in?",
+      "A road has a cycle path marked with a bicycle only. Where does a speed pedelec ride?",
+      "May a microcar use an expressway (*autoweg*)?"
+    ]
+  },
+  {
+    "id": "looks-safe",
+    "name": "Legal is not the same as wise",
+    "nl": "mag het? / is het verstandig?",
+    "how": "Some questions ask what the law allows, others what a wise driver does. Driving 80 where the limit is 80 can still be too fast in fog. Having priority does not mean you take it when the other driver is not stopping. And the reverse: stopping on the hard shoulder to make a phone call feels careful, but it is forbidden.",
+    "beat": "Look for the words 'What do you do?' or 'What is wise?': then choose the defensive answer. If the question says 'May you…?' or 'Is it allowed…?', answer the law only.",
+    "examples": [
+      "You have priority, but the car from the side road is not slowing down. What do you do?",
+      "The limit is 80 and fog cuts your view to 40 metres. Is 80 km/h allowed?",
+      "Your phone rings on the motorway. May you stop on the hard shoulder to answer it?"
+    ]
+  },
+  {
+    "id": "priority-illusion",
+    "name": "The priority illusion",
+    "nl": "gelijkwaardig kruispunt",
+    "how": "The picture makes one road user look more important: a wide road, a lorry, a car going straight on, the road that does not end at a T-junction, the car already on the roundabout. None of this gives priority. Without signs, markings or lights, only the legal rules count: unpaved waits for paved, the tram goes first, and then right before left.",
+    "beat": "Hide the size and speed of the vehicles in your mind and look only for signs, shark's teeth, the road surface and who comes from the right.",
+    "examples": [
+      "Your road goes straight on; a car comes from the side road on the right at a T-junction without signs. Who goes first?",
+      "At an equal junction a lorry comes from your left. Who goes first?",
+      "A roundabout has no signs and no shark's teeth. You want to enter; a car is on the roundabout. Who goes first?"
+    ]
+  },
+  {
+    "id": "home-country-habit",
+    "name": "The habit from home",
+    "nl": "",
+    "how": "You already drive, so you answer from habit. But the Netherlands differs: no turning right at a red light, cyclists and mopeds are full drivers with priority from the right, you let cyclists and pedestrians going straight on pass when you turn, pedestrians waiting at a zebra crossing already count, and a bus leaving its stop in a built-up area must be let out.",
+    "beat": "When an answer feels obvious because 'that is how we do it', stop and look for the Dutch rule. Feeling sure without knowing the article is the warning sign.",
+    "examples": [
+      "The light is red, the road is empty and you want to turn right. May you go?",
+      "You turn right on green; a cyclist beside you rides straight on, also on green. Who goes first?",
+      "A pedestrian stands at the kerb at a zebra crossing, clearly waiting. Must you let them cross?"
+    ]
+  },
+  {
+    "id": "picture-detail",
+    "name": "The detail in the picture",
+    "nl": "onderbord / haaientanden / uitrit",
+    "how": "Everything you need is in the picture, but small: shark's teeth on one arm, a sub-plate, a pavement that runs across the side road (an exit), a sandy surface, zebra stripes, a flashing light, the speed on your dashboard, a cyclist in your mirror. Miss the detail and you apply the wrong rule.",
+    "beat": "Scan in a fixed order before you read the options: lights, signs and sub-plates, markings on the road, the road surface, then the other road users and their indicators.",
+    "examples": [
+      "The side road on your right is a sand track. A tractor comes out of it. Who goes first?",
+      "Shark's teeth are painted on your road but there is no sign. A car comes from the left. Who goes first?",
+      "The car from the right drives over a lowered kerb and across the pavement. Who goes first?"
+    ]
+  },
+  {
+    "id": "scope",
+    "name": "Where and for whom the rule counts",
+    "nl": "binnen / buiten de bebouwde kom",
+    "how": "The rule is real, but it only applies in some places or to some vehicles. You must let a bus leave its stop only inside a built-up area. Parking on the carriageway of a priority road is banned only outside built-up areas. Sign E1 counts only for the side of the road where it stands. The two-right-lanes rule on motorways is only for lorries and combinations longer than 7 metres.",
+    "beat": "Ask two questions about every rule: where does it apply (inside or outside the built-up area, which side, which lane) and to whom (all drivers, motor vehicles, lorries)?",
+    "examples": [
+      "Outside a built-up area a bus signals to leave its stop. Does the law oblige you to let it out?",
+      "A no-parking sign stands on the right-hand side. May you park on the left-hand side?",
+      "On a three-lane motorway you tow a caravan; the combination is 9 metres long. Which lanes may you use?"
+    ]
+  },
+  {
+    "id": "rule-hierarchy",
+    "name": "Which rule wins",
+    "nl": "aanwijzing > verkeerslicht > bord > regel",
+    "how": "Two things in the picture say something different. The order is fixed: instructions from police or traffic controllers go first, then traffic lights, then signs and markings, and last the general rules. Working traffic lights switch off priority signs; lights that flash amber or are off bring the signs back. Yellow temporary markings beat white ones, and the lowest speed shown wins.",
+    "beat": "Climb down the ladder in one breath: officer, lights, signs, rules. Stop at the first step that is present in the picture and obey that one.",
+    "examples": [
+      "Your light is green, but a traffic controller signals you to stop. What do you do?",
+      "Your light is green and next to it stands a stop sign. Must you stop first?",
+      "The lights flash amber and you have shark's teeth in front of you. A car comes from the left. Who goes first?"
+    ]
+  }
+]

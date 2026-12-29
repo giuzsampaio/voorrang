@@ -1,0 +1,18 @@
+[
+  {
+    "id": "trap-q001",
+    "topic": "priority",
+    "lesson": "priority-l01",
+    "type": "yesno",
+    "prompt": "Is it forbidden to park 3 metres from a junction?",
+    "answer": true,
+    "explanation": "Parking is forbidden at a junction or within 5 metres of it.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "negation",
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ],
+    "trapNote": "A forbidding question flips yes and no."
+  }
+]

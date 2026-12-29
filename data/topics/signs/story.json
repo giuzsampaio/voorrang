@@ -1,0 +1,238 @@
+{
+  "topic": "signs",
+  "chapter": 3,
+  "title": "The pole with seven signs",
+  "location": "Rotterdam",
+  "teaser": "In a city where every pole shouts, Annie teaches you which sign to believe first.",
+  "scenes": [
+    {
+      "id": "signs-s01",
+      "narration": [
+        "Rotterdam greets you with cranes, wind and more signs than you have ever seen on one pole. Annie parks Truus, the orange DAF 66, under a bridge and hands you a thermos. \"Today you stop reading pictures,\" she says. \"You read shape, then colour, then the little plate.\" A courier bicycle rattles past. Sjoerd waves with both hands, which worries you a little."
+      ],
+      "media": {
+        "sign": "C2"
+      },
+      "choice": {
+        "prompt": "Ahead is a red disc with a white bar, and under it a plate with a bicycle and the word uitgezonderd. You want to turn in.",
+        "options": [
+          {
+            "text": "Do not enter: your car is not excepted.",
+            "correct": true,
+            "outcome": "You drive on. Sjoerd comes cycling out of that very street and tips his cap: no entry for you, but the plate frees cyclists."
+          },
+          {
+            "text": "Turn in: the plate says there is an exception.",
+            "correct": false,
+            "outcome": "Sjoerd nearly ends up on your bonnet. The word uitgezonderd frees only what the plate shows, here bicycles."
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs-s02",
+      "narration": [
+        "\"Two streets, two signs,\" Annie says at the next corner. One has a white disc with a red ring and nothing inside. The other has the red disc with the white bar. \"Both say: not for you. But only one of them can send something out towards your front bumper.\" She takes a bite of a biscuit and waits."
+      ],
+      "media": {
+        "signs": [
+          "C1",
+          "C2"
+        ]
+      },
+      "choice": {
+        "prompt": "From which street can traffic come out towards you?",
+        "options": [
+          {
+            "text": "The one with the white bar.",
+            "correct": true,
+            "outcome": "A van rolls out of it on cue. That street is closed only from your side."
+          },
+          {
+            "text": "The one with the empty red ring.",
+            "correct": false,
+            "outcome": "Nothing comes. That street is closed to vehicles in both directions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs-s03",
+      "narration": [
+        "Near the harbour a narrow road squeezes between two brick walls. A tractor waits on the far side. Above the kerb hangs a round sign with a red ring and two arrows, one of them red. Truus idles and coughs. Annie says nothing at all, which in her case is a very long speech."
+      ],
+      "media": {
+        "sign": "F5"
+      },
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Wait and let the tractor come through.",
+            "correct": true,
+            "outcome": "The farmer lifts one finger from the wheel, the warmest greeting available. A round red ring means you wait."
+          },
+          {
+            "text": "Go first: you arrived before the tractor.",
+            "correct": false,
+            "outcome": "You and the tractor meet in the middle. The round sign with the red ring orders you to give way to oncoming traffic."
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs-s04",
+      "narration": [
+        "In a shopping street the kerb has a continuous yellow line. Annie's cousin stands there holding a cheesecake for the trip. \"Just pull up,\" the cousin calls. \"Two seconds!\" Annie looks at the line, then at you, then at the cheesecake, with real suffering in her eyes."
+      ],
+      "choice": {
+        "prompt": "May you stop there for two seconds?",
+        "options": [
+          {
+            "text": "No. Find another spot.",
+            "correct": true,
+            "outcome": "You stop round the corner and walk back. A continuous yellow line bans stopping, even briefly."
+          },
+          {
+            "text": "Yes. It is not parking.",
+            "correct": false,
+            "outcome": "A warden appears from nowhere. A broken yellow line allows a short stop; a continuous one does not."
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs-s05",
+      "narration": [
+        "Further on, the cheesecake safely aboard, you enter a neighbourhood with a blue sign showing a house, a car and a child with a ball. The street has no pavement. Children have chalked a huge dragon across it. \"An *erf*,\" says Annie. \"A home zone. The street belongs to them and you are a guest.\""
+      ],
+      "media": {
+        "sign": "G5"
+      },
+      "choice": {
+        "prompt": "How do you drive here?",
+        "options": [
+          {
+            "text": "At most 15 kilometres per hour, and park only in a marked P space.",
+            "correct": true,
+            "outcome": "The children move aside for the orange car and wave. In an erf pedestrians may use the whole road."
+          },
+          {
+            "text": "At 30, as in any quiet zone.",
+            "correct": false,
+            "outcome": "A small artist gives you a look you will not forget. In a home zone the limit is 15, not 30."
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs-s06",
+      "narration": [
+        "On the ring road a matrix sign above your lane lights up with a red cross. The lane ahead looks perfectly empty. Behind you a lorry flashes its headlamps. \"He is in a hurry,\" says Annie. \"The road worker around the bend is not. He would like to stay where he is, alive.\""
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Leave the lane as soon as it is safe.",
+            "correct": true,
+            "outcome": "Round the bend, two people in orange stand in that very lane. A red cross closes it, however empty it looks."
+          },
+          {
+            "text": "Stay in it until you see the problem.",
+            "correct": false,
+            "outcome": "You see the problem very late. A red cross means the lane must not be used."
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs-s07",
+      "narration": [
+        "At a junction the light is green. In the middle stands a police officer, facing you, one arm raised straight up. Sjoerd pulls up beside you, brakes and puts a foot down. \"Green,\" you say. \"Officer,\" says Sjoerd, who for once is the calm one. Annie folds her hands."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {
+              "light": "green"
+            },
+            "E": {
+              "light": "red"
+            },
+            "S": {
+              "light": "green"
+            },
+            "W": {
+              "light": "red"
+            }
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "N"
+            },
+            {
+              "id": "B",
+              "kind": "bicycle",
+              "from": "S",
+              "to": "E"
+            }
+          ],
+          "alt": "Crossroads with lights. You (car A) come from the south with a green light. Cyclist B waits from the same side. A police officer in the middle holds up one arm."
+        }
+      },
+      "choice": {
+        "prompt": "Your light is green. Do you go?",
+        "options": [
+          {
+            "text": "No. The officer's signal comes first.",
+            "correct": true,
+            "outcome": "A fire engine tears across the junction a moment later. Officers overrule lights, signs and rules."
+          },
+          {
+            "text": "Yes. Green is green.",
+            "correct": false,
+            "outcome": "The officer's whistle is loud enough for all of Rotterdam. Instructions from officers beat traffic lights."
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs-s08",
+      "narration": [
+        "Evening. Truus climbs a dyke road where the centre has two lines side by side: broken on your side, continuous on the other. A milk lorry crawls ahead. The road is straight and empty for a long way. Annie checks the mirror for you, then pretends she did not."
+      ],
+      "choice": {
+        "prompt": "May you overtake, crossing the lines?",
+        "options": [
+          {
+            "text": "Yes: the broken line is on my side and the road is clear.",
+            "correct": true,
+            "outcome": "You pass smoothly. The continuous line binds only the side it is on; a broken line on your side lets you cross."
+          },
+          {
+            "text": "No: there is a continuous line.",
+            "correct": false,
+            "outcome": "You follow the lorry for twelve long kilometres. A continuous line does not stop you when a broken line is on your side."
+          }
+        ]
+      }
+    },
+    {
+      "id": "signs-s09",
+      "narration": [
+        "Back under the bridge, Annie opens the thermos. \"A man once told me blue means order,\" she says. \"Then he saw a blue disc with a red cross and parked under it.\" She shakes her head at the river. \"Shape, colour, plate. Say it tomorrow in your sleep. Priority is done, signs are done. The appeltaart is still mine.\""
+      ]
+    }
+  ],
+  "debrief": [
+    "Read shape and colour, then the symbol, then the small plate: uitgezonderd frees only what it shows.",
+    "A red disc with a white bar lets traffic come towards you; an empty red ring closes both ways.",
+    "Officers beat lights, lights beat priority signs, and a red cross or yellow line is not a suggestion."
+  ]
+}

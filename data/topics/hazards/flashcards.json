@@ -1,0 +1,467 @@
+[
+  {
+    "id": "hazards-f001",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "front": "When do you brake?",
+    "back": "When there is a concrete, immediate danger, or you are sure you must slow a lot or stop.",
+    "tags": [
+      "brake-ease-carry"
+    ]
+  },
+  {
+    "id": "hazards-f002",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "front": "When do you only ease off the accelerator?",
+    "back": "When the situation is unclear or may develop: a child near the kerb, a person in a parked car, a blocked view.",
+    "tags": [
+      "brake-ease-carry"
+    ]
+  },
+  {
+    "id": "hazards-f003",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "front": "When is 'carry on' the right answer?",
+    "back": "When nothing you see can come into your path, such as cyclists on a separate path behind a verge.",
+    "tags": [
+      "brake-ease-carry"
+    ]
+  },
+  {
+    "id": "hazards-f004",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "front": "What is the minimum following time on a dry road?",
+    "back": "2 seconds. Count from the moment the car ahead passes a fixed point. Take much more in rain, fog or ice.",
+    "tags": [
+      "following-distance"
+    ]
+  },
+  {
+    "id": "hazards-f005",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "front": "Which rule limits your speed to what you can see?",
+    "back": "You must always be able to stop within the distance you can see to be clear (RVV art. 19).",
+    "tags": [
+      "speed",
+      "visibility"
+    ]
+  },
+  {
+    "id": "hazards-f006",
+    "topic": "hazards",
+    "lesson": "hazards-l01",
+    "front": "A car follows too closely. What do you change?",
+    "back": "Leave more room in front of you, so you can brake gently. Never brake as a warning.",
+    "tags": [
+      "tailgating"
+    ]
+  },
+  {
+    "id": "hazards-f007",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "front": "Before turning right, what comes after the mirrors?",
+    "back": "A look over your right shoulder for cyclists and mopeds in the blind spot.",
+    "tags": [
+      "blind-spot",
+      "turning"
+    ]
+  },
+  {
+    "id": "hazards-f008",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "front": "Is there a legal overtaking distance for cyclists in the Netherlands?",
+    "back": "No fixed number of metres. You may cause no danger or hindrance, so pass wide or stay behind.",
+    "tags": [
+      "cyclist",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "hazards-f009",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "front": "May cyclists ride side by side?",
+    "back": "Yes, two abreast. Riders of light mopeds may not.",
+    "tags": [
+      "cyclist"
+    ]
+  },
+  {
+    "id": "hazards-f010",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "front": "What special legal status does a fietsstraat have?",
+    "back": "None of its own. Priority follows signs or the right; the signed speed limit applies. You are the guest.",
+    "tags": [
+      "fietsstraat"
+    ]
+  },
+  {
+    "id": "hazards-f011",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "front": "Up to what speed does an e-bike motor assist?",
+    "back": "25 km/h. It is a bicycle by law.",
+    "tags": [
+      "e-bike"
+    ]
+  },
+  {
+    "id": "hazards-f012",
+    "topic": "hazards",
+    "lesson": "hazards-l02",
+    "front": "How do you open the door safely on a street with cyclists?",
+    "back": "Mirror, look over your shoulder, then open a little first. Using your far hand turns your body.",
+    "tags": [
+      "doors"
+    ]
+  },
+  {
+    "id": "hazards-f013",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "front": "Which plate and top speed does a speed pedelec have?",
+    "back": "Yellow plate, 45 km/h. It is a moped: helmet, and not on the ordinary cycle path.",
+    "tags": [
+      "speed-pedelec"
+    ]
+  },
+  {
+    "id": "hazards-f014",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "front": "Which plate and top speed does a light moped have?",
+    "back": "Blue plate, 25 km/h. Cyclist rules apply unless a rule says otherwise.",
+    "tags": [
+      "light-moped"
+    ]
+  },
+  {
+    "id": "hazards-f015",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "front": "Moped limit on a cycle/moped path inside a built-up area?",
+    "back": "30 km/h.",
+    "tags": [
+      "moped",
+      "speed-limit"
+    ]
+  },
+  {
+    "id": "hazards-f016",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "front": "Moped limit on a cycle/moped path outside a built-up area?",
+    "back": "40 km/h.",
+    "tags": [
+      "moped",
+      "speed-limit"
+    ]
+  },
+  {
+    "id": "hazards-f017",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "front": "Moped limit on the carriageway?",
+    "back": "45 km/h.",
+    "tags": [
+      "moped",
+      "speed-limit"
+    ]
+  },
+  {
+    "id": "hazards-f018",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "front": "Where does a microcar (brommobiel) drive?",
+    "back": "On the carriageway, with motor vehicle rules. Not on cycle paths, motorways or expressways.",
+    "tags": [
+      "microcar"
+    ]
+  },
+  {
+    "id": "hazards-f019",
+    "topic": "hazards",
+    "lesson": "hazards-l03",
+    "front": "Which e-scooters may use the road?",
+    "back": "Motor-driven ones only if approved by the RDW and carrying a number plate. Expect illegal ones too.",
+    "tags": [
+      "e-scooter"
+    ]
+  },
+  {
+    "id": "hazards-f020",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "front": "When must you give way at a zebra crossing?",
+    "back": "To pedestrians and invalid carriages crossing or obviously waiting to cross.",
+    "tags": [
+      "zebra"
+    ]
+  },
+  {
+    "id": "hazards-f021",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "front": "Who goes first even without a zebra crossing?",
+    "back": "People with a white cane with red rings and all others who move with difficulty.",
+    "tags": [
+      "disability"
+    ]
+  },
+  {
+    "id": "hazards-f022",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "front": "A tram or bus stops and passengers board from your lane. Duty?",
+    "back": "Give them the chance to get on and off before you pass.",
+    "tags": [
+      "tram-stop"
+    ]
+  },
+  {
+    "id": "hazards-f023",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "front": "Where must you let a signalling bus leave its stop?",
+    "back": "Inside built-up areas only. Outside them the bus must give way, but stay alert.",
+    "tags": [
+      "bus"
+    ]
+  },
+  {
+    "id": "hazards-f024",
+    "topic": "hazards",
+    "lesson": "hazards-l04",
+    "front": "May you overtake at a zebra crossing?",
+    "back": "No: not directly before it and not on it.",
+    "tags": [
+      "zebra",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "hazards-f025",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "front": "Why never count on a tram stopping?",
+    "back": "It is heavy, cannot swerve and needs a long distance to stop.",
+    "tags": [
+      "tram"
+    ]
+  },
+  {
+    "id": "hazards-f026",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "front": "On which side may you overtake a tram?",
+    "back": "Also on the right. It is an exception to overtaking on the left.",
+    "tags": [
+      "tram",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "hazards-f027",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "front": "What should you assume if you cannot see a lorry driver's mirrors?",
+    "back": "The driver cannot see you.",
+    "tags": [
+      "lorry",
+      "blind-spot"
+    ]
+  },
+  {
+    "id": "hazards-f028",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "front": "A lorry indicates right but moves left. What is it doing?",
+    "back": "Swinging out to turn right. Stay behind; do not fill the gap.",
+    "tags": [
+      "lorry",
+      "turning"
+    ]
+  },
+  {
+    "id": "hazards-f029",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "front": "Does a flashing amber light give priority?",
+    "back": "No. It only warns. Priority vehicles use blue lights with siren.",
+    "tags": [
+      "amber-light",
+      "priority"
+    ]
+  },
+  {
+    "id": "hazards-f030",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "front": "How do you pass a horse?",
+    "back": "Slowly, very wide, ready to stop. No horn, no revving.",
+    "tags": [
+      "horse"
+    ]
+  },
+  {
+    "id": "hazards-f031",
+    "topic": "hazards",
+    "lesson": "hazards-l05",
+    "front": "One deer has crossed. What next?",
+    "back": "Expect more. Slow down; brake straight rather than swerve.",
+    "sign": "J27",
+    "tags": [
+      "wild-animals"
+    ]
+  },
+  {
+    "id": "hazards-f032",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "front": "Aquaplaning: what do you do?",
+    "back": "Ease off gradually, press the clutch, keep the wheel straight. No hard braking or steering.",
+    "tags": [
+      "aquaplaning"
+    ]
+  },
+  {
+    "id": "hazards-f033",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "front": "When may you use the rear fog lamp?",
+    "back": "Only in fog or snowfall with visibility under 50 metres. Never in rain.",
+    "tags": [
+      "fog"
+    ]
+  },
+  {
+    "id": "hazards-f034",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "front": "How far apart are hectometre posts?",
+    "back": "100 metres. Use them to judge visibility and to give your position.",
+    "tags": [
+      "fog",
+      "motorway"
+    ]
+  },
+  {
+    "id": "hazards-f035",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "front": "Which part of the road freezes first?",
+    "back": "Bridges and viaducts.",
+    "tags": [
+      "ice"
+    ]
+  },
+  {
+    "id": "hazards-f036",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "front": "Where do you look when an oncoming car dazzles you?",
+    "back": "Towards the right-hand side of your own lane, and slow down.",
+    "tags": [
+      "night",
+      "dazzle"
+    ]
+  },
+  {
+    "id": "hazards-f037",
+    "topic": "hazards",
+    "lesson": "hazards-l06",
+    "front": "Low sun behind you: what is the risk?",
+    "back": "Others are dazzled and may not see you.",
+    "tags": [
+      "low-sun"
+    ]
+  },
+  {
+    "id": "hazards-f038",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "front": "Red light still flashing after a train has passed?",
+    "back": "Wait. Another train may be coming.",
+    "tags": [
+      "level-crossing"
+    ]
+  },
+  {
+    "id": "hazards-f039",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "front": "When may you drive onto a level crossing?",
+    "back": "Only when you can cross it completely and leave it clear.",
+    "tags": [
+      "level-crossing"
+    ]
+  },
+  {
+    "id": "hazards-f040",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "front": "Where is the warning triangle placed?",
+    "back": "About 30 metres from the vehicle, facing the traffic at risk.",
+    "tags": [
+      "breakdown"
+    ]
+  },
+  {
+    "id": "hazards-f041",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "front": "When is a warning triangle not required?",
+    "back": "When your hazard warning lights are on.",
+    "tags": [
+      "breakdown"
+    ]
+  },
+  {
+    "id": "hazards-f042",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "front": "Motorway breakdown: where do you and your passengers go?",
+    "back": "Out on the right side, behind the crash barrier or well into the verge.",
+    "tags": [
+      "breakdown",
+      "motorway"
+    ]
+  },
+  {
+    "id": "hazards-f043",
+    "topic": "hazards",
+    "lesson": "hazards-l07",
+    "front": "Smoke in a tunnel and traffic stopped. What do you do?",
+    "back": "Leave the car and walk to the nearest emergency exit, away from the smoke.",
+    "tags": [
+      "tunnel"
+    ]
+  },
+  {
+    "id": "hazards-f044",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "front": "What is the only real cure for sleepiness?",
+    "back": "Sleep. A short nap somewhere safe; fresh air and music do not solve it.",
+    "tags": [
+      "fatigue"
+    ]
+  },
+  {
+    "id": "hazards-f045",
+    "topic": "hazards",
+    "lesson": "hazards-l08",
+    "front": "What does the law forbid with a phone while driving?",
+    "back": "Holding it. Hands-free is legal but still distracts you.",
+    "tags": [
+      "phone"
+    ]
+  }
+]

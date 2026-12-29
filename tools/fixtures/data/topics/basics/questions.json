@@ -1,0 +1,43 @@
+[
+  {
+    "id": "basics-q001",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "yesno",
+    "prompt": "Is a cyclist a driver?",
+    "answer": true,
+    "explanation": "Cyclists are drivers, so the rules for drivers apply to them.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "who-is-who",
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ],
+    "trapNote": "No engine does not mean no driver."
+  },
+  {
+    "id": "basics-q002",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "type": "single",
+    "prompt": "Which sign means give way?",
+    "media": {
+      "signs": [
+        "B6",
+        "B7"
+      ]
+    },
+    "options": [
+      "Sign 1",
+      "Sign 2"
+    ],
+    "answer": 0,
+    "explanation": "The inverted triangle means give way. The octagon means stop.",
+    "rule": "RVV 1990 Appendix 1",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "fixture"
+    ]
+  }
+]

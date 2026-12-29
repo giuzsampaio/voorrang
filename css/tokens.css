@@ -1,0 +1,180 @@
+/* Voorrang design tokens. Light is the default; dark applies with [data-theme="dark"] on <html>
+   (app.js resolves "auto" to light/dark, so there is one source of truth). */
+
+@font-face {
+  font-family: 'Overpass';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../assets/fonts/overpass-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0304, U+0308-030A, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD;
+}
+@font-face {
+  font-family: 'Overpass';
+  font-style: italic;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../assets/fonts/overpass-latin-wght-italic.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0300-0304, U+0308-030A, U+2002, U+2009, U+200B, U+2013-2014, U+2018-201A, U+201C-201E, U+2022, U+2026, U+2032-2033, U+2039-203A, U+2044, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FFFD;
+}
+/* arrows, per mille (‰), fractions and other symbols; fetched only when a page uses them */
+@font-face {
+  font-family: 'Overpass';
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+  src: url('../assets/fonts/overpass-extra-wght-normal.woff2') format('woff2');
+  unicode-range: U+2000-2001, U+2003-2008, U+200A, U+2010, U+2015, U+2021, U+202F-2030, U+2070-2071, U+2074-208E, U+2150-215E, U+2190, U+2192, U+2194-2199, U+2206, U+221E, U+2248, U+2260, U+2264-2265, U+25A0-25A1, U+25B2-25B3, U+25B6-25B7, U+25BC-25BD, U+25C0-25C1, U+25CF;
+}
+
+/* Overpass pulls the middle dot into the following space; take that one glyph from a system font. */
+@font-face {
+  font-family: 'Overpass';
+  font-style: normal;
+  font-weight: 100 900;
+  src: local('Roboto'), local('Arial'), local('Liberation Sans'), local('DejaVu Sans');
+  unicode-range: U+00B7;
+}
+
+:root {
+  /* brand and signage colours (the same in both themes) */
+  --orange: #F26B21;
+  --orange-deep: #D9560F;
+  --sign-blue: #0B4EA2;
+  --sign-blue-deep: #083B7C;
+  --sign-red: #D0271D;
+  --sign-yellow: #F7B500;
+  --sign-green: #1E8E4E;
+  --asphalt: #3B4352;
+
+  /* surfaces */
+  --paper: #F8F5EE;
+  --surface: #FFFFFF;
+  --surface-2: #F1EDE4;
+  --surface-3: #E8E3D8;
+  --line: #E3DDD0;
+  --line-strong: #CFC8B8;
+
+  /* text */
+  --ink: #14213A;
+  --ink-2: #44506A;
+  --ink-3: #68728A;
+  --on-brand: #1A1306;
+  --on-blue: #FFFFFF;
+
+  /* roles */
+  --brand: var(--orange);
+  --brand-press: var(--orange-deep);
+  --brand-soft: #FDE9DB;
+  --brand-ink: #B4460A;
+  --blue: var(--sign-blue);
+  --blue-soft: #E2ECFA;
+  --blue-ink: #0B4EA2;
+  --red: var(--sign-red);
+  --red-soft: #FBE7E4;
+  --red-ink: #B01F16;
+  --yellow: var(--sign-yellow);
+  --yellow-soft: #FFF3CC;
+  --yellow-ink: #7A5600;
+  --green: var(--sign-green);
+  --green-soft: #E0F3E8;
+  --green-ink: #17703D;
+  --focus: #0B4EA2;
+  --scrim: rgba(13, 20, 34, 0.5);
+  --road: #3B4352;
+  --road-line: #FFFFFF;
+
+  /* shape */
+  --r-xs: 8px;
+  --r-sm: 12px;
+  --r-md: 16px;
+  --r-lg: 22px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* elevation */
+  --shadow-1: 0 1px 2px rgba(20, 33, 58, 0.06), 0 1px 1px rgba(20, 33, 58, 0.04);
+  --shadow-2: 0 2px 6px rgba(20, 33, 58, 0.07), 0 8px 24px rgba(20, 33, 58, 0.07);
+  --shadow-3: 0 12px 40px rgba(20, 33, 58, 0.18);
+
+  /* spacing (4 px grid) */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --gutter: 16px;
+  --col: 560px;
+
+  /* type */
+  --font: 'Overpass', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --fs-xs: 0.75rem;    /* 12 */
+  --fs-sm: 0.8125rem;  /* 13 */
+  --fs-md: 0.9375rem;  /* 15 */
+  --fs-body: 1.0625rem;/* 17 */
+  --fs-lg: 1.1875rem;  /* 19 */
+  --fs-xl: 1.4375rem;  /* 23 */
+  --fs-2xl: 1.75rem;   /* 28 */
+  --fs-3xl: 2.25rem;   /* 36 */
+
+  /* motion */
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --fast: 120ms;
+  --med: 220ms;
+  --slow: 420ms;
+
+  /* layout, set by app.js */
+  --dock-h: 0px;
+  --bar-h: 56px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  --paper: #0C1220;
+  --surface: #151D2E;
+  --surface-2: #1B2538;
+  --surface-3: #243049;
+  --line: #263249;
+  --line-strong: #35435E;
+
+  --ink: #EEF2F9;
+  --ink-2: #B7C1D3;
+  --ink-3: #8C98AE;
+  --on-brand: #1A1306;
+
+  --brand: #F57A35;
+  --brand-press: #FF8B4A;
+  --brand-soft: #3A2315;
+  --brand-ink: #FFA46E;
+  --blue: #2F72CC;
+  --blue-soft: #172B4D;
+  --blue-ink: #8DB8F5;
+  --red: #E5483D;
+  --red-soft: #3D1C1B;
+  --red-ink: #FF9A91;
+  --yellow: #F7B500;
+  --yellow-soft: #3A2F0E;
+  --yellow-ink: #FFD257;
+  --green: #2DA862;
+  --green-soft: #143324;
+  --green-ink: #6FDB9D;
+  --focus: #8DB8F5;
+  --scrim: rgba(3, 6, 12, 0.66);
+  --road: #46516A;
+  --road-line: #DDE4F0;
+
+  --shadow-1: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-2: 0 2px 6px rgba(0, 0, 0, 0.3), 0 8px 24px rgba(0, 0, 0, 0.28);
+  --shadow-3: 0 12px 40px rgba(0, 0, 0, 0.55);
+
+  color-scheme: dark;
+}

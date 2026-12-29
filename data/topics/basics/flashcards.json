@@ -1,0 +1,475 @@
+[
+  {
+    "id": "basics-f001",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Who counts as a driver in Dutch traffic law?",
+    "back": "Every road user except a pedestrian: also cyclists, horse riders, tram drivers and people leading cattle.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-f002",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Is a horse rider a driver?",
+    "back": "Yes. A horse is not a vehicle, but the rider is a driver.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-f003",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Someone pushes a moped. Which rules apply?",
+    "back": "The rules for pedestrians.",
+    "tags": [
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "basics-f004",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Is a tram a motor vehicle?",
+    "back": "No. It is a vehicle, but motor vehicles do not travel on rails.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-f005",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Is a moped a motor vehicle?",
+    "back": "No. A motor vehicle excludes mopeds, pedal-assisted bicycles and invalid carriages.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-f006",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Name the six kinds of vehicle.",
+    "back": "Bicycles, mopeds, invalid carriages, motor vehicles, trams and wagons.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-f007",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "Road user or driver: which word includes pedestrians?",
+    "back": "Road user. Driver leaves pedestrians out.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-f008",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "An invalid carriage is on the pavement. Which rules?",
+    "back": "The rules for pedestrians.",
+    "tags": [
+      "invalid-carriage"
+    ]
+  },
+  {
+    "id": "basics-f009",
+    "topic": "basics",
+    "lesson": "basics-l01",
+    "front": "What is the maximum width of an invalid carriage?",
+    "back": "1.10 metres.",
+    "tags": [
+      "number"
+    ]
+  },
+  {
+    "id": "basics-f010",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "Blue number plate on a small scooter: what is it?",
+    "back": "A light moped (snorfiets), built for at most 25 km/h.",
+    "tags": [
+      "light-moped"
+    ]
+  },
+  {
+    "id": "basics-f011",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "What is a speed pedelec in law?",
+    "back": "A moped: yellow plate, helmet, built for up to 45 km/h.",
+    "tags": [
+      "speed-pedelec"
+    ]
+  },
+  {
+    "id": "basics-f012",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "Where does a microcar (brommobiel) drive?",
+    "back": "On the carriageway. The rules for motor vehicles apply to it.",
+    "tags": [
+      "microcar"
+    ]
+  },
+  {
+    "id": "basics-f013",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "Moped speed limit on a cycle/moped path inside a built-up area?",
+    "back": "30 km/h. Outside a built-up area 40 km/h.",
+    "tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "basics-f014",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "Moped speed limit on the carriageway?",
+    "back": "45 km/h, inside and outside built-up areas.",
+    "tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "basics-f015",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "Since when must light moped riders wear a helmet?",
+    "back": "Since 1 January 2023.",
+    "tags": [
+      "helmet"
+    ]
+  },
+  {
+    "id": "basics-f016",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "May riders of light mopeds ride two side by side?",
+    "back": "No. Cyclists may, light moped riders may not.",
+    "tags": [
+      "light-moped"
+    ]
+  },
+  {
+    "id": "basics-f017",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "Mandatory cycle path G11: do mopeds with yellow plates belong there?",
+    "back": "No. It is for cyclists and light mopeds.",
+    "sign": "G11",
+    "tags": [
+      "cycle-path"
+    ]
+  },
+  {
+    "id": "basics-f018",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "When may a light moped with a petrol engine use an optional cycle path?",
+    "back": "Only with the engine switched off.",
+    "sign": "G13",
+    "tags": [
+      "light-moped"
+    ]
+  },
+  {
+    "id": "basics-f019",
+    "topic": "basics",
+    "lesson": "basics-l02",
+    "front": "Speed limit for an invalid carriage with an engine on the pavement?",
+    "back": "6 km/h.",
+    "tags": [
+      "number"
+    ]
+  },
+  {
+    "id": "basics-f020",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "front": "Cycle lane or cycle path: which is part of the carriageway?",
+    "back": "The cycle lane. A cycle path is separate.",
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "basics-f021",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "front": "May a car drive on a cycle lane with a broken line?",
+    "back": "Yes if needed, without hindering cyclists. Never stop or wait there.",
+    "tags": [
+      "cycle-lane"
+    ]
+  },
+  {
+    "id": "basics-f022",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "front": "May a car drive on a cycle lane with a continuous line?",
+    "back": "No.",
+    "tags": [
+      "cycle-lane"
+    ]
+  },
+  {
+    "id": "basics-f023",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "front": "BUS or LIJNBUS: which lane may a coach use?",
+    "back": "BUS only. LIJNBUS is for scheduled buses and trams.",
+    "tags": [
+      "bus-lane"
+    ]
+  },
+  {
+    "id": "basics-f024",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "front": "When may you use the hard shoulder?",
+    "back": "Only in an emergency, or when it is open as a rush-hour lane.",
+    "tags": [
+      "hard-shoulder"
+    ]
+  },
+  {
+    "id": "basics-f025",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "front": "No pavement or footpath. Where does a pedestrian walk first?",
+    "back": "On the cycle path or cycle/moped path. Only then the verge or road edge.",
+    "tags": [
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "basics-f026",
+    "topic": "basics",
+    "lesson": "basics-l03",
+    "front": "No bridle path. Where does a horse rider go?",
+    "back": "In the verge or on the carriageway.",
+    "tags": [
+      "horse-rider"
+    ]
+  },
+  {
+    "id": "basics-f027",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "front": "Where is your normal place on the road?",
+    "back": "As far to the right as possible, in town too.",
+    "tags": [
+      "keep-right"
+    ]
+  },
+  {
+    "id": "basics-f028",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "front": "When may you overtake traffic on the right in a queue?",
+    "back": "When traffic queues on a carriageway with several lanes in your direction.",
+    "tags": [
+      "queue"
+    ]
+  },
+  {
+    "id": "basics-f029",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "front": "Who gives way when zip merging?",
+    "back": "The driver changing lanes. Zipping is courtesy, not a right.",
+    "tags": [
+      "merging"
+    ]
+  },
+  {
+    "id": "basics-f030",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "front": "Green light, but the junction is full. What do you do?",
+    "back": "Wait before the junction. Never block it.",
+    "tags": [
+      "junction"
+    ]
+  },
+  {
+    "id": "basics-f031",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "front": "A double line, one broken and one continuous. When may you cross?",
+    "back": "Only when the broken line is on your side.",
+    "tags": [
+      "markings"
+    ]
+  },
+  {
+    "id": "basics-f032",
+    "topic": "basics",
+    "lesson": "basics-l04",
+    "front": "Are arrows in pre-sorting lanes advice or obligation?",
+    "back": "Obligation: at the junction follow the arrow of your lane.",
+    "tags": [
+      "lane-arrows"
+    ]
+  },
+  {
+    "id": "basics-f033",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "front": "Position before turning left on a one-way road?",
+    "back": "As far left as possible.",
+    "tags": [
+      "turning"
+    ]
+  },
+  {
+    "id": "basics-f034",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "front": "Position before turning left on a two-way road?",
+    "back": "Close to the middle of the road.",
+    "tags": [
+      "turning"
+    ]
+  },
+  {
+    "id": "basics-f035",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "front": "Must you signal when leaving a roundabout?",
+    "back": "Yes, signal right.",
+    "tags": [
+      "roundabout"
+    ]
+  },
+  {
+    "id": "basics-f036",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "front": "May you pass on the right on a roundabout with two lanes?",
+    "back": "Yes.",
+    "tags": [
+      "roundabout"
+    ]
+  },
+  {
+    "id": "basics-f037",
+    "topic": "basics",
+    "lesson": "basics-l05",
+    "front": "What do you do before entering a turbo roundabout?",
+    "back": "Choose the right lane and stay in it.",
+    "tags": [
+      "roundabout"
+    ]
+  },
+  {
+    "id": "basics-f038",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "front": "Officer, lights, signs, rules: what is the order?",
+    "back": "Instructions first, then traffic lights over priority signs, then signs over general rules.",
+    "tags": [
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "basics-f039",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "front": "White and yellow road markings conflict at road works. Which count?",
+    "back": "The temporary ones, usually yellow.",
+    "tags": [
+      "temporary"
+    ]
+  },
+  {
+    "id": "basics-f040",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "front": "Traffic lights flash amber. What decides priority?",
+    "back": "Signs and markings, or else the general rules.",
+    "tags": [
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "basics-f041",
+    "topic": "basics",
+    "lesson": "basics-l06",
+    "front": "Must pedestrians obey a traffic controller?",
+    "back": "Yes. Instructions apply to all road users.",
+    "tags": [
+      "instructions"
+    ]
+  },
+  {
+    "id": "basics-f042",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "front": "Maximum speed in an erf (home zone)?",
+    "back": "15 km/h.",
+    "sign": "G5",
+    "tags": [
+      "erf"
+    ]
+  },
+  {
+    "id": "basics-f043",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "front": "Where may you park in an erf?",
+    "back": "Only in marked parking places.",
+    "tags": [
+      "erf"
+    ]
+  },
+  {
+    "id": "basics-f044",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "front": "Minimum design speed to use a motorway: more than ... km/h?",
+    "back": "More than 60 km/h. For an expressway it is more than 50 km/h.",
+    "tags": [
+      "motorway"
+    ]
+  },
+  {
+    "id": "basics-f045",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "front": "Flags of a military column: first and last vehicle?",
+    "back": "First: blue flag. Last: green flag.",
+    "tags": [
+      "military"
+    ]
+  },
+  {
+    "id": "basics-f046",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "front": "May you cross between cars of a funeral procession?",
+    "back": "No. Never cut across it.",
+    "tags": [
+      "procession"
+    ]
+  },
+  {
+    "id": "basics-f047",
+    "topic": "basics",
+    "lesson": "basics-l07",
+    "front": "Where may a march or procession of walkers go?",
+    "back": "They may use the carriageway.",
+    "tags": [
+      "procession"
+    ]
+  }
+]

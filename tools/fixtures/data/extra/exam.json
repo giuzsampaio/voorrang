@@ -1,0 +1,26 @@
+{
+  "questions": 50,
+  "minutes": 30,
+  "pass": 44,
+  "blueprint": {
+    "basics": 5,
+    "priority": 9,
+    "signs": 8,
+    "speed": 6,
+    "parking": 5,
+    "hazards": 8,
+    "vehicle": 5,
+    "law": 4
+  },
+  "typeMix": {
+    "yesno": 12,
+    "single": 26,
+    "multi": 4,
+    "number": 4,
+    "scene": 4
+  },
+  "notes": [
+    "Fixture note."
+  ],
+  "sources": []
+}

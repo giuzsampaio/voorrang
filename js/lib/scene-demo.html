@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voorrang scene demo</title>
+<link rel="icon" href="data:,">
+<style>
+  body { margin: 0; padding: 12px; background: #0f1720; color: #e8edf3; font: 14px/1.4 system-ui, sans-serif; }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+  section { min-width: 0; max-width: 420px; }
+  h2 { font-size: 13px; margin: 0 0 4px; }
+  .buttons { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  button { min-height: 36px; padding: 0 12px; border-radius: 8px; border: 0; font-weight: 700; }
+  pre { font-size: 11px; overflow: auto; }
+  .problems { color: #ffb4a9; }
+  .readout { min-height: 1.4em; margin: 4px 0; }
+  body.grid { padding: 6px; }
+  body.grid main { gap: 6px; }
+  body.grid h2 { font-size: 12px; margin: 0; }
+</style>
+</head>
+<body>
+<main></main>
+<script type="module" src="scene-demo.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+[
+  {
+    "nl": "uitgezonderd",
+    "en": "except",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "voorrang",
+    "en": "priority",
+    "where": "signs"
+  },
+  {
+    "nl": "doodlopend",
+    "en": "no through road",
+    "where": "signs"
+  }
+]

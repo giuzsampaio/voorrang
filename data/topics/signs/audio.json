@@ -1,0 +1,690 @@
+{
+  "topic": "signs",
+  "episodes": [
+    {
+      "id": "signs-a01",
+      "kind": "briefing",
+      "title": "Reading the Dutch road",
+      "summary": "Annie explains signs, lines, lights and officers, and where people trip.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Welcome to signs, markings and signals. This is the topic where people who have driven for years lose silly points."
+        },
+        {
+          "v": "B",
+          "text": "I have driven for a long time. A sign is a sign, isn't it?"
+        },
+        {
+          "v": "A",
+          "text": "A sign is a sentence. Most people read only the picture and skip the grammar. The grammar is shape, colour and the little plate underneath."
+        },
+        {
+          "v": "B",
+          "text": "Start with the shapes then."
+        },
+        {
+          "v": "A",
+          "text": "A round sign with a red ring is a ban. Something may not happen, or a road is closed to someone. A round blue sign is an order. You must do what it shows. A triangle that points up is a warning. A blue rectangle gives information."
+        },
+        {
+          "v": "B",
+          "text": "And a triangle that points down?"
+        },
+        {
+          "v": "A",
+          "text": "That one is the exception. It means give way. It does not only warn you, it gives you a duty. So does the eight sided red stop sign, where you must come to a full stop behind the line and then give way."
+        },
+        {
+          "v": "B",
+          "text": "What about the blue signs with red lines?"
+        },
+        {
+          "v": "A",
+          "text": "Good catch. No parking and no stopping signs are blue inside, but they have a red ring, so they are bans. Do not let the blue fool you. And a blue square with a number is only an advisory speed. A number in a red ring is a limit."
+        },
+        {
+          "v": "B",
+          "text": "Now the little plates."
+        },
+        {
+          "v": "A",
+          "text": "A plate with only a symbol means the sign is meant only for that group. A plate with the Dutch word for except, uitgezonderd, means the sign is not meant for them. Except bicycles, except destination traffic, except permit holders. One word turns the answer around."
+        },
+        {
+          "v": "B",
+          "text": "Destination traffic. So if I live nearby I can cut through?"
+        },
+        {
+          "v": "A",
+          "text": "No. It is for people whose destination is on that closed stretch, not for short cuts. And days and hours on a plate matter too. Monday to Friday, seven to nine means that on Saturday the sign may not apply at all."
+        },
+        {
+          "v": "B",
+          "text": "I have seen a sign with the word zone on it."
+        },
+        {
+          "v": "A",
+          "text": "A zone sign works for the whole area until you pass the sign that ends the zone. You can turn left and right ten times and the limit stays."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "A",
+          "text": "Now closed roads, the favourite trap. A white disc with an empty red ring closes the road in both directions to vehicles. A red disc with a white bar means no entry from your side. Traffic can still come towards you."
+        },
+        {
+          "v": "B",
+          "text": "Because it is a one way street."
+        },
+        {
+          "v": "A",
+          "text": "Exactly. And a bicycle is a vehicle, so a closed road also stops cyclists unless a plate says otherwise. If they get off and push, they are pedestrians."
+        },
+        {
+          "v": "B",
+          "text": "And a sign with a car in a red ring?"
+        },
+        {
+          "v": "A",
+          "text": "That bans motor vehicles with more than two wheels. A motorcycle may still pass. A sign showing both a motorcycle and a car bans all motor vehicles. And now the surprise. In Dutch law a moped is not a motor vehicle. So a moped may pass a ban on motor vehicles."
+        },
+        {
+          "v": "B",
+          "text": "That would never have occurred to me."
+        },
+        {
+          "v": "A",
+          "text": "A lorry is a goods vehicle over 3500 kilograms. A delivery van at or below that weight is not a lorry. And length limits count the whole combination, so your car and caravan together."
+        },
+        {
+          "v": "B",
+          "text": "Overtaking next."
+        },
+        {
+          "v": "A",
+          "text": "Two cars side by side in a red ring means motor vehicles may not overtake each other. You may still pass cyclists and mopeds, because they are not motor vehicles. A red lorry beside a black car means only lorries are banned from overtaking."
+        },
+        {
+          "v": "B",
+          "text": "And the two arrows at narrow places?"
+        },
+        {
+          "v": "A",
+          "text": "Round with a red ring means you wait for oncoming traffic. A blue square means oncoming traffic waits for you. Red ring, you wait."
+        },
+        {
+          "v": "B",
+          "text": "Parking and stopping."
+        },
+        {
+          "v": "A",
+          "text": "One red stripe means no parking. A red cross means no stopping. Letting somebody get out straight away, or unloading goods straight away, is stopping and not parking. Waiting for a friend is parking, even with you behind the wheel."
+        },
+        {
+          "v": "B",
+          "text": "And if the traffic just stops?"
+        },
+        {
+          "v": "A",
+          "text": "Standing still because traffic makes you is not stopping in this sense. A red light next to a no stopping sign is fine."
+        },
+        {
+          "v": "B",
+          "text": "What about the blue zone?"
+        },
+        {
+          "v": "A",
+          "text": "In a parking disc zone you may park only in marked places or at a blue line. Set your arrival time on the disc. You may round it up to the next half hour or hour, so ten past ten becomes half past ten."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "B",
+          "text": "Road markings. Lines on the ground."
+        },
+        {
+          "v": "A",
+          "text": "A continuous line may not be crossed. But if you have a broken line on your side of it, you may cross from your side. You may also cross to reach a hard shoulder or an emergency bay beside your lane."
+        },
+        {
+          "v": "B",
+          "text": "Yellow lines at the kerb?"
+        },
+        {
+          "v": "A",
+          "text": "Continuous yellow means no stopping at all. Broken yellow means no parking, but a short stop is fine. Shark's teeth, the white triangles across your lane, mean give way. A stop line is where you stop."
+        },
+        {
+          "v": "B",
+          "text": "And striped areas?"
+        },
+        {
+          "v": "A",
+          "text": "Keep off them. In lanes with arrows, follow your arrow at the junction, even if you chose the wrong lane. Drive on and find your way back later."
+        },
+        {
+          "v": "B",
+          "text": "Bus lanes."
+        },
+        {
+          "v": "A",
+          "text": "The word bus lets in scheduled buses, coaches and trams. The longer Dutch word for line bus lets in only scheduled buses and trams. Not you, either way. And a cycle lane with a continuous line is not for your car."
+        },
+        {
+          "v": "B",
+          "text": "Now the lights."
+        },
+        {
+          "v": "A",
+          "text": "Green, go. Red, stop. Amber also means stop, unless you are so close that you cannot stop safely. An arrow in a light counts only for that direction. A flashing amber light means danger, take care, and then signs and markings decide who goes first."
+        },
+        {
+          "v": "B",
+          "text": "And above the motorway lanes?"
+        },
+        {
+          "v": "A",
+          "text": "A green arrow means the lane is open. A white arrow warns you to move over because a red cross is coming. A red cross means you may not use that lane, however empty it looks. White bars and dots on a small light are for trams and scheduled buses."
+        },
+        {
+          "v": "B",
+          "text": "And officers?"
+        },
+        {
+          "v": "A",
+          "text": "Officers beat everything. A raised arm means stop. Arms stretched out sideways stop traffic in front of and behind the officer. A flat hand moving up and down means slow down. A green light means nothing if an officer tells you to stop."
+        },
+        {
+          "v": "B",
+          "text": "So the order is officer, lights, signs, then the general rules."
+        },
+        {
+          "v": "A",
+          "text": "That is the whole ladder. Climb it from the top, every time."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "B",
+          "text": "What about motorway and home zone signs?"
+        },
+        {
+          "v": "A",
+          "text": "On a motorway, only vehicles that can go faster than 60 kilometres per hour may enter. On a main highway, faster than 50. In a home zone with the house and child sign, you drive at most 15 kilometres per hour, and you park only in a marked space. A blue place name sign means 50 in town, without any number."
+        },
+        {
+          "v": "B",
+          "text": "Anything on warnings?"
+        },
+        {
+          "v": "A",
+          "text": "A warning rarely gives you priority. A dangerous junction warning still means give way to the right. A thick line with a thin one is different: it gives you priority. And at level crossings, the steam engine means no barriers, the fence means barriers, and a double cross means more than one track."
+        },
+        {
+          "v": "B",
+          "text": "I suppose you want me to remember all this."
+        },
+        {
+          "v": "A",
+          "text": "I want you to remember the order of reading. Shape, colour, symbol, plate. Then ask who it is for and where it ends. Do that and Sjoerd himself cannot confuse you."
+        }
+      ]
+    },
+    {
+      "id": "signs-a02",
+      "kind": "recall",
+      "title": "Signs rapid recall",
+      "summary": "Twenty-eight quick questions with pauses to answer aloud.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Rapid recall on signs, markings and signals. I ask, you answer out loud in the pause, then I give the answer and the reason. No peeking, because there is nothing to peek at."
+        },
+        {
+          "v": "B",
+          "text": "Ready when you are, Annie. I will answer before you finish your sentence."
+        },
+        {
+          "v": "A",
+          "text": "You will not. Sit up and listen carefully to every small word."
+        },
+        {
+          "v": "A",
+          "text": "Question 1. A white disc with an empty red ring. Who may drive past it?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: No vehicle may, in either direction."
+        },
+        {
+          "v": "A",
+          "text": "The empty ring closes the road both ways. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 2. A red disc with a white bar. May traffic come out towards you?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Yes."
+        },
+        {
+          "v": "A",
+          "text": "It only bans entry from your side. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 3. A sign for all motor vehicles. May a moped pass?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Yes."
+        },
+        {
+          "v": "A",
+          "text": "A moped is not a motor vehicle in Dutch law. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 4. A car in a red ring. May a motorcycle without a sidecar pass?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Yes."
+        },
+        {
+          "v": "A",
+          "text": "The ban is for motor vehicles with more than two wheels. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 5. From what mass is a goods vehicle a lorry?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: More than 3500 kilograms."
+        },
+        {
+          "v": "A",
+          "text": "Vans at or below that are not lorries. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 6. A length limit and you tow a caravan. What counts?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: The whole combination."
+        },
+        {
+          "v": "A",
+          "text": "Car, caravan and load are measured together. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 7. A plate says except destination traffic. May you use the road as a short cut?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: No."
+        },
+        {
+          "v": "A",
+          "text": "Your destination is not on that road. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 8. A sign with the word zone. When does it stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: At the end of zone sign."
+        },
+        {
+          "v": "A",
+          "text": "Turning a corner does not end it. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 9. A blue square with a speed. Limit or advice?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Advice."
+        },
+        {
+          "v": "A",
+          "text": "A legal limit has a red ring. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 10. Two cars in a red ring. May you pass a cyclist?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Yes."
+        },
+        {
+          "v": "A",
+          "text": "The ban is between motor vehicles. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 11. A red lorry and a black car in a red ring. May you, in your car, overtake?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Yes."
+        },
+        {
+          "v": "A",
+          "text": "Only lorries are banned. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 12. Two arrows in a round sign with a red ring. Who waits?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: You wait."
+        },
+        {
+          "v": "A",
+          "text": "The red ring means give way to oncoming traffic. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 13. Does a no U turn sign ban a left turn?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: No."
+        },
+        {
+          "v": "A",
+          "text": "It only bans turning round. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 14. One red stripe on blue. May you let a passenger out?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Yes."
+        },
+        {
+          "v": "A",
+          "text": "That is stopping, not parking. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 15. A red cross on blue. May you stop to unload?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: No."
+        },
+        {
+          "v": "A",
+          "text": "No stopping means no stopping at all. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 16. You arrive at ten past ten in a disc zone. What may the disc show?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Half past ten."
+        },
+        {
+          "v": "A",
+          "text": "You may round up to the next half hour. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 17. A continuous yellow line at the kerb. What is banned?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Stopping."
+        },
+        {
+          "v": "A",
+          "text": "Even a short stop is not allowed. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 18. A broken yellow line at the kerb. May you stop briefly?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Yes."
+        },
+        {
+          "v": "A",
+          "text": "Only parking is banned. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 19. A continuous line with a broken line on your side. May you cross?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Yes."
+        },
+        {
+          "v": "A",
+          "text": "The broken line on your side allows it. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 20. White triangles across your lane. What must you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Give way."
+        },
+        {
+          "v": "A",
+          "text": "These are shark's teeth. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 21. Amber light and you can stop safely. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Stop."
+        },
+        {
+          "v": "A",
+          "text": "Amber means stop. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 22. Flashing amber lights. What decides priority?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Signs and road markings."
+        },
+        {
+          "v": "A",
+          "text": "The lights only warn you. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 23. A red cross above your lane. What now?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Leave that lane."
+        },
+        {
+          "v": "A",
+          "text": "It must not be used. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 24. A police officer raises an arm while your light is green. Go or stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: Stop."
+        },
+        {
+          "v": "A",
+          "text": "Officers overrule the lights. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 25. The speed limit in a home zone?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: 15 kilometres per hour."
+        },
+        {
+          "v": "A",
+          "text": "Pedestrians may use the whole road. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 26. A warning triangle with a steam engine. Are there barriers?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: No."
+        },
+        {
+          "v": "A",
+          "text": "The fence symbol is the one with barriers. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 27. A warning for a dangerous junction. Do you have priority?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: No."
+        },
+        {
+          "v": "A",
+          "text": "Give way to the right as usual. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 28. A bus stop without markings. How far does the stopping ban reach?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The answer is: 12 metres."
+        },
+        {
+          "v": "A",
+          "text": "Stopping for passengers is still allowed. Keep that in your head."
+        },
+        {
+          "v": "A",
+          "text": "That is the round. If you missed any, play it again tomorrow. Wrong answers are cheap today and very expensive at the exam desk."
+        },
+        {
+          "v": "B",
+          "text": "So the appeltaart is still in play."
+        },
+        {
+          "v": "A",
+          "text": "The appeltaart is always in play."
+        }
+      ]
+    }
+  ]
+}

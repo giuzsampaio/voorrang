@@ -1,0 +1,1665 @@
+[
+  {
+    "id": "trap-q001",
+    "topic": "signs",
+    "lesson": "strategy-l01",
+    "type": "yesno",
+    "prompt": "The traffic light changes to amber. You can still stop safely before the stop line. May you drive on?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {
+            "light": "amber",
+            "stopLine": true
+          },
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          }
+        ],
+        "alt": "Crossroads with a stop line. Your light (south) is amber. You (car A) come from the south, still far enough to stop safely, and want to go straight on."
+      }
+    },
+    "answer": false,
+    "explanation": "Amber means stop. You may only drive on when you are already so close that you cannot stop safely any more. Many drivers treat amber as 'still allowed'; the law treats it as 'stop if you can'.",
+    "rule": "RVV 1990 art. 68",
+    "trap": "may-vs-must",
+    "trapNote": "Amber sounds like permission to hurry, but it is a duty to stop unless stopping safely is impossible.",
+    "difficulty": 2,
+    "tags": [
+      "traffic-lights",
+      "amber"
+    ]
+  },
+  {
+    "id": "trap-q002",
+    "topic": "vehicle",
+    "lesson": "strategy-l06",
+    "type": "single",
+    "prompt": "What does the law say about your rear fog lamp now?",
+    "context": "It is daytime with thick fog. You can see about 40 metres ahead.",
+    "options": [
+      "You are allowed to switch it on",
+      "You are obliged to switch it on",
+      "You may only use it outside built-up areas"
+    ],
+    "answer": 0,
+    "explanation": "The rear fog lamp may be used only when fog or snowfall cuts visibility to less than 50 metres. That is a permission, not a duty: the duty is dipped headlights or front fog lamps when visibility is seriously reduced. In fog like this it is wise to use it, and the rule is the same inside and outside built-up areas.",
+    "rule": "RVV 1990 art. 32, 34",
+    "trap": "may-vs-must",
+    "trapNote": "The rule says 'may only', so the sensible-sounding 'obliged' is wrong.",
+    "difficulty": 3,
+    "tags": [
+      "fog",
+      "lights",
+      "rear-fog-lamp"
+    ]
+  },
+  {
+    "id": "trap-q003",
+    "topic": "signs",
+    "lesson": "strategy-l01",
+    "type": "single",
+    "prompt": "What does this sign tell you?",
+    "context": "You pass a square blue sign with the number 60 in white.",
+    "options": [
+      "You are advised not to drive faster than 60 km/h",
+      "You must not drive faster than 60 km/h",
+      "You must drive at least 60 km/h"
+    ],
+    "answer": 0,
+    "explanation": "A square blue sign with a number is an advisory speed (sign A4): advice, not a duty. A speed limit is round with a red edge (sign A1). The Dutch sign list has no minimum-speed sign, so the third option is a memory from abroad.",
+    "rule": "RVV 1990 Appendix 1, sign A4",
+    "trap": "may-vs-must",
+    "trapNote": "A number on a sign feels like a limit, but the square blue shape makes it advice.",
+    "difficulty": 2,
+    "tags": [
+      "advisory-speed",
+      "sign-shape"
+    ]
+  },
+  {
+    "id": "trap-q004",
+    "topic": "vehicle",
+    "lesson": "strategy-l01",
+    "type": "multi",
+    "prompt": "Which of these are you obliged to do, not just allowed to do? Choose all that apply.",
+    "options": [
+      "Signal before you pull away from the kerb",
+      "Switch on daytime running lights by day",
+      "Overtake a tram on the right",
+      "Drive with your headlights on at night",
+      "Sound your horn before you overtake"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "explanation": "Signalling before you pull away and driving with headlights at night are duties. Daytime running lights and overtaking a tram on the right are only allowed. Sounding your horn before overtaking is not even allowed: the horn is only for warning of danger.",
+    "rule": "RVV 1990 art. 11, 28, 32, 41, 55",
+    "trap": "may-vs-must",
+    "trapNote": "The list mixes duties, permissions and one ban; only the duties are asked for.",
+    "difficulty": 3,
+    "tags": [
+      "signalling",
+      "lights",
+      "horn"
+    ]
+  },
+  {
+    "id": "trap-q005",
+    "topic": "parking",
+    "lesson": "strategy-l03",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "You stop next to this sign and stay behind the wheel with the engine running, while you wait for a friend who is still indoors.",
+    "media": {
+      "sign": "E1"
+    },
+    "answer": false,
+    "explanation": "Waiting for someone is parking, even if you stay in the car with the engine running. Only standing still for the time needed to let passengers get in or out at once, or to load or unload at once, is not parking. So at a no-parking sign you may drop your friend off, but you may not wait for them.",
+    "rule": "RVV 1990 art. 1, sign E1",
+    "trap": "stop-vs-park",
+    "trapNote": "Staying behind the wheel does not turn waiting into a short stop: waiting is parking.",
+    "difficulty": 2,
+    "tags": [
+      "no-parking",
+      "definition"
+    ]
+  },
+  {
+    "id": "trap-q006",
+    "topic": "parking",
+    "type": "single",
+    "prompt": "What may you still do next to this sign?",
+    "media": {
+      "sign": "E2"
+    },
+    "options": [
+      "Stand still only when traffic forces you to, for example in a queue",
+      "Stop for a moment to let a passenger get out",
+      "Stop to unload a heavy parcel straight away"
+    ],
+    "answer": 0,
+    "explanation": "The red cross (E2) bans stopping, so also the short stops that a no-parking sign (E1) still allows. Standing still because traffic forces you, such as in a queue or at a red light, is not stopping in this sense and is never an offence.",
+    "rule": "RVV 1990 art. 62, sign E2",
+    "trap": "stop-vs-park",
+    "trapNote": "Letting someone out is allowed at E1 but not at E2; only a forced halt in traffic is left.",
+    "difficulty": 2,
+    "tags": [
+      "no-stopping",
+      "queue"
+    ]
+  },
+  {
+    "id": "trap-q007",
+    "topic": "parking",
+    "type": "multi",
+    "prompt": "Where is it forbidden even to stop for a moment to let a passenger out? Choose all that apply.",
+    "options": [
+      "On a cycle lane",
+      "Within 5 metres of a pedestrian crossing",
+      "Alongside a broken yellow line",
+      "In front of the entrance to a driveway",
+      "In a tunnel"
+    ],
+    "answer": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Stopping is forbidden on a cycle lane, on or within 5 metres of a pedestrian crossing, and in a tunnel. A broken yellow line and a driveway entrance only ban parking, so a quick stop to let someone out is allowed there. A continuous yellow line would ban stopping too.",
+    "rule": "RVV 1990 art. 23, 24",
+    "trap": "stop-vs-park",
+    "trapNote": "Two of the places are only parking bans; the question asks for stopping bans.",
+    "difficulty": 3,
+    "tags": [
+      "stopping-ban",
+      "yellow-line",
+      "cycle-lane"
+    ]
+  },
+  {
+    "id": "trap-q008",
+    "topic": "parking",
+    "type": "yesno",
+    "prompt": "May you stop here for a moment to let your passenger get out?",
+    "context": "You are at a bus stop with block markings on the road. No bus is at the stop or coming.",
+    "answer": true,
+    "explanation": "Stopping at a bus stop is forbidden, but the rule has its own exception: letting passengers get in or out at once is allowed. Loading goods, waiting or parking there is not. And you may never hinder a bus.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "stop-vs-park",
+    "trapNote": "A bus stop feels like a total ban, but the ban does not cover letting a passenger in or out at once.",
+    "difficulty": 3,
+    "tags": [
+      "bus-stop",
+      "exception"
+    ]
+  },
+  {
+    "id": "trap-q009",
+    "topic": "speed",
+    "lesson": "strategy-l03",
+    "type": "yesno",
+    "prompt": "May you overtake the tractor?",
+    "context": "You have just passed this sign. You catch up with a tractor that drives 25 km/h. The road ahead is clear.",
+    "media": {
+      "sign": "F1"
+    },
+    "answer": false,
+    "explanation": "This sign forbids motor vehicles to overtake each other, and a tractor is a motor vehicle, however slow it is. You may still overtake cyclists and moped riders, because they are not motor vehicles, and you may pass parked vehicles.",
+    "rule": "RVV 1990 art. 1, sign F1",
+    "trap": "overtake-vs-pass",
+    "trapNote": "A slow tractor feels like an obstacle you may pass, but it is a moving motor vehicle, so the ban applies.",
+    "difficulty": 3,
+    "tags": [
+      "no-overtaking",
+      "tractor"
+    ]
+  },
+  {
+    "id": "trap-q010",
+    "topic": "speed",
+    "type": "multi",
+    "prompt": "When may you overtake a moving vehicle on its right-hand side? Choose all that apply.",
+    "options": [
+      "It is a tram",
+      "It has moved to the left and signals a left turn",
+      "Traffic is queuing and your lane moves faster",
+      "It drives slowly in the left lane of a quiet motorway",
+      "It is a lorry driving below the speed limit"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "The main rule is: overtake on the left. The law allows the right-hand side for a tram, for a driver who has taken position on the left and signals left, and in queues. A slow driver in the left lane of a quiet motorway is annoying, but overtaking on the right is still forbidden there.",
+    "rule": "RVV 1990 art. 11, 13",
+    "trap": "overtake-vs-pass",
+    "trapNote": "Being slow never makes it legal to overtake on the right; only the listed situations do.",
+    "difficulty": 3,
+    "tags": [
+      "overtaking-right",
+      "tram",
+      "queue"
+    ]
+  },
+  {
+    "id": "trap-q011",
+    "topic": "hazards",
+    "type": "single",
+    "prompt": "You want to drive past the van. What applies?",
+    "context": "A delivery van is parked at the kerb just before a zebra crossing. You cannot see the pavement behind it.",
+    "options": [
+      "You may pass it, slowly and ready to stop",
+      "You may not pass it: overtaking just before a zebra crossing is forbidden",
+      "You may pass it at normal speed as long as nobody is on the crossing"
+    ],
+    "answer": 0,
+    "explanation": "The law forbids overtaking just before a zebra crossing, and overtaking means going past a road user who is moving. A parked van is passed, not overtaken, so the ban does not apply. But the van hides anyone who is about to cross, so only walking pace with your foot over the brake is safe.",
+    "rule": "RVV 1990 art. 12, 49",
+    "trap": "overtake-vs-pass",
+    "trapNote": "Passing a parked vehicle is not overtaking, so the overtaking ban at the crossing does not apply.",
+    "difficulty": 3,
+    "tags": [
+      "zebra-crossing",
+      "parked-vehicle"
+    ]
+  },
+  {
+    "id": "trap-q012",
+    "topic": "hazards",
+    "type": "single",
+    "prompt": "What must you do?",
+    "context": "A tram has stopped at a tram stop without a platform. Passengers get off onto the road on your side.",
+    "options": [
+      "Give the passengers the chance to get on and off before you pass",
+      "Pass at walking pace while you sound your horn",
+      "Stay behind the tram until it drives off: passing a tram at a stop is forbidden"
+    ],
+    "answer": 0,
+    "explanation": "If you want to pass a stationary tram or bus on the side where passengers get in and out, you must give them the opportunity to do so. It is not a total ban: once nobody is getting on or off, you may pass carefully. The horn is only for danger.",
+    "rule": "RVV 1990 art. 52",
+    "trap": "overtake-vs-pass",
+    "trapNote": "Overtaking a moving tram on the right is simply allowed; passing a stopped tram has its own rule about passengers.",
+    "difficulty": 2,
+    "tags": [
+      "tram-stop",
+      "passengers"
+    ]
+  },
+  {
+    "id": "trap-q013",
+    "topic": "priority",
+    "type": "yesno",
+    "prompt": "Must you give her priority?",
+    "context": "At a junction without signs or markings, a woman on foot leads her horse by the reins. She comes from your right and wants to cross. You go straight on.",
+    "answer": true,
+    "explanation": "Drivers are all road users except pedestrians, and the law counts a person leading an animal as a road user of its own kind, not as a pedestrian. So she is a driver and priority to the right applies. It feels like a pedestrian because she walks, but only people who push a bicycle or moped, or move on skates, follow the pedestrian rules.",
+    "rule": "RVV 1990 art. 1, 15",
+    "trap": "driver-vs-road-user",
+    "trapNote": "She walks, but someone leading an animal is a driver, not a pedestrian.",
+    "difficulty": 3,
+    "tags": [
+      "equal-junction",
+      "animals",
+      "definition"
+    ]
+  },
+  {
+    "id": "trap-q014",
+    "topic": "signs",
+    "lesson": "strategy-l03",
+    "type": "yesno",
+    "prompt": "May he walk his moped past this sign, against the direction of traffic?",
+    "context": "A man has switched off the engine of his moped and pushes it along the street.",
+    "media": {
+      "sign": "C2"
+    },
+    "answer": true,
+    "explanation": "Someone who pushes a moped follows the rules for pedestrians. The no-entry sign is aimed at vehicles, riders and people leading animals, not at pedestrians. If he sat on the moped and rode it, the sign would stop him.",
+    "rule": "RVV 1990 art. 2, sign C2",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Pushing changes a moped rider into a pedestrian, so the vehicle ban no longer applies to him.",
+    "difficulty": 2,
+    "tags": [
+      "no-entry",
+      "moped",
+      "definition"
+    ]
+  },
+  {
+    "id": "trap-q015",
+    "topic": "basics",
+    "type": "single",
+    "prompt": "Where may this skater go?",
+    "context": "A young man on inline skates moves along a road that has a pavement, a cycle path and a carriageway.",
+    "options": [
+      "On the pavement or the cycle path",
+      "Only on the carriageway, like a cyclist",
+      "Only on the cycle path, never on the pavement"
+    ],
+    "answer": 0,
+    "explanation": "A person on skates is not on a vehicle and is not a driver: the pedestrian rules apply. The law lets people who move with such aids use the cycle path, the cycle/moped path, the pavement or the footpath. The carriageway is only for when there is none of these.",
+    "rule": "RVV 1990 art. 2, 4",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Skates are fast like a bicycle, but the skater is a pedestrian, not a driver.",
+    "difficulty": 3,
+    "tags": [
+      "skates",
+      "position",
+      "definition"
+    ]
+  },
+  {
+    "id": "trap-q016",
+    "topic": "priority",
+    "type": "pick",
+    "prompt": "Who goes first?",
+    "context": "Cyclist A turns right. There are no signs and there is no zebra crossing.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "bicycle",
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "E",
+            "walk": "N"
+          }
+        ],
+        "alt": "Crossroads without signs. Cyclist A comes from the south and turns right into the east road. Pedestrian B walks north along the same road and is crossing the east road. There is no zebra crossing."
+      }
+    },
+    "answer": "B",
+    "explanation": "A cyclist is a driver, and a driver who turns lets traffic going straight on along the same road pass first. That includes a pedestrian, with or without zebra stripes. A cyclist has no special right to squeeze past a walker.",
+    "rule": "RVV 1990 art. 1, 18",
+    "trap": "driver-vs-road-user",
+    "trapNote": "The turning duty binds every driver, cyclists too, and protects pedestrians too.",
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "cyclist",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "trap-q017",
+    "topic": "signs",
+    "lesson": "strategy-l01",
+    "type": "single",
+    "prompt": "What must you expect in this street?",
+    "context": "You drive through a one-way street. At its far end, facing the other way, stands this sign with a sub-plate: 'uitgezonderd' and a bicycle symbol.",
+    "media": {
+      "sign": "C2"
+    },
+    "options": [
+      "Cyclists may ride towards you",
+      "Nothing can come towards you",
+      "Cyclists may come towards you only on foot, pushing their bicycle"
+    ],
+    "answer": 0,
+    "explanation": "'Uitgezonderd' means 'except'. The no-entry sign does not apply to cyclists, so they may ride into the street against your direction. One-way for you does not mean one-way for everyone: keep to the right and expect bicycles head-on.",
+    "rule": "RVV 1990 art. 67, sign C2",
+    "trap": "exception-word",
+    "trapNote": "The sub-plate 'uitgezonderd' cancels the sign for the road users shown on it.",
+    "difficulty": 2,
+    "tags": [
+      "sub-plate",
+      "one-way",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "trap-q018",
+    "topic": "parking",
+    "lesson": "strategy-l02",
+    "type": "yesno",
+    "prompt": "It is Saturday, 11:00. May you park here?",
+    "context": "The plate under the sign reads: 'ma t/m vr 9.00 - 18.00 h'.",
+    "media": {
+      "sign": "E1"
+    },
+    "answer": true,
+    "explanation": "'Ma t/m vr' means Monday to Friday. The parking ban only counts on those days between 9:00 and 18:00, so on Saturday you may park here. Always read the days and hours on a sub-plate before you decide what the sign means.",
+    "rule": "RVV 1990 art. 67, sign E1",
+    "trap": "exception-word",
+    "trapNote": "The days and hours on the sub-plate limit the ban; outside them the sign does not count.",
+    "difficulty": 2,
+    "tags": [
+      "sub-plate",
+      "no-parking",
+      "dutch-words"
+    ]
+  },
+  {
+    "id": "trap-q019",
+    "topic": "hazards",
+    "type": "yesno",
+    "prompt": "Do your flashing hazard lights make a warning triangle legally unnecessary here?",
+    "context": "At night your car breaks down just past a bend outside a built-up area and blocks part of the lane. Your hazard warning lights work and are flashing.",
+    "answer": true,
+    "explanation": "A stationary car that others may not see in time must be marked with a warning triangle, unless it shows flashing hazard lights. So by law the triangle is not needed here. It is still wise to place one, about 30 metres back, because the bend hides your lights from approaching drivers.",
+    "rule": "RVV 1990 art. 58",
+    "trap": "exception-word",
+    "trapNote": "The duty has an 'unless': flashing hazard lights replace the triangle in law, though not in good sense.",
+    "difficulty": 3,
+    "tags": [
+      "breakdown",
+      "warning-triangle",
+      "hazard-lights"
+    ]
+  },
+  {
+    "id": "trap-q020",
+    "topic": "signs",
+    "lesson": "strategy-l02",
+    "type": "single",
+    "prompt": "May you cross these lines to overtake?",
+    "context": "Between your lane and the lane for oncoming traffic are two lines: a broken line on your side and a continuous line on the other side.",
+    "options": [
+      "Yes, because the broken line is on your side",
+      "No, a continuous line may never be crossed",
+      "Only to overtake cyclists and moped riders"
+    ],
+    "answer": 0,
+    "explanation": "You may not cross a continuous line, unless there is a broken line on the side from which you cross it. Here the broken line is on your side, so you may cross when it is safe. Drivers coming the other way have the continuous line on their side and may not.",
+    "rule": "RVV 1990 art. 76",
+    "trap": "exception-word",
+    "trapNote": "The ban on crossing a continuous line has an 'unless': a broken line on your own side.",
+    "difficulty": 2,
+    "tags": [
+      "road-markings",
+      "continuous-line"
+    ]
+  },
+  {
+    "id": "trap-q021",
+    "topic": "parking",
+    "lesson": "strategy-l05",
+    "type": "single",
+    "prompt": "Where is it NOT forbidden to park?",
+    "options": [
+      "6 metres from a junction, in a street without signs or lines",
+      "Alongside a broken yellow line",
+      "On the carriageway of a priority road outside a built-up area",
+      "Next to a car that is already parked at the kerb"
+    ],
+    "answer": 0,
+    "explanation": "Parking is forbidden within 5 metres of a junction, so 6 metres is allowed. A broken yellow line, the carriageway of a priority road outside built-up areas and double parking are all parking bans. The word NOT turns the question round: you are looking for the one legal place.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "negation",
+    "trapNote": "With NOT in the question, the three familiar bans are the wrong answers.",
+    "difficulty": 3,
+    "tags": [
+      "parking-ban",
+      "junction",
+      "double-parking"
+    ]
+  },
+  {
+    "id": "trap-q022",
+    "topic": "law",
+    "lesson": "strategy-l06",
+    "type": "yesno",
+    "prompt": "Is it forbidden to hold your phone in your hand at this moment?",
+    "context": "You are waiting at a red traffic light. Your car stands completely still.",
+    "answer": false,
+    "explanation": "The ban is on holding a mobile electronic device while driving. The government states that you may hold and use a device when you stand still. As soon as you roll forward, even at walking pace in a queue, holding it is forbidden again, and missing the green light is not smart either.",
+    "rule": "RVV 1990 art. 61a",
+    "trap": "negation",
+    "trapNote": "'Is it forbidden' needs a No here: the ban only counts while the vehicle is moving.",
+    "difficulty": 3,
+    "tags": [
+      "phone",
+      "handheld"
+    ]
+  },
+  {
+    "id": "trap-q023",
+    "topic": "parking",
+    "type": "single",
+    "prompt": "Which of these is NOT a special manoeuvre?",
+    "options": [
+      "Turning right at a junction",
+      "Reversing",
+      "Changing lanes",
+      "Pulling away from the kerb"
+    ],
+    "answer": 0,
+    "explanation": "Special manoeuvres include pulling away, reversing, driving out of or into an exit, making a U-turn, joining from a slip road and changing lanes. Whoever does one lets all other traffic go first. Turning at a junction is not on the list: it has its own rules.",
+    "rule": "RVV 1990 art. 18, 54",
+    "trap": "negation",
+    "trapNote": "Three options are textbook special manoeuvres; NOT asks for the odd one out.",
+    "difficulty": 2,
+    "tags": [
+      "special-manoeuvre",
+      "definition"
+    ]
+  },
+  {
+    "id": "trap-q024",
+    "topic": "parking",
+    "lesson": "strategy-l03",
+    "type": "yesno",
+    "prompt": "Is it forbidden to reverse here?",
+    "context": "You are in an ordinary street inside a built-up area. No sign or marking says anything about reversing.",
+    "answer": false,
+    "explanation": "Reversing is only banned as such on motorways and expressways. In an ordinary street you may reverse, but it is a special manoeuvre, so all other traffic goes first. The question asks \"is it forbidden\", so the answer is No.",
+    "rule": "RVV 1990 art. 43, 54",
+    "trap": "negation",
+    "trapNote": "Reversing has strict duties, which tempts you to answer Yes to a question about a ban.",
+    "difficulty": 2,
+    "tags": [
+      "reversing",
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "trap-q025",
+    "topic": "basics",
+    "lesson": "strategy-l04",
+    "type": "yesno",
+    "prompt": "Must you always drive in the right-hand lane when there are two lanes in your direction?",
+    "answer": false,
+    "explanation": "The basic rule is to keep as far to the right as possible, but it has exceptions. In queuing traffic you do not have to keep to the right-hand lane, and you may move left to overtake or to turn left. So \"always\" makes the statement false.",
+    "rule": "RVV 1990 art. 3, 13",
+    "trap": "absolute-words",
+    "trapNote": "Keep right is the main rule, but \"always\" ignores queues, overtaking and turning.",
+    "difficulty": 2,
+    "tags": [
+      "keep-right",
+      "queue"
+    ]
+  },
+  {
+    "id": "trap-q026",
+    "topic": "vehicle",
+    "lesson": "strategy-l01",
+    "type": "yesno",
+    "prompt": "Is it always forbidden to sound your horn inside a built-up area?",
+    "answer": false,
+    "explanation": "You may use the horn to warn of danger, inside and outside built-up areas. What you may not do is use it to greet, to complain or to hurry someone. The word \"always\" turns a limited ban into a total one.",
+    "rule": "RVV 1990 art. 28",
+    "trap": "absolute-words",
+    "trapNote": "The horn is restricted, not banned: warning of danger is always possible.",
+    "difficulty": 2,
+    "tags": [
+      "horn",
+      "warning"
+    ]
+  },
+  {
+    "id": "trap-q027",
+    "topic": "signs",
+    "lesson": "strategy-l04",
+    "type": "yesno",
+    "prompt": "Do instructions from a police officer always go above traffic lights, signs and rules?",
+    "answer": true,
+    "explanation": "Yes. The law says that instructions always take precedence over traffic signs and traffic rules, and traffic lights are traffic signs too. This is one of the few 'always' statements in the exam that is true, so do not reject a statement only because it contains 'always'.",
+    "rule": "RVV 1990 art. 82, 84",
+    "trap": "absolute-words",
+    "trapNote": "Here the absolute word is in the law itself, so the reflex 'always is wrong' fails.",
+    "difficulty": 2,
+    "tags": [
+      "police",
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "trap-q028",
+    "topic": "basics",
+    "lesson": "strategy-l03",
+    "type": "multi",
+    "prompt": "Which of these 'always' statements are true? Choose all that apply.",
+    "options": [
+      "You must always be able to stop within the distance you can see to be clear",
+      "A vehicle with blue flashing lights always has priority, also without a siren",
+      "It is always forbidden to cause danger or hindrance on the road",
+      "Traffic from the right always goes first at a junction",
+      "A green light always means that you must drive on"
+    ],
+    "answer": [
+      0,
+      2
+    ],
+    "explanation": "Being able to stop within the distance you can see, and not causing danger or hindrance, have no exceptions. A priority vehicle needs blue lights and siren together. Traffic from the right loses to signs, lights, trams and paved roads, and green never obliges you to block a junction.",
+    "rule": "RVV 1990 art. 14, 15, 19, 29; Road Traffic Act 1994 art. 5",
+    "trap": "absolute-words",
+    "trapNote": "Three statements have well-known exceptions; two are absolutes that the law really means.",
+    "difficulty": 3,
+    "tags": [
+      "absolute",
+      "basic-rules"
+    ]
+  },
+  {
+    "id": "trap-q029",
+    "topic": "parking",
+    "lesson": "strategy-l05",
+    "type": "number",
+    "prompt": "You tow a broken-down car. What is the largest distance allowed between the back of your car and the front of the towed car, in metres?",
+    "answer": 5,
+    "unit": "m",
+    "explanation": "A motor vehicle may not be towed if the distance between the two vehicles is more than 5 metres. A longer rope makes it easier for someone to walk or cycle between the cars. Do not swap it with 12 metres (bus stop) or 30 metres (warning triangle).",
+    "rule": "RVV 1990 art. 53",
+    "trap": "number-swap",
+    "trapNote": "The law has many distances; the towing distance is 5 metres.",
+    "difficulty": 2,
+    "tags": [
+      "towing",
+      "distance"
+    ]
+  },
+  {
+    "id": "trap-q030",
+    "topic": "parking",
+    "lesson": "strategy-l05",
+    "type": "number",
+    "prompt": "Within how many metres of the bus stop sign is stopping forbidden?",
+    "context": "A bus stop has a sign but no block markings on the road.",
+    "answer": 12,
+    "unit": "m",
+    "explanation": "Where a bus stop has block markings, you may not stop alongside them. Without markings the ban covers the area within 12 metres of the sign. The tempting wrong number is 5 metres, which belongs to junctions and pedestrian crossings.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "number-swap",
+    "trapNote": "The bus stop is the only 12 in the stopping rules; 5 belongs to crossings and junctions.",
+    "difficulty": 2,
+    "tags": [
+      "bus-stop",
+      "distance"
+    ]
+  },
+  {
+    "id": "trap-q031",
+    "topic": "law",
+    "lesson": "strategy-l05",
+    "type": "number",
+    "prompt": "What is the highest blood-alcohol level with which you may drive, in promille?",
+    "context": "You got your first driving licence 3 years ago.",
+    "answer": 0.2,
+    "unit": "‰",
+    "explanation": "For the first 5 years after your first licence you are a novice driver and the limit is 0.2 promille. After that it is 0.5 promille. The exam likes to swap these two numbers, so first check how long the driver has had a licence.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": "number-swap",
+    "trapNote": "0.5 is the well-known limit, but a driver in the first 5 years has 0.2.",
+    "difficulty": 2,
+    "tags": [
+      "alcohol",
+      "novice-driver"
+    ]
+  },
+  {
+    "id": "trap-q032",
+    "topic": "speed",
+    "lesson": "strategy-l05",
+    "type": "number",
+    "prompt": "What is your maximum speed here?",
+    "context": "You drive a car with a caravan (maximum mass 1,500 kg) on a motorway at 22:00. The signs show 130.",
+    "answer": 90,
+    "unit": "km/h",
+    "explanation": "A car with a trailer of up to 3,500 kg may not go faster than 90 km/h, whatever the signs for cars say. 80 km/h is the number for lorries and for heavier trailers; 100 and 130 are for cars without a trailer.",
+    "rule": "RVV 1990 art. 22",
+    "trap": "number-swap",
+    "trapNote": "The sign says 130 and lorries do 80; the caravan has its own number, 90.",
+    "difficulty": 2,
+    "tags": [
+      "trailer",
+      "motorway",
+      "speed-limit"
+    ]
+  },
+  {
+    "id": "trap-q033",
+    "topic": "signs",
+    "lesson": "strategy-l02",
+    "type": "single",
+    "prompt": "Which sign tells you that you are on a one-way road?",
+    "media": {
+      "signs": [
+        "C3",
+        "D4"
+      ]
+    },
+    "options": [
+      "The square sign",
+      "The round sign",
+      "Both signs"
+    ],
+    "answer": 0,
+    "explanation": "The square blue sign with the white arrow (C3) marks a one-way road. The round blue sign (D4) is an order: you must drive straight on, but traffic can still come towards you on that road. The shape decides: round blue gives an order, square blue gives information.",
+    "rule": "RVV 1990 Appendix 1, signs C3, D4",
+    "trap": "sign-lookalike",
+    "trapNote": "Same colour, same arrow: only the shape separates 'one-way road' from 'straight on only'.",
+    "difficulty": 3,
+    "tags": [
+      "one-way",
+      "mandatory-direction",
+      "sign-shape"
+    ]
+  },
+  {
+    "id": "trap-q034",
+    "topic": "signs",
+    "lesson": "strategy-l03",
+    "type": "single",
+    "prompt": "You are at the entrance of a road. With which sign there can vehicles still drive out of that road towards you?",
+    "media": {
+      "signs": [
+        "C1",
+        "C2"
+      ]
+    },
+    "options": [
+      "The red disc with the white bar",
+      "The white disc with the red edge",
+      "Neither sign"
+    ],
+    "answer": 0,
+    "explanation": "The red disc with the white bar (C2) only forbids entry from your side: the road is one-way against you, so traffic drives out towards you. The white disc with the red edge (C1) closes the road in both directions to all vehicles.",
+    "rule": "RVV 1990 Appendix 1, signs C1, C2",
+    "trap": "sign-lookalike",
+    "trapNote": "Both signs stop you from driving in, but only C1 also stops traffic from the other end.",
+    "difficulty": 2,
+    "tags": [
+      "no-entry",
+      "closed-road"
+    ]
+  },
+  {
+    "id": "trap-q035",
+    "topic": "signs",
+    "type": "single",
+    "prompt": "On which of these paths must a moped rider (yellow number plate) ride?",
+    "media": {
+      "signs": [
+        "G11",
+        "G12a",
+        "G13"
+      ]
+    },
+    "options": [
+      "The path with the round sign showing a bicycle and a moped",
+      "The path with the round sign showing only a bicycle",
+      "The path with the rectangular sign 'fietspad'"
+    ],
+    "answer": 0,
+    "explanation": "Moped riders must use the cycle/moped path (G12a). The mandatory cycle path (G11) and the optional cycle path (G13, the word 'fietspad') are not for mopeds: there the moped rides on the carriageway. For you as a car driver this means: where there is no G12a path, expect mopeds on the road.",
+    "rule": "RVV 1990 art. 5, 6, signs G11, G12a, G13",
+    "trap": "sign-lookalike",
+    "trapNote": "Three blue cycle-path signs; only the one that shows a moped is for mopeds.",
+    "difficulty": 3,
+    "tags": [
+      "cycle-path",
+      "moped",
+      "sign-symbol"
+    ]
+  },
+  {
+    "id": "trap-q036",
+    "topic": "signs",
+    "type": "single",
+    "prompt": "A narrow bridge has room for one car. With which sign must you wait for oncoming traffic?",
+    "media": {
+      "signs": [
+        "F5",
+        "F6"
+      ]
+    },
+    "options": [
+      "The round sign with the red edge",
+      "The square blue sign",
+      "Neither: the driver who arrives first goes first"
+    ],
+    "answer": 0,
+    "explanation": "The round sign with the red edge (F5) is a ban: you may not go on when traffic comes from the other side. The square blue sign (F6) says the opposite: oncoming drivers must wait for you. On both signs the red arrow shows who has to wait.",
+    "rule": "RVV 1990 Appendix 1, signs F5, F6",
+    "trap": "sign-lookalike",
+    "trapNote": "Both signs show two arrows; shape and the red arrow tell you who waits.",
+    "difficulty": 2,
+    "tags": [
+      "narrow-road",
+      "oncoming-traffic"
+    ]
+  },
+  {
+    "id": "trap-q037",
+    "topic": "signs",
+    "lesson": "strategy-l03",
+    "type": "multi",
+    "prompt": "Who may still drive or ride past this sign? Choose all that apply.",
+    "media": {
+      "sign": "C12"
+    },
+    "options": [
+      "A moped rider",
+      "A motorcyclist",
+      "A cyclist",
+      "A tractor driver",
+      "A rider of a speed pedelec"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "The sign closes the road to motor vehicles. Motorcycles and tractors are motor vehicles. A moped is not a motor vehicle in the traffic rules, a speed pedelec is legally a moped, and a bicycle is of course no motor vehicle either. So those three may go on.",
+    "rule": "RVV 1990 art. 1, sign C12",
+    "trap": "who-is-who",
+    "trapNote": "A moped has an engine but is not a 'motor vehicle'; a tractor is slow but is one.",
+    "difficulty": 3,
+    "tags": [
+      "motor-vehicle",
+      "moped",
+      "definition"
+    ]
+  },
+  {
+    "id": "trap-q038",
+    "topic": "priority",
+    "lesson": "strategy-l04",
+    "type": "order",
+    "prompt": "In which order may they go?",
+    "context": "There are no signs, markings or traffic lights.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "tram",
+            "from": "W",
+            "to": "E"
+          },
+          {
+            "id": "C",
+            "kind": "moped",
+            "from": "E",
+            "to": "S"
+          }
+        ],
+        "alt": "Crossroads without signs, markings or lights. You (car A) come from the south and go straight on. Tram B comes from the west, your left, and goes straight on to the east. Moped rider C comes from the east, your right, and turns left towards the south."
+      }
+    },
+    "answer": [
+      "B",
+      "C",
+      "A"
+    ],
+    "explanation": "The tram goes first: at an equal junction every driver gives priority to a tram, also when it comes from the left. Moped rider C is a driver from your right, so C goes before you, but C turns left and must let the oncoming tram pass first. You go last.",
+    "rule": "RVV 1990 art. 15, 18",
+    "trap": "who-is-who",
+    "trapNote": "The tram is outside 'right before left', and the moped rider is a full driver from the right.",
+    "difficulty": 3,
+    "tags": [
+      "tram",
+      "moped",
+      "equal-junction"
+    ]
+  },
+  {
+    "id": "trap-q039",
+    "topic": "basics",
+    "type": "single",
+    "prompt": "Where must the rider of a speed pedelec ride here?",
+    "context": "Beside the road is a mandatory cycle path (round blue sign with only a bicycle). There is no cycle/moped path.",
+    "options": [
+      "On the carriageway",
+      "On the cycle path, at no more than 25 km/h",
+      "On the cycle path, at no more than 30 km/h"
+    ],
+    "answer": 0,
+    "explanation": "A speed pedelec is legally a moped: yellow plate, helmet, up to 45 km/h. Mopeds use the cycle/moped path, and where there is none, the carriageway. A path for bicycles only is closed to them at any speed, so expect this fast 'bicycle' in front of your car.",
+    "rule": "RVV 1990 art. 6",
+    "trap": "who-is-who",
+    "trapNote": "It looks like a bicycle, but in law a speed pedelec is a moped.",
+    "difficulty": 3,
+    "tags": [
+      "speed-pedelec",
+      "cycle-path",
+      "position"
+    ]
+  },
+  {
+    "id": "trap-q040",
+    "topic": "speed",
+    "type": "yesno",
+    "prompt": "May the driver of a microcar (brommobiel, maximum 45 km/h) use an expressway (autoweg)?",
+    "answer": false,
+    "explanation": "An expressway is only open to motor vehicles that can and may drive at least 50 km/h; for a motorway this is 60 km/h. A microcar is limited to 45 km/h, so it may use neither. On ordinary roads it drives on the carriageway, like a car.",
+    "rule": "RVV 1990 art. 22, 42",
+    "trap": "who-is-who",
+    "trapNote": "A microcar looks like a small car, but its 45 km/h limit keeps it off expressways and motorways.",
+    "difficulty": 2,
+    "tags": [
+      "microcar",
+      "expressway"
+    ]
+  },
+  {
+    "id": "trap-q041",
+    "topic": "speed",
+    "type": "yesno",
+    "prompt": "May you drive the last 300 metres to your exit on the hard shoulder?",
+    "context": "Your motorway lane is in a queue. The hard shoulder is empty. No sign or signal opens it as a rush-hour lane.",
+    "answer": false,
+    "explanation": "The hard shoulder is only for emergencies. It looks empty and safe, but broken-down cars, people and emergency services may be on it. You wait in the queue until the exit lane starts.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "looks-safe",
+    "trapNote": "An empty lane looks harmless, but a traffic jam is not an emergency.",
+    "difficulty": 2,
+    "tags": [
+      "hard-shoulder",
+      "motorway",
+      "queue"
+    ]
+  },
+  {
+    "id": "trap-q042",
+    "topic": "speed",
+    "lesson": "strategy-l02",
+    "type": "yesno",
+    "prompt": "Are you driving too fast according to the law?",
+    "context": "The speed limit is 80 km/h. In thick fog you can see about 40 metres ahead. You drive 80 km/h.",
+    "answer": true,
+    "explanation": "A limit is a maximum, not a target. You must always be able to stop within the distance you can see to be clear, and at 80 km/h you need clearly more than 40 metres to stop. So 80 km/h is an offence here, although the sign allows it.",
+    "rule": "RVV 1990 art. 19",
+    "trap": "looks-safe",
+    "trapNote": "Driving exactly at the limit looks legal, but the stopping-distance rule overrules the number on the sign.",
+    "difficulty": 2,
+    "tags": [
+      "fog",
+      "stopping-distance",
+      "speed-limit"
+    ]
+  },
+  {
+    "id": "trap-q043",
+    "topic": "vehicle",
+    "lesson": "strategy-l06",
+    "type": "yesno",
+    "prompt": "May you flash your headlights to tell him that he can go first?",
+    "context": "A driver waits to turn across your lane. You want to be friendly and let him go.",
+    "answer": false,
+    "explanation": "Drivers may only signal with the horn or the headlamps to warn of an emergency. A friendly flash is not allowed, and it is easy to misunderstand: the other driver may think that the whole road is safe. Slow down and let your behaviour show what you do.",
+    "rule": "RVV 1990 art. 28",
+    "trap": "looks-safe",
+    "trapNote": "A polite habit looks safe, but the law keeps light signals for warnings.",
+    "difficulty": 3,
+    "tags": [
+      "light-signals",
+      "courtesy"
+    ]
+  },
+  {
+    "id": "trap-q044",
+    "topic": "speed",
+    "lesson": "strategy-l01",
+    "type": "yesno",
+    "prompt": "May you stop on the hard shoulder to take the call?",
+    "context": "You drive on a motorway. Your phone rings and you have no hands-free set. It could be an important call.",
+    "answer": false,
+    "explanation": "The hard shoulder is only for emergencies, such as a breakdown, and a phone call is not an emergency. Stopping to phone feels careful, but a stationary car on the hard shoulder is a real danger. Drive on to a service area or leave the motorway first.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "looks-safe",
+    "trapNote": "Stopping to phone feels responsible, but on the hard shoulder it is forbidden and dangerous.",
+    "difficulty": 2,
+    "tags": [
+      "hard-shoulder",
+      "motorway",
+      "phone"
+    ]
+  },
+  {
+    "id": "trap-q045",
+    "topic": "priority",
+    "lesson": "strategy-l04",
+    "type": "pick",
+    "prompt": "Who goes first?",
+    "context": "Your priority road bends to the left. You follow it. Car B comes from straight ahead.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "S": {
+            "priority": true,
+            "signs": [
+              "B1",
+              "OB-voorrang-bocht"
+            ]
+          },
+          "W": {
+            "priority": true
+          },
+          "N": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "E": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "N",
+            "to": "S"
+          }
+        ],
+        "alt": "Crossroads where the priority road runs from the south to the west. You (car A) come from the south and follow the bend to the left. Car B comes from the north, on a road with a give-way sign and shark's teeth, and goes straight on to the south."
+      }
+    },
+    "answer": "A",
+    "explanation": "Car B has a give-way sign and shark's teeth, so B waits for drivers on the priority road, and you are on it. \"Straight on goes before turning\" is a general rule and gives way to signs. You still signal left, because you change direction.",
+    "rule": "RVV 1990 art. 63, 80, sign B1",
+    "trap": "priority-illusion",
+    "trapNote": "B goes straight and you turn left, but the signs overrule the usual turning rule.",
+    "difficulty": 3,
+    "tags": [
+      "priority-road",
+      "bend",
+      "turning-left"
+    ]
+  },
+  {
+    "id": "trap-q046",
+    "topic": "priority",
+    "type": "yesno",
+    "prompt": "While you turn round, do you still have priority over a car that comes out of a side road?",
+    "context": "You drive on a priority road and start a U-turn near a side road with a give-way sign.",
+    "answer": false,
+    "explanation": "A U-turn is a special manoeuvre, and whoever makes one must let all other traffic go first. The priority road does not protect you during the manoeuvre. Only start when you can finish without hindering anyone.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "The priority sign seems to protect you, but a special manoeuvre gives up your priority.",
+    "difficulty": 3,
+    "tags": [
+      "u-turn",
+      "special-manoeuvre",
+      "priority-road"
+    ]
+  },
+  {
+    "id": "trap-q047",
+    "topic": "priority",
+    "lesson": "strategy-l04",
+    "type": "pick",
+    "prompt": "Who goes first?",
+    "context": "There are no signs or markings. Lorry B is a road maintenance lorry with yellow flashing lights on.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "truck",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs. You (car A) come from the south and go straight on. Lorry B with yellow flashing lights comes from the west, your left, and goes straight on."
+      }
+    },
+    "answer": "A",
+    "explanation": "Yellow flashing lights warn others, but they give no priority. Only blue flashing lights together with a siren make a priority vehicle. You come from the right of the lorry, so you go first, carefully.",
+    "rule": "RVV 1990 art. 15, 29, 30",
+    "trap": "priority-illusion",
+    "trapNote": "Flashing lights look important, but yellow ones change nothing about who goes first.",
+    "difficulty": 2,
+    "tags": [
+      "yellow-lights",
+      "equal-junction"
+    ]
+  },
+  {
+    "id": "trap-q048",
+    "topic": "speed",
+    "type": "yesno",
+    "prompt": "Does the driver in the other lane have to let you in?",
+    "context": "Your lane ends ahead. You signal and want to move into the lane next to you, where a car is driving beside you.",
+    "answer": false,
+    "explanation": "Changing lanes is a special manoeuvre: you let the traffic in the other lane go first. That your lane ends gives you no priority. In slow traffic taking turns is friendly and common, but you may not force your way in.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "Your lane ends and your indicator is on, but neither gives you priority.",
+    "difficulty": 2,
+    "tags": [
+      "merging",
+      "changing-lanes"
+    ]
+  },
+  {
+    "id": "trap-q049",
+    "topic": "signs",
+    "lesson": "strategy-l06",
+    "type": "yesno",
+    "prompt": "May you turn right now if you are very careful?",
+    "context": "You wait at a red traffic light and want to turn right. The crossing road is completely empty.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {
+            "light": "red",
+            "stopLine": true
+          },
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads. Your light (south) is red. You (car A) wait and want to turn right. No other road users are in sight."
+      }
+    },
+    "answer": false,
+    "explanation": "Red means stop, for every direction that the light controls. The Netherlands has no 'right turn on red' rule for cars. Only cyclists and moped riders may sometimes turn right at red, where a plate says 'rechtsaf voor fietsers vrij'.",
+    "rule": "RVV 1990 art. 68",
+    "trap": "home-country-habit",
+    "trapNote": "Turning right on red is normal in some countries; in the Netherlands it is running a red light.",
+    "difficulty": 1,
+    "tags": [
+      "traffic-lights",
+      "red-light"
+    ]
+  },
+  {
+    "id": "trap-q050",
+    "topic": "vehicle",
+    "lesson": "strategy-l06",
+    "type": "yesno",
+    "prompt": "Does Dutch law require your car to have winter tyres when it snows?",
+    "answer": false,
+    "explanation": "The Netherlands has no duty to use winter tyres. They are a wise choice in snow and cold, because they grip better, but the law does not ask for them. Tyres with metal studs are forbidden.",
+    "rule": "Rijksoverheid.nl, winter tyres",
+    "trap": "home-country-habit",
+    "trapNote": "Several countries require winter tyres; the Netherlands does not.",
+    "difficulty": 1,
+    "tags": [
+      "winter-tyres",
+      "tyres"
+    ]
+  },
+  {
+    "id": "trap-q051",
+    "topic": "priority",
+    "lesson": "strategy-l06",
+    "type": "yesno",
+    "prompt": "Must you let the pedestrian cross?",
+    "context": "A pedestrian stands at the kerb next to a zebra crossing and is clearly waiting to cross. Nobody is on the crossing yet.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {
+            "zebra": true
+          },
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "S",
+            "walk": "W"
+          }
+        ],
+        "alt": "Crossroads with a zebra crossing across your road. You (car A) come from the south. Pedestrian B waits at the kerb on your right, clearly wanting to cross."
+      }
+    },
+    "answer": true,
+    "explanation": "Drivers must let pedestrians go first who are crossing at a zebra crossing or are clearly about to do so. You do not wait until a foot is on the stripes, as is the habit in some countries. The same goes for drivers of invalid carriages at the crossing.",
+    "rule": "RVV 1990 art. 49",
+    "trap": "home-country-habit",
+    "trapNote": "Waiting at the kerb already counts: the duty starts before the pedestrian steps onto the stripes.",
+    "difficulty": 1,
+    "tags": [
+      "zebra-crossing",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "trap-q052",
+    "topic": "vehicle",
+    "lesson": "strategy-l06",
+    "type": "yesno",
+    "prompt": "May she sit in the front seat with only the normal seat belt?",
+    "context": "Your passenger is 9 years old and 1.40 metres tall.",
+    "answer": true,
+    "explanation": "The Dutch rule looks at height: under 18 and shorter than 1.35 metres needs a suitable child seat. She is taller than that, so the normal belt is enough, also in front. There is no minimum age for the front seat.",
+    "rule": "RVV 1990 art. 59",
+    "trap": "home-country-habit",
+    "trapNote": "Many countries use an age limit; the Dutch rule is about 1.35 metres of height.",
+    "difficulty": 2,
+    "tags": [
+      "child-seat",
+      "seat-belt"
+    ]
+  },
+  {
+    "id": "trap-q053",
+    "topic": "signs",
+    "lesson": "strategy-l02",
+    "type": "single",
+    "prompt": "Who may ride into the street past these signs?",
+    "media": {
+      "signs": [
+        "C2",
+        "OB-uitgezonderd-fiets"
+      ]
+    },
+    "options": [
+      "Cyclists, but not moped riders",
+      "Cyclists and moped riders",
+      "Nobody on two wheels"
+    ],
+    "answer": 0,
+    "explanation": "The plate says \"except\" and shows only a bicycle. So the exception is for cyclists and the sign still applies to moped riders. A plate with a bicycle and a moped would let both in.",
+    "rule": "RVV 1990 art. 67, sign C2",
+    "trap": "picture-detail",
+    "trapNote": "One small symbol is missing: the plate shows a bicycle and no moped.",
+    "difficulty": 2,
+    "tags": [
+      "sub-plate",
+      "no-entry",
+      "moped"
+    ]
+  },
+  {
+    "id": "trap-q054",
+    "topic": "parking",
+    "lesson": "strategy-l02",
+    "type": "yesno",
+    "prompt": "You have no parking permit. May you park here?",
+    "media": {
+      "signs": [
+        "E4",
+        "OB-vergunninghouders"
+      ]
+    },
+    "answer": false,
+    "explanation": "The blue P alone would allow parking. The plate \"vergunninghouders\" limits the parking place to permit holders. Always read the plate before you decide.",
+    "rule": "RVV 1990 art. 62, 67, sign E4",
+    "trap": "picture-detail",
+    "trapNote": "The big P says yes, the small Dutch plate says only for permit holders.",
+    "difficulty": 1,
+    "tags": [
+      "sub-plate",
+      "parking",
+      "permit"
+    ]
+  },
+  {
+    "id": "trap-q055",
+    "topic": "priority",
+    "type": "pick",
+    "prompt": "Who goes first?",
+    "context": "A cycle path ends at your road. There are no signs or markings.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "S": {},
+          "E": {
+            "surface": "cyclepath"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "S"
+          }
+        ],
+        "alt": "T-junction. You (car A) drive north. A paved cycle path joins from the east, your right, without shark's teeth or an exit construction. Cyclist B comes from the path and turns left towards the south."
+      }
+    },
+    "answer": "B",
+    "explanation": "There is no sign, no shark's teeth and no exit construction, so this is an ordinary equal junction. The cyclist is a driver from your right and goes first. A narrow path does not count as an exit just because it is narrow.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "picture-detail",
+    "trapNote": "No shark's teeth on the cycle path: the cyclist from the right keeps priority.",
+    "difficulty": 2,
+    "tags": [
+      "cycle-path",
+      "equal-junction"
+    ]
+  },
+  {
+    "id": "trap-q056",
+    "topic": "priority",
+    "lesson": "strategy-l02",
+    "type": "pick",
+    "prompt": "Who goes first?",
+    "context": "Look closely at the cycle path on your right.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "S": {},
+          "E": {
+            "surface": "cyclepath",
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "S"
+          }
+        ],
+        "alt": "T-junction. You (car A) drive north. A cycle path joins from the east, your right, with shark's teeth painted on it. Cyclist B comes from the path and turns left towards the south."
+      }
+    },
+    "answer": "A",
+    "explanation": "The shark's teeth on the cycle path tell the cyclist to give priority to drivers on the road ahead. That beats \"right before left\". Without those small triangles the cyclist would go first.",
+    "rule": "RVV 1990 art. 80",
+    "trap": "picture-detail",
+    "trapNote": "The shark's teeth are on the cycle path, not on your road, and they reverse the answer.",
+    "difficulty": 2,
+    "tags": [
+      "cycle-path",
+      "shark-teeth"
+    ]
+  },
+  {
+    "id": "trap-q057",
+    "topic": "parking",
+    "type": "yesno",
+    "prompt": "May you park along the kerb here?",
+    "context": "You passed this sign. You see an empty space with room enough, but no P sign or parking bay.",
+    "media": {
+      "sign": "G5"
+    },
+    "answer": false,
+    "explanation": "Inside an erf (home zone) motor vehicles may only park in places marked for parking, for example with a P. In an ordinary street the same space would be fine. The sign changes the rule for the whole area.",
+    "rule": "RVV 1990 art. 46, sign G5",
+    "trap": "scope",
+    "trapNote": "The space would be legal in a normal street; inside an erf it is not.",
+    "difficulty": 2,
+    "tags": [
+      "erf",
+      "parking"
+    ]
+  },
+  {
+    "id": "trap-q058",
+    "topic": "parking",
+    "type": "single",
+    "prompt": "On a road with this sign, where is parking on the carriageway forbidden?",
+    "media": {
+      "sign": "B1"
+    },
+    "options": [
+      "Only outside built-up areas",
+      "Only inside built-up areas",
+      "Everywhere on this road"
+    ],
+    "answer": 0,
+    "explanation": "On the carriageway of a priority road you may not park outside built-up areas. Inside built-up areas the same sign does not ban parking. So the place-name sign decides, not the yellow diamond alone.",
+    "rule": "RVV 1990 art. 24, sign B1",
+    "trap": "scope",
+    "trapNote": "The parking ban on a priority road exists only outside built-up areas.",
+    "difficulty": 2,
+    "tags": [
+      "priority-road",
+      "parking-ban"
+    ]
+  },
+  {
+    "id": "trap-q059",
+    "topic": "parking",
+    "type": "single",
+    "prompt": "This sign stands on the right-hand side of a street. Where does the ban apply?",
+    "media": {
+      "sign": "E1"
+    },
+    "options": [
+      "Only on the side of the road where the sign stands",
+      "On both sides of the road",
+      "On the right for cars and on both sides for lorries"
+    ],
+    "answer": 0,
+    "explanation": "No-parking and no-stopping signs only count for the side of the road where they are placed. If nothing else forbids it, you may park on the other side. A zone sign is different: it covers the whole zone until the end-of-zone sign.",
+    "rule": "RVV 1990 art. 65, 66",
+    "trap": "scope",
+    "trapNote": "The sign rules one side of the road, not the whole street.",
+    "difficulty": 2,
+    "tags": [
+      "no-parking",
+      "side-of-road"
+    ]
+  },
+  {
+    "id": "trap-q060",
+    "topic": "speed",
+    "lesson": "strategy-l05",
+    "type": "single",
+    "prompt": "Which lanes may you use?",
+    "context": "You drive on a motorway with three lanes in your direction. Your car and caravan are 9 metres long together.",
+    "options": [
+      "Only the two right-hand lanes",
+      "All three lanes",
+      "Only the right-hand lane"
+    ],
+    "answer": 0,
+    "explanation": "On a motorway with three or more lanes, lorries and combinations longer than 7 metres may only use the two lanes on the far right. A car with a short trailer that stays under 7 metres may use every lane. So the length in the question is the key.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "scope",
+    "trapNote": "The lane rule covers only lorries and combinations over 7 metres, so the 9 metres matters.",
+    "difficulty": 3,
+    "tags": [
+      "motorway",
+      "trailer",
+      "lanes"
+    ]
+  },
+  {
+    "id": "trap-q061",
+    "topic": "signs",
+    "lesson": "strategy-l04",
+    "type": "yesno",
+    "prompt": "Must you follow the traffic controller's instruction?",
+    "context": "Your traffic light is red. At road works a traffic controller in a high-visibility jacket, not a police officer, waves you through the junction.",
+    "answer": true,
+    "explanation": "Road users must follow instructions from authorised traffic controllers who are recognisable as such, not only from the police. Instructions go above traffic lights, signs and rules. So you drive on, carefully, past the red light.",
+    "rule": "RVV 1990 art. 82, 84",
+    "trap": "rule-hierarchy",
+    "trapNote": "An instruction beats a red light, and a traffic controller's instruction counts just like a police officer's.",
+    "difficulty": 2,
+    "tags": [
+      "traffic-controller",
+      "red-light",
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "trap-q062",
+    "topic": "priority",
+    "lesson": "strategy-l04",
+    "type": "yesno",
+    "prompt": "The traffic lights are out of order and dark. Must you stop completely here?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "light": "off"
+          },
+          "E": {
+            "priority": true,
+            "light": "off"
+          },
+          "S": {
+            "signs": [
+              "B7"
+            ],
+            "stopLine": true,
+            "light": "off"
+          },
+          "W": {
+            "priority": true,
+            "light": "off"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          }
+        ],
+        "alt": "Crossroads where all traffic lights are off. Your road from the south has a stop sign (B7) and a stop line. You (car A) want to go straight on. No other traffic is in sight."
+      }
+    },
+    "answer": true,
+    "explanation": "Working lights overrule priority signs, but these lights are dark. Then the signs count again, and your sign is a stop sign. You stop completely at the line, also when the road is empty.",
+    "rule": "RVV 1990 art. 64, 79, sign B7",
+    "trap": "rule-hierarchy",
+    "trapNote": "Lights that you normally obey are off, so the stop sign beside them comes into force.",
+    "difficulty": 2,
+    "tags": [
+      "lights-off",
+      "stop-sign"
+    ]
+  },
+  {
+    "id": "trap-q063",
+    "topic": "signs",
+    "type": "single",
+    "prompt": "Which lines do you follow?",
+    "context": "At road works, temporary yellow lines lead you to the left. The old white lines still go straight on.",
+    "options": [
+      "The yellow lines",
+      "The white lines",
+      "Whichever lines give you more room"
+    ],
+    "answer": 0,
+    "explanation": "Temporary markings on the road go above the other markings when they disagree. The white lines are still visible, but they no longer count there. You do not get to choose.",
+    "rule": "RVV 1990 art. 63a",
+    "trap": "rule-hierarchy",
+    "trapNote": "The white lines look official and clear, but temporary yellow ones outrank them.",
+    "difficulty": 2,
+    "tags": [
+      "road-works",
+      "temporary-marking"
+    ]
+  },
+  {
+    "id": "trap-q064",
+    "topic": "speed",
+    "lesson": "strategy-l05",
+    "type": "number",
+    "prompt": "What is your maximum speed?",
+    "context": "A fixed sign beside the motorway shows 80. The electronic sign above your lane shows 100.",
+    "answer": 80,
+    "unit": "km/h",
+    "explanation": "When a fixed sign and an electronic sign show different maximum speeds, the lowest one applies. Many drivers think the electronic sign is 'newer' and always wins. It only wins when it shows the lower number.",
+    "rule": "RVV 1990 art. 63b",
+    "trap": "rule-hierarchy",
+    "trapNote": "There is no 'electronic beats fixed' rule: between two speed signs the lowest number wins.",
+    "difficulty": 3,
+    "tags": [
+      "electronic-sign",
+      "speed-limit"
+    ]
+  }
+]

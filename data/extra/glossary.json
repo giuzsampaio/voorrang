@@ -1,0 +1,1603 @@
+[
+  {
+    "nl": "uitgezonderd",
+    "en": "except",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "behalve",
+    "en": "except",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "alleen",
+    "en": "only",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "uitsluitend",
+    "en": "only, exclusively",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "m.u.v.",
+    "en": "with the exception of",
+    "where": "sub-plates",
+    "note": "short for met uitzondering van"
+  },
+  {
+    "nl": "bestemmingsverkeer",
+    "en": "traffic with a destination in the area",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "aanwonenden",
+    "en": "residents",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "bewoners",
+    "en": "residents",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "bezoekers",
+    "en": "visitors",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "vergunninghouders",
+    "en": "permit holders",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "ontheffinghouders",
+    "en": "holders of an exemption",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "laden en lossen",
+    "en": "loading and unloading",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "lijnbus",
+    "en": "scheduled public bus",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "vrachtauto's",
+    "en": "lorries",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "vrachtverkeer",
+    "en": "goods traffic",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "bedrijfsverkeer",
+    "en": "business traffic",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "personenauto's",
+    "en": "passenger cars",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "motorvoertuigen",
+    "en": "motor vehicles",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "aanhangwagens",
+    "en": "trailers",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "caravans",
+    "en": "caravans",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "fietsers",
+    "en": "cyclists",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "bromfietsen",
+    "en": "mopeds",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "snorfietsen",
+    "en": "light mopeds with a blue plate",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "voetgangers",
+    "en": "pedestrians",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "ruiters",
+    "en": "horse riders",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "landbouwverkeer",
+    "en": "agricultural traffic",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "autobussen",
+    "en": "buses and coaches",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "taxi's",
+    "en": "taxis",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "gehandicapten",
+    "en": "disabled people",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "vrij",
+    "en": "allowed, exempt",
+    "where": "sub-plates",
+    "note": "for example: fietsers vrij"
+  },
+  {
+    "nl": "verboden",
+    "en": "forbidden",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "toegestaan",
+    "en": "allowed",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "verplicht",
+    "en": "compulsory",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "zone",
+    "en": "zone",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "einde",
+    "en": "end",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "begin",
+    "en": "start",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "over",
+    "en": "for the next (distance)",
+    "where": "sub-plates",
+    "note": "for example: over 500 m"
+  },
+  {
+    "nl": "na",
+    "en": "after",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "tot",
+    "en": "until, up to",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "van",
+    "en": "from",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "t/m",
+    "en": "up to and including",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "ma",
+    "en": "Monday",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "di",
+    "en": "Tuesday",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "wo",
+    "en": "Wednesday",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "do",
+    "en": "Thursday",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "vr",
+    "en": "Friday",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "za",
+    "en": "Saturday",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "zo",
+    "en": "Sunday",
+    "where": "sub-plates",
+    "note": "as a day name"
+  },
+  {
+    "nl": "dagelijks",
+    "en": "daily",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "werkdagen",
+    "en": "working days",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "feestdagen",
+    "en": "public holidays",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "koopavond",
+    "en": "late shopping evening",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "schooltijden",
+    "en": "school hours",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "spitsuren",
+    "en": "rush hours",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "uur",
+    "en": "hour, o'clock",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "minuten",
+    "en": "minutes",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "max.",
+    "en": "maximum",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "bij",
+    "en": "at, in case of",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "bij nat wegdek",
+    "en": "when the road is wet",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "bij ijzel",
+    "en": "in black ice",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "let op",
+    "en": "pay attention",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "pas op",
+    "en": "watch out",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "gevaar",
+    "en": "danger",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "uitrit",
+    "en": "exit, driveway",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "inrit",
+    "en": "entrance to a property",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "school",
+    "en": "school",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "ziekenhuis",
+    "en": "hospital",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "spoorvorming",
+    "en": "ruts in the road",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "slecht wegdek",
+    "en": "bad road surface",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "zachte berm",
+    "en": "soft verge",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "tegenliggers",
+    "en": "oncoming traffic",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "kruisend verkeer",
+    "en": "crossing traffic",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "tweerichtingsverkeer",
+    "en": "two-way traffic",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "rechtsaf voor fietsers vrij",
+    "en": "cyclists may turn right on red",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "rechtsaf voor fietsers en bromfietsers vrij",
+    "en": "cyclists and moped riders may turn right on red",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "ook fietsers",
+    "en": "also cyclists",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "fietsers in twee richtingen",
+    "en": "cyclists from both directions",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "doodlopende weg",
+    "en": "dead end road",
+    "where": "sub-plates"
+  },
+  {
+    "nl": "fietspad",
+    "en": "cycle path",
+    "where": "road signs"
+  },
+  {
+    "nl": "onverplicht fietspad",
+    "en": "optional cycle path",
+    "where": "road signs"
+  },
+  {
+    "nl": "voetpad",
+    "en": "footpath",
+    "where": "road signs"
+  },
+  {
+    "nl": "ruiterpad",
+    "en": "bridleway",
+    "where": "road signs"
+  },
+  {
+    "nl": "trottoir",
+    "en": "pavement",
+    "where": "road signs"
+  },
+  {
+    "nl": "erf",
+    "en": "home zone",
+    "where": "road signs"
+  },
+  {
+    "nl": "woonerf",
+    "en": "residential home zone",
+    "where": "road signs"
+  },
+  {
+    "nl": "bebouwde kom",
+    "en": "built-up area",
+    "where": "road signs"
+  },
+  {
+    "nl": "fietsstraat",
+    "en": "cycle street",
+    "where": "road signs",
+    "note": "cars are expected to be guests there"
+  },
+  {
+    "nl": "auto te gast",
+    "en": "the car is a guest",
+    "where": "road signs"
+  },
+  {
+    "nl": "doorgaand verkeer",
+    "en": "through traffic",
+    "where": "road signs"
+  },
+  {
+    "nl": "omleiding",
+    "en": "diversion",
+    "where": "road signs"
+  },
+  {
+    "nl": "wegwerkzaamheden",
+    "en": "road works",
+    "where": "road signs"
+  },
+  {
+    "nl": "werk in uitvoering",
+    "en": "road works in progress",
+    "where": "road signs"
+  },
+  {
+    "nl": "afgesloten",
+    "en": "closed",
+    "where": "road signs"
+  },
+  {
+    "nl": "weg afgesloten",
+    "en": "road closed",
+    "where": "road signs"
+  },
+  {
+    "nl": "rijbaan",
+    "en": "carriageway",
+    "where": "road signs"
+  },
+  {
+    "nl": "rijstrook",
+    "en": "lane",
+    "where": "road signs"
+  },
+  {
+    "nl": "vluchtstrook",
+    "en": "hard shoulder",
+    "where": "road signs"
+  },
+  {
+    "nl": "spitsstrook",
+    "en": "rush-hour lane",
+    "where": "road signs"
+  },
+  {
+    "nl": "pechhaven",
+    "en": "emergency refuge bay",
+    "where": "road signs"
+  },
+  {
+    "nl": "berm",
+    "en": "verge",
+    "where": "road signs"
+  },
+  {
+    "nl": "brug",
+    "en": "bridge",
+    "where": "road signs"
+  },
+  {
+    "nl": "tunnel",
+    "en": "tunnel",
+    "where": "road signs"
+  },
+  {
+    "nl": "veer",
+    "en": "ferry",
+    "where": "road signs"
+  },
+  {
+    "nl": "veerpont",
+    "en": "ferry",
+    "where": "road signs"
+  },
+  {
+    "nl": "overweg",
+    "en": "level crossing",
+    "where": "road signs"
+  },
+  {
+    "nl": "spoorwegovergang",
+    "en": "level crossing",
+    "where": "road signs"
+  },
+  {
+    "nl": "haven",
+    "en": "harbour",
+    "where": "road signs"
+  },
+  {
+    "nl": "centrum",
+    "en": "town centre",
+    "where": "road signs"
+  },
+  {
+    "nl": "industrieterrein",
+    "en": "industrial estate",
+    "where": "road signs"
+  },
+  {
+    "nl": "bedrijventerrein",
+    "en": "business park",
+    "where": "road signs"
+  },
+  {
+    "nl": "luchthaven",
+    "en": "airport",
+    "where": "road signs"
+  },
+  {
+    "nl": "station",
+    "en": "railway station",
+    "where": "road signs"
+  },
+  {
+    "nl": "uitgang",
+    "en": "way out",
+    "where": "road signs"
+  },
+  {
+    "nl": "ingang",
+    "en": "way in",
+    "where": "road signs"
+  },
+  {
+    "nl": "afrit",
+    "en": "motorway exit, slip road off",
+    "where": "road signs"
+  },
+  {
+    "nl": "oprit",
+    "en": "slip road on, driveway",
+    "where": "road signs"
+  },
+  {
+    "nl": "knooppunt",
+    "en": "motorway junction",
+    "where": "road signs"
+  },
+  {
+    "nl": "verzorgingsplaats",
+    "en": "motorway service area",
+    "where": "road signs"
+  },
+  {
+    "nl": "tankstation",
+    "en": "filling station",
+    "where": "road signs"
+  },
+  {
+    "nl": "parkeerplaats",
+    "en": "parking area",
+    "where": "road signs"
+  },
+  {
+    "nl": "P+R",
+    "en": "park and ride",
+    "where": "road signs"
+  },
+  {
+    "nl": "carpool",
+    "en": "car sharing",
+    "where": "road signs"
+  },
+  {
+    "nl": "milieuzone",
+    "en": "environmental zone",
+    "where": "road signs"
+  },
+  {
+    "nl": "nul-emissiezone",
+    "en": "zero-emission zone",
+    "where": "road signs"
+  },
+  {
+    "nl": "tol",
+    "en": "toll",
+    "where": "road signs"
+  },
+  {
+    "nl": "richting",
+    "en": "direction",
+    "where": "road signs"
+  },
+  {
+    "nl": "alle richtingen",
+    "en": "all directions",
+    "where": "road signs"
+  },
+  {
+    "nl": "andere richtingen",
+    "en": "other directions",
+    "where": "road signs"
+  },
+  {
+    "nl": "snelweg",
+    "en": "motorway",
+    "where": "road signs"
+  },
+  {
+    "nl": "autosnelweg",
+    "en": "motorway",
+    "where": "road signs"
+  },
+  {
+    "nl": "autoweg",
+    "en": "expressway",
+    "where": "road signs"
+  },
+  {
+    "nl": "rotonde",
+    "en": "roundabout",
+    "where": "road signs"
+  },
+  {
+    "nl": "kruispunt",
+    "en": "junction",
+    "where": "road signs"
+  },
+  {
+    "nl": "splitsing",
+    "en": "fork in the road",
+    "where": "road signs"
+  },
+  {
+    "nl": "voorrangsweg",
+    "en": "priority road",
+    "where": "road signs"
+  },
+  {
+    "nl": "voorrangskruispunt",
+    "en": "junction where you have priority",
+    "where": "road signs"
+  },
+  {
+    "nl": "bochtig",
+    "en": "winding",
+    "where": "road signs"
+  },
+  {
+    "nl": "steile helling",
+    "en": "steep hill",
+    "where": "road signs"
+  },
+  {
+    "nl": "drempel",
+    "en": "speed hump",
+    "where": "road signs"
+  },
+  {
+    "nl": "wegversmalling",
+    "en": "road narrows",
+    "where": "road signs"
+  },
+  {
+    "nl": "slipgevaar",
+    "en": "risk of skidding",
+    "where": "road signs"
+  },
+  {
+    "nl": "gladheid",
+    "en": "slippery conditions",
+    "where": "road signs"
+  },
+  {
+    "nl": "zijwind",
+    "en": "side wind",
+    "where": "road signs"
+  },
+  {
+    "nl": "file",
+    "en": "traffic jam",
+    "where": "road signs"
+  },
+  {
+    "nl": "ongeval",
+    "en": "accident",
+    "where": "road signs"
+  },
+  {
+    "nl": "overstekend wild",
+    "en": "wild animals crossing",
+    "where": "road signs"
+  },
+  {
+    "nl": "schoolzone",
+    "en": "school zone",
+    "where": "road signs"
+  },
+  {
+    "nl": "haaientanden",
+    "en": "shark's teeth: give-way triangles",
+    "where": "road markings"
+  },
+  {
+    "nl": "stopstreep",
+    "en": "stop line",
+    "where": "road markings"
+  },
+  {
+    "nl": "doorgetrokken streep",
+    "en": "continuous line",
+    "where": "road markings"
+  },
+  {
+    "nl": "onderbroken streep",
+    "en": "broken line",
+    "where": "road markings"
+  },
+  {
+    "nl": "blokmarkering",
+    "en": "block markings, between lanes and slip roads",
+    "where": "road markings"
+  },
+  {
+    "nl": "zebrapad",
+    "en": "zebra crossing",
+    "where": "road markings"
+  },
+  {
+    "nl": "voetgangersoversteekplaats",
+    "en": "pedestrian crossing",
+    "where": "road markings"
+  },
+  {
+    "nl": "fietsstrook",
+    "en": "cycle lane on the carriageway",
+    "where": "road markings"
+  },
+  {
+    "nl": "suggestiestrook",
+    "en": "advisory strip for cyclists",
+    "where": "road markings",
+    "note": "not a legal cycle lane"
+  },
+  {
+    "nl": "busbaan",
+    "en": "bus lane",
+    "where": "road markings"
+  },
+  {
+    "nl": "busstrook",
+    "en": "bus lane",
+    "where": "road markings"
+  },
+  {
+    "nl": "verdrijvingsvlak",
+    "en": "hatched area, do not drive on it",
+    "where": "road markings"
+  },
+  {
+    "nl": "puntstuk",
+    "en": "striped point where lanes split or join",
+    "where": "road markings"
+  },
+  {
+    "nl": "gele streep",
+    "en": "yellow line, parking or stopping ban",
+    "where": "road markings"
+  },
+  {
+    "nl": "blauwe streep",
+    "en": "blue line, parking with a disc",
+    "where": "road markings"
+  },
+  {
+    "nl": "voorsorteerstrook",
+    "en": "lane for your direction",
+    "where": "road markings"
+  },
+  {
+    "nl": "pijl",
+    "en": "arrow",
+    "where": "road markings"
+  },
+  {
+    "nl": "invoegstrook",
+    "en": "acceleration lane",
+    "where": "road markings"
+  },
+  {
+    "nl": "uitrijstrook",
+    "en": "exit lane",
+    "where": "road markings"
+  },
+  {
+    "nl": "rood kruis",
+    "en": "red cross: lane closed",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "groene pijl",
+    "en": "green arrow: lane open",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "verkeerslicht",
+    "en": "traffic light",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "rood",
+    "en": "red",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "oranje",
+    "en": "amber",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "groen",
+    "en": "green",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "knipperlicht",
+    "en": "flashing light",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "maximumsnelheid",
+    "en": "maximum speed",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "adviessnelheid",
+    "en": "advisory speed",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "spitsstrook open",
+    "en": "rush-hour lane open",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "spitsstrook dicht",
+    "en": "rush-hour lane closed",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "brug open",
+    "en": "bridge open",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "file voor u",
+    "en": "queue ahead",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "ongeval voor u",
+    "en": "accident ahead",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "verbindingsweg",
+    "en": "link road",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "matrixbord",
+    "en": "electronic lane sign",
+    "where": "matrix signs and lights"
+  },
+  {
+    "nl": "parkeren",
+    "en": "to park",
+    "where": "parking"
+  },
+  {
+    "nl": "stilstaan",
+    "en": "to stop briefly",
+    "where": "parking"
+  },
+  {
+    "nl": "parkeerschijf",
+    "en": "parking disc",
+    "where": "parking"
+  },
+  {
+    "nl": "blauwe zone",
+    "en": "blue zone, parking disc needed",
+    "where": "parking"
+  },
+  {
+    "nl": "parkeerautomaat",
+    "en": "parking machine",
+    "where": "parking"
+  },
+  {
+    "nl": "kenteken",
+    "en": "number plate, registration",
+    "where": "parking"
+  },
+  {
+    "nl": "kentekenplaat",
+    "en": "number plate",
+    "where": "parking"
+  },
+  {
+    "nl": "betaald parkeren",
+    "en": "paid parking",
+    "where": "parking"
+  },
+  {
+    "nl": "parkeertarief",
+    "en": "parking charge",
+    "where": "parking"
+  },
+  {
+    "nl": "parkeervergunning",
+    "en": "parking permit",
+    "where": "parking"
+  },
+  {
+    "nl": "gehandicaptenparkeerplaats",
+    "en": "disabled parking space",
+    "where": "parking"
+  },
+  {
+    "nl": "gehandicaptenparkeerkaart",
+    "en": "disabled parking badge",
+    "where": "parking"
+  },
+  {
+    "nl": "vol",
+    "en": "full",
+    "where": "parking"
+  },
+  {
+    "nl": "vrije plaatsen",
+    "en": "free spaces",
+    "where": "parking"
+  },
+  {
+    "nl": "kwartier",
+    "en": "quarter of an hour",
+    "where": "parking"
+  },
+  {
+    "nl": "half uur",
+    "en": "half an hour",
+    "where": "parking"
+  },
+  {
+    "nl": "dagkaart",
+    "en": "day ticket",
+    "where": "parking"
+  },
+  {
+    "nl": "betalen",
+    "en": "to pay",
+    "where": "parking"
+  },
+  {
+    "nl": "pinnen",
+    "en": "to pay by card",
+    "where": "parking"
+  },
+  {
+    "nl": "bevestigen",
+    "en": "to confirm",
+    "where": "parking"
+  },
+  {
+    "nl": "annuleren",
+    "en": "to cancel",
+    "where": "parking"
+  },
+  {
+    "nl": "laadpaal",
+    "en": "charging point",
+    "where": "parking"
+  },
+  {
+    "nl": "alleen elektrische voertuigen",
+    "en": "electric vehicles only",
+    "where": "parking"
+  },
+  {
+    "nl": "opladen",
+    "en": "charging",
+    "where": "parking"
+  },
+  {
+    "nl": "garage",
+    "en": "parking garage",
+    "where": "parking"
+  },
+  {
+    "nl": "parkeergarage",
+    "en": "parking garage",
+    "where": "parking"
+  },
+  {
+    "nl": "maximale parkeerduur",
+    "en": "maximum parking time",
+    "where": "parking"
+  },
+  {
+    "nl": "rijbewijs",
+    "en": "driving licence",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "kentekenbewijs",
+    "en": "registration document",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "APK",
+    "en": "periodic technical inspection",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "verzekering",
+    "en": "insurance",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "gevarendriehoek",
+    "en": "warning triangle",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "veiligheidsvest",
+    "en": "safety vest",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "verbanddoos",
+    "en": "first aid box",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "brandblusser",
+    "en": "fire extinguisher",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "autogordel",
+    "en": "seat belt",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "kinderzitje",
+    "en": "child seat",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "dimlicht",
+    "en": "dipped headlights",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "groot licht",
+    "en": "main beam",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "stadslicht",
+    "en": "sidelights",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "mistlicht",
+    "en": "fog lamp",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "mistachterlicht",
+    "en": "rear fog lamp",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "alarmlichten",
+    "en": "hazard warning lights",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "richtingaanwijzer",
+    "en": "indicator",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "claxon",
+    "en": "horn",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "spiegel",
+    "en": "mirror",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "dode hoek",
+    "en": "blind spot",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "band",
+    "en": "tyre",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "profieldiepte",
+    "en": "tread depth",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "bandenspanning",
+    "en": "tyre pressure",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "remweg",
+    "en": "braking distance",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "stopafstand",
+    "en": "stopping distance",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "reactietijd",
+    "en": "reaction time",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "aanhanger",
+    "en": "trailer",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "toegestane maximummassa",
+    "en": "maximum permitted weight",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "laadvermogen",
+    "en": "load capacity",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "dakkoffer",
+    "en": "roof box",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "fietsendrager",
+    "en": "bicycle carrier",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "brommer",
+    "en": "moped",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "snorfiets",
+    "en": "light moped, blue plate",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "bromfiets",
+    "en": "moped, yellow plate",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "brommobiel",
+    "en": "microcar",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "speed-pedelec",
+    "en": "fast electric bicycle, legally a moped",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "gehandicaptenvoertuig",
+    "en": "invalid carriage",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "vrachtauto",
+    "en": "lorry",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "tractor",
+    "en": "tractor",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "tram",
+    "en": "tram",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "voorrangsvoertuig",
+    "en": "priority vehicle",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "rijhulpsysteem",
+    "en": "driver-assistance system",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "noodnummer 112",
+    "en": "emergency number 112",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "aanrijdingsformulier",
+    "en": "accident statement form",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "beginnend bestuurder",
+    "en": "novice driver",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "promille",
+    "en": "alcohol grams per litre of blood",
+    "where": "vehicle and safety"
+  },
+  {
+    "nl": "CBR",
+    "en": "the Dutch driving test organisation",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "Mijn CBR",
+    "en": "your online CBR account",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "DigiD",
+    "en": "Dutch digital identity login",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "inloggen",
+    "en": "to log in",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "theorie-examen",
+    "en": "theory exam",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "praktijkexamen",
+    "en": "practical exam",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "auto",
+    "en": "car",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "reserveren",
+    "en": "to book",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "reservering",
+    "en": "booking",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "reserveringsnummer",
+    "en": "booking number",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "datum",
+    "en": "date",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "tijd",
+    "en": "time",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "examencentrum",
+    "en": "exam centre",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "locatie",
+    "en": "location",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "prijs",
+    "en": "price",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "tarief",
+    "en": "fee",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "iDEAL",
+    "en": "Dutch online payment method",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "verzetten",
+    "en": "to move to another date",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "Engels",
+    "en": "English",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "extra tijd",
+    "en": "extra time",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "individueel examen",
+    "en": "individual exam",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "tolk",
+    "en": "interpreter",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "rijschool",
+    "en": "driving school",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "machtigen",
+    "en": "to authorise",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "uitslag",
+    "en": "result",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "geldig",
+    "en": "valid",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "geldigheid",
+    "en": "validity",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "herexamen",
+    "en": "resit",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "bevestiging",
+    "en": "confirmation",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "e-mail",
+    "en": "email",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "gezondheidsverklaring",
+    "en": "health declaration",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "BRP",
+    "en": "municipal personal records database",
+    "where": "CBR booking"
+  },
+  {
+    "nl": "identiteitsbewijs",
+    "en": "identity document",
+    "where": "exam day"
+  },
+  {
+    "nl": "paspoort",
+    "en": "passport",
+    "where": "exam day"
+  },
+  {
+    "nl": "identiteitskaart",
+    "en": "identity card",
+    "where": "exam day"
+  },
+  {
+    "nl": "verblijfsdocument",
+    "en": "residence document",
+    "where": "exam day"
+  },
+  {
+    "nl": "geldig identiteitsbewijs",
+    "en": "valid identity document",
+    "where": "exam day"
+  },
+  {
+    "nl": "aanmeldzuil",
+    "en": "check-in kiosk",
+    "where": "exam day"
+  },
+  {
+    "nl": "aanmelden",
+    "en": "to check in",
+    "where": "exam day"
+  },
+  {
+    "nl": "balie",
+    "en": "front desk",
+    "where": "exam day"
+  },
+  {
+    "nl": "wachtruimte",
+    "en": "waiting area",
+    "where": "exam day"
+  },
+  {
+    "nl": "kluisje",
+    "en": "locker",
+    "where": "exam day"
+  },
+  {
+    "nl": "telefoon uit",
+    "en": "phone off",
+    "where": "exam day"
+  },
+  {
+    "nl": "examenruimte",
+    "en": "exam room",
+    "where": "exam day"
+  },
+  {
+    "nl": "examinator",
+    "en": "examiner",
+    "where": "exam day"
+  },
+  {
+    "nl": "surveillant",
+    "en": "invigilator",
+    "where": "exam day"
+  },
+  {
+    "nl": "beeldscherm",
+    "en": "screen",
+    "where": "exam day"
+  },
+  {
+    "nl": "oefenvraag",
+    "en": "practice question",
+    "where": "exam day"
+  },
+  {
+    "nl": "vraag",
+    "en": "question",
+    "where": "exam day"
+  },
+  {
+    "nl": "antwoord",
+    "en": "answer",
+    "where": "exam day"
+  },
+  {
+    "nl": "ja",
+    "en": "yes",
+    "where": "exam day"
+  },
+  {
+    "nl": "nee",
+    "en": "no",
+    "where": "exam day"
+  },
+  {
+    "nl": "volgende",
+    "en": "next",
+    "where": "exam day"
+  },
+  {
+    "nl": "vorige",
+    "en": "previous",
+    "where": "exam day"
+  },
+  {
+    "nl": "overzicht",
+    "en": "overview",
+    "where": "exam day"
+  },
+  {
+    "nl": "markeren",
+    "en": "to flag",
+    "where": "exam day"
+  },
+  {
+    "nl": "beëindigen",
+    "en": "to end",
+    "where": "exam day"
+  },
+  {
+    "nl": "Examen beëindigen",
+    "en": "end the exam",
+    "where": "exam day"
+  },
+  {
+    "nl": "geslaagd",
+    "en": "passed",
+    "where": "exam day"
+  },
+  {
+    "nl": "gezakt",
+    "en": "failed",
+    "where": "exam day"
+  },
+  {
+    "nl": "certificaat",
+    "en": "certificate",
+    "where": "exam day"
+  },
+  {
+    "nl": "goed",
+    "en": "correct",
+    "where": "exam day"
+  },
+  {
+    "nl": "fout",
+    "en": "wrong",
+    "where": "exam day"
+  },
+  {
+    "nl": "punten",
+    "en": "points",
+    "where": "exam day"
+  }
+]

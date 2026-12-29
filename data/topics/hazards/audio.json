@@ -1,0 +1,579 @@
+{
+  "topic": "hazards",
+  "episodes": [
+    {
+      "id": "hazards-a01",
+      "kind": "briefing",
+      "title": "Expect the next move",
+      "summary": "Annie walks you through cyclists, trams, weather, crossings, breakdowns and your own limits.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Amsterdam. Bicycles in front of you, bicycles beside you, a tram behind you and a tourist looking at a map in the middle of it all. Today we talk about hazards."
+        },
+        {
+          "v": "B",
+          "text": "I thought the hazard test had gone from the exam."
+        },
+        {
+          "v": "A",
+          "text": "The separate part has gone. The questions have not. You still get a situation from the driver's seat, sometimes a short silent animation, and you must see what may happen next and choose what to do."
+        },
+        {
+          "v": "B",
+          "text": "So what are my choices?"
+        },
+        {
+          "v": "A",
+          "text": "Think of three. Brake, ease off the accelerator, or carry on. Brake when there is a concrete danger right now, or when you are certain that you must slow a lot or stop."
+        },
+        {
+          "v": "B",
+          "text": "A ball rolling into the street."
+        },
+        {
+          "v": "A",
+          "text": "Exactly. Brake. Behind a ball there is usually a child. Ease off is for the situation that is not clear yet. A child cycling near the kerb. A person sitting in a parked car. A van that blocks your view of a side street."
+        },
+        {
+          "v": "B",
+          "text": "And carry on is the trick answer nobody dares to choose."
+        },
+        {
+          "v": "A",
+          "text": "Quite. If the cyclists are on their own path behind a wide grass verge, nothing concerns you. Braking there is wrong too."
+        },
+        {
+          "v": "B",
+          "text": "How do I spot the clues?"
+        },
+        {
+          "v": "A",
+          "text": "Look far ahead. Front wheels turned out from the kerb. Brake lights three cars in front. A door that is not quite closed. A bus at a stop. Each of those tells you something before it happens. And keep at least 2 seconds behind the car in front, more when it is wet."
+        },
+        {
+          "v": "A",
+          "text": "Count from the moment that car passes a lamp post. And remember the old rule in the regulations. You must always be able to stop within the distance you can see to be clear. The limit on the sign is a maximum. It is not a promise that the speed is safe."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "B",
+          "text": "Right. Cyclists."
+        },
+        {
+          "v": "A",
+          "text": "In the Netherlands a cyclist is a driver. That means priority from the right applies to them. And when you turn, anyone going straight on beside you goes first."
+        },
+        {
+          "v": "B",
+          "text": "I always check my mirrors."
+        },
+        {
+          "v": "A",
+          "text": "Good. Then look over your shoulder as well. There is a space beside your car that the mirrors do not show. Before you turn right: inside mirror, right mirror, right shoulder. In that order, and do it late, just before you steer."
+        },
+        {
+          "v": "B",
+          "text": "And overtaking them? Is it one and a half metres?"
+        },
+        {
+          "v": "A",
+          "text": "Not here. Some countries have a legal distance in metres. Dutch law does not. It says you may cause no danger and no hindrance. So if you cannot pass with plenty of room, you stay behind. And cyclists may ride two abreast, so do not expect them to make space."
+        },
+        {
+          "v": "B",
+          "text": "What about those red streets for bicycles?"
+        },
+        {
+          "v": "A",
+          "text": "A cycle street. The sign says the car is a guest. It has no special legal status of its own. Priority still follows the signs or the right. Overtaking is not banned by the name alone, but you are the guest, so behave like one."
+        },
+        {
+          "v": "A",
+          "text": "And before you open your door, look. Mirror, shoulder, then open a little. Reach across with your far hand and your body turns by itself."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "B",
+          "text": "Then there are all the little things with engines."
+        },
+        {
+          "v": "A",
+          "text": "Learn the plates. A blue plate is a light moped, at most 25 kilometres per hour. It generally follows the rules for cyclists, unless a sign sends it onto the road. A yellow plate is a moped, at most 45 kilometres per hour on the road."
+        },
+        {
+          "v": "A",
+          "text": "On a cycle and moped path, that moped may do 30 kilometres per hour in town and 40 outside town. And the speed pedelec is the trap. It looks like a bicycle. It has a yellow plate, a helmet on the rider, and it is a moped. It reaches you much sooner than you think."
+        },
+        {
+          "v": "B",
+          "text": "And the ordinary electric bicycle?"
+        },
+        {
+          "v": "A",
+          "text": "Help from the motor stops at 25 kilometres per hour. It is a bicycle. No plate."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Now people on foot. They are not drivers, so priority from the right does nothing for them. But they go first at a zebra crossing when they are crossing or obviously waiting to cross. Waiting is enough."
+        },
+        {
+          "v": "B",
+          "text": "At home they have to step onto it."
+        },
+        {
+          "v": "A",
+          "text": "Then leave that habit at home. Also, when you turn, you let people walking straight on cross the side road first. And a person with a white cane with red rings, or anyone who moves with difficulty, always goes first. Zebra or no zebra."
+        },
+        {
+          "v": "A",
+          "text": "At a tram or bus stop, if people get on or off on the side where you want to pass, you let them. If the doors open into your lane, you stop. Inside a built up area you also let a bus pull away when it indicates."
+        },
+        {
+          "v": "B",
+          "text": "Trams worry me."
+        },
+        {
+          "v": "A",
+          "text": "Good. A tram cannot swerve and needs a long distance to stop. At a junction without signs every driver gives way to it. You may overtake a tram on the right. And wet rails are slippery, so do not brake hard on them."
+        },
+        {
+          "v": "B",
+          "text": "Lorries?"
+        },
+        {
+          "v": "A",
+          "text": "If you cannot see the driver's mirrors, the driver cannot see you. A long lorry swings left before it turns right. The space that opens on its right is a trap, not an invitation. Tractors are slow and wide, and may turn into a field without much warning."
+        },
+        {
+          "v": "A",
+          "text": "A horse rider is a driver. Pass slowly, very wide, and never use the horn. And if one deer crosses the road, expect another."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Weather. Rain makes the road longer, because you need more distance to stop. If the car starts to float on water, that is aquaplaning. Ease off gently, press the clutch, keep the wheel straight, and do not brake hard or steer sharply."
+        },
+        {
+          "v": "A",
+          "text": "In fog, dipped lights or front fog lamps, never main beam. The rear fog lamp only in fog or snow with less than 50 metres of view. Never in rain. The little posts beside the motorway are 100 metres apart, so use them."
+        },
+        {
+          "v": "B",
+          "text": "And ice?"
+        },
+        {
+          "v": "A",
+          "text": "Bridges freeze first. Everything gently. In a strong side wind, expect a push as you pass the front of a lorry. With a low sun behind you, you see beautifully, and the driver facing you sees nothing. At night, if someone dazzles you, slow down and look towards the right side of your lane."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "B",
+          "text": "Special places?"
+        },
+        {
+          "v": "A",
+          "text": "At a level crossing, flashing red means stop, for as long as it flashes. After one train, another may come. Never drive on unless you can get right across. If you are trapped between the barriers, drive through. A barrier is cheaper than you. If the car will not move, everybody out, away from the track, and call 112."
+        },
+        {
+          "v": "A",
+          "text": "A red light at an opening bridge means stop, even while the barriers are still up. At road works, yellow lines beat white ones, and a traffic controller beats the lights. In a tunnel with smoke, leave the car and walk to an emergency exit."
+        },
+        {
+          "v": "B",
+          "text": "Breakdown on the motorway?"
+        },
+        {
+          "v": "A",
+          "text": "Hazard lights. Stop as far right as you can, wheels turned towards the barrier. Everyone out on the right and behind the barrier. Then call your breakdown service and read them the nearest post. 112 is for real danger."
+        },
+        {
+          "v": "A",
+          "text": "A warning triangle goes about 30 metres behind the car. With your hazard lights on it is not compulsory."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "B",
+          "text": "And the last hazard is me, I suppose."
+        },
+        {
+          "v": "A",
+          "text": "You said it, I did not. Yawning, heavy eyes, drifting in your lane. The cure is sleep. Not an open window, not the radio. You may not hold your phone, and a hands free call still takes your attention. Angry drivers get space, not an answer. Friends in the back do not take your responsibility."
+        },
+        {
+          "v": "A",
+          "text": "And years of driving do not shorten your braking distance. Drive as though others will make mistakes, and give up your priority if that avoids a crash."
+        },
+        {
+          "v": "B",
+          "text": "Being right is not enough, then."
+        },
+        {
+          "v": "A",
+          "text": "It never was. Now put the kettle on."
+        }
+      ]
+    },
+    {
+      "id": "hazards-a02",
+      "kind": "recall",
+      "title": "Rapid recall: hazards",
+      "summary": "28 quick questions with a pause before each answer.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Quick fire on hazards. I ask, you answer in your head before I do. No looking at Sjoerd for help."
+        },
+        {
+          "v": "B",
+          "text": "He is not even here."
+        },
+        {
+          "v": "A",
+          "text": "He is always somewhere on your right. Ready?"
+        },
+        {
+          "v": "A",
+          "text": "Question 1. A ball rolls into the street close ahead. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Brake. A child may follow. A ball rarely travels alone, and at this distance there is no time to wait."
+        },
+        {
+          "v": "A",
+          "text": "Question 2. Cyclists ride on a separate path behind a wide verge. Nothing crosses. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Carry on. Nothing concerns you. Braking for no reason only surprises the driver behind you."
+        },
+        {
+          "v": "A",
+          "text": "Question 3. A person sits in a parked car with the wheels turned out. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Ease off. The car may pull out or the door may open. The clues come first and the movement comes after them."
+        },
+        {
+          "v": "A",
+          "text": "Question 4. What is the minimum following time on a dry road?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "2 seconds. Take more when the road is wet. The faster you drive, the more metres those 2 seconds cover."
+        },
+        {
+          "v": "A",
+          "text": "Question 5. You are turning right. After the mirrors, what is next?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Look over your right shoulder. The mirrors miss riders beside you. Someone going straight on beside you goes before your turn."
+        },
+        {
+          "v": "A",
+          "text": "Question 6. Is there a fixed legal distance for overtaking a cyclist in the Netherlands?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. But you may cause no danger or hindrance. If there is not enough room, you simply stay behind."
+        },
+        {
+          "v": "A",
+          "text": "Question 7. May two cyclists ride side by side?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. Two abreast is allowed. So do not expect them to move into single file for you."
+        },
+        {
+          "v": "A",
+          "text": "Question 8. Does a cycle street give you or anyone priority by itself?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. Signs, markings or priority from the right decide. The red surface only tells you that you are among many bicycles."
+        },
+        {
+          "v": "A",
+          "text": "Question 9. What colour is the plate of a speed pedelec, and how fast may it go on the road?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Yellow, and 45 kilometres per hour. It is a moped. It looks like a bicycle, so judge its speed and not its shape."
+        },
+        {
+          "v": "A",
+          "text": "Question 10. A moped on a cycle and moped path in town. What is its limit?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "30 kilometres per hour. Outside town it is 40. On the road itself the same moped may do 45."
+        },
+        {
+          "v": "A",
+          "text": "Ten done. Sit up straight, you are doing better than I hoped. Now the people and the big things."
+        },
+        {
+          "v": "A",
+          "text": "Question 11. A pedestrian is clearly waiting at a zebra crossing. Must you give way?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. Waiting is enough. You do not wait for a foot to touch the stripes."
+        },
+        {
+          "v": "A",
+          "text": "Question 12. Who goes first even where there is no zebra crossing?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Someone with a white cane with red rings, or anyone who moves with difficulty. They do not need stripes, lights or your permission."
+        },
+        {
+          "v": "A",
+          "text": "Question 13. Tram doors open into your lane at a stop. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Stop and let the passengers get on and off. Passing slowly is not enough, because people still have to wait for you."
+        },
+        {
+          "v": "A",
+          "text": "Question 14. Outside town a bus indicates to leave its stop. Must you let it out?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. That duty is only inside built up areas. Still be ready for it. The bus should wait, but it may not."
+        },
+        {
+          "v": "A",
+          "text": "Question 15. On which side may you overtake a tram, unusually?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "On the right. Trams are an exception. The rails often lie in the middle of the road."
+        },
+        {
+          "v": "A",
+          "text": "Question 16. A lorry indicates right but moves to the left. What should you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Stay behind. It is swinging out to turn right. The empty space on its right is where the trailer will go."
+        },
+        {
+          "v": "A",
+          "text": "Question 17. Your car starts to float on water. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Ease off, press the clutch and keep the wheel straight. No hard braking. Wait until you feel the tyres grip again."
+        },
+        {
+          "v": "A",
+          "text": "Question 18. May you use the rear fog lamp in very heavy rain?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. Only in fog or snow with less than 50 metres of view. The bright lamp would dazzle the people behind you."
+        },
+        {
+          "v": "A",
+          "text": "Question 19. How far apart are the posts beside a motorway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "100 metres. They help you judge visibility. If you cannot see the next one, slow down a lot."
+        },
+        {
+          "v": "A",
+          "text": "Question 20. Which part of the road freezes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Bridges and viaducts, because cold air reaches them from below too. They can be icy while the rest of the road is only wet."
+        },
+        {
+          "v": "A",
+          "text": "Twenty. The last stretch is crossings, breakdowns and yourself."
+        },
+        {
+          "v": "A",
+          "text": "Question 21. The train has passed but the red crossing lights still flash. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Wait. Another train may be coming. The light counts, not what you think you saw."
+        },
+        {
+          "v": "A",
+          "text": "Question 22. Where do you go after stopping on the hard shoulder with a breakdown?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Out on the right side and behind the barrier. Never sit in the car on the hard shoulder."
+        },
+        {
+          "v": "A",
+          "text": "Question 23. How far from the car do you place a warning triangle?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "About 30 metres, facing the traffic at risk. Only place it if you can do that safely."
+        },
+        {
+          "v": "A",
+          "text": "Question 24. Your hazard lights are on. Is the triangle compulsory?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. You may use it, but you do not have to. The lights already warn the traffic behind you."
+        },
+        {
+          "v": "A",
+          "text": "Question 25. A traffic controller shows stop while the light is green. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Stop. The person giving instructions comes first. A person on the spot can see things a light cannot."
+        },
+        {
+          "v": "A",
+          "text": "Question 26. You keep yawning on the motorway. What really helps?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Sleep. Stop somewhere safe and take a short nap. Fresh air and music only hide it for a moment."
+        },
+        {
+          "v": "A",
+          "text": "Question 27. What may you not do with your phone while you drive?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Hold it. And hands free calls still distract you. Your hands may be free, but your mind is busy."
+        },
+        {
+          "v": "A",
+          "text": "Question 28. You have priority but the other driver is not stopping. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Brake. You must avoid a crash if you can. Priority is something you are given, not something you take."
+        },
+        {
+          "v": "A",
+          "text": "That is all 28. Anything you hesitated over, play it again tomorrow. Memory likes a second visit."
+        },
+        {
+          "v": "B",
+          "text": "And the appeltaart?"
+        },
+        {
+          "v": "A",
+          "text": "Still mine. For now."
+        }
+      ]
+    }
+  ]
+}

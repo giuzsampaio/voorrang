@@ -1,0 +1,582 @@
+{
+  "topic": "priority",
+  "episodes": [
+    {
+      "id": "priority-a01",
+      "kind": "briefing",
+      "title": "Who goes first",
+      "summary": "Annie and you talk through every priority rule the exam can throw at you.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Right, sit down. Today we do priority. Who goes first. It decides more exam questions than anything else, and it is the place where a good driver from abroad gets the most surprises."
+        },
+        {
+          "v": "B",
+          "text": "I have been driving for years. I do not usually hit people."
+        },
+        {
+          "v": "A",
+          "text": "I am delighted to hear it. The examiner does not ask if you hit people. He asks what the rule is. And your instincts from home may give a different rule."
+        },
+        {
+          "v": "B",
+          "text": "All right. Where do we start?"
+        },
+        {
+          "v": "A",
+          "text": "With two words. Giving priority. In Dutch law it means that you let the other driver carry on without hindrance. If he has to brake or steer around you, you did not give priority."
+        },
+        {
+          "v": "B",
+          "text": "And who is the other driver? Another car?"
+        },
+        {
+          "v": "A",
+          "text": "Any driver. A driver is every road user except a pedestrian. So a cyclist is a driver. A moped rider, a tram driver, a person on a horse, all drivers. A person walking is not. A person pushing a bicycle is walking, so that person counts as a pedestrian."
+        },
+        {
+          "v": "B",
+          "text": "So priority is a game for drivers, and pedestrians have other rules."
+        },
+        {
+          "v": "A",
+          "text": "Exactly. Now the order in which you think. First, is there a police officer or a traffic controller giving instructions? Those come above everything. Second, are there working traffic lights? Third, are there signs or markings? Only when you have none of these do you use the general rules."
+        },
+        {
+          "v": "B",
+          "text": "Officer, lights, signs, rules. I can remember that."
+        },
+        {
+          "v": "A",
+          "text": "Good. Let us start at the bottom, with a junction that has nothing at all. We call it an equal junction. Here drivers give priority to drivers who come from the right."
+        },
+        {
+          "v": "B",
+          "text": "Right goes first. We have that at home too."
+        },
+        {
+          "v": "A",
+          "text": "Do you have it for bicycles? Here a cyclist from your right goes before your car. So does a moped. Many visitors think a small vehicle waits for a big one. It does not. Size, speed and a wide road give you nothing at all."
+        },
+        {
+          "v": "B",
+          "text": "What about a T junction? Surely the road that ends has to wait."
+        },
+        {
+          "v": "A",
+          "text": "No. That is one of the best traps. Without signs, a T junction is an equal junction like any other. A car coming out of the side street on your right goes first, even if it has to turn."
+        },
+        {
+          "v": "B",
+          "text": "Are there exceptions to right goes first?"
+        },
+        {
+          "v": "A",
+          "text": "Two. A driver on an unpaved road, such as a sand track, gives priority to drivers on a paved road. Bricks count as paved. And all drivers give priority to a tram. From the left, from the right, it does not matter."
+        },
+        {
+          "v": "B",
+          "text": "So the tram always goes first."
+        },
+        {
+          "v": "A",
+          "text": "Careful. At an equal junction, yes. But if the tram meets shark's teeth, a give way sign or a red signal, it waits like everyone else. The word always is where the examiner sets the trap."
+        },
+        {
+          "v": "B",
+          "text": "Shark's teeth. Those white triangles on the road."
+        },
+        {
+          "v": "A",
+          "text": "They point at the person who must wait. They mean that you give priority to drivers on the road you are crossing or joining, from both sides. They count even without a sign."
+        },
+        {
+          "v": "B",
+          "text": "And the stop sign?"
+        },
+        {
+          "v": "A",
+          "text": "Stop completely. Before the line. Even at 3 in the morning with nothing in sight. Then give priority. Rolling over the line very slowly is not stopping."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "B",
+          "text": "What about the priority signs?"
+        },
+        {
+          "v": "A",
+          "text": "A yellow diamond means you are on a priority road, until the sign that ends it. A triangle with a thick arrow and a thin side line gives you priority at the next junction only."
+        },
+        {
+          "v": "B",
+          "text": "And when the traffic lights are flashing amber?"
+        },
+        {
+          "v": "A",
+          "text": "Then they regulate nothing. Look at the signs and the shark's teeth. If there are none, right goes first. But when the lights are working, they beat the signs. A green light beats a give way sign on the same post."
+        },
+        {
+          "v": "B",
+          "text": "Now turning. That always feels complicated."
+        },
+        {
+          "v": "A",
+          "text": "It is 2 short sentences. First, straight on goes before turning, on the same road. If you turn, you let oncoming traffic go first, and also anyone beside you or close behind you who goes straight on."
+        },
+        {
+          "v": "B",
+          "text": "So if I turn right and a cyclist is next to me, she goes first."
+        },
+        {
+          "v": "A",
+          "text": "Yes, and a pedestrian walking straight on across the side street goes first too. No zebra crossing is needed for that. Second sentence, the short turn goes before the long turn. You turn left, the oncoming car turns right into the same street, he goes first."
+        },
+        {
+          "v": "B",
+          "text": "Does that also work against a car from my right that is turning?"
+        },
+        {
+          "v": "A",
+          "text": "No. These 2 sentences are only for road users on the same road. A car from your right is on a different road, so right goes first. And the turning rules do not apply to tram drivers. A tram that turns across your path still goes first at an equal junction."
+        },
+        {
+          "v": "B",
+          "text": "What about driveways and car parks?"
+        },
+        {
+          "v": "A",
+          "text": "Now we come to special manoeuvres. Leaving an exit, turning into an entrance, pulling away, reversing, making a U turn, changing lanes, joining or leaving a motorway. In all of these you let all other traffic go first, pedestrians included."
+        },
+        {
+          "v": "B",
+          "text": "So a car coming out of a car park on my right has to wait for me."
+        },
+        {
+          "v": "A",
+          "text": "It does. You recognise an exit because the pavement runs straight across it, often with sloping kerb stones. The same thing is often built at the end of a home zone. Leave that way and you wait for everybody."
+        },
+        {
+          "v": "B",
+          "text": "And buses?"
+        },
+        {
+          "v": "A",
+          "text": "Inside a built up area you let a bus pull away from its stop when the driver indicates. Outside a built up area you do not have to. There the bus waits for you."
+        },
+        {
+          "v": "B",
+          "text": "Roundabouts. At home the traffic on the roundabout always goes first."
+        },
+        {
+          "v": "A",
+          "text": "Here there is no roundabout priority rule at all. Nearly every roundabout has shark's teeth at the entries, and those do the work. If there are no signs and no markings, right goes first, so the car entering goes before the car already on it."
+        },
+        {
+          "v": "B",
+          "text": "And when I leave the roundabout?"
+        },
+        {
+          "v": "A",
+          "text": "Then you are turning right. A cyclist on the roundabout beside you, who stays on it, goes first. If there is a separate cycle track, read the shark's teeth. They tell you whether the cyclists wait or you wait."
+        },
+        {
+          "v": "B",
+          "text": "Pedestrians next, I suppose."
+        },
+        {
+          "v": "A",
+          "text": "At a zebra crossing you let them go first when they are crossing, or clearly about to cross. You do not wait for a foot on the paint. A blind person with a white cane with red rings goes first everywhere, crossing or no crossing."
+        },
+        {
+          "v": "B",
+          "text": "And a cyclist riding over the zebra?"
+        },
+        {
+          "v": "A",
+          "text": "A cyclist riding is a driver and gets nothing from the stripes. Walking with the bicycle, that same person is a pedestrian. You still never drive into anyone, of course."
+        },
+        {
+          "v": "B",
+          "text": "Last one. Ambulances."
+        },
+        {
+          "v": "A",
+          "text": "Police, fire and ambulance are priority vehicles only with blue flashing lights and the siren together. Then every road user lets them through, pedestrians too, even against your green light. But you may not drive through red to make room."
+        },
+        {
+          "v": "B",
+          "text": "That is harsh."
+        },
+        {
+          "v": "A",
+          "text": "That is the law. And you may not cut through a military column or a funeral procession, even with green. But the first vehicle of a column gets no special priority. It follows the normal rules until the others are passing."
+        },
+        {
+          "v": "B",
+          "text": "So what should I say to myself in the exam?"
+        },
+        {
+          "v": "A",
+          "text": "Officer, lights, signs, rules. Then, is anyone leaving an exit? Is there sand or a tram? Who is on the right? And who is turning? Say it in that order, look at the whole picture, and only then answer."
+        },
+        {
+          "v": "B",
+          "text": "And if I get them all right?"
+        },
+        {
+          "v": "A",
+          "text": "Then I shall be forced to bake. Let us not get ahead of ourselves."
+        }
+      ]
+    },
+    {
+      "id": "priority-a02",
+      "kind": "recall",
+      "title": "Priority quick fire",
+      "summary": "Thirty quick questions. Answer out loud before you hear the reply.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Quick fire on priority. I ask, you have 4 seconds, then you hear the answer. Say it out loud. Muttering counts, silence does not."
+        },
+        {
+          "v": "A",
+          "text": "Question 1. Equal junction, no signs. A cyclist comes from your right. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The cyclist. Priority to the right covers every driver, and a cyclist is a driver. Your bigger vehicle gives you no extra rights."
+        },
+        {
+          "v": "A",
+          "text": "Question 2. You reach a T junction without signs. Your road goes straight on. A car waits in the side road on your right. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The car on the right. A road that ends has no duty to wait, because this is an equal junction. Your straight road does not help you."
+        },
+        {
+          "v": "A",
+          "text": "Question 3. A car leaves a sand track on your right and joins your asphalt road. Who waits?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The car on the sand track. Unpaved gives way to paved. That holds even when it comes from your right."
+        },
+        {
+          "v": "A",
+          "text": "Question 4. Equal junction. A tram comes from your left. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The tram. All drivers give priority to a tram at an equal junction. The side it comes from makes no difference."
+        },
+        {
+          "v": "A",
+          "text": "Question 5. A tram reaches shark's teeth. You are on the crossing road. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "You do. Signs and markings bind the tram driver as well. Still take care, because a tram needs a long way to stop."
+        },
+        {
+          "v": "A",
+          "text": "Question 6. There are shark's teeth on your lane but no sign. Must you give priority?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. Shark's teeth are valid on their own. A missing sign is no excuse."
+        },
+        {
+          "v": "A",
+          "text": "Question 7. Stop sign, empty road, perfect view. May you roll through slowly?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. A stop sign always means a full stop, before the line."
+        },
+        {
+          "v": "A",
+          "text": "Question 8. Your light is green, but the same post has a give way sign. What counts?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The green light. Working traffic lights go above priority signs."
+        },
+        {
+          "v": "A",
+          "text": "Question 9. The traffic lights flash amber. What decides priority now?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The signs and shark's teeth. If there are none, right goes first. Flashing lights do not make the junction equal by themselves."
+        },
+        {
+          "v": "A",
+          "text": "Question 10. A police officer waves you on while your light is red. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Drive on with care. Instructions come above lights. They also come above signs and ordinary rules."
+        },
+        {
+          "v": "A",
+          "text": "Question 11. Your light is green but the queue on the other side fills the road. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Wait before the junction. You may not block it."
+        },
+        {
+          "v": "A",
+          "text": "Question 12. You turn left. An oncoming car goes straight on. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The oncoming car. Straight on goes before turning on the same road. A priority road does not change that."
+        },
+        {
+          "v": "A",
+          "text": "Question 13. You turn right. A moped rider beside you goes straight on. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The moped rider. Check your right shoulder before you turn. Your indicator gives you no right to cut across."
+        },
+        {
+          "v": "A",
+          "text": "Question 14. You turn left. An oncoming car turns right into the same street. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The car turning right. Short turn before long turn."
+        },
+        {
+          "v": "A",
+          "text": "Question 15. You turn into a side road. A pedestrian walks straight on along your road, with no zebra crossing. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The pedestrian. The turning rule protects all traffic going straight on."
+        },
+        {
+          "v": "A",
+          "text": "Question 16. At an equal junction an oncoming tram turns across your path. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The tram. Turning rules do not apply to tram drivers. And at an equal junction every driver gives priority to a tram."
+        },
+        {
+          "v": "A",
+          "text": "Question 17. You drive out of your driveway. A cyclist comes from the left. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The cyclist. Leaving an exit is a special manoeuvre, so you wait for all traffic."
+        },
+        {
+          "v": "A",
+          "text": "Question 18. A car leaves a petrol station on your right. Does it have priority?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. It is leaving an exit, so it waits for you. Right goes first does not count at an exit."
+        },
+        {
+          "v": "A",
+          "text": "Question 19. Outside a built up area, a bus indicates to leave its stop. Must you let it out?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. That duty applies only inside built up areas. Outside, the bus is simply pulling away and must wait for you."
+        },
+        {
+          "v": "A",
+          "text": "Question 20. A roundabout has no signs and no markings. Who goes first, the car entering or the car on it?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The car entering, because it is on the right. Right goes first."
+        },
+        {
+          "v": "A",
+          "text": "Question 21. You leave a roundabout. A cyclist on its cycle lane stays on. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The cyclist. Leaving is turning right. Traffic beside you that goes straight on goes first."
+        },
+        {
+          "v": "A",
+          "text": "Question 22. A pedestrian is clearly about to step onto a zebra crossing. Must you stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. You do not wait until the foot is on the stripes."
+        },
+        {
+          "v": "A",
+          "text": "Question 23. A cyclist rides across a zebra crossing. Does the zebra rule protect her?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. While riding she is a driver. Walking with the bicycle she would be protected."
+        },
+        {
+          "v": "A",
+          "text": "Question 24. A man with a white cane with red rings wants to cross far from any zebra. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Let him cross. That duty applies everywhere. It is not limited to zebra crossings."
+        },
+        {
+          "v": "A",
+          "text": "Question 25. An ambulance has blue lights but no siren. Is it a priority vehicle?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. It needs both, although making room is still sensible."
+        },
+        {
+          "v": "A",
+          "text": "Question 26. You wait at a red light and an ambulance with siren is behind you. May you cross the line on red?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. Make room only within the rules. The red light still applies to you."
+        },
+        {
+          "v": "A",
+          "text": "Question 27. A military column is crossing and your light turns green. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Wait until the whole column has passed. You may not cut through it. Green does not change that."
+        },
+        {
+          "v": "A",
+          "text": "Question 28. How close to a junction may you not park?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "On the junction and within 5 metres of it."
+        },
+        {
+          "v": "A",
+          "text": "Question 29. Your side of a narrow bridge has the round sign with the red border and 2 arrows. A cyclist is coming from the other side. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The cyclist. That sign means you wait for oncoming traffic. The blue square sign would let you go first."
+        },
+        {
+          "v": "A",
+          "text": "Question 30. You turn off the road into a driveway and a pedestrian is walking along the pavement. Who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The pedestrian. Driving into an entrance is a special manoeuvre, just like driving out of an exit."
+        },
+        {
+          "v": "A",
+          "text": "That is the lot. Any answer that came slowly is one to listen to again tomorrow. Officer, lights, signs, rules. Now go and make yourself a coffee."
+        }
+      ]
+    }
+  ]
+}

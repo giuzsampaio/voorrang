@@ -1,0 +1,883 @@
+{
+  "topic": "priority",
+  "title": "Priority & junctions",
+  "intro": "Priority decides more exam questions than any other topic, and it is where habits from another country hurt most. Learn one fixed order of thinking and the Dutch specials: cyclists from the right, exits, trams and shark's teeth.",
+  "lessons": [
+    {
+      "id": "priority-l01",
+      "title": "The words that decide the answer",
+      "minutes": 5,
+      "summary": "Priority is a rule between drivers; check officer, lights, signs and rules in that order; never block a junction and never force your priority.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "You already know how to drive. What you may not know is how exactly the Dutch rules use a few words. Exam questions about priority are often decided by one of them.\n\nA **junction** (*kruispunt*) is a place where roads cross or meet: a crossroads, a T-junction, a fork, a roundabout. The way out of a driveway or car park is an *uitrit* (exit), and exits have their own rule (lesson 5)."
+        },
+        {
+          "type": "rule",
+          "title": "Priority is for drivers",
+          "md": "**Giving priority** (*voorrang verlenen*) means letting the drivers concerned continue on their way without hindrance. If the other driver has to brake or swerve because of you, you did not give priority.\n\n**Drivers** (*bestuurders*) are all road users except pedestrians: motorists, motorcyclists, moped riders, cyclists, tram drivers, horse riders and people leading animals.",
+          "ref": "RVV 1990 art. 1"
+        },
+        {
+          "type": "trap",
+          "title": "Driver or pedestrian?",
+          "trap": "driver-vs-road-user",
+          "md": "- A person who **pushes** a bicycle or moped is a pedestrian. So is someone on roller skates.\n- A mobility scooter that uses the pavement or a zebra crossing follows the pedestrian rules.\n- Pedestrians never get 'priority to the right'. The rules that protect them say drivers must **let them go first** (*voor laten gaan*): at a zebra crossing, when you turn, and when you use an exit."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Step",
+            "Check",
+            "Example"
+          ],
+          "rows": [
+            [
+              "1",
+              "Instructions from police or traffic controllers",
+              "An officer waves you through a red light"
+            ],
+            [
+              "2",
+              "Traffic lights",
+              "Green beats a give-way sign"
+            ],
+            [
+              "3",
+              "Signs and road markings",
+              "Shark's teeth beat 'right goes first'"
+            ],
+            [
+              "4",
+              "General rules",
+              "Exit, unpaved road, tram, right before left, turning"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Higher beats lower",
+          "md": "Instructions go above signs and rules. Working traffic lights go above signs that regulate priority. Signs go above rules. Only when nothing higher applies do you use the general rules.",
+          "ref": "RVV 1990 art. 63, 64 and 84"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**O-L-S-R**: **O**fficer, **L**ights, **S**igns, **R**ules. Run through it at every exam picture before you look left and right."
+        },
+        {
+          "type": "text",
+          "md": "Two more basics. First: **do not block a junction**. If you cannot clear it, you wait before it, also when your light is green. Second: priority is something you **get**, not something you take. If the other driver clearly does not stop, you brake. And you only accept priority that someone gives up when the signal is clear: a wave or a full stop, not just a look."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "kruispunt",
+              "en": "junction: a place where roads cross or meet"
+            },
+            {
+              "nl": "voorrang verlenen",
+              "en": "to give priority (a rule between drivers)"
+            },
+            {
+              "nl": "voor laten gaan",
+              "en": "to let someone go first (also used for pedestrians)"
+            },
+            {
+              "nl": "bestuurder",
+              "en": "driver: every road user except a pedestrian"
+            },
+            {
+              "nl": "weggebruiker",
+              "en": "road user: drivers and pedestrians together"
+            },
+            {
+              "nl": "gelijkwaardig kruispunt",
+              "en": "equal junction: no signs, markings or lights regulate priority"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "In many countries 'right of way' is one idea that also covers pedestrians. Dutch law separates the two: *voorrang* between drivers, *voor laten gaan* for everyone. Exam questions use that difference, so read whether a question says driver or road user."
+        }
+      ],
+      "quiz": [
+        "priority-q001",
+        "priority-q002",
+        "priority-q003",
+        "priority-q004",
+        "priority-q005",
+        "priority-q006",
+        "priority-q007",
+        "priority-q008"
+      ]
+    },
+    {
+      "id": "priority-l02",
+      "title": "Equal junctions: right goes first",
+      "minutes": 5,
+      "summary": "Without signs, markings or lights every driver from the right goes first, except that unpaved gives way to paved and everyone gives way to a tram.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "An **equal junction** (*gelijkwaardig kruispunt*) is a junction where no signs, road markings or traffic lights say who goes first. You find them all over residential areas and 30 km/h zones. Here the oldest rule of the road applies."
+        },
+        {
+          "type": "rule",
+          "title": "Right before left",
+          "md": "At a junction drivers give priority to **drivers who come from the right**. There are two exceptions:\n- drivers on an **unpaved road** give priority to drivers on a paved road;\n- **all drivers** give priority to the driver of a **tram**.",
+          "ref": "RVV 1990 art. 15"
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {},
+              "E": {},
+              "S": {},
+              "W": {}
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "N"
+              },
+              {
+                "id": "B",
+                "kind": "bicycle",
+                "from": "E",
+                "to": "W"
+              },
+              {
+                "id": "C",
+                "kind": "car",
+                "from": "W",
+                "to": "E"
+              }
+            ],
+            "alt": "Crossroads without signs or markings. You (car A) come from the south and go straight on. Cyclist B comes from the east, your right, and goes straight on. Car C comes from the west, your left, and goes straight on."
+          },
+          "md": "The cyclist comes from your right: she goes first. You come from the right of car C: you go before C. Order: B, A, C."
+        },
+        {
+          "type": "trap",
+          "title": "All drivers means all drivers",
+          "trap": "driver-vs-road-user",
+          "md": "Since 1 May 2001 cyclists and moped riders from the right have the same priority as cars. Before that date slow traffic had to wait, and many people still drive as if it does. A horse rider from the right goes first too. A pedestrian does not: he is not a driver."
+        },
+        {
+          "type": "trap",
+          "title": "What does not count",
+          "trap": "priority-illusion",
+          "md": "- A wider or busier road\n- A bigger or faster vehicle\n- Going straight on while the other driver turns\n- Staying on the through road at a T-junction\n\nNone of these gives priority. Only signs, markings, an exit, an unpaved surface or a tram can beat 'right goes first'."
+        },
+        {
+          "type": "text",
+          "md": "**Paved or unpaved?** Asphalt, concrete and bricks (*klinkers*) are all paved. A sand track is unpaved. So a brick side street on your right is an ordinary road, and its traffic goes first.\n\n**Trams.** At an equal junction a tram goes first from every direction: from the left, from the right, and also when it turns. As soon as signs, shark's teeth or traffic lights regulate the junction, the tram must obey them like everyone else (lesson 3)."
+        },
+        {
+          "type": "mnemonic",
+          "md": "At a junction without signs ask three questions, in this order: **Sand? Tram? Right?** Unpaved waits, the tram goes, and only then right before left."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "rechts gaat voor",
+              "en": "right goes first"
+            },
+            {
+              "nl": "verharde weg",
+              "en": "paved road (asphalt, concrete, bricks)"
+            },
+            {
+              "nl": "onverharde weg",
+              "en": "unpaved road"
+            },
+            {
+              "nl": "zandweg",
+              "en": "sand track"
+            },
+            {
+              "nl": "T-splitsing",
+              "en": "T-junction"
+            },
+            {
+              "nl": "klinkers",
+              "en": "paving bricks: a paved surface"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Several countries let the road that ends at a T-junction give way, or treat the wider road as the main road. The Netherlands does neither. At a T-junction without signs the car that comes out of the side street on your right goes first, even when it has to turn."
+        }
+      ],
+      "quiz": [
+        "priority-q009",
+        "priority-q010",
+        "priority-q011",
+        "priority-q012",
+        "priority-q013",
+        "priority-q015",
+        "priority-q017",
+        "priority-q018"
+      ]
+    },
+    {
+      "id": "priority-l03",
+      "title": "Signs, shark's teeth and the stop sign",
+      "minutes": 5,
+      "summary": "Signs and markings replace right before left; a stop sign always means a full stop; working traffic lights beat priority signs.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Most busy junctions are not equal: signs and road markings arrange priority there. Learn the small family of priority signs well, because the exam likes the differences between them."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "B1",
+            "B2"
+          ],
+          "md": "**Priority road** and **end of priority road**. The yellow diamond gives you priority at every junction until the sign with the black stripe ends it."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "B3",
+            "B4",
+            "B5"
+          ],
+          "md": "**Priority junction.** These triangles give you priority at the next junction only: over side roads on both sides, from the left only, or from the right only. The thick arrow is your road."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "B6",
+            "B7"
+          ],
+          "md": "**Give way** and **stop**. Both tell you to give priority to drivers on the crossing road. The stop sign adds a compulsory full stop."
+        },
+        {
+          "type": "rule",
+          "title": "Shark's teeth and stop line",
+          "md": "*Haaientanden* (shark's teeth) are white triangles on the road that point at you. They mean: give priority to drivers on the crossing road. They are valid without a sign.\n\nAt a stop sign you **stop completely**, before the stop line, even when the road is empty. Then you give priority.",
+          "ref": "RVV 1990 art. 79 and 80"
+        },
+        {
+          "type": "trap",
+          "title": "Signs bind the tram too",
+          "trap": "absolute-words",
+          "md": "'The tram always goes first' is only true at equal junctions. A tram that meets a give-way sign, shark's teeth or a red light waits like any other driver. And 'drivers on the crossing road' means all of them, from both sides: cyclists on the cycle track included."
+        },
+        {
+          "type": "rule",
+          "title": "Lights, signs, or nothing",
+          "md": "- Lights **working**: follow the lights and ignore the priority signs.\n- Lights **off or flashing amber**: the signs and shark's teeth apply.\n- No signs or markings either: right before left.",
+          "ref": "RVV 1990 art. 64"
+        },
+        {
+          "type": "text",
+          "md": "When two drivers both have shark's teeth, for example on the two side roads of a priority road, the signs say nothing about the two of them. Then the general rules decide between them, usually the turning rules of lesson 4. The same is true for two drivers who are both on the priority road."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "haaientanden",
+              "en": "shark's teeth: give-way triangles on the road"
+            },
+            {
+              "nl": "stopstreep",
+              "en": "stop line"
+            },
+            {
+              "nl": "voorrangsweg",
+              "en": "priority road"
+            },
+            {
+              "nl": "voorrangskruispunt",
+              "en": "priority junction"
+            },
+            {
+              "nl": "verkeerslichten buiten werking",
+              "en": "traffic lights out of order"
+            },
+            {
+              "nl": "knipperlicht",
+              "en": "flashing light"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "priority-q022",
+        "priority-q023",
+        "priority-q024",
+        "priority-q025",
+        "priority-q026",
+        "priority-q027",
+        "priority-q029",
+        "priority-q033"
+      ]
+    },
+    {
+      "id": "priority-l04",
+      "title": "Turning: straight on goes first",
+      "minutes": 6,
+      "summary": "When you turn, traffic on the same road that goes straight on goes first; when you turn left, oncoming right-turners go first; the tram is the exception.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Right before left and the signs sort out drivers on **different** roads. A second set of rules sorts out road users on the **same** road: you and the traffic that comes towards you, rides beside you or follows close behind you."
+        },
+        {
+          "type": "rule",
+          "title": "The turning rules",
+          "md": "- A driver who turns lets **oncoming traffic on the same road** go first.\n- A driver who turns lets traffic go first that is **beside him or close behind him on the same road** and goes straight on.\n- A driver who turns **left** lets oncoming drivers go first who turn **right** at the same junction.\n- These rules do not apply to **tram drivers**.",
+          "ref": "RVV 1990 art. 18"
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {},
+              "E": {},
+              "S": {},
+              "W": {}
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "E"
+              },
+              {
+                "id": "B",
+                "kind": "bicycle",
+                "from": "S",
+                "to": "N"
+              }
+            ],
+            "alt": "Crossroads. You (car A) come from the south and turn right towards the east. Cyclist B also comes from the south, riding beside you on your right, and goes straight on to the north."
+          },
+          "md": "You turn right; the cyclist beside you goes straight on. She goes first. Mirror, shoulder check, then turn."
+        },
+        {
+          "type": "trap",
+          "title": "Traffic is more than drivers",
+          "trap": "driver-vs-road-user",
+          "md": "The first two rules protect all **traffic**, so pedestrians too. When you turn into a side road, a pedestrian who walks straight on along your road and crosses that side road goes first. No zebra crossing is needed."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Straight on before turning. Short turn before long turn.** Both only on the same road."
+        },
+        {
+          "type": "trap",
+          "title": "Same road only",
+          "trap": "scope",
+          "md": "A car from your **right** that turns left does not have to wait for you because you go straight on. It is on another road, so right before left decides. Use the turning rules only between road users who share a road, or who have the same rank under the signs."
+        },
+        {
+          "type": "text",
+          "md": "**Order of thinking.** First find out who must wait because of signs or right before left. Then use the turning rules between the road users on the same road. A priority road does not switch them off: if you turn left from a priority road, oncoming traffic on that road still goes first.\n\n**Green lights.** Green lets you go, but when you turn you still let cyclists and pedestrians go first who go straight on with green, and oncoming traffic when you turn left.\n\n**Trams.** A tram that turns does not wait for traffic that goes straight on. At an equal junction you give priority to it."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "afslaan",
+              "en": "to turn off (left or right)"
+            },
+            {
+              "nl": "rechtdoor",
+              "en": "straight on"
+            },
+            {
+              "nl": "rechtdoor op dezelfde weg gaat voor",
+              "en": "straight on along the same road goes first"
+            },
+            {
+              "nl": "tegemoetkomend verkeer",
+              "en": "oncoming traffic"
+            },
+            {
+              "nl": "korte bocht / lange bocht",
+              "en": "short turn (right) / long turn (left)"
+            },
+            {
+              "nl": "dode hoek",
+              "en": "blind spot"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Dutch junctions are full of cyclists and moped riders on your right, often on a cycle track with a green light at the same moment as yours. Turning right without a shoulder check is the classic mistake of drivers who learned elsewhere."
+        }
+      ],
+      "quiz": [
+        "priority-q034",
+        "priority-q035",
+        "priority-q036",
+        "priority-q037",
+        "priority-q038",
+        "priority-q039",
+        "priority-q041",
+        "priority-q045"
+      ]
+    },
+    {
+      "id": "priority-l05",
+      "title": "Exits, home zones and special manoeuvres",
+      "minutes": 6,
+      "summary": "Whoever does a special manoeuvre, such as leaving an exit, pulling away, reversing or changing lanes, lets all other traffic go first, pedestrians included.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Some movements are so risky that the law gives one simple answer for all of them: you wait for everybody."
+        },
+        {
+          "type": "rule",
+          "title": "Special manoeuvres",
+          "md": "Drivers who carry out a special manoeuvre must let **all other traffic** go first. The law names:\n- pulling away and reversing;\n- driving out of an exit onto the road, and off the road into an entrance;\n- making a U-turn;\n- moving from the acceleration lane onto the main carriageway, and from the main carriageway onto the exit lane;\n- changing lanes.",
+          "ref": "RVV 1990 art. 54"
+        },
+        {
+          "type": "trap",
+          "title": "From the right, but from an exit",
+          "trap": "priority-illusion",
+          "md": "A car that comes out of a driveway, car park or petrol station on your right does **not** have priority. And when you are the one leaving, you wait for traffic from the left and the right, for cyclists on the cycle track and for pedestrians on the pavement."
+        },
+        {
+          "type": "text",
+          "md": "**How do you recognise an exit (*uitrit*)?**\n- The pavement or cycle track **continues across** the opening.\n- There are sloping kerb stones instead of kerbs that curve around the corner.\n- Or the opening clearly leads only to a house, garage, car park, petrol station or company site.\n\nIf it looks like an ordinary side street, with kerbs that go round the corner, treat it as a junction: right goes first."
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {},
+              "S": {},
+              "E": {
+                "surface": "exit"
+              }
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "N"
+              },
+              {
+                "id": "B",
+                "kind": "car",
+                "from": "E",
+                "to": "N"
+              }
+            ],
+            "alt": "An exit joins your road from the east; the pavement continues across it. You (car A) come from the south and go straight on. Car B leaves the exit on your right and wants to turn right towards the north."
+          },
+          "md": "Car B comes from your right, but over a pavement that continues: an exit. You go first."
+        },
+        {
+          "type": "rule",
+          "title": "Leaving an erf",
+          "md": "Inside an *erf* (home zone) the normal priority rules apply. The sign at the end of the erf says nothing about priority. But an erf nearly always joins the next street through an **exit construction**, and then you are leaving an exit: everyone else goes first. Only where the erf ends in an ordinary junction do the normal rules apply.",
+          "ref": "RVV 1990 art. 54"
+        },
+        {
+          "type": "rule",
+          "title": "The bus at a bus stop",
+          "md": "**Inside built-up areas** drivers must give a bus driver the opportunity to pull away from a bus stop when he indicates. **Outside built-up areas** this duty does not exist: there the bus is just pulling away and waits for you.",
+          "ref": "RVV 1990 art. 56"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "uitrit",
+              "en": "exit: the way out of a driveway, car park or site"
+            },
+            {
+              "nl": "inrit",
+              "en": "entrance"
+            },
+            {
+              "nl": "uitritconstructie",
+              "en": "exit construction: the pavement continues across the side street"
+            },
+            {
+              "nl": "bijzondere manoeuvre",
+              "en": "special manoeuvre"
+            },
+            {
+              "nl": "erf",
+              "en": "home zone"
+            },
+            {
+              "nl": "bushalte",
+              "en": "bus stop"
+            },
+            {
+              "nl": "bebouwde kom",
+              "en": "built-up area"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Zip merging and drivers who move over for joining traffic are good manners, not rights. On the acceleration lane of a motorway you are the one doing a special manoeuvre, so traffic on the main carriageway goes first."
+        }
+      ],
+      "quiz": [
+        "priority-q047",
+        "priority-q048",
+        "priority-q049",
+        "priority-q050",
+        "priority-q051",
+        "priority-q052",
+        "priority-q054",
+        "priority-q055"
+      ]
+    },
+    {
+      "id": "priority-l06",
+      "title": "Roundabouts",
+      "minutes": 5,
+      "summary": "A roundabout has no priority rule of its own: signs and shark's teeth decide, and leaving the roundabout is turning right.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Ask ten drivers who goes first at a roundabout and nine will say: the traffic on it. In the Netherlands that is nearly always true, but not because of a roundabout rule. The law has none."
+        },
+        {
+          "type": "rule",
+          "title": "Signs decide",
+          "md": "- **Give-way sign and shark's teeth at your entry:** you give priority to all drivers on the roundabout, cyclists on it included.\n- **No signs or markings at all:** it is an equal junction. Drivers from the right go first, so a driver who enters goes before a driver who is on the roundabout.",
+          "ref": "RVV 1990 art. 15 and 80"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "D1",
+            "B6"
+          ],
+          "md": "The blue sign only tells you which way round to drive. The give-way triangle next to it, together with the shark's teeth, is what gives the roundabout priority."
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "roundabout",
+            "arms": {
+              "N": {},
+              "E": {},
+              "S": {},
+              "W": {}
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "N"
+              },
+              {
+                "id": "B",
+                "kind": "car",
+                "onRoundabout": true,
+                "at": "S",
+                "to": "E"
+              }
+            ],
+            "alt": "Roundabout with four arms and no signs or shark's teeth. You (car A) come from the south and want to enter. Car B is already on the roundabout, comes from your left and is about to pass your entry."
+          },
+          "md": "No signs, no shark's teeth: you come from B's right, so B lets you enter. Rare on the road, popular in exams."
+        },
+        {
+          "type": "rule",
+          "title": "Leaving is turning",
+          "md": "When you leave a roundabout you turn right. So you let traffic go first that is beside or close behind you and stays on the roundabout: a cyclist or moped rider on the cycle lane of the roundabout, and a pedestrian who walks on around it.",
+          "ref": "RVV 1990 art. 18"
+        },
+        {
+          "type": "trap",
+          "title": "Cyclists: look at the paint",
+          "trap": "picture-detail",
+          "md": "Around many roundabouts there is a **separate cycle track**. Who goes first where it crosses your exit or entry?\n- Shark's teeth **on your lane**, before the cycle track: the cyclists go first. This is usual inside built-up areas.\n- Shark's teeth **on the cycle track**: the cyclists wait for you. This is usual outside built-up areas.\n\nDo not guess from habit. Read the markings every time."
+        },
+        {
+          "type": "text",
+          "md": "Zebra crossings at the exits work as always: pedestrians who cross or are clearly about to cross go first. Keep your speed low when you leave, so that you can stop before the cycle track and the crossing, and indicate right in time so that everyone knows you are leaving."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "rotonde",
+              "en": "roundabout"
+            },
+            {
+              "nl": "fietsers in de voorrang",
+              "en": "cyclists have priority (shark's teeth for cars)"
+            },
+            {
+              "nl": "fietsers uit de voorrang",
+              "en": "cyclists must give way (shark's teeth for cyclists)"
+            },
+            {
+              "nl": "fietsstrook",
+              "en": "cycle lane on the carriageway"
+            },
+            {
+              "nl": "fietspad",
+              "en": "separate cycle track"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Whatever the roundabout rule was where you learned to drive, do not bring it along. In the Netherlands you read the signs and the paint at every roundabout, and you watch for cyclists on your right when you leave."
+        }
+      ],
+      "quiz": [
+        "priority-q058",
+        "priority-q059",
+        "priority-q060",
+        "priority-q061",
+        "priority-q062",
+        "priority-q063",
+        "priority-q064",
+        "priority-q065"
+      ]
+    },
+    {
+      "id": "priority-l07",
+      "title": "Pedestrians and zebra crossings",
+      "minutes": 5,
+      "summary": "Pedestrians never have 'priority', but drivers must let them go first at a zebra crossing, when turning, at exits, and always when they carry a white cane.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Pedestrians are road users but not drivers, so the priority rules do not mention them. Other rules do. Put together, they tell you when a pedestrian goes first."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Situation",
+            "Who goes first?"
+          ],
+          "rows": [
+            [
+              "Pedestrian on, or clearly about to step onto, a zebra crossing",
+              "Pedestrian"
+            ],
+            [
+              "You turn; the pedestrian goes straight on along the same road",
+              "Pedestrian"
+            ],
+            [
+              "You drive out of an exit or into an entrance",
+              "Pedestrian"
+            ],
+            [
+              "Blind person with a white cane with red rings, anywhere",
+              "Pedestrian"
+            ],
+            [
+              "Person who clearly has difficulty moving, anywhere",
+              "Pedestrian"
+            ],
+            [
+              "You go straight on; a pedestrian wants to cross, no zebra crossing",
+              "You"
+            ],
+            [
+              "Zebra crossing, but the pedestrian light is red or flashing amber",
+              "You"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The zebra rule",
+          "md": "Drivers must let pedestrians and drivers of invalid carriages go first who are **crossing** at a pedestrian crossing or are **clearly about to** do so. This binds all drivers: cyclists, moped riders and tram drivers too.",
+          "ref": "RVV 1990 art. 49"
+        },
+        {
+          "type": "trap",
+          "title": "Not protected by the stripes",
+          "trap": "driver-vs-road-user",
+          "md": "A cyclist or moped rider who **rides** across a zebra crossing is a driver and has no right to go first. The same person **walking** with the bicycle is a pedestrian. A mobility scooter is an invalid carriage and is protected."
+        },
+        {
+          "type": "rule",
+          "title": "When the zebra rule is switched off",
+          "md": "- The pedestrian light is **red**, or shows **flashing amber** in place of red. With flashing amber people may cross, but they let other traffic go first.\n- The driver is part of a **military column** or a **funeral procession**.\n- A **priority vehicle** with blue lights and siren approaches: all road users, pedestrians included, let it pass.",
+          "ref": "RVV 1990 art. 49, 50 and 74"
+        },
+        {
+          "type": "rule",
+          "title": "The white cane",
+          "md": "Drivers must let blind people with a **white cane with red rings** go first, and all other people who have difficulty moving. This applies everywhere, not only at a zebra crossing. The article does not name guide dogs, but a person with a guide dog cannot see you either: stop for them in the same way.",
+          "ref": "RVV 1990 art. 49"
+        },
+        {
+          "type": "text",
+          "md": "Three practical points. You may not stop your car on a pedestrian crossing or within **5 metres** of it. You may not overtake just before or on a pedestrian crossing. And when you pass a stationary tram or bus on the side where people get on and off, you give them the opportunity to do so."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "zebrapad",
+              "en": "zebra crossing"
+            },
+            {
+              "nl": "voetgangersoversteekplaats",
+              "en": "pedestrian crossing (the official word)"
+            },
+            {
+              "nl": "voetganger",
+              "en": "pedestrian"
+            },
+            {
+              "nl": "gehandicaptenvoertuig",
+              "en": "invalid carriage"
+            },
+            {
+              "nl": "scootmobiel",
+              "en": "mobility scooter"
+            },
+            {
+              "nl": "witte stok",
+              "en": "white cane"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "In some countries drivers stop for anyone who steps off the kerb; in others nobody stops, even at a zebra crossing. The Dutch rule is precise and strict: at a zebra crossing you stop for a person who is clearly about to cross, not only for a person who is already on it."
+        }
+      ],
+      "quiz": [
+        "priority-q066",
+        "priority-q067",
+        "priority-q068",
+        "priority-q069",
+        "priority-q070",
+        "priority-q071",
+        "priority-q072",
+        "priority-q074"
+      ]
+    },
+    {
+      "id": "priority-l08",
+      "title": "Sirens, columns and narrow roads",
+      "minutes": 5,
+      "summary": "Blue lights plus siren make a priority vehicle that everyone lets pass; never cut through a military column or funeral procession; two signs settle who waits at a narrow passage.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A few road users get special treatment. The exam checks whether you know exactly when, and what you yourself may and may not do."
+        },
+        {
+          "type": "rule",
+          "title": "Priority vehicles",
+          "md": "A *voorrangsvoertuig* (priority vehicle) is a motor vehicle of the police, fire service, ambulance service or another designated emergency service that uses **blue flashing lights and a two-tone siren**. All **road users** must let it go first: drivers, tram drivers and pedestrians, whatever their sign or light says.",
+          "ref": "RVV 1990 art. 29 and 50"
+        },
+        {
+          "type": "trap",
+          "title": "Both signals, or no priority",
+          "trap": "picture-detail",
+          "md": "Blue lights without siren: not a priority vehicle. Lights and siren off: an ordinary driver who follows the normal rules. Amber flashing lights, as on tow trucks and road works vehicles, never give priority."
+        },
+        {
+          "type": "text",
+          "md": "**How to make room.** Stay calm and predictable. See where the vehicle wants to go, indicate, and move aside or stop where that is safe. Do not brake hard in the middle of your lane. The driver of the priority vehicle may deviate from the rules; **you may not**. You do not drive through a red light and you do not speed to get out of the way. Expect a second vehicle behind the first."
+        },
+        {
+          "type": "rule",
+          "title": "Columns and processions",
+          "md": "Road users may **not cut through** a military column or a funeral procession of motor vehicles. You wait until the last vehicle has passed, also with a green light or on a priority road.\n\nThe front has no special priority: the first vehicle follows the normal rules. A military column that started to pass a green light may continue when the light changes. Drivers in a column or procession are also free from the zebra rule and the bus-stop rule.",
+          "ref": "RVV 1990 art. 16, 49, 56 and 68"
+        },
+        {
+          "type": "text",
+          "md": "**Recognising them.** In a military column the first vehicle carries a blue flag and the last one a green flag, and all drive with dipped headlights. Cars in a funeral procession carry black flags."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "F5",
+            "F6"
+          ],
+          "md": "**Narrow passage.** Round sign with red border: you may not continue when oncoming traffic approaches. Blue square sign: oncoming drivers must let you go first."
+        },
+        {
+          "type": "text",
+          "md": "Where a road narrows and there is no sign, the RVV has no priority rule, and it has no 'uphill goes first' rule either. The general duty applies not to cause danger or hindrance: slow down, and settle with a clear gesture who goes."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "voorrangsvoertuig",
+              "en": "priority vehicle"
+            },
+            {
+              "nl": "zwaailicht",
+              "en": "flashing light on an emergency vehicle"
+            },
+            {
+              "nl": "tweetonige hoorn",
+              "en": "two-tone horn (siren)"
+            },
+            {
+              "nl": "militaire kolonne",
+              "en": "military column"
+            },
+            {
+              "nl": "uitvaartstoet",
+              "en": "funeral procession"
+            },
+            {
+              "nl": "wegversmalling",
+              "en": "road narrowing"
+            },
+            {
+              "nl": "tegenligger",
+              "en": "oncoming vehicle"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "priority-q075",
+        "priority-q076",
+        "priority-q077",
+        "priority-q078",
+        "priority-q080",
+        "priority-q081",
+        "priority-q084",
+        "priority-q086"
+      ]
+    }
+  ]
+}

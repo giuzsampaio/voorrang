@@ -1,0 +1,3272 @@
+[
+  {
+    "lesson": "priority-l01",
+    "type": "single",
+    "prompt": "What does 'giving priority' mean in the Dutch traffic rules?",
+    "options": [
+      "Letting the drivers concerned continue on their way without hindrance",
+      "Stopping completely before every junction",
+      "Letting every road user, including pedestrians, cross before you",
+      "Driving on only after the other driver has waved at you"
+    ],
+    "answer": 0,
+    "explanation": "The law defines giving priority as letting the drivers concerned continue without hindrance. If the other driver has to brake or swerve because of you, you did not give priority. The word is about drivers; pedestrians are protected by separate 'let them go first' rules.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Priority is a word for drivers only; the option with pedestrians sounds kind but is not the definition.",
+    "difficulty": 1,
+    "tags": [
+      "definition"
+    ],
+    "id": "priority-q001",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l01",
+    "type": "yesno",
+    "prompt": "A woman walks next to her bicycle and pushes it across the road. Is she a driver under the traffic rules?",
+    "answer": false,
+    "explanation": "A person who pushes a bicycle or a moped is treated as a pedestrian. She becomes a driver only when she rides it. So priority to the right does not apply to her, but the rules that protect pedestrians do, for example at a zebra crossing.",
+    "rule": "RVV 1990 art. 2",
+    "trap": "driver-vs-road-user",
+    "trapNote": "The bicycle makes you think 'cyclist', but pushing it makes her a pedestrian.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "pedestrian"
+    ],
+    "id": "priority-q002",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l01",
+    "type": "multi",
+    "prompt": "Who counts as a driver in the priority rules? Choose all that apply.",
+    "options": [
+      "A cyclist",
+      "A horse rider",
+      "A tram driver",
+      "A pedestrian with a pushchair",
+      "A person on roller skates"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Drivers are all road users except pedestrians. Cyclists, horse riders and tram drivers are therefore drivers. People on roller skates and people who push something follow the rules for pedestrians.",
+    "rule": "RVV 1990 art. 1 and 2",
+    "trap": "driver-vs-road-user",
+    "trapNote": "You do not need an engine or even a vehicle to be a driver: a horse rider is one, a skater is not.",
+    "difficulty": 2,
+    "tags": [
+      "definition"
+    ],
+    "id": "priority-q003",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l01",
+    "type": "single",
+    "context": "You wait at a red traffic light. A police officer stands on the junction and gives you a clear signal to drive on.",
+    "prompt": "What do you do?",
+    "options": [
+      "Drive on carefully: the officer's instruction comes first",
+      "Wait for green: a red light always comes first",
+      "Drive on only if the crossing road has shark's teeth"
+    ],
+    "answer": 0,
+    "explanation": "Instructions from an authorised person, such as a police officer or a traffic controller, go above traffic lights, signs and rules. So you follow the signal, even through red. Waiting for green would mean ignoring a binding instruction.",
+    "rule": "RVV 1990 art. 82 and 84",
+    "trap": "rule-hierarchy",
+    "trapNote": "Red feels absolute, but an instruction from an officer stands one step higher.",
+    "difficulty": 1,
+    "tags": [
+      "hierarchy",
+      "officer"
+    ],
+    "id": "priority-q004",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l01",
+    "type": "yesno",
+    "context": "Your traffic light is green. On the other side of the junction the traffic is standing still, so you would have to stop on the junction itself.",
+    "prompt": "May you drive onto the junction now?",
+    "answer": false,
+    "explanation": "Drivers must not block a junction. Green only helps you when you can also clear the junction. Wait before the stop line until there is room for your car on the other side.",
+    "rule": "RVV 1990 art. 14",
+    "trap": "looks-safe",
+    "trapNote": "Green feels like permission, but a green light never allows you to block the junction.",
+    "difficulty": 2,
+    "tags": [
+      "blocking",
+      "traffic-lights"
+    ],
+    "id": "priority-q005",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l01",
+    "type": "single",
+    "context": "You have priority at a junction. A van from the side road approaches fast and is clearly not going to stop.",
+    "prompt": "What is the right thing to do?",
+    "options": [
+      "Brake and let the van go: you may not force your priority",
+      "Drive on: the van must stop, so a crash would be its fault alone",
+      "Sound the horn and keep your speed, so that the van driver learns the rule"
+    ],
+    "answer": 0,
+    "explanation": "Priority is something you are given, not something you take. Every road user must avoid causing danger, also when someone else makes a mistake. Driving on because you are 'in the right' can cause a crash and can make you partly responsible for it.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": "looks-safe",
+    "trapNote": "Being legally right does not make it safe, or allowed, to drive into danger.",
+    "difficulty": 2,
+    "tags": [
+      "behaviour",
+      "danger"
+    ],
+    "id": "priority-q006",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l01",
+    "type": "yesno",
+    "context": "You must give priority to a car from the right. The driver looks at you, but he gives no clear sign and keeps moving.",
+    "prompt": "May you assume that he lets you go first?",
+    "answer": false,
+    "explanation": "Eye contact is not a traffic rule. You may only go first if the other driver clearly gives up his priority, for example by stopping and waving you on. Until then you must let him continue without hindrance.",
+    "rule": "RVV 1990 art. 15",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "behaviour"
+    ],
+    "id": "priority-q007",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l01",
+    "type": "number",
+    "prompt": "Parking is forbidden on a junction and within how many metres of it?",
+    "answer": 5,
+    "unit": "m",
+    "explanation": "You may not park on a junction or within 5 metres of it. Cars parked close to the corner hide the traffic from the side road, and then nobody can see who comes from the right. The same distance of 5 metres applies to stopping near a pedestrian crossing.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "number-swap",
+    "trapNote": "12 metres belongs to bus stops; for junctions and pedestrian crossings it is 5 metres.",
+    "difficulty": 1,
+    "tags": [
+      "numbers",
+      "parking"
+    ],
+    "id": "priority-q008",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "pick",
+    "context": "You (car A) drive straight on at this junction. There are no signs or markings.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and go straight on to the north. Cyclist B comes from the east, which is your right, and goes straight on to the west."
+      }
+    },
+    "answer": "B",
+    "explanation": "At an equal junction you give priority to every driver who comes from the right. A cyclist is a driver, so cyclist B goes first. The size or speed of your car changes nothing.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "driver-vs-road-user",
+    "trapNote": "A bicycle is not 'slow traffic that waits': priority to the right covers all drivers.",
+    "difficulty": 1,
+    "tags": [
+      "equal-junction",
+      "cyclist"
+    ],
+    "id": "priority-q009",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "single",
+    "context": "You (car A) drive straight on. Car B comes out of the side road on your right and wants to turn left. There are no signs or markings.",
+    "prompt": "Who must wait?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "E",
+            "to": "S"
+          }
+        ],
+        "alt": "T-junction without signs or markings. You (car A) come from the south and go straight on to the north along the through road. Car B comes from the side road in the east, which is your right, and turns left towards the south."
+      }
+    },
+    "options": [
+      "You: car B comes from your right",
+      "Car B: it comes from a side road that ends here",
+      "Car B: it is turning and you go straight on"
+    ],
+    "answer": 0,
+    "explanation": "A T-junction without signs is an equal junction, so the driver from the right goes first. Dutch law has no rule that the road that ends must wait. 'Straight on before turning' only works between road users on the same road, and car B is on another road.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "home-country-habit",
+    "trapNote": "In several countries the road that ends at a T-junction gives way; in the Netherlands it does not.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction",
+      "t-junction"
+    ],
+    "id": "priority-q010",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "pick",
+    "context": "You (car A) come from the road that ends here and turn left. Car B drives straight on along the through road. There are no signs or markings.",
+    "prompt": "Tap the vehicle that must wait.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "W": {},
+          "E": {},
+          "S": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "T-junction without signs or markings. You (car A) come from the south, on the road that ends here, and turn left towards the west. Car B comes from the west, which is your left, and goes straight on to the east along the through road."
+      }
+    },
+    "answer": "B",
+    "explanation": "For car B you come from the right, so B must give you priority, even though you are turning and B stays on the through road. 'Straight on before turning' only applies between road users on the same road. Stay careful all the same: many drivers in B's position wrongly think they may go first.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "priority-illusion",
+    "trapNote": "Staying on the through road and going straight on feels like priority, but without signs only 'right goes first' counts.",
+    "difficulty": 3,
+    "tags": [
+      "equal-junction",
+      "t-junction"
+    ],
+    "id": "priority-q011",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "order",
+    "context": "There are no signs or markings. All three go straight on.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "moped",
+            "from": "E",
+            "to": "W"
+          },
+          {
+            "id": "C",
+            "kind": "truck",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and go straight on to the north. Moped rider B comes from the east, your right, and goes straight on to the west. Lorry C comes from the west, your left, and goes straight on to the east."
+      }
+    },
+    "answer": [
+      "B",
+      "A",
+      "C"
+    ],
+    "explanation": "The moped comes from your right, so it goes before you. You come from the right of the lorry, so you go before the lorry. The moped and the lorry drive towards each other and both go straight on, so they do not cross each other's path. A big vehicle has no extra rights.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "priority-illusion",
+    "trapNote": "The lorry is the biggest and the moped the smallest, yet the order is moped, car, lorry.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction",
+      "moped",
+      "order"
+    ],
+    "id": "priority-q012",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "pick",
+    "context": "You (car A) drive on an asphalt road. Tractor B comes from a sand track on your right and turns right. There are no signs.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {
+            "surface": "unpaved"
+          },
+          "S": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "tractor",
+            "from": "E",
+            "to": "N"
+          }
+        ],
+        "alt": "T-junction without signs. You (car A) come from the south on a paved asphalt road and go straight on to the north. Tractor B comes from the east, your right, on an unpaved sand track and turns right towards the north."
+      }
+    },
+    "answer": "A",
+    "explanation": "Drivers on an unpaved road must give priority to drivers on a paved road. This exception is stronger than 'right goes first'. So the tractor waits, although it comes from your right.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "exception-word",
+    "trapNote": "'From the right' is not enough: check the road surface before you decide.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction",
+      "unpaved"
+    ],
+    "id": "priority-q013",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "single",
+    "context": "You (car A) leave a sand track and turn right onto a brick road. Cyclist B comes from your left. There are no signs.",
+    "prompt": "Who must wait?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "W": {},
+          "E": {},
+          "S": {
+            "surface": "unpaved"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "T-junction without signs. You (car A) come from the south on an unpaved sand track and turn right towards the east. Cyclist B comes from the west, your left, on a paved brick road and goes straight on to the east."
+      }
+    },
+    "options": [
+      "You: you come from an unpaved road",
+      "The cyclist: she comes from your left",
+      "The cyclist: a car goes before a bicycle"
+    ],
+    "answer": 0,
+    "explanation": "A brick road is a paved road. Coming from an unpaved road, you give priority to all drivers on the paved road, from the left and from the right. Cyclists are drivers too, so you wait for her.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "exception-word",
+    "trapNote": "Right before left has two exceptions written into the same article: unpaved roads and trams.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction",
+      "unpaved",
+      "cyclist"
+    ],
+    "id": "priority-q014",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "pick",
+    "context": "You (car A) go straight on. Tram B comes from your left. There are no signs, markings or traffic lights.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "tram",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs, markings or traffic lights. You (car A) come from the south and go straight on. Tram B comes from the west, your left, and goes straight on to the east."
+      }
+    },
+    "answer": "B",
+    "explanation": "At an equal junction all drivers give priority to a tram, from whichever side it comes. Coming from the tram's right does not help you here. Signs, shark's teeth and traffic lights can change this, but there are none.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "who-is-who",
+    "trapNote": "You come from the tram's right, but a tram is the written exception to right before left.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction",
+      "tram"
+    ],
+    "id": "priority-q015",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "order",
+    "context": "There are no signs, markings or traffic lights. You (car A) go straight on. Cyclist B turns left. Tram C goes straight on.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "S"
+          },
+          {
+            "id": "C",
+            "kind": "tram",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs, markings or traffic lights. You (car A) come from the south and go straight on to the north. Cyclist B comes from the east, your right, and turns left towards the south. Tram C comes from the west, your left, and goes straight on to the east."
+      }
+    },
+    "answer": [
+      "C",
+      "B",
+      "A"
+    ],
+    "explanation": "The tram goes first: at an equal junction every driver gives priority to a tram. Then the cyclist, because she comes from your right; her left turn does not change that, as you are not on the same road. You go last.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "who-is-who",
+    "trapNote": "Two special road users in one picture: deal with the tram first, then apply right before left.",
+    "difficulty": 3,
+    "tags": [
+      "equal-junction",
+      "tram",
+      "cyclist",
+      "order"
+    ],
+    "id": "priority-q016",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "pick",
+    "context": "You (car A) go straight on. Horse rider B comes from your right. There are no signs or markings.",
+    "prompt": "Tap the one who must wait.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "horse",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and go straight on. Horse rider B comes from the east, your right, and goes straight on to the west."
+      }
+    },
+    "answer": "A",
+    "explanation": "A horse rider is a driver under the traffic rules. So the rider from the right has priority, just like a car or a cyclist. Slow down early and give the horse plenty of room.",
+    "rule": "RVV 1990 art. 1 and 15",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Drivers are all road users except pedestrians, so a rider on a horse counts.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction",
+      "horse"
+    ],
+    "id": "priority-q017",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "single",
+    "context": "You (car A) go straight on. Pedestrian B wants to cross the road ahead of you, from your right to your left. There is no zebra crossing and there are no signs.",
+    "prompt": "Must you let the pedestrian go first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "N",
+            "walk": "W"
+          }
+        ],
+        "alt": "Crossroads without signs, markings or zebra crossing. You (car A) come from the south and go straight on to the north. Pedestrian B stands on the north-east corner and wants to cross the northern arm from east to west, so from your right to your left."
+      }
+    },
+    "options": [
+      "No: a pedestrian has no priority here, but you may never put him in danger",
+      "Yes: he comes from the right",
+      "Yes: pedestrians always go first at junctions"
+    ],
+    "answer": 0,
+    "explanation": "Priority to the right is a rule between drivers, and a pedestrian is not a driver. Without a zebra crossing, and while you are not turning, a pedestrian who wants to cross waits for you. You still brake if he steps out, and a blind person with a white cane must always be let through.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "driver-vs-road-user",
+    "trapNote": "'From the right' only works for drivers; pedestrians get their rights from other rules.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction",
+      "pedestrian"
+    ],
+    "id": "priority-q018",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "order",
+    "context": "There are no signs. Tractor B comes from a sand track; the other roads are paved. You (car A) and the tractor go straight on. Car C comes towards you and turns left into the sand track.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {
+            "surface": "unpaved"
+          },
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "tractor",
+            "from": "E",
+            "to": "W"
+          },
+          {
+            "id": "C",
+            "kind": "car",
+            "from": "N",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs. The eastern arm is an unpaved sand track; the other three arms are paved. You (car A) come from the south and go straight on to the north. Tractor B comes from the east, your right, on the sand track and goes straight on to the west. Car C comes from the north, opposite you, and turns left towards the east, into the sand track."
+      }
+    },
+    "answer": [
+      "A",
+      "C",
+      "B"
+    ],
+    "explanation": "The tractor is on an unpaved road, so it gives priority to both cars and goes last, although it comes from your right. Car C turns left and you come towards it going straight on, so you go before C. The order is: you, car C, tractor.",
+    "rule": "RVV 1990 art. 15 and 18",
+    "trap": "exception-word",
+    "trapNote": "The tractor comes from the right and goes straight on, but the sand track puts it at the back of the queue.",
+    "difficulty": 3,
+    "tags": [
+      "equal-junction",
+      "unpaved",
+      "order"
+    ],
+    "id": "priority-q019",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "yesno",
+    "context": "You drive on a wide asphalt road with a 50 km/h limit. A narrow brick street joins from the right. There are no signs or markings. A car comes out of the brick street.",
+    "prompt": "Do you have priority because your road is wider and busier?",
+    "answer": false,
+    "explanation": "Width, traffic and speed do not decide priority. Without signs or markings this is an equal junction, and brick is a paved surface, so the car from the right goes first. Only signs, shark's teeth, an exit construction or an unpaved road would change that.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "priority-illusion",
+    "trapNote": "A road that looks like the main road is not a priority road unless signs or markings say so.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction"
+    ],
+    "id": "priority-q020",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l02",
+    "type": "multi",
+    "context": "You approach an equal junction. Each of these people comes from your right.",
+    "prompt": "To whom must you give priority? Choose all that apply.",
+    "options": [
+      "A moped rider",
+      "A horse rider",
+      "A cyclist",
+      "A pedestrian",
+      "A man pushing his bicycle"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Priority to the right is for drivers, which means everyone except pedestrians. Moped riders, horse riders and cyclists are drivers. A pedestrian is not, and a person who pushes a bicycle counts as a pedestrian.",
+    "rule": "RVV 1990 art. 1, 2 and 15",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Sort the list into drivers and pedestrians before you think about left and right.",
+    "difficulty": 2,
+    "tags": [
+      "equal-junction",
+      "definition"
+    ],
+    "id": "priority-q021",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "pick",
+    "context": "You (car A) drive on a priority road. Car B comes from your right, from a road with a give-way sign and shark's teeth.",
+    "prompt": "Tap the vehicle that must wait.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "S": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "E": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "W": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads. The north–south road is a priority road with priority-road signs. The east and west arms have give-way signs and shark's teeth. You (car A) come from the south and go straight on. Car B comes from the east, your right, and wants to go straight on to the west."
+      }
+    },
+    "answer": "B",
+    "explanation": "Signs and markings go above the general rules. Car B has a give-way sign and shark's teeth, so it gives priority to drivers on the crossing road, also when it comes from the right. Right before left only applies where no signs or markings regulate priority.",
+    "rule": "RVV 1990 art. 63 and 80",
+    "trap": "rule-hierarchy",
+    "trapNote": "Car B comes from the right, but signs beat the right-before-left rule.",
+    "difficulty": 1,
+    "tags": [
+      "priority-road",
+      "shark-teeth"
+    ],
+    "id": "priority-q022",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "single",
+    "context": "You (car A) reach a stop sign with a stop line. You can see far in both directions and the crossing road is empty.",
+    "prompt": "What must you do?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "W": {
+            "priority": true
+          },
+          "E": {
+            "priority": true
+          },
+          "S": {
+            "signs": [
+              "B7"
+            ],
+            "stopLine": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          }
+        ],
+        "alt": "T-junction. You (car A) come from the south, where there is a stop sign and a stop line across your lane. The crossing east–west road is a priority road and it is empty. You want to turn right towards the east."
+      }
+    },
+    "options": [
+      "Stop completely before the stop line, then drive on when it is safe",
+      "Slow down to walking pace and drive on if the road is still empty",
+      "Stop only if there is traffic on the crossing road"
+    ],
+    "answer": 0,
+    "explanation": "A stop sign means: stop, and give priority to drivers on the crossing road. The stop is compulsory even when the road is empty, and you stop before the stop line. Rolling slowly over the line is not stopping.",
+    "rule": "RVV 1990 sign B7 and art. 79",
+    "trap": "home-country-habit",
+    "trapNote": "A 'rolling stop' that is tolerated in some countries counts as ignoring the sign here.",
+    "difficulty": 1,
+    "tags": [
+      "stop-sign",
+      "stop-line"
+    ],
+    "id": "priority-q023",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "order",
+    "context": "The east–west road is a priority road. You (car A) and moped rider C both have a give-way sign and shark's teeth. You go straight on, car B goes straight on, C turns left.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "E": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "W": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "N": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "S": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          },
+          {
+            "id": "C",
+            "kind": "moped",
+            "from": "N",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads. The east–west road is a priority road. The south and north arms have give-way signs and shark's teeth. You (car A) come from the south and go straight on to the north. Car B comes from the west, your left, on the priority road and goes straight on to the east. Moped rider C comes from the north, opposite you, and turns left towards the east."
+      }
+    },
+    "answer": [
+      "B",
+      "A",
+      "C"
+    ],
+    "explanation": "Car B is on the priority road, so it goes first. You and the moped rider both have shark's teeth, so between the two of you the turning rule decides: C turns left and lets you go first, because you come towards it on the same road and go straight on.",
+    "rule": "RVV 1990 art. 80 and 18",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "priority-road",
+      "shark-teeth",
+      "turning",
+      "order"
+    ],
+    "id": "priority-q024",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "single",
+    "context": "The traffic lights at this junction are flashing amber. You (car A) have a give-way sign and shark's teeth. Car B comes from your left.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "S": {
+            "light": "flashing-amber",
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "N": {
+            "light": "flashing-amber",
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "E": {
+            "light": "flashing-amber",
+            "priority": true
+          },
+          "W": {
+            "light": "flashing-amber",
+            "priority": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads with traffic lights that are all flashing amber. The east–west road is a priority road. The south and north arms have give-way signs and shark's teeth. You (car A) come from the south and go straight on. Car B comes from the west, your left, and goes straight on to the east."
+      }
+    },
+    "options": [
+      "Car B: the lights do not regulate anything now, so the signs apply",
+      "You: car B comes from your left",
+      "You: flashing amber makes the junction an equal junction"
+    ],
+    "answer": 0,
+    "explanation": "Working traffic lights go above priority signs. When the lights flash amber or are switched off, they no longer regulate priority, so the signs and shark's teeth count again and you give priority to car B. Right before left would only apply if there were no signs or markings at all.",
+    "rule": "RVV 1990 art. 64 and 75",
+    "trap": "rule-hierarchy",
+    "trapNote": "Flashing amber does not make a junction equal: look for signs and shark's teeth first.",
+    "difficulty": 3,
+    "tags": [
+      "traffic-lights",
+      "shark-teeth",
+      "hierarchy"
+    ],
+    "id": "priority-q025",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "single",
+    "context": "The traffic lights work normally. Your light is green, but on the same pole you see a give-way sign. Car B waits at a red light on the road with priority-road signs.",
+    "prompt": "What applies to you (car A)?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "S": {
+            "light": "green",
+            "signs": [
+              "B6"
+            ]
+          },
+          "N": {
+            "light": "green",
+            "signs": [
+              "B6"
+            ]
+          },
+          "E": {
+            "light": "red",
+            "signs": [
+              "B1"
+            ]
+          },
+          "W": {
+            "light": "red",
+            "signs": [
+              "B1"
+            ]
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads with working traffic lights. You (car A) come from the south; your light is green and there is also a give-way sign on your arm. Car B waits on the western arm, your left, at a red light; its road has priority-road signs."
+      }
+    },
+    "options": [
+      "You may drive on: working traffic lights go above priority signs",
+      "You must give priority to car B: the give-way sign still applies",
+      "You must stop first: a sign and a light together mean stop"
+    ],
+    "answer": 0,
+    "explanation": "Traffic lights take precedence over signs that regulate priority. Your green light counts and car B must stop for red. The give-way sign only matters when the lights are off or flashing amber.",
+    "rule": "RVV 1990 art. 64",
+    "trap": "rule-hierarchy",
+    "trapNote": "Sign and light seem to disagree; the working light wins.",
+    "difficulty": 2,
+    "tags": [
+      "traffic-lights",
+      "hierarchy"
+    ],
+    "id": "priority-q026",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "pick",
+    "context": "You (car A) drive on a priority road. Tram B comes from your right. On the tram's road there are a give-way sign and shark's teeth.",
+    "prompt": "Tap the one that must wait.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "S": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "E": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "W": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "tram",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads. The north–south road is a priority road. The east and west arms have give-way signs and shark's teeth. You (car A) come from the south and go straight on. Tram B comes from the east, your right, and wants to go straight on to the west."
+      }
+    },
+    "answer": "B",
+    "explanation": "The tram's special position is part of the general rules, and signs go above those rules. A give-way sign and shark's teeth apply to tram drivers too, so the tram gives priority to you. Still approach with care: a tram cannot stop quickly.",
+    "rule": "RVV 1990 art. 63 and 80",
+    "trap": "absolute-words",
+    "trapNote": "'A tram always goes first' is too strong: signs, shark's teeth and traffic lights bind the tram too.",
+    "difficulty": 2,
+    "tags": [
+      "tram",
+      "shark-teeth",
+      "priority-road"
+    ],
+    "id": "priority-q027",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "pick",
+    "context": "You (car A) and car B both wait at shark's teeth. The priority road between you is empty. You go straight on; car B turns left.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "E": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "W": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "N": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "S": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "N",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads. The east–west road is a priority road and it is empty. The south and north arms have give-way signs and shark's teeth. You (car A) come from the south and go straight on to the north. Car B comes from the north, opposite you, and turns left towards the east."
+      }
+    },
+    "answer": "A",
+    "explanation": "Shark's teeth tell both of you to give priority to drivers on the crossing road, and that road is empty. Between you and car B the signs decide nothing, so the turning rule applies: B turns left and lets oncoming traffic that goes straight on pass first.",
+    "rule": "RVV 1990 art. 18 and 80",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "shark-teeth",
+      "turning"
+    ],
+    "id": "priority-q028",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "single",
+    "media": {
+      "sign": "B5"
+    },
+    "prompt": "You see this sign. What does it tell you?",
+    "options": [
+      "At the next junction you have priority over the side road from the right",
+      "At the next junction you have priority over the side road from the left",
+      "A side road joins from the right and you must give priority to its traffic",
+      "You are on a priority road until a sign ends it"
+    ],
+    "answer": 0,
+    "explanation": "The thick arrow is your road and the thin line shows the side road, here on the right. Drivers from that side road must give you priority at this one junction. The mirror image shows a side road from the left, and only the yellow diamond marks a priority road that continues.",
+    "rule": "RVV 1990 sign B5",
+    "trap": "sign-lookalike",
+    "trapNote": "The three priority-junction triangles differ only in where the thin line is drawn.",
+    "difficulty": 2,
+    "tags": [
+      "signs",
+      "priority-junction"
+    ],
+    "id": "priority-q029",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "yesno",
+    "media": {
+      "sign": "B7"
+    },
+    "context": "It is 3 o'clock at night. You reach this sign. The crossing road is completely empty and you can see far in both directions.",
+    "prompt": "May you drive on slowly without stopping?",
+    "answer": false,
+    "explanation": "A stop sign always requires a full stop, whatever the time and however empty the road is. After stopping you give priority to drivers on the crossing road. Slowing down and looking is what the give-way triangle asks for, not the stop sign.",
+    "rule": "RVV 1990 sign B7",
+    "trap": "looks-safe",
+    "trapNote": "It looks perfectly safe to roll on, but the sign leaves you no choice.",
+    "difficulty": 1,
+    "tags": [
+      "stop-sign",
+      "signs"
+    ],
+    "id": "priority-q030",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "single",
+    "media": {
+      "sign": "B3"
+    },
+    "prompt": "For which part of your route does this sign give you priority?",
+    "options": [
+      "Only at the next junction",
+      "On the whole road, until the sign 'end of priority road'",
+      "At every junction inside the built-up area",
+      "Nowhere: it only warns you of a dangerous junction"
+    ],
+    "answer": 0,
+    "explanation": "This triangle announces one priority junction: at the next junction drivers from the left and from the right must give you priority. A priority road that continues is shown by the yellow diamond. After this junction you look again for signs and markings.",
+    "rule": "RVV 1990 sign B3",
+    "trap": "sign-lookalike",
+    "trapNote": "The triangle with the thick arrow is for one junction; the yellow diamond is for a whole road.",
+    "difficulty": 2,
+    "tags": [
+      "signs",
+      "priority-junction"
+    ],
+    "id": "priority-q031",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "yesno",
+    "prompt": "On your road you see shark's teeth, but there is no give-way sign. Must you give priority to drivers on the crossing road?",
+    "answer": true,
+    "explanation": "Shark's teeth are a road marking with their own legal meaning: give priority to drivers on the crossing road. They are valid without a sign on a post. A missing or hidden sign is therefore no excuse.",
+    "rule": "RVV 1990 art. 80",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "shark-teeth",
+      "markings"
+    ],
+    "id": "priority-q032",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l03",
+    "type": "multi",
+    "context": "You wait at shark's teeth at a crossroads and want to go straight on. The side road opposite you also has shark's teeth.",
+    "prompt": "To whom must you give priority? Choose all that apply.",
+    "options": [
+      "A car from the left on the crossing road",
+      "A cyclist from the right on the crossing road",
+      "A tram on the crossing road",
+      "A car from the opposite side road that turns left"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Shark's teeth mean: give priority to drivers on the crossing road. That is every driver from both directions: cars, cyclists and trams. The car opposite you is not on the crossing road; it turns left and you go straight on, so it must let you go first.",
+    "rule": "RVV 1990 art. 80 and 18",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "shark-teeth",
+      "cyclist",
+      "tram"
+    ],
+    "id": "priority-q033",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "pick",
+    "context": "There are no signs or markings. You (car A) want to turn left. Car B comes towards you and goes straight on.",
+    "prompt": "Tap the vehicle that must wait.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "N",
+            "to": "S"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and turn left towards the west. Car B comes from the north, opposite you, and goes straight on to the south."
+      }
+    },
+    "answer": "A",
+    "explanation": "A driver who turns must let oncoming traffic on the same road go first. Car B goes straight on, so you let it pass before you make your turn.",
+    "rule": "RVV 1990 art. 18",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "turning",
+      "oncoming"
+    ],
+    "id": "priority-q034",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "pick",
+    "context": "You (car A) want to turn right. Cyclist B rides next to you on your right and goes straight on. There are no signs.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "S",
+            "to": "N"
+          }
+        ],
+        "alt": "Crossroads without signs. You (car A) come from the south and turn right towards the east. Cyclist B also comes from the south, riding beside you on your right, and goes straight on to the north."
+      }
+    },
+    "answer": "B",
+    "explanation": "When you turn, you let traffic go first that is beside you or close behind you on the same road and goes straight on. The cyclist on your right is exactly that traffic. Check your right mirror and look over your right shoulder before you turn.",
+    "rule": "RVV 1990 art. 18",
+    "trap": "home-country-habit",
+    "trapNote": "Where few people cycle, drivers turn right without a shoulder check; here the cyclist beside you goes first.",
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "cyclist",
+      "blind-spot"
+    ],
+    "id": "priority-q035",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "pick",
+    "context": "There are no signs or markings. You (car A) turn left. Car B comes towards you and turns right. You both want to enter the same road.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "N",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and turn left towards the west. Car B comes from the north, opposite you, and turns right, also towards the west."
+      }
+    },
+    "answer": "B",
+    "explanation": "A driver who turns left must let oncoming drivers go first who turn right at the same junction. Car B makes the short turn, you make the long one. Remember it as: short turn before long turn.",
+    "rule": "RVV 1990 art. 18",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "short-turn"
+    ],
+    "id": "priority-q036",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "single",
+    "context": "You (car A) turn right. Pedestrian B walks straight on along your road and is crossing the side road that you want to enter. There is no zebra crossing.",
+    "prompt": "Must you let the pedestrian go first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "E",
+            "walk": "N"
+          }
+        ],
+        "alt": "Crossroads without signs or zebra crossing. You (car A) come from the south and turn right towards the east. Pedestrian B walks north along your road, on your right-hand side, and is crossing the eastern arm, the road you want to turn into."
+      }
+    },
+    "options": [
+      "Yes: he goes straight on along the same road and you are turning",
+      "No: there is no zebra crossing",
+      "No: the turning rule is only about drivers"
+    ],
+    "answer": 0,
+    "explanation": "When you turn, you must let traffic on the same road that goes straight on go first, and 'traffic' includes pedestrians. So no zebra crossing is needed here. If you drove straight on and there was no crossing, he would have to wait for you.",
+    "rule": "RVV 1990 art. 18",
+    "trap": "driver-vs-road-user",
+    "trapNote": "The turning rule speaks of traffic, not of drivers, so pedestrians who go straight on are included.",
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "pedestrian"
+    ],
+    "id": "priority-q037",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "order",
+    "context": "There are no signs or markings. You (car A) turn left. Car B and cyclist C go straight on.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "id": "C",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and turn left towards the west. Car B comes from the north, opposite you, and goes straight on to the south. Cyclist C comes from the east, your right, and goes straight on to the west."
+      }
+    },
+    "answer": [
+      "B",
+      "C",
+      "A"
+    ],
+    "explanation": "You wait for both: car B is oncoming traffic that goes straight on, and cyclist C comes from your right. Between B and C, the cyclist comes from B's left, so B goes before C. That gives: car B, cyclist C, then you.",
+    "rule": "RVV 1990 art. 15 and 18",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "turning",
+      "equal-junction",
+      "cyclist",
+      "order"
+    ],
+    "id": "priority-q038",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "pick",
+    "context": "There are no signs, markings or traffic lights. You (car A) go straight on. Tram B comes towards you and turns left, across your path.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "tram",
+            "from": "N",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs, markings or traffic lights. You (car A) come from the south and go straight on to the north. Tram B comes from the north, opposite you, and turns left towards the east, crossing your path."
+      }
+    },
+    "answer": "B",
+    "explanation": "The turning rules do not apply to tram drivers, so the tram does not have to wait because you go straight on. At an equal junction all drivers give priority to a tram, also to a tram that turns. Watch the tram's indicators and the direction of the rails.",
+    "rule": "RVV 1990 art. 15 and 18",
+    "trap": "exception-word",
+    "trapNote": "'Straight on before turning' has one written exception: the tram driver.",
+    "difficulty": 3,
+    "tags": [
+      "turning",
+      "tram"
+    ],
+    "id": "priority-q039",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "order",
+    "context": "There are no signs or markings. You (car A) go straight on. Moped rider B turns left. Car C goes straight on.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "moped",
+            "from": "N",
+            "to": "E"
+          },
+          {
+            "id": "C",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and go straight on to the north. Moped rider B comes from the north, opposite you, and turns left towards the east. Car C comes from the west, your left, and goes straight on to the east."
+      }
+    },
+    "answer": [
+      "A",
+      "C",
+      "B"
+    ],
+    "explanation": "You go first: for car C you come from the right, and the moped rider turns left across your path, so it waits for you. The moped rider also waits for car C, which comes from its right. So the order is: you, car C, moped.",
+    "rule": "RVV 1990 art. 15 and 18",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "turning",
+      "equal-junction",
+      "moped",
+      "order"
+    ],
+    "id": "priority-q040",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "order",
+    "context": "The north–south road is a priority road. You (car A) turn left. Lorry B comes towards you and goes straight on. Car C waits at shark's teeth.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "S": {
+            "priority": true,
+            "signs": [
+              "B1"
+            ]
+          },
+          "E": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "W": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "truck",
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "id": "C",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads. The north–south road is a priority road. The west and east arms have give-way signs and shark's teeth. You (car A) come from the south on the priority road and turn left towards the west. Lorry B comes from the north, opposite you, on the priority road and goes straight on to the south. Car C comes from the west, behind shark's teeth, and wants to go straight on to the east."
+      }
+    },
+    "answer": [
+      "B",
+      "A",
+      "C"
+    ],
+    "explanation": "Car C has shark's teeth, so it waits for both vehicles on the priority road. You and the lorry are on the same road: you turn left and the lorry goes straight on, so the lorry goes before you. Being on a priority road does not free you from the turning rule.",
+    "rule": "RVV 1990 art. 18 and 80",
+    "trap": "priority-illusion",
+    "trapNote": "A priority road gives you priority over side roads, not over oncoming traffic on the same road.",
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "priority-road",
+      "order"
+    ],
+    "id": "priority-q041",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "order",
+    "context": "There are no signs or markings. All three want to enter the same road. You (car A) turn right, car B goes straight on, cyclist C turns left.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          },
+          {
+            "id": "C",
+            "kind": "bicycle",
+            "from": "N",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. All three go to the eastern arm. You (car A) come from the south and turn right. Car B comes from the west, your left, and goes straight on. Cyclist C comes from the north, opposite you, and turns left."
+      }
+    },
+    "answer": [
+      "A",
+      "B",
+      "C"
+    ],
+    "explanation": "For car B you come from the right, so you go first, even though you turn and B goes straight on: you are on different roads. Cyclist C turns left and must let you, the oncoming right-turner, go first. C also waits for car B, which comes from C's right.",
+    "rule": "RVV 1990 art. 15 and 18",
+    "trap": "priority-illusion",
+    "trapNote": "Going straight on does not beat a driver from the right; 'straight on before turning' needs the same road.",
+    "difficulty": 3,
+    "tags": [
+      "turning",
+      "equal-junction",
+      "order"
+    ],
+    "id": "priority-q042",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "yesno",
+    "context": "You want to turn right. On the cycle track that runs along your road a moped rider comes up from behind and goes straight on.",
+    "prompt": "Must you let the moped rider go first?",
+    "answer": true,
+    "explanation": "Traffic that is beside you or close behind you on the same road and goes straight on goes first when you turn. A cycle track along your road is part of that road. Moped riders arrive faster than you expect, so look twice.",
+    "rule": "RVV 1990 art. 18",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "moped",
+      "blind-spot"
+    ],
+    "id": "priority-q043",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "single",
+    "context": "Your traffic light is green: a full green light, not an arrow. You turn left. Oncoming traffic also has green and goes straight on.",
+    "prompt": "Who goes first?",
+    "options": [
+      "The oncoming traffic that goes straight on",
+      "You: your green light gives you a free turn",
+      "Whoever reaches the middle of the junction first"
+    ],
+    "answer": 0,
+    "explanation": "A green light means you may go, but it does not switch off the turning rules. When you turn left you still let oncoming traffic on the same road go first, and also cyclists and pedestrians who go straight on with green.",
+    "rule": "RVV 1990 art. 18 and 68",
+    "trap": "priority-illusion",
+    "trapNote": "Green is permission to drive on, not priority over everyone else who has green.",
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "traffic-lights"
+    ],
+    "id": "priority-q044",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "yesno",
+    "context": "At an equal junction you go straight on. A car comes from your right and wants to turn left.",
+    "prompt": "Must that car wait for you because you are going straight on?",
+    "answer": false,
+    "explanation": "'Straight on before turning' only applies between road users on the same road: oncoming traffic, or traffic beside or behind you. The car from the right is on another road, so priority to the right decides and you are the one who waits.",
+    "rule": "RVV 1990 art. 15 and 18",
+    "trap": "scope",
+    "trapNote": "The turning rule is limited to the same road; many people stretch it to every driver who turns.",
+    "difficulty": 3,
+    "tags": [
+      "turning",
+      "equal-junction"
+    ],
+    "id": "priority-q045",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l04",
+    "type": "multi",
+    "context": "You turn right at a junction without signs or traffic lights.",
+    "prompt": "Whom must you let go first? Choose all that apply.",
+    "options": [
+      "A cyclist beside you on your right who goes straight on",
+      "A pedestrian who walks straight on along your road and crosses the road you turn into",
+      "A moped rider close behind you on the right who goes straight on",
+      "An oncoming driver who turns left into the same road"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "A driver who turns lets all traffic on the same road that goes straight on go first: cyclists, moped riders and pedestrians beside or close behind him. The oncoming driver who turns left makes the long turn and must wait for you.",
+    "rule": "RVV 1990 art. 18",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "turning",
+      "cyclist",
+      "pedestrian"
+    ],
+    "id": "priority-q046",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "single",
+    "context": "You (car A) drive out of your driveway. The pavement runs across the exit. Cyclist B comes from your left and pedestrian C walks along the pavement.",
+    "prompt": "Whom must you let go first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "W": {},
+          "E": {},
+          "S": {
+            "surface": "exit"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "W",
+            "to": "E"
+          },
+          {
+            "id": "C",
+            "kind": "pedestrian",
+            "cross": "S",
+            "walk": "E"
+          }
+        ],
+        "alt": "A driveway (exit) joins an east–west road from the south; the pavement continues across the exit. You (car A) leave the exit and turn right towards the east. Cyclist B comes from the west, your left, and goes straight on to the east. Pedestrian C walks east along the pavement and crosses the exit in front of you."
+      }
+    },
+    "options": [
+      "The cyclist and the pedestrian",
+      "Only the cyclist",
+      "Only the pedestrian",
+      "Nobody: they both come from your left"
+    ],
+    "answer": 0,
+    "explanation": "Driving out of an exit onto the road is a special manoeuvre: you let all other traffic go first. That means drivers from both sides and also pedestrians on the pavement. Priority to the right plays no role at an exit.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "driver-vs-road-user",
+    "trapNote": "At an exit you wait for all traffic, pedestrians included, not only for drivers.",
+    "difficulty": 2,
+    "tags": [
+      "exit",
+      "special-manoeuvre",
+      "pedestrian"
+    ],
+    "id": "priority-q047",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "pick",
+    "context": "You (car A) drive straight on. Car B comes out of a car park exit on your right; the pavement runs across that exit. There are no signs.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "S": {},
+          "E": {
+            "surface": "exit"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "E",
+            "to": "N"
+          }
+        ],
+        "alt": "A car park exit joins your road from the east; the pavement continues across the exit. There are no signs. You (car A) come from the south and go straight on to the north. Car B leaves the exit on your right and turns right towards the north."
+      }
+    },
+    "answer": "A",
+    "explanation": "Car B is driving out of an exit. That is a special manoeuvre, so B lets all other traffic go first. Priority to the right is a rule for junctions of roads; it does not help a driver who comes out of an exit.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "picture-detail",
+    "trapNote": "It comes from the right, but out of an exit: the pavement that runs across is the detail that decides.",
+    "difficulty": 2,
+    "tags": [
+      "exit",
+      "special-manoeuvre"
+    ],
+    "id": "priority-q048",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "single",
+    "context": "You (car A) leave an erf (home zone). At its end the pavement of the next street runs across your road: an exit construction. Car B comes from your left.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "W": {},
+          "E": {},
+          "S": {
+            "surface": "exit",
+            "signs": [
+              "G6"
+            ]
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "The road from the south is the end of an erf (home zone), marked with the sign 'end of erf'. It joins an east–west street through an exit construction: the pavement continues across. You (car A) leave the erf and turn right towards the east. Car B comes from the west, your left, and goes straight on to the east."
+      }
+    },
+    "options": [
+      "Car B: you are leaving through an exit construction",
+      "You: you come from the right",
+      "You: traffic that leaves an erf always goes first"
+    ],
+    "answer": 0,
+    "explanation": "The exit construction decides: you are driving out of an exit, a special manoeuvre, so all other traffic goes first, also from your left. The sign 'end of erf' does not regulate priority by itself; the pavement that continues across your road tells you this is an exit.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "picture-detail",
+    "trapNote": "Look at how the erf ends: a continuous pavement means exit, and exit means you wait for everyone.",
+    "difficulty": 3,
+    "tags": [
+      "exit",
+      "erf",
+      "special-manoeuvre"
+    ],
+    "id": "priority-q049",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "pick",
+    "context": "You (car A) turn right into a driveway. Pedestrian B walks along the pavement and is about to pass the driveway.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "S": {},
+          "E": {
+            "surface": "exit"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "E",
+            "walk": "N"
+          }
+        ],
+        "alt": "A driveway (entrance and exit) lies on the east side of your road; the pavement continues across it. You (car A) come from the south and turn right into the driveway. Pedestrian B walks north along the pavement and is about to cross the driveway."
+      }
+    },
+    "answer": "B",
+    "explanation": "Turning off the road into an entrance is a special manoeuvre, just like driving out of one. You let all other traffic go first, and a pedestrian on the pavement is traffic. Wait on the road until he has passed.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "driver-vs-road-user",
+    "trapNote": "No zebra crossing is needed: at an entrance or exit the pavement user goes first.",
+    "difficulty": 2,
+    "tags": [
+      "exit",
+      "special-manoeuvre",
+      "pedestrian"
+    ],
+    "id": "priority-q050",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "multi",
+    "prompt": "Which of these are special manoeuvres, where you must let all other traffic go first? Choose all that apply.",
+    "options": [
+      "Pulling away from the kerb",
+      "Reversing",
+      "Changing lanes",
+      "Making a U-turn",
+      "Driving straight on at a junction"
+    ],
+    "answer": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "explanation": "Pulling away, reversing, changing lanes and making a U-turn are named in the law as special manoeuvres, together with using an exit or entrance and joining or leaving through a slip lane. Driving straight on at a junction is normal driving, where the ordinary priority rules apply.",
+    "rule": "RVV 1990 art. 54",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "special-manoeuvre"
+    ],
+    "id": "priority-q051",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "yesno",
+    "context": "You drive outside the built-up area at 80 km/h. A bus at a bus stop ahead of you indicates left to pull away.",
+    "prompt": "Are you obliged to give the bus the opportunity to pull away?",
+    "answer": false,
+    "explanation": "The duty to let a bus leave its stop exists only inside built-up areas. Outside, the bus driver is simply pulling away, which is a special manoeuvre, so he lets you pass first. You may of course make room if that is safe.",
+    "rule": "RVV 1990 art. 56",
+    "trap": "scope",
+    "trapNote": "The bus rule has a built-in limit: only within the built-up area.",
+    "difficulty": 2,
+    "tags": [
+      "bus",
+      "built-up-area"
+    ],
+    "id": "priority-q052",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "single",
+    "context": "Inside the built-up area a bus at a bus stop indicates that it wants to pull away. You are driving up behind it in the same direction.",
+    "prompt": "What must you do?",
+    "options": [
+      "Give the bus the opportunity to pull away, slowing down or stopping if needed",
+      "Drive on: pulling away is a special manoeuvre, so the bus waits",
+      "Sound your horn and pass before the bus moves"
+    ],
+    "answer": 0,
+    "explanation": "Inside built-up areas drivers must give a bus driver the opportunity to pull away from a bus stop as soon as he signals with his indicator. This is an exception to the rule that a driver who pulls away lets other traffic go first.",
+    "rule": "RVV 1990 art. 56",
+    "trap": "exception-word",
+    "trapNote": "Pulling away normally means waiting, but the bus at a stop in town is the exception.",
+    "difficulty": 2,
+    "tags": [
+      "bus",
+      "built-up-area"
+    ],
+    "id": "priority-q053",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "single",
+    "prompt": "How can you recognise that an opening on your right is an exit and not a side road?",
+    "options": [
+      "The pavement continues across it, usually with sloping kerb stones",
+      "It is narrower than the road you are on",
+      "It has a brick surface instead of asphalt",
+      "There is no street name sign"
+    ],
+    "answer": 0,
+    "explanation": "An exit must be clearly recognisable: a pavement or cycle track that continues across it and sloping kerb stones, or a place that obviously leads only to a house, garage, car park or petrol station. Width and surface material prove nothing: a narrow brick street can be an ordinary road with priority from the right.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "picture-detail",
+    "trapNote": "Narrow and brick suggest 'unimportant', but only the exit construction or the clear destination makes it an exit.",
+    "difficulty": 2,
+    "tags": [
+      "exit",
+      "recognition"
+    ],
+    "id": "priority-q054",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "yesno",
+    "context": "You leave a petrol station and drive onto the road. A car on that road comes from your left.",
+    "prompt": "Must that car give you priority because you come from its right?",
+    "answer": false,
+    "explanation": "Leaving a petrol station, car park or driveway means driving out of an exit. That is a special manoeuvre: you let all traffic on the road go first, from the left and from the right. Priority to the right is only for junctions of roads.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "'I come from the right' does not work when you come out of an exit.",
+    "difficulty": 1,
+    "tags": [
+      "exit",
+      "special-manoeuvre"
+    ],
+    "id": "priority-q055",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "yesno",
+    "media": {
+      "sign": "G6"
+    },
+    "prompt": "You pass this sign as you leave an erf (home zone). Does the sign itself oblige you to let all other traffic go first?",
+    "answer": false,
+    "explanation": "The sign only ends the erf and its special rules, such as the 15 km/h limit. Priority depends on how the erf joins the next street. That is usually an exit construction, and then you let everyone go first; where it is built as an ordinary junction without signs, the normal priority rules apply.",
+    "rule": "RVV 1990 art. 15 and 54",
+    "trap": "picture-detail",
+    "trapNote": "The duty to wait comes from the exit construction, not from the blue sign.",
+    "difficulty": 3,
+    "tags": [
+      "erf",
+      "exit",
+      "signs"
+    ],
+    "id": "priority-q056",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l05",
+    "type": "single",
+    "prompt": "You join a motorway from the acceleration lane. Who goes first?",
+    "options": [
+      "Traffic on the main carriageway: joining is a special manoeuvre",
+      "You: drivers on the motorway must make room for joining traffic",
+      "Nobody: joining always works one by one, like a zip"
+    ],
+    "answer": 0,
+    "explanation": "Moving from the acceleration lane onto the main carriageway is a special manoeuvre, so you let the traffic there go first. Drivers on the motorway often help by moving over, but they are not obliged to. Use the length of the lane to match your speed and choose a gap.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "Other drivers usually make room, which makes it feel like a right. It is not.",
+    "difficulty": 2,
+    "tags": [
+      "special-manoeuvre",
+      "motorway"
+    ],
+    "id": "priority-q057",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l06",
+    "type": "pick",
+    "context": "You (car A) want to enter the roundabout. At your entry there are a give-way sign and shark's teeth. Car B is driving on the roundabout.",
+    "prompt": "Tap the vehicle that must wait.",
+    "media": {
+      "scene": {
+        "center": "roundabout",
+        "arms": {
+          "N": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          },
+          "E": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          },
+          "S": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          },
+          "W": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "onRoundabout": true,
+            "at": "S",
+            "to": "E"
+          }
+        ],
+        "alt": "Roundabout with four arms. Every entry has a give-way sign, the blue roundabout sign and shark's teeth. You (car A) come from the south and want to enter. Car B is already driving on the roundabout, comes from your left and is about to pass your entry."
+      }
+    },
+    "answer": "A",
+    "explanation": "The give-way sign and the shark's teeth tell you to give priority to drivers on the crossing road, and here that is the roundabout. So car B goes first. It is the signs that give B priority, not the fact that this is a roundabout.",
+    "rule": "RVV 1990 art. 80",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "roundabout",
+      "shark-teeth"
+    ],
+    "id": "priority-q058",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l06",
+    "type": "pick",
+    "context": "This small roundabout has no signs and no shark's teeth at all. You (car A) want to enter. Car B is driving on the roundabout and comes from your left.",
+    "prompt": "Tap the vehicle that must wait.",
+    "media": {
+      "scene": {
+        "center": "roundabout",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "onRoundabout": true,
+            "at": "S",
+            "to": "E"
+          }
+        ],
+        "alt": "Roundabout with four arms and no signs, no shark's teeth and no traffic lights at all. You (car A) come from the south and want to enter. Car B is already driving on the roundabout, comes from your left and is about to pass your entry."
+      }
+    },
+    "answer": "B",
+    "explanation": "Dutch law has no special priority rule for roundabouts. Without signs or shark's teeth this is an equal junction, where drivers from the right go first. You come from the right of car B, so B must let you in. Such roundabouts are rare, so enter with great care.",
+    "rule": "RVV 1990 art. 15",
+    "trap": "home-country-habit",
+    "trapNote": "'Traffic on the roundabout always goes first' is a habit, not a Dutch rule: look for the shark's teeth.",
+    "difficulty": 3,
+    "tags": [
+      "roundabout",
+      "equal-junction"
+    ],
+    "id": "priority-q059",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l06",
+    "type": "single",
+    "context": "You (car A) have entered the roundabout and want to leave at the first exit. Cyclist B rides on the cycle lane of the roundabout, on your right, and stays on the roundabout.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "roundabout",
+        "arms": {
+          "N": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          },
+          "E": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          },
+          "S": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          },
+          "W": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "onRoundabout": true,
+            "at": "E",
+            "to": "N"
+          }
+        ],
+        "alt": "Roundabout with four arms; every entry has a give-way sign and shark's teeth. A cycle lane runs around the outer edge of the roundabout carriageway. You (car A) entered from the south and want to leave at the eastern exit. Cyclist B rides on the cycle lane beside you on your right, is about to pass the eastern exit and continues around the roundabout towards the north."
+      }
+    },
+    "options": [
+      "The cyclist: you are turning off and she goes straight on",
+      "You: motor vehicles on the roundabout go before cyclists",
+      "You: you want to leave, and leaving traffic must clear the roundabout"
+    ],
+    "answer": 0,
+    "explanation": "Leaving a roundabout is turning right. A driver who turns lets traffic beside or close behind him on the same road go first when it goes straight on, and the cyclist who stays on the roundabout does just that. Indicate right in time and check your right mirror and blind spot.",
+    "rule": "RVV 1990 art. 18",
+    "trap": "priority-illusion",
+    "trapNote": "Being on the roundabout gives you nothing against the cyclist beside you: when you leave, you are the one who turns.",
+    "difficulty": 2,
+    "tags": [
+      "roundabout",
+      "cyclist",
+      "turning"
+    ],
+    "id": "priority-q060",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l06",
+    "type": "pick",
+    "context": "You (car A) leave the roundabout at the first exit. Pedestrian B is about to step onto the zebra crossing across that exit.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "roundabout",
+        "arms": {
+          "N": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          },
+          "E": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true,
+            "zebra": true
+          },
+          "S": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          },
+          "W": {
+            "signs": [
+              "B6",
+              "D1"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "E",
+            "walk": "N"
+          }
+        ],
+        "alt": "Roundabout with four arms; every entry has a give-way sign and shark's teeth. There is a zebra crossing across the eastern arm. You (car A) entered from the south and leave at the eastern exit. Pedestrian B stands at the kerb and is clearly about to walk north across the zebra crossing."
+      }
+    },
+    "answer": "B",
+    "explanation": "Drivers must let pedestrians go first who are on a zebra crossing or are clearly about to step onto it. That also applies just after a roundabout, where your attention is on steering. Keep your speed low enough to stop before the crossing.",
+    "rule": "RVV 1990 art. 49",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "roundabout",
+      "zebra",
+      "pedestrian"
+    ],
+    "id": "priority-q061",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l06",
+    "type": "yesno",
+    "prompt": "Does Dutch law say that traffic on a roundabout always has priority over traffic that wants to enter?",
+    "answer": false,
+    "explanation": "The traffic rules contain no priority rule for roundabouts. In practice nearly every roundabout has give-way signs and shark's teeth at the entries, and those give priority to traffic on the roundabout. Without them, drivers from the right go first.",
+    "rule": "RVV 1990 art. 15 and 80",
+    "trap": "absolute-words",
+    "trapNote": "The word 'always' turns a common situation into a rule that does not exist.",
+    "difficulty": 1,
+    "tags": [
+      "roundabout"
+    ],
+    "id": "priority-q062",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l06",
+    "type": "single",
+    "context": "You leave a roundabout. A separate cycle track around the roundabout crosses your exit. On your exit lane, just before the cycle track, shark's teeth are painted. A cyclist approaches on the cycle track.",
+    "prompt": "Who goes first?",
+    "options": [
+      "The cyclist",
+      "You: you must clear the roundabout quickly",
+      "You: a separate cycle track is not part of the roundabout"
+    ],
+    "answer": 0,
+    "explanation": "The shark's teeth are painted for you, so you give priority to the drivers on the cycle track that you cross, and a cyclist is a driver. This layout, with cyclists 'in priority', is the usual one inside built-up areas. Stop before the cycle track, not on it.",
+    "rule": "RVV 1990 art. 80",
+    "trap": "picture-detail",
+    "trapNote": "The answer is painted on the road: check on which side of the crossing the shark's teeth are.",
+    "difficulty": 2,
+    "tags": [
+      "roundabout",
+      "cyclist",
+      "shark-teeth"
+    ],
+    "id": "priority-q063",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l06",
+    "type": "yesno",
+    "context": "Outside the built-up area you leave a roundabout. A separate cycle track crosses your exit. The shark's teeth are painted on the cycle track, pointing at the cyclists.",
+    "prompt": "Must a cyclist on the cycle track give priority to you?",
+    "answer": true,
+    "explanation": "Here the shark's teeth apply to the cyclists: they give priority to drivers on the road they are about to cross, which is your exit. Stay alert all the same, because not every cyclist stops, and priority is never something you force.",
+    "rule": "RVV 1990 art. 80",
+    "trap": "absolute-words",
+    "trapNote": "Cyclists do not always go first at roundabouts: the markings decide.",
+    "difficulty": 2,
+    "tags": [
+      "roundabout",
+      "cyclist",
+      "shark-teeth"
+    ],
+    "id": "priority-q064",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l06",
+    "type": "single",
+    "media": {
+      "sign": "D1"
+    },
+    "prompt": "What does this sign at a roundabout tell you about priority?",
+    "options": [
+      "Nothing: it only gives the compulsory direction of travel",
+      "Traffic on the roundabout has priority",
+      "Traffic that enters the roundabout has priority",
+      "Cyclists on the roundabout have priority"
+    ],
+    "answer": 0,
+    "explanation": "The blue sign with the circle of arrows only obliges you to drive around the roundabout in the direction of the arrows. Priority is arranged by the give-way sign and the shark's teeth, which usually stand right next to it. Where those are missing, priority to the right applies.",
+    "rule": "RVV 1990 sign D1",
+    "trap": "sign-lookalike",
+    "trapNote": "People read 'roundabout sign' as 'roundabout priority', but the blue sign is only about direction.",
+    "difficulty": 2,
+    "tags": [
+      "roundabout",
+      "signs"
+    ],
+    "id": "priority-q065",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "pick",
+    "context": "You (car A) approach a junction. Just before it there is a zebra crossing without traffic lights. Pedestrian B is clearly about to step onto it.",
+    "prompt": "Tap the one who must wait.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {
+            "zebra": true
+          },
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "S",
+            "walk": "W"
+          }
+        ],
+        "alt": "Crossroads. There is a zebra crossing without traffic lights across the southern arm, just before the junction. You (car A) come from the south and want to go straight on. Pedestrian B stands at the kerb on the east side, your right, and is clearly about to walk west across the zebra crossing."
+      }
+    },
+    "answer": "A",
+    "explanation": "At a zebra crossing drivers let pedestrians go first who are crossing or are clearly about to cross. You do not wait until he has a foot on the stripes. Stop before the crossing.",
+    "rule": "RVV 1990 art. 49",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "zebra",
+      "pedestrian"
+    ],
+    "id": "priority-q066",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "pick",
+    "context": "Tram A approaches a zebra crossing without traffic lights. Pedestrian B is walking on the zebra crossing.",
+    "prompt": "Tap the one who must wait.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {
+            "zebra": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "tram",
+            "from": "W",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "W",
+            "walk": "N"
+          }
+        ],
+        "alt": "Crossroads without traffic lights. There is a zebra crossing across the western arm. Tram A comes from the west and goes straight on to the east. Pedestrian B is walking north on the zebra crossing, right in front of the tram."
+      }
+    },
+    "answer": "A",
+    "explanation": "A tram driver is a driver, and all drivers must let pedestrians on a zebra crossing go first. The tram's priority at equal junctions is a rule between drivers and says nothing about a zebra crossing. As a pedestrian you would still be wise to look first: a tram needs a long distance to stop.",
+    "rule": "RVV 1990 art. 49",
+    "trap": "absolute-words",
+    "trapNote": "'The tram always goes first' fails at a zebra crossing.",
+    "difficulty": 3,
+    "tags": [
+      "zebra",
+      "tram",
+      "pedestrian"
+    ],
+    "id": "priority-q067",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "yesno",
+    "context": "A pedestrian crossing with traffic lights. Your light is green. The pedestrian light is red and a pedestrian stands waiting at the kerb.",
+    "prompt": "Must you stop to let the pedestrian cross?",
+    "answer": false,
+    "explanation": "The zebra rule does not apply when the pedestrians' own light is red. You may drive on with green. Keep an eye on the pedestrian: if he walks anyway, you still have to avoid a collision.",
+    "rule": "RVV 1990 art. 49",
+    "trap": "exception-word",
+    "trapNote": "Zebra stripes plus a red pedestrian light: the light switches the zebra rule off.",
+    "difficulty": 2,
+    "tags": [
+      "zebra",
+      "traffic-lights",
+      "pedestrian"
+    ],
+    "id": "priority-q068",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "single",
+    "context": "You approach a zebra crossing without traffic lights. A cyclist comes from the pavement side and wants to ride across the zebra crossing.",
+    "prompt": "What applies?",
+    "options": [
+      "The zebra rule does not cover her: she is a driver, not a pedestrian",
+      "You must let her go first, like every user of a zebra crossing",
+      "You must let her go first only if she rings her bell"
+    ],
+    "answer": 0,
+    "explanation": "The zebra rule protects pedestrians and drivers of invalid carriages. A cyclist who rides across is a driver and gets no right from the stripes. If she gets off and walks with her bicycle she is a pedestrian, and then you must let her go first. Either way you never drive on if that would cause a collision.",
+    "rule": "RVV 1990 art. 49",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Same person, same bicycle: riding makes her a driver, walking makes her a pedestrian.",
+    "difficulty": 3,
+    "tags": [
+      "zebra",
+      "cyclist"
+    ],
+    "id": "priority-q069",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "single",
+    "context": "A man with a white cane with red rings stands at the kerb, far from any zebra crossing. He holds the cane out to show that he wants to cross.",
+    "prompt": "What must you do?",
+    "options": [
+      "Stop and let him cross: this duty applies everywhere",
+      "Drive on: without a zebra crossing pedestrians wait",
+      "Sound your horn so that he knows a car is coming"
+    ],
+    "answer": 0,
+    "explanation": "Drivers must let blind people with a white cane with red rings go first, and also other people who clearly have difficulty moving. This rule is not limited to zebra crossings. The horn is only for warning of danger, and here it would only confuse him.",
+    "rule": "RVV 1990 art. 49",
+    "trap": "scope",
+    "trapNote": "The white-cane rule works everywhere; the zebra rule works only at the zebra crossing.",
+    "difficulty": 2,
+    "tags": [
+      "pedestrian",
+      "white-cane"
+    ],
+    "id": "priority-q070",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "multi",
+    "context": "You approach a zebra crossing without traffic lights.",
+    "prompt": "For whom must you stop? Choose all that apply.",
+    "options": [
+      "A pedestrian who is clearly about to step onto the crossing",
+      "A person on a mobility scooter who is crossing",
+      "A woman who walks across pushing her bicycle",
+      "A cyclist who rides across",
+      "A moped rider who rides across"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "The rule covers pedestrians and drivers of invalid carriages, such as mobility scooters, who are crossing or clearly about to cross. A person who pushes a bicycle counts as a pedestrian. Cyclists and moped riders who ride over the stripes are drivers and get no right from the zebra crossing.",
+    "rule": "RVV 1990 art. 49 and art. 2",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Ask of each one: on foot or in an invalid carriage? Then yes. Riding a bicycle or moped? Then no.",
+    "difficulty": 2,
+    "tags": [
+      "zebra",
+      "pedestrian",
+      "cyclist"
+    ],
+    "id": "priority-q071",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "number",
+    "prompt": "Stopping your car is forbidden on a pedestrian crossing and within how many metres of it?",
+    "answer": 5,
+    "unit": "m",
+    "explanation": "You may not stop on a pedestrian crossing or within 5 metres of it. A stopped car hides people who are about to cross, especially children, from other drivers.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "number-swap",
+    "trapNote": "5 metres here; 12 metres is the distance that belongs to a bus stop sign.",
+    "difficulty": 1,
+    "tags": [
+      "zebra",
+      "numbers"
+    ],
+    "id": "priority-q072",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "single",
+    "context": "A tram has stopped at a tram stop in the middle of the street. Its doors open on the right, so passengers must cross your lane to reach the pavement. You want to pass the tram on the right.",
+    "prompt": "What must you do?",
+    "options": [
+      "Give the passengers the opportunity to get on and off, waiting if needed",
+      "Pass quickly, before the passengers step out",
+      "Sound your horn and pass slowly: on the carriageway pedestrians wait for you"
+    ],
+    "answer": 0,
+    "explanation": "A driver who wants to pass a stationary tram or bus on the side where passengers get on or off must give them the opportunity to do so. In practice you wait behind the doors until the way is clear. No zebra crossing is needed for this.",
+    "rule": "RVV 1990 art. 52",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "tram",
+      "pedestrian",
+      "bus"
+    ],
+    "id": "priority-q073",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l07",
+    "type": "yesno",
+    "context": "A pedestrian crossing with zebra stripes and traffic lights. Instead of red, the pedestrian light shows flashing amber. A pedestrian stands at the kerb and wants to cross.",
+    "prompt": "Does the pedestrian have the right to go first, as at an ordinary zebra crossing?",
+    "answer": false,
+    "explanation": "With a flashing amber pedestrian light people may cross, but they must let other traffic go first. The zebra rule is switched off, just as with a red pedestrian light. You still drive carefully, because flashing amber means: danger, take care.",
+    "rule": "RVV 1990 art. 49 and 74",
+    "trap": "exception-word",
+    "trapNote": "Flashing amber for pedestrians is not a green light: the duty to wait moves to the pedestrian.",
+    "difficulty": 3,
+    "tags": [
+      "zebra",
+      "traffic-lights",
+      "pedestrian"
+    ],
+    "id": "priority-q074",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "pick",
+    "context": "You (car A) drive on a priority road. Ambulance B comes from your left with blue flashing lights and siren on. On its road there are shark's teeth.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "priority": true
+          },
+          "S": {
+            "priority": true
+          },
+          "W": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          },
+          "E": {
+            "signs": [
+              "B6"
+            ],
+            "sharkTeeth": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "ambulance",
+            "from": "W",
+            "to": "E",
+            "signals": true
+          }
+        ],
+        "alt": "Crossroads. The north–south road is a priority road. The west and east arms have give-way signs and shark's teeth. You (car A) come from the south and go straight on. Ambulance B comes from the west, your left, with blue flashing lights and two-tone siren switched on, and wants to cross to the east."
+      }
+    },
+    "answer": "B",
+    "explanation": "An emergency vehicle that uses blue flashing lights together with the two-tone siren is a priority vehicle. All road users must let it go first, whatever the signs or markings say. Slow down early and stop before the junction if needed.",
+    "rule": "RVV 1990 art. 50",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "priority-vehicle",
+      "shark-teeth"
+    ],
+    "id": "priority-q075",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "single",
+    "context": "There are no signs or markings. You (car A) go straight on. Police car B comes from your left. Its blue lights and siren are off.",
+    "prompt": "Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "police",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Crossroads without signs or markings. You (car A) come from the south and go straight on. Police car B comes from the west, your left, and goes straight on to the east. Its blue lights and siren are switched off."
+      }
+    },
+    "options": [
+      "You: without signals the police car follows the normal rules",
+      "The police car: emergency vehicles always go first",
+      "The police car: it may be on its way to an emergency"
+    ],
+    "answer": 0,
+    "explanation": "Only a vehicle that shows blue flashing lights and sounds the two-tone siren is a priority vehicle. Without those signals a police car is an ordinary driver. At this equal junction it gives priority to you, because you come from its right.",
+    "rule": "RVV 1990 art. 29, 50 and 15",
+    "trap": "picture-detail",
+    "trapNote": "The word 'police' is not enough: check whether both the lights and the siren are on.",
+    "difficulty": 2,
+    "tags": [
+      "priority-vehicle",
+      "equal-junction"
+    ],
+    "id": "priority-q076",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "order",
+    "context": "There are no signs, markings or traffic lights. Ambulance C has blue flashing lights and siren on. Tram B goes straight on. You (car A) turn left.",
+    "prompt": "In which order may they go?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "tram",
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "id": "C",
+            "kind": "ambulance",
+            "from": "E",
+            "to": "W",
+            "signals": true
+          }
+        ],
+        "alt": "Crossroads without signs, markings or traffic lights. You (car A) come from the south and turn left towards the west. Tram B comes from the north, opposite you, and goes straight on to the south. Ambulance C comes from the east, your right, with blue flashing lights and two-tone siren on, and goes straight on to the west."
+      }
+    },
+    "answer": [
+      "C",
+      "B",
+      "A"
+    ],
+    "explanation": "The priority vehicle goes first: every road user, the tram driver included, must let it pass. Then the tram: drivers give priority to a tram at an equal junction, and you are turning left while it goes straight on. You go last.",
+    "rule": "RVV 1990 art. 50 and 15",
+    "trap": "who-is-who",
+    "trapNote": "Rank the special vehicles first: siren beats tram, tram beats car.",
+    "difficulty": 3,
+    "tags": [
+      "priority-vehicle",
+      "tram",
+      "order"
+    ],
+    "id": "priority-q077",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "single",
+    "context": "Your traffic light is green. A fire engine with blue flashing lights and siren on approaches from your right, where the light is red.",
+    "prompt": "What do you (car A) do?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "S": {
+            "light": "green"
+          },
+          "N": {
+            "light": "green"
+          },
+          "E": {
+            "light": "red"
+          },
+          "W": {
+            "light": "red"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "fire",
+            "from": "E",
+            "to": "W",
+            "signals": true
+          }
+        ],
+        "alt": "Crossroads with working traffic lights. You (car A) come from the south and your light is green. Fire engine B comes from the east, your right, where the light is red. Its blue flashing lights and two-tone siren are on and it is about to cross the junction towards the west."
+      }
+    },
+    "options": [
+      "Wait before the junction and let the fire engine pass",
+      "Drive on: your light is green and the fire engine has red",
+      "Accelerate, so that you are across before the fire engine arrives"
+    ],
+    "answer": 0,
+    "explanation": "Road users must let a priority vehicle go first, also when their own light is green. Its driver may pass a red light when the task requires it. So you wait before the junction; racing across in front of it is dangerous.",
+    "rule": "RVV 1990 art. 50 and 91",
+    "trap": "rule-hierarchy",
+    "trapNote": "Green means you may go, but the duty to let a priority vehicle pass comes on top of your green light.",
+    "difficulty": 2,
+    "tags": [
+      "priority-vehicle",
+      "traffic-lights"
+    ],
+    "id": "priority-q078",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "single",
+    "prompt": "When is a police car, ambulance or fire engine a priority vehicle?",
+    "options": [
+      "When it uses blue flashing lights and the two-tone siren together",
+      "When it uses blue flashing lights, with or without the siren",
+      "Whenever it is on duty",
+      "Whenever it drives faster than the speed limit"
+    ],
+    "answer": 0,
+    "explanation": "The law asks for both signals: blue flashing lights and the two-tone siren. With only one of them, or with neither, the vehicle is ordinary traffic for the priority rules. Good drivers still make room when they can do so safely.",
+    "rule": "RVV 1990 art. 29 and 50",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "priority-vehicle",
+      "definition"
+    ],
+    "id": "priority-q079",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "yesno",
+    "context": "An ambulance comes up behind you with blue flashing lights on, but without a siren.",
+    "prompt": "Is this a priority vehicle that you are legally obliged to let go first?",
+    "answer": false,
+    "explanation": "A priority vehicle uses blue flashing lights and the two-tone siren at the same time. Lights alone do not create the legal duty. It is still sensible and polite to let the ambulance pass when you can do so safely.",
+    "rule": "RVV 1990 art. 29 and 50",
+    "trap": "picture-detail",
+    "trapNote": "One missing signal changes the legal answer.",
+    "difficulty": 2,
+    "tags": [
+      "priority-vehicle"
+    ],
+    "id": "priority-q080",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "single",
+    "context": "You are first in the queue at a red traffic light. Behind you an ambulance arrives with blue flashing lights and siren on.",
+    "prompt": "Which statement is correct?",
+    "options": [
+      "Make room if you can do so safely and within the rules; the red light still applies to you",
+      "Drive through the red light at once: the duty to make room goes above the light",
+      "Do not move at all: at a red light you may not even move aside"
+    ],
+    "answer": 0,
+    "explanation": "You must let a priority vehicle pass, but that duty does not give you its special rights. Only the driver of the priority vehicle may deviate from the rules. Move aside calmly if there is room; driving through red or speeding is still an offence and can cause a crash on the junction.",
+    "rule": "RVV 1990 art. 50 and 91",
+    "trap": "may-vs-must",
+    "trapNote": "You must let it pass, but you may not break the rules to do so.",
+    "difficulty": 2,
+    "tags": [
+      "priority-vehicle",
+      "traffic-lights"
+    ],
+    "id": "priority-q081",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "multi",
+    "context": "On a busy road in town a fire engine with blue flashing lights and siren comes up behind you.",
+    "prompt": "Which reactions are correct? Choose all that apply.",
+    "options": [
+      "Stay calm, see where the fire engine wants to go and move aside when it is safe",
+      "Use your indicator to show where you are going",
+      "Brake hard and stop at once in the middle of your lane",
+      "Drive faster than the speed limit to get out of the way"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "Make room in a calm and predictable way, and show your plan with your indicator. An emergency stop in your lane blocks the fire engine and surprises the traffic behind you. Exceeding the speed limit stays forbidden: only the priority vehicle may deviate from the rules.",
+    "rule": "RVV 1990 art. 50",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "priority-vehicle",
+      "behaviour"
+    ],
+    "id": "priority-q082",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "yesno",
+    "context": "A pedestrian is about to step onto a zebra crossing. An ambulance with blue flashing lights and siren on approaches the crossing.",
+    "prompt": "Must the pedestrian let the ambulance go first?",
+    "answer": true,
+    "explanation": "The rule for priority vehicles is written for all road users, and pedestrians are road users. So the pedestrian waits, zebra crossing or not. For an ordinary driver the zebra rule would apply as usual.",
+    "rule": "RVV 1990 art. 50",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Here the law says 'road users', not 'drivers', so pedestrians are included.",
+    "difficulty": 2,
+    "tags": [
+      "priority-vehicle",
+      "zebra",
+      "pedestrian"
+    ],
+    "id": "priority-q083",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "single",
+    "context": "A military column is passing on the crossing road. About half of the vehicles have passed when your traffic light turns green.",
+    "prompt": "What do you do?",
+    "options": [
+      "Wait until the whole column has passed",
+      "Drive on carefully between two military vehicles: your light is green",
+      "Sound your horn so that the column leaves a gap"
+    ],
+    "answer": 0,
+    "explanation": "Road users may not cut through a military column. A column that started to pass a green light may also continue after the light has changed. So you wait, even with green, until the last vehicle has gone by.",
+    "rule": "RVV 1990 art. 16 and 68",
+    "trap": "rule-hierarchy",
+    "trapNote": "Green light, yet you may not go: treat the column as one long vehicle.",
+    "difficulty": 2,
+    "tags": [
+      "military-column",
+      "traffic-lights"
+    ],
+    "id": "priority-q084",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "yesno",
+    "context": "At an equal junction the first car of a funeral procession approaches from your left. The cars carry black flags. Nobody has entered the junction yet.",
+    "prompt": "Must you give priority to this first car?",
+    "answer": false,
+    "explanation": "The law forbids cutting through a funeral procession; it does not give the front of the procession priority. For the first vehicle the normal rules apply, so here it gives priority to you, because you come from its right. Once the procession is passing, you may not drive between its vehicles.",
+    "rule": "RVV 1990 art. 16 and 15",
+    "trap": "priority-illusion",
+    "trapNote": "'Do not cut through' is not the same as 'always let it go first'.",
+    "difficulty": 3,
+    "tags": [
+      "funeral-procession",
+      "equal-junction"
+    ],
+    "id": "priority-q085",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "single",
+    "media": {
+      "sign": "F6"
+    },
+    "context": "The road narrows and only one vehicle can pass at a time. On your side you see this sign. A van comes from the other direction.",
+    "prompt": "Who goes first?",
+    "options": [
+      "You: drivers from the other direction must let you go first",
+      "The van: you must wait for oncoming traffic",
+      "Whoever reaches the narrow part first"
+    ],
+    "answer": 0,
+    "explanation": "The blue square sign with the large white arrow in your direction means that drivers from the opposite direction must let you go first. The round sign with the red border means the opposite: you may not continue when oncoming traffic approaches.",
+    "rule": "RVV 1990 sign F6",
+    "trap": "sign-lookalike",
+    "trapNote": "Two signs with two arrows: blue square means you go first, red circle means you wait.",
+    "difficulty": 2,
+    "tags": [
+      "signs",
+      "narrow-road"
+    ],
+    "id": "priority-q086",
+    "topic": "priority"
+  },
+  {
+    "lesson": "priority-l08",
+    "type": "yesno",
+    "media": {
+      "sign": "F5"
+    },
+    "context": "A narrow bridge where only one vehicle fits. On your side you see this sign. A cyclist approaches the bridge from the other side.",
+    "prompt": "May you drive onto the bridge before the cyclist?",
+    "answer": false,
+    "explanation": "This sign forbids you to continue when traffic approaches from the opposite direction. A cyclist is traffic too, so you wait until she has crossed. The sign with the blue background would give you the right to go first.",
+    "rule": "RVV 1990 sign F5",
+    "trap": "driver-vs-road-user",
+    "trapNote": "'Oncoming traffic' is not only cars: the cyclist counts.",
+    "difficulty": 2,
+    "tags": [
+      "signs",
+      "narrow-road",
+      "cyclist"
+    ],
+    "id": "priority-q087",
+    "topic": "priority"
+  }
+]

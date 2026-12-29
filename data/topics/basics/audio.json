@@ -1,0 +1,563 @@
+{
+  "topic": "basics",
+  "episodes": [
+    {
+      "id": "basics-a01",
+      "kind": "briefing",
+      "title": "Who is who, and where",
+      "summary": "Road users, vehicles, lanes, paths and the order of rules.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Welcome to Leiden. Today we talk about who is who on the Dutch road, and where everybody belongs. It sounds easy. It is where a lot of experienced drivers lose points."
+        },
+        {
+          "v": "B",
+          "text": "I have driven for years, Annie. I know what a car is and what a bicycle is."
+        },
+        {
+          "v": "A",
+          "text": "You know what they are. The exam asks what the law calls them, and that is not always the same. Let us start with the widest word. Road user. That is everybody in traffic. Walkers, cyclists, moped riders, car and tram drivers, horse riders, people leading cattle."
+        },
+        {
+          "v": "B",
+          "text": "And driver? Somebody with a steering wheel."
+        },
+        {
+          "v": "A",
+          "text": "No. That is the first trap. A driver is every road user except a pedestrian. A cyclist is a driver. A horse rider is a driver. A farmer walking his cows along the road is a driver."
+        },
+        {
+          "v": "B",
+          "text": "The farmer is walking and he is a driver, but a person walking is not?"
+        },
+        {
+          "v": "A",
+          "text": "A person walking is a pedestrian. A person leading cattle is in a different group. So when a rule says drivers, such as the rule that traffic from the right goes first at a junction without signs, it includes cyclists and riders. When a rule says road users, it also includes people on foot."
+        },
+        {
+          "v": "B",
+          "text": "So if the question says all road users, pedestrians are in. If it says drivers, they are out."
+        },
+        {
+          "v": "A",
+          "text": "Exactly. Now, what about somebody who gets off his bicycle and pushes it?"
+        },
+        {
+          "v": "B",
+          "text": "Then he is on foot. Pedestrian."
+        },
+        {
+          "v": "A",
+          "text": "Good. The same for somebody pushing a moped. And for someone on skates. Now vehicles. The law lists bicycles, mopeds, invalid carriages, motor vehicles, trams and wagons. A horse is not on the list. It is an animal."
+        },
+        {
+          "v": "B",
+          "text": "And motor vehicle is anything with a motor."
+        },
+        {
+          "v": "A",
+          "text": "Careful. It means motorised vehicles that do not run on rails, but not mopeds, not pedal assisted bicycles and not invalid carriages. So a tram is a vehicle but not a motor vehicle. A moped is not a motor vehicle. A sign that closes a road to motor vehicles does not stop a moped."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "B",
+          "text": "Right. Now tell me about all these scooters."
+        },
+        {
+          "v": "A",
+          "text": "The light moped has a blue plate and is built for at most 25 kilometres per hour. Mostly it follows the rules for bicycles. The moped has a yellow plate and is built for 45 kilometres per hour. The speed pedelec looks like an electric bicycle, but in law it is a moped."
+        },
+        {
+          "v": "B",
+          "text": "And an ordinary electric bicycle?"
+        },
+        {
+          "v": "A",
+          "text": "If the motor only helps while you pedal and stops helping at 25 kilometres per hour, it is simply a bicycle. No plate, no helmet duty. Mopeds, speed pedelecs, and since January 2023 also light mopeds, must have a helmet."
+        },
+        {
+          "v": "B",
+          "text": "Where do they all ride?"
+        },
+        {
+          "v": "A",
+          "text": "Cyclists use the mandatory cycle path or the path shared with mopeds, and otherwise the carriageway. Mopeds use the shared path, and if there is none, the carriageway. A sign with only a bicycle means mopeds stay off."
+        },
+        {
+          "v": "B",
+          "text": "Is there a speed limit on those paths?"
+        },
+        {
+          "v": "A",
+          "text": "For mopeds on the shared path it is 30 kilometres per hour inside a built-up area and 40 outside. On the carriageway it is 45. The small closed cars with a yellow plate, the microcars, drive on the carriageway and follow the rules for motor vehicles."
+        },
+        {
+          "v": "B",
+          "text": "And the mobility scooter?"
+        },
+        {
+          "v": "A",
+          "text": "An invalid carriage. Its driver may choose the pavement, the cycle path or the carriageway. On the pavement the rules for pedestrians apply, and the limit there is 6 kilometres per hour."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "A",
+          "text": "Now the parts of the road. The carriageway is the part meant for vehicles. A lane is one strip of it. A cycle lane is painted on the carriageway with a bicycle symbol. A cycle path is separate."
+        },
+        {
+          "v": "B",
+          "text": "Can I use a cycle lane to get past somebody waiting to turn?"
+        },
+        {
+          "v": "A",
+          "text": "Look at the line. A continuous line means no. A broken line means you may if needed, as long as you do not hinder cyclists. You may never stop in it."
+        },
+        {
+          "v": "B",
+          "text": "And the bus lane?"
+        },
+        {
+          "v": "A",
+          "text": "The word bus allows scheduled buses, coaches and trams. The longer word, line bus, keeps the coaches out. Taxis only when a sign says so."
+        },
+        {
+          "v": "A",
+          "text": "And pedestrians walk on the pavement. No pavement? Then the cycle path. No cycle path? Then the verge or the edge of the road. Horse riders use the bridle path, or else the verge or the carriageway."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "B",
+          "text": "Now my favourite question. At home, in town, I drive in whatever lane I like."
+        },
+        {
+          "v": "A",
+          "text": "Not here. You keep as far to the right as possible. You leave the right side to overtake, to get ready to turn, on a roundabout, or in a queue. In a queue with several lanes you may even pass on the right."
+        },
+        {
+          "v": "B",
+          "text": "And zip merging?"
+        },
+        {
+          "v": "A",
+          "text": "Where a lane ends in heavy traffic, use both lanes to the end and take turns. But the law still says that the driver who changes lanes gives way. Courtesy, not a right. And never drive onto a junction you cannot leave, even when your light is green."
+        },
+        {
+          "v": "B",
+          "text": "Turning?"
+        },
+        {
+          "v": "A",
+          "text": "Right turn, move to the right side early. Left turn on a two way road, move close to the middle. Left turn on a one way road, move all the way to the left. Always signal."
+        },
+        {
+          "v": "B",
+          "text": "And on roundabouts?"
+        },
+        {
+          "v": "A",
+          "text": "Here you go round anticlockwise. Signal right when you leave. With more than one lane you may pass on the right. On a turbo roundabout with fixed lanes, choose your lane before you enter and stay in it."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "A",
+          "text": "Now the order of power. Instructions from a police officer or a traffic controller come first. Then traffic lights, which beat priority signs. Then signs, which beat general rules. Temporary yellow markings beat the white ones."
+        },
+        {
+          "v": "B",
+          "text": "So a green light with an officer saying stop."
+        },
+        {
+          "v": "A",
+          "text": "You stop. Now kinds of road. In a home zone, the Dutch call it an erf, you drive at most 15 kilometres per hour and people may use the whole width. Park only in marked places."
+        },
+        {
+          "v": "B",
+          "text": "Motorway?"
+        },
+        {
+          "v": "A",
+          "text": "Only for vehicles that can and may go faster than 60 kilometres per hour. An expressway, 50. On both, no U turns, no reversing, no stopping on the carriageway."
+        },
+        {
+          "v": "A",
+          "text": "Last thing. Never cut across a military column or a motorised funeral procession. A military column starts with a blue flag and ends with a green one."
+        },
+        {
+          "v": "B",
+          "text": "Give me one more trap before we go."
+        },
+        {
+          "v": "A",
+          "text": "Three words. Road, carriageway, lane. The road is everything, with paths and verges. The carriageway is for vehicles. A lane is one strip of it. When a question uses one of these words, check which one. A rule about the carriageway says nothing about the pavement."
+        },
+        {
+          "v": "B",
+          "text": "So the word driver includes my neighbour's horse."
+        },
+        {
+          "v": "A",
+          "text": "Now you are learning. The pie stays mine for now."
+        }
+      ]
+    },
+    {
+      "id": "basics-a02",
+      "kind": "recall",
+      "title": "Rapid recall: the road and its users",
+      "summary": "30 quick questions on definitions and positions.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Rapid recall from Leiden. I ask, you answer in your head during the silence, then we check. Do not just listen. Say the answer, even if it is only a whisper in the supermarket queue. Sit up straight."
+        },
+        {
+          "v": "B",
+          "text": "I am ready. Mostly."
+        },
+        {
+          "v": "A",
+          "text": "Question 1. Is a cyclist a driver?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. Every road user except a pedestrian is a driver, so priority to the right covers cyclists too."
+        },
+        {
+          "v": "A",
+          "text": "Question 2. Is a person pushing a bicycle a driver?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. While pushing, the rules for pedestrians apply. Riding makes that person a driver again."
+        },
+        {
+          "v": "A",
+          "text": "Question 3. A woman rides a horse along the road. Is she a driver?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. A horse is not a vehicle, but a rider is a road user and not a pedestrian."
+        },
+        {
+          "v": "A",
+          "text": "Question 4. Is a tram a motor vehicle?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. It runs on rails. It is a vehicle, but the definition of motor vehicle leaves rail traffic out."
+        },
+        {
+          "v": "A",
+          "text": "Question 5. A sign closes the road to motor vehicles. Does it stop a moped?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. In law a moped is not a motor vehicle. A moped has its own prohibition signs."
+        },
+        {
+          "v": "A",
+          "text": "Question 6. What colour is the plate of a light moped, and how fast is it built to go?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Blue, and at most 25 kilometres per hour. Yellow plates belong to the faster 45 kilometre group."
+        },
+        {
+          "v": "A",
+          "text": "Question 7. What is a speed pedelec in law?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "A moped. It has a yellow plate, needs a helmet and uses the places meant for mopeds."
+        },
+        {
+          "v": "A",
+          "text": "Question 8. A path has a sign showing only a bicycle. Which two-wheelers with a plate may use it?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Light mopeds with a blue plate. Mopeds and speed pedelecs with a yellow plate may not."
+        },
+        {
+          "v": "A",
+          "text": "Question 9. How fast may a moped ride on a shared cycle and moped path inside a built-up area?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "30 kilometres per hour. Outside a built-up area it is 40, and on the carriageway 45."
+        },
+        {
+          "v": "A",
+          "text": "Question 10. Since which year must light moped riders wear a helmet?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Since 2023. Old books may still say that no helmet is needed, so be careful."
+        },
+        {
+          "v": "A",
+          "text": "Question 11. Where does a small closed microcar with a yellow plate drive?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "On the carriageway, because the rules for motor vehicles apply to it. It never uses a cycle path."
+        },
+        {
+          "v": "A",
+          "text": "Question 12. What is the speed limit for an invalid carriage with a motor on the pavement?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "6 kilometres per hour. On the pavement its driver follows the rules for pedestrians."
+        },
+        {
+          "v": "A",
+          "text": "Question 13. A cycle lane has a continuous line. May your car use it?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. It is for cyclists, light mopeds and invalid carriages, even when it is empty."
+        },
+        {
+          "v": "A",
+          "text": "Question 14. Who may use a lane marked line bus?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Only scheduled buses and trams. A coach may use a lane marked bus, but not this one."
+        },
+        {
+          "v": "A",
+          "text": "Question 15. There is no pavement or footpath, but there is a cycle path. Where do you walk?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "On the cycle path. The verge or the road edge comes only when that is missing too."
+        },
+        {
+          "v": "A",
+          "text": "Question 16. Where is your normal place on the road, also in town?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "As far to the right as possible. You need a reason to be anywhere else."
+        },
+        {
+          "v": "A",
+          "text": "Question 17. May you pass on the right in a traffic jam with several lanes your way?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. Queues are an exception to the rule that you overtake on the left."
+        },
+        {
+          "v": "A",
+          "text": "Question 18. Your lane ends and you merge. Who gives way?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "You do, because changing lanes is a special manoeuvre. Zipping is only a courtesy."
+        },
+        {
+          "v": "A",
+          "text": "Question 19. Your light is green but there is no room beyond the junction. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Wait before the junction. You may never block it, whatever colour the light is."
+        },
+        {
+          "v": "A",
+          "text": "Question 20. Where do you position your car to turn left on a one way road?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "As far to the left as possible, because no traffic comes the other way."
+        },
+        {
+          "v": "A",
+          "text": "Question 21. Must you signal when you leave a roundabout?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes, signal right. Leaving a roundabout is turning off."
+        },
+        {
+          "v": "A",
+          "text": "Question 22. A police officer says stop while your light is green. What counts?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The officer. Instructions come before lights, signs and rules."
+        },
+        {
+          "v": "A",
+          "text": "Question 23. Traffic lights flash amber. What decides who goes first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The signs and markings. If there are none, the general rules apply."
+        },
+        {
+          "v": "A",
+          "text": "Question 24. What is the maximum speed in a home zone?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "15 kilometres per hour. Pedestrians may use the full width of the road."
+        },
+        {
+          "v": "A",
+          "text": "Question 25. How fast must your vehicle be able to go to use a motorway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Faster than 60 kilometres per hour. For an expressway the number is 50."
+        },
+        {
+          "v": "A",
+          "text": "Question 26. Which flag does the last vehicle of a military column carry?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "A green flag. The first vehicle carries a blue one, so wait for green to pass."
+        },
+        {
+          "v": "A",
+          "text": "Question 27. May you cut through a funeral procession of cars?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. You wait until the whole procession has passed, even if there is a gap."
+        },
+        {
+          "v": "A",
+          "text": "Question 28. Is a cycle path part of the carriageway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. A cycle lane is part of the carriageway, but a cycle path is a separate part of the road."
+        },
+        {
+          "v": "A",
+          "text": "Question 29. What must you do at a junction with arrows in your lane?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Follow the arrow. It is an obligation, so if you chose the wrong lane you take that direction and turn back later."
+        },
+        {
+          "v": "A",
+          "text": "Question 30. A double line is broken on your side and continuous on the other. May you cross it?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes, from your side. Drivers on the continuous side may not."
+        },
+        {
+          "v": "A",
+          "text": "That is all for today. If you missed one, play this again tomorrow. Listen to the word in the question before you listen to your instinct. Is it road user or driver? Lane or path? Words first, rules second, and keep right."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,669 @@
+{
+  "topic": "strategy",
+  "title": "Exam strategy",
+  "intro": "Knowing the rules is most of the job. This unit gives you the rest: how the exam scores you, how to read its questions and how to spot its traps.",
+  "lessons": [
+    {
+      "id": "strategy-l01",
+      "title": "How the exam works and the scoring maths",
+      "minutes": 4,
+      "summary": "You may miss 6 of the 50 scored questions, so never give a point away through haste.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The car theory exam is one continuous exam. It has **50 scored questions** and lasts **30 minutes**. You pass with **44 or more correct**. CBR also adds **2 trial questions** that do not count. You cannot tell which they are, so you see 52 and treat them all as real."
+        },
+        {
+          "type": "rule",
+          "title": "The pass mark",
+          "md": "At least **44 of 50** correct. That is 88 per cent, so you have room for **6 mistakes**.",
+          "ref": "CBR"
+        },
+        {
+          "type": "text",
+          "md": "What 6 mistakes mean in practice:\n\n- A few questions will surprise you. Keep your margin for them.\n- One weak subject can use up all six. Three wrong on priority and three wrong on signs is already the limit.\n- A score of 43 is a fail, just like 20. In practice exams, aim for **47 or more**, so that exam nerves still leave you safe."
+        },
+        {
+          "type": "text",
+          "md": "**Time.** 30 minutes for 52 questions is about 34 seconds each. Most questions need less. Answer the easy ones at once, flag the doubtful ones and come back. You can go back and change an answer while time is left. Never leave a question empty: an empty answer cannot be correct."
+        },
+        {
+          "type": "trap",
+          "title": "The easy question",
+          "md": "The points you lose are often not the hard ones. They come from reading \"may\" as \"must\", or from missing a plate under a sign. Read the whole question, also when you think you know it.",
+          "trap": "may-vs-must"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Six spare, none for haste.** Spend your mistakes on hard questions, not on careless ones."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "theorie-examen",
+              "en": "theory exam"
+            },
+            {
+              "nl": "geslaagd",
+              "en": "passed"
+            },
+            {
+              "nl": "gezakt",
+              "en": "failed"
+            },
+            {
+              "nl": "Examen beëindigen",
+              "en": "end the exam (the button)"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "trap-q001",
+        "trap-q003",
+        "trap-q004",
+        "trap-q044",
+        "trap-q026",
+        "trap-q017"
+      ]
+    },
+    {
+      "id": "strategy-l02",
+      "title": "Read a question the CBR way",
+      "minutes": 4,
+      "summary": "You are the driver in the picture, and every detail in the picture counts.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "In a photo or animation you are the **driver of the vehicle from which the picture is taken**, unless the question names another. Left and right are your left and right."
+        },
+        {
+          "type": "rule",
+          "title": "The picture is part of the question",
+          "md": "Signs, plates under signs, road markings and lights in the picture apply, also when the text does not mention them. Signs and markings go above the general rules.",
+          "ref": "RVV 1990 art. 63, 67"
+        },
+        {
+          "type": "text",
+          "md": "Scan the picture in a fixed order:\n\n- **Where are you?** Built-up area or not, motorway, expressway, *erf*.\n- **Lights and people** who give instructions.\n- **Signs**, then the **plate** under each sign.\n- **Road surface:** shark's teeth, lines, zebra stripes, sand, a pavement running across a side road.\n- **Other road users:** where they are, and their indicators.\n- **Your own car:** mirrors, the speed on the dashboard, a warning light, your indicator."
+        },
+        {
+          "type": "text",
+          "md": "**Read the last sentence twice.** It holds the real question. \"May you\", \"must you\" and \"what is wise\" ask three different things. Look for *not*, *only* and *except*."
+        },
+        {
+          "type": "trap",
+          "title": "The small plate",
+          "md": "A sign can seem clear until you read the plate under it. A bicycle below \"except\" lets cyclists through, but not moped riders. Days and hours switch a parking ban on and off.",
+          "trap": "exception-word"
+        },
+        {
+          "type": "text",
+          "md": "**An example.** The text only asks \"May you drive on?\". The picture shows a red light, a green arrow for another direction and your left indicator. The arrow and your indicator decide the answer, not the words. In the same way, a speed on your dashboard can turn a harmless question into a speeding question."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Place, lights, signs, road, people, then me.** Only then read the answers."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "uitgezonderd",
+              "en": "except"
+            },
+            {
+              "nl": "onderbord",
+              "en": "plate under a sign"
+            },
+            {
+              "nl": "bebouwde kom",
+              "en": "built-up area"
+            },
+            {
+              "nl": "ma t/m vr",
+              "en": "Monday to Friday"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "trap-q018",
+        "trap-q053",
+        "trap-q054",
+        "trap-q056",
+        "trap-q020",
+        "trap-q033",
+        "trap-q042"
+      ]
+    },
+    {
+      "id": "strategy-l03",
+      "title": "The sixteen traps and how to beat them",
+      "minutes": 5,
+      "summary": "Name the trap and you have half the answer.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Most hard questions use one of sixteen tricks. Learn the counter-move for each."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Trap",
+            "Counter-move"
+          ],
+          "rows": [
+            [
+              "May or must",
+              "Permission, duty or ban?"
+            ],
+            [
+              "Stopping or parking",
+              "Why does the car stand still?"
+            ],
+            [
+              "Overtaking or passing",
+              "Is the other one moving?"
+            ],
+            [
+              "Driver or road user",
+              "Is it a pedestrian?"
+            ],
+            [
+              "Exception word",
+              "Read except, only, unless"
+            ],
+            [
+              "Hidden \"not\"",
+              "Rephrase it as a plain sentence"
+            ],
+            [
+              "Always, never",
+              "Find one exception"
+            ],
+            [
+              "Swapped number",
+              "Say number and rule together"
+            ],
+            [
+              "Look-alike signs",
+              "Shape, colour, symbol"
+            ],
+            [
+              "Who is who",
+              "Name the vehicle class"
+            ],
+            [
+              "Legal or wise",
+              "Law asked, or good behaviour?"
+            ],
+            [
+              "Priority illusion",
+              "Ignore size, speed and road width"
+            ],
+            [
+              "Habit from home",
+              "What is the Dutch rule?"
+            ],
+            [
+              "Picture detail",
+              "Scan in a fixed order"
+            ],
+            [
+              "Where and for whom",
+              "Which place, which vehicles?"
+            ],
+            [
+              "Which rule wins",
+              "Instructions, lights, signs, rules"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**How to use the list.** After reading a question, ask which trick it could be. If a number appears, think of the swapped number. If two things in the picture disagree, think of which rule wins. If the answer feels too easy, look for the exception word or the habit from home. You do not need the trap names in the exam; you need the habit of checking."
+        },
+        {
+          "type": "rule",
+          "title": "A driver is every road user except a pedestrian",
+          "md": "Cyclists, moped riders, horse riders and tram drivers are drivers. Priority to the right works between drivers.",
+          "ref": "RVV 1990 art. 1, 15"
+        },
+        {
+          "type": "trap",
+          "title": "Absolute words",
+          "md": "\"Always\" is often wrong, but not every time. Instructions really do **always** go above signs and rules. Look for an exception before you reject a statement.",
+          "trap": "absolute-words"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Verb, vehicle, place, exception.** Check these four and most traps fall apart."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "mag",
+              "en": "may, is allowed"
+            },
+            {
+              "nl": "moet",
+              "en": "must"
+            },
+            {
+              "nl": "stilstaan",
+              "en": "to stop (stand still briefly)"
+            },
+            {
+              "nl": "parkeren",
+              "en": "to park"
+            },
+            {
+              "nl": "inhalen",
+              "en": "to overtake"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "trap-q005",
+        "trap-q009",
+        "trap-q014",
+        "trap-q024",
+        "trap-q028",
+        "trap-q037",
+        "trap-q034"
+      ]
+    },
+    {
+      "id": "strategy-l04",
+      "title": "A decision routine for priority",
+      "minutes": 5,
+      "summary": "Climb the same ladder every time and stop at the first step that answers.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "The ladder",
+          "md": "- **1. Instructions** from police or traffic controllers.\n- **2. Priority vehicle** with blue lights and siren: let it pass.\n- **3. Working traffic lights.**\n- **4. Signs and markings**, such as shark's teeth.\n- **5. Special manoeuvre or exit:** that driver waits for everyone.\n- **6. Unpaved** waits for paved.\n- **7. The tram** goes first.\n- **8. Right** goes before left.\n- **9. Turning:** traffic on the same road that goes straight on goes first.",
+          "ref": "RVV 1990 art. 15, 18, 50, 54, 63, 64, 80, 84"
+        },
+        {
+          "type": "text",
+          "md": "Step 9 is not only a last step. Lights and lower steps do not cancel it: when you turn on a green light, you still let cyclists and pedestrians on your road go first. And for a left turn, an oncoming driver turning right goes before you. Priority signs can overrule a turning rule: an oncoming driver with shark's teeth waits for you on the priority road. The turning rules do not apply to tram drivers. Pedestrians at a zebra crossing also need their own check."
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {},
+              "E": {
+                "surface": "unpaved"
+              },
+              "S": {},
+              "W": {}
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "W"
+              },
+              {
+                "id": "B",
+                "kind": "car",
+                "from": "N",
+                "to": "S"
+              },
+              {
+                "id": "C",
+                "kind": "tractor",
+                "from": "E",
+                "to": "W"
+              }
+            ],
+            "alt": "Crossroads without signs or lights. The east road is unpaved. You (car A) come from the south and turn left. Car B comes from the north and goes straight on. Tractor C comes from the unpaved east road and goes straight on."
+          },
+          "md": "**Example 1.** Order: **B, you, C.** No instructions, lights or signs. The tractor is on an unpaved road, so it waits for both cars. You turn left, so oncoming car B goes before you."
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {
+                "signs": [
+                  "B6"
+                ],
+                "sharkTeeth": true
+              },
+              "E": {
+                "priority": true,
+                "signs": [
+                  "B1"
+                ]
+              },
+              "S": {
+                "signs": [
+                  "B6"
+                ],
+                "sharkTeeth": true
+              },
+              "W": {
+                "priority": true,
+                "signs": [
+                  "B1"
+                ]
+              }
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "N"
+              },
+              {
+                "id": "B",
+                "kind": "tram",
+                "from": "W",
+                "to": "E"
+              },
+              {
+                "id": "C",
+                "kind": "bicycle",
+                "from": "E",
+                "to": "W"
+              }
+            ],
+            "alt": "Crossroads. The road from east to west is a priority road. You (car A) come from the south, with a give-way sign and shark's teeth, and go straight on. Tram B comes from the west and cyclist C from the east, both straight on."
+          },
+          "md": "**Example 2.** Tram B and cyclist C go first, then you. The signs settle it at step 4: you are on the give-way road. It does not matter that the cyclist is small or comes from your right."
+        },
+        {
+          "type": "trap",
+          "title": "The tram is not above the signs",
+          "md": "The tram goes first at an equal junction. A tram with shark's teeth or a red light waits like anyone else.",
+          "trap": "rule-hierarchy"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Hands, sirens, lights, signs**, then **manoeuvre, sand, tram, right, turn**."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "haaientanden",
+              "en": "shark's teeth: give-way triangles"
+            },
+            {
+              "nl": "voorrang",
+              "en": "priority"
+            },
+            {
+              "nl": "uitrit",
+              "en": "exit, driveway"
+            },
+            {
+              "nl": "gelijkwaardig kruispunt",
+              "en": "equal junction"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "trap-q062",
+        "trap-q045",
+        "trap-q025",
+        "trap-q038",
+        "trap-q027",
+        "trap-q061",
+        "trap-q047"
+      ]
+    },
+    {
+      "id": "strategy-l05",
+      "title": "Numbers worth memorising",
+      "minutes": 5,
+      "summary": "Learn each number together with its rule and unit.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Learn a number as a full phrase, such as \"five metres from a junction\". The wrong options are usually real numbers from another rule."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Speed",
+            "km/h"
+          ],
+          "rows": [
+            [
+              "Built-up area, motor vehicles",
+              "50"
+            ],
+            [
+              "Outside built-up areas, other roads",
+              "80"
+            ],
+            [
+              "Expressway (autoweg)",
+              "100"
+            ],
+            [
+              "Motorway, 06:00 to 19:00, as signed on nearly all",
+              "100"
+            ],
+            [
+              "Motorway, highest limit",
+              "130"
+            ],
+            [
+              "Car with trailer up to 3,500 kg: motorway and expressway",
+              "90"
+            ],
+            [
+              "Lorry, or car with heavier trailer",
+              "80"
+            ],
+            [
+              "Erf (home zone)",
+              "15"
+            ],
+            [
+              "Tractor (basic limit)",
+              "25"
+            ],
+            [
+              "Moped on the carriageway",
+              "45"
+            ],
+            [
+              "Moped on cycle/moped path: inside / outside",
+              "30 / 40"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Rule",
+            "Number"
+          ],
+          "rows": [
+            [
+              "No parking near a junction",
+              "within 5 m"
+            ],
+            [
+              "No stopping near a pedestrian crossing",
+              "within 5 m"
+            ],
+            [
+              "No stopping at a bus stop sign without markings",
+              "within 12 m"
+            ],
+            [
+              "Warning triangle from the car",
+              "about 30 m"
+            ],
+            [
+              "Rear fog lamp allowed",
+              "visibility under 50 m"
+            ],
+            [
+              "Towing distance",
+              "5 m at most"
+            ],
+            [
+              "Trailer combination barred from the left lane (3+ lane motorway)",
+              "longer than 7 m"
+            ],
+            [
+              "Motorway: vehicle must be able to go faster than",
+              "60 km/h"
+            ],
+            [
+              "Expressway: vehicle must be able to go faster than",
+              "50 km/h"
+            ],
+            [
+              "Alcohol, experienced driver",
+              "0.5 promille"
+            ],
+            [
+              "Alcohol, novice (first 5 years)",
+              "0.2 promille"
+            ],
+            [
+              "Child seat needed: under 18 and shorter than",
+              "1.35 m"
+            ],
+            [
+              "Tyre tread, minimum",
+              "1.6 mm"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Lowest number wins",
+          "md": "If a fixed sign and an electronic sign show different limits, the lower one applies. A vehicle limit, such as 90 with a trailer, stays when the sign shows more.",
+          "ref": "RVV 1990 art. 63b"
+        },
+        {
+          "type": "trap",
+          "title": "Swapped pairs",
+          "md": "Watch 5 m and 12 m, 0.2 and 0.5, 80 and 90, 50 and 60.",
+          "trap": "number-swap"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**5 at the corner, 12 at the bus, 30 for the triangle, 50 in the fog.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "maximumsnelheid",
+              "en": "speed limit"
+            },
+            {
+              "nl": "aanhanger",
+              "en": "trailer"
+            },
+            {
+              "nl": "promille",
+              "en": "grams of alcohol per litre of blood"
+            },
+            {
+              "nl": "gevarendriehoek",
+              "en": "warning triangle"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "trap-q029",
+        "trap-q030",
+        "trap-q031",
+        "trap-q032",
+        "trap-q060",
+        "trap-q064",
+        "trap-q021"
+      ]
+    },
+    {
+      "id": "strategy-l06",
+      "title": "Foreign drivers and exam day",
+      "minutes": 5,
+      "summary": "Your habits are your biggest risk; a calm routine is your best help.",
+      "blocks": [
+        {
+          "type": "abroad",
+          "md": "Where experienced foreign drivers often slip:\n\n- No turning right on a red light.\n- Cyclists are drivers: they get priority from the right, and you let them go straight on when you turn.\n- Traffic from the right has priority on unsigned junctions, also from a small side street.\n- Pedestrians who are clearly waiting at a zebra crossing already count.\n- In a built-up area you let a signalling bus pull away.\n- Mopeds and speed pedelecs may be on the carriageway.\n- A driver in the first 5 years, also with a foreign licence, has the 0.2 limit."
+        },
+        {
+          "type": "rule",
+          "title": "A licence from abroad counts",
+          "md": "For the alcohol limit, the 5 years are counted from your first licence, also one issued outside the Netherlands.",
+          "ref": "Road Traffic Act 1994 art. 8"
+        },
+        {
+          "type": "text",
+          "md": "**Before the day.** Book in Mijn CBR and choose the English exam. Check that your ID is valid and that your name matches the municipal register.\n\n**On the day.** Be there 15 minutes early. Bring your original ID and your reservation number. Phone and bag go in a locker.\n\n**At the screen.** First pass: answer what you know and flag the rest. Keep about 5 minutes for the flagged ones. Change an answer only when you can name the rule that proves it."
+        },
+        {
+          "type": "text",
+          "md": "**Time plan.** Aim to finish the first pass with at least 5 minutes left. Open the overview and look at skipped questions first, then flagged ones. A guess is better than an empty answer."
+        },
+        {
+          "type": "trap",
+          "title": "\"At home we do it like this\"",
+          "md": "An answer that feels obvious may be your old country talking. Ask which Dutch rule you are using.",
+          "trap": "home-country-habit"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**ID, early, flag, check.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "identiteitsbewijs",
+              "en": "identity document"
+            },
+            {
+              "nl": "reserveringsnummer",
+              "en": "reservation number"
+            },
+            {
+              "nl": "rijbewijs",
+              "en": "driving licence"
+            },
+            {
+              "nl": "fietser",
+              "en": "cyclist"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "trap-q049",
+        "trap-q050",
+        "trap-q051",
+        "trap-q052",
+        "trap-q022",
+        "trap-q043",
+        "trap-q002"
+      ]
+    }
+  ]
+}

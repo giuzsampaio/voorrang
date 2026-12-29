@@ -1,0 +1,51 @@
+{
+  "topic": "basics",
+  "title": "Road users",
+  "intro": "Test content.",
+  "lessons": [
+    {
+      "id": "basics-l01",
+      "title": "Who is a driver?",
+      "minutes": 3,
+      "summary": "Cyclists are drivers.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "At a junction without signs, **priority to the right** applies.\n\nIt covers *all* drivers."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "haaientanden",
+              "en": "shark's teeth: give-way triangles on the road"
+            },
+            {
+              "nl": "voorrang",
+              "en": "priority, right of way"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "basics-q001",
+        "basics-q002"
+      ]
+    },
+    {
+      "id": "basics-l02",
+      "title": "Parts of the road",
+      "minutes": 3,
+      "summary": "Know the words.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "At a junction without signs, **priority to the right** applies.\n\nIt covers *all* drivers."
+        }
+      ],
+      "quiz": [
+        "basics-q001"
+      ]
+    }
+  ]
+}

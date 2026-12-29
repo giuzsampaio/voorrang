@@ -1,0 +1,823 @@
+{
+  "topic": "hazards",
+  "title": "Vulnerable road users, hazards & weather",
+  "intro": "A large share of the exam asks what can go wrong next and what you do about it. In Dutch traffic the answer often hides beside you, on two wheels.",
+  "lessons": [
+    {
+      "id": "hazards-l01",
+      "title": "See, predict, act: brake, ease off or carry on",
+      "minutes": 6,
+      "summary": "Brake for a concrete danger, ease off when things are unclear, carry on when nothing concerns you.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The exam no longer has a separate hazard-perception part, but many questions, and the short silent animations, still ask the same three things: what do you see, what can happen next, and what do you do? You already have the reflexes. The exam wants the reasoning behind them."
+        },
+        {
+          "type": "rule",
+          "title": "Three answers, one rule",
+          "ref": "CBR (hazard and insight questions)",
+          "md": "- **Brake** when there is a concrete, immediate danger, or when you are sure you must slow down a lot or stop. A ball rolls into the street. The queue ahead stands still. A pedestrian steps onto the zebra crossing.\n- **Ease off the accelerator** when the situation is unclear or may develop. A child cycles near the kerb. Someone sits in a parked car. A van blocks your view of a side road.\n- **Carry on** when nothing you see concerns you. Cyclists on a separate path behind a verge. People walking calmly on the pavement."
+        },
+        {
+          "type": "text",
+          "md": "Look far ahead, not at the bumper in front of you, and check your mirrors before you change speed or position. Then read the clues: brake lights three cars ahead, front wheels turned towards the road, a door that is not quite shut, a bus at a stop, a ball, a gap between parked cars at child height."
+        },
+        {
+          "type": "rule",
+          "title": "Two legal anchors",
+          "ref": "RVV 1990 art. 19; Road Traffic Act 1994 art. 5",
+          "md": "**Article 19:** you must always be able to stop within the distance you can see to be clear. The speed limit is a maximum, not a target.\n\n**Article 5:** no road user may cause danger or hindrance. So you give up your priority when that is needed to avoid a crash."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**The 2-second rule.** Pick a fixed point, such as a lamp post. When the car ahead passes it, count 'twenty-one, twenty-two'. If you reach the point before you finish, you are too close. In rain, fog or on a slippery road you need clearly more."
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "trap": "priority-illusion",
+          "md": "'I have priority, so I carry on' is almost always the wrong answer when the picture shows that the other road user is not slowing down or has not looked at you. Priority is given, not taken.\n\nThe opposite trap also exists: 'do nothing' is a real answer. Braking for every cyclist on a separate path is wrong too."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "remmen",
+              "en": "to brake"
+            },
+            {
+              "nl": "gas loslaten",
+              "en": "to ease off the accelerator"
+            },
+            {
+              "nl": "niets doen",
+              "en": "to do nothing: carry on as you were"
+            },
+            {
+              "nl": "afstand houden",
+              "en": "to keep your distance"
+            },
+            {
+              "nl": "bumperkleven",
+              "en": "tailgating: driving much too close behind someone"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "In many countries drivers learn that the bigger or faster vehicle sets the pace and the others keep out of the way. Dutch exam questions often test the reverse: do you protect the weaker road user, even when the rules are on your side?"
+        }
+      ],
+      "quiz": [
+        "hazards-q001",
+        "hazards-q002",
+        "hazards-q003",
+        "hazards-q004",
+        "hazards-q006",
+        "hazards-q007",
+        "hazards-q008",
+        "hazards-q009"
+      ]
+    },
+    {
+      "id": "hazards-l02",
+      "title": "Cyclists: the main event",
+      "minutes": 7,
+      "summary": "Cyclists are drivers with full rights: check your blind spot, pass wide or not at all, and be a guest in a fietsstraat.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Cyclists are **drivers**. At a junction without signs a cyclist from the right goes first. A cyclist going straight on beside you goes before you turn. Details are in the priority topic; this lesson is about seeing them in time."
+        },
+        {
+          "type": "rule",
+          "title": "Turning right: the blind spot",
+          "ref": "RVV 1990 art. 18 and 11",
+          "md": "When you turn, traffic going straight on on the same road, beside you or close behind you, goes first. The area beside your car is not fully visible in the mirrors. So: interior mirror, right mirror, then **look over your right shoulder** just before you steer.\n\nCyclists may pass slow traffic on the right. In a queue, expect them beside you at any moment."
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {},
+              "E": {},
+              "S": {},
+              "W": {}
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "E"
+              },
+              {
+                "id": "B",
+                "kind": "bicycle",
+                "from": "S",
+                "to": "N"
+              }
+            ],
+            "alt": "Crossroads without signs. You (car A) come from the south and turn right, into the east arm. Cyclist B rides beside you on your right, also coming from the south, and goes straight on to the north. Your turn crosses the cyclist's path."
+          },
+          "md": "You turn right, the cyclist goes straight on: the cyclist goes first, also when you both have a green light."
+        },
+        {
+          "type": "rule",
+          "title": "Overtaking a cyclist",
+          "ref": "RVV 1990 art. 3 and 11; Road Traffic Act 1994 art. 5",
+          "md": "Dutch law gives **no fixed distance in metres** (state of law: 2026). The test is: no danger, no hindrance. If you cannot leave plenty of room, you stay behind.\n\n- Two cyclists side by side is allowed.\n- Children wobble and swerve without looking.\n- A group of racing cyclists is long and fast: overtake only with a long, clear stretch."
+        },
+        {
+          "type": "text",
+          "md": "An **e-bike** assists up to 25 km/h, so it reaches the junction sooner than you expect. A cargo bike (*bakfiets*) is wide and heavy, and often carries children. With more than two wheels and a width over 0.75 m it may use the carriageway."
+        },
+        {
+          "type": "trap",
+          "title": "The fietsstraat myth",
+          "trap": "looks-safe",
+          "md": "A *fietsstraat* (red asphalt, sign 'auto te gast') has **no special legal status** of its own, and the sign is not an official traffic sign (2026). Normal rules apply: the signed speed limit, priority by signs or from the right, and no legal ban on overtaking.\n\nBut the street is built for bicycles. You are the guest: stay behind unless you can pass with plenty of room."
+        },
+        {
+          "type": "text",
+          "md": "**Doors.** Before you open a door: mirror, shoulder, then open it a little. Reaching for the handle with the hand furthest from the door turns your body, so you look automatically. Warn your passengers too: a cycle path often runs on the kerb side of parked cars."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "fietsstraat",
+              "en": "cycle street: a street designed for bicycles where cars are allowed"
+            },
+            {
+              "nl": "auto te gast",
+              "en": "'car is a guest': text on fietsstraat signs"
+            },
+            {
+              "nl": "bakfiets",
+              "en": "cargo bike"
+            },
+            {
+              "nl": "dode hoek",
+              "en": "blind spot"
+            },
+            {
+              "nl": "fietsstrook",
+              "en": "cycle lane on the carriageway"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Belgium and Spain have a legal minimum distance for overtaking cyclists. The Netherlands does not. 'There is a legal minimum in metres' is a wrong answer here, even though passing wide is exactly what you should do."
+        }
+      ],
+      "quiz": [
+        "hazards-q011",
+        "hazards-q012",
+        "hazards-q013",
+        "hazards-q015",
+        "hazards-q016",
+        "hazards-q017",
+        "hazards-q019",
+        "hazards-q020"
+      ]
+    },
+    {
+      "id": "hazards-l03",
+      "title": "Mopeds, speed pedelecs and other small vehicles",
+      "minutes": 6,
+      "summary": "They look alike, but plate colour and vehicle type decide where they ride and how fast they reach you.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Between the bicycle and the car the Netherlands has a whole family of small vehicles. They look alike, but they ride in different places and at very different speeds. Exam questions love the differences."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vehicle",
+            "Top speed",
+            "Where to expect it"
+          ],
+          "rows": [
+            [
+              "Light moped (blue plate)",
+              "25 km/h",
+              "Cycle path; carriageway where a sub-plate says so"
+            ],
+            [
+              "Moped (yellow plate)",
+              "45 km/h",
+              "Cycle/moped path, otherwise the carriageway"
+            ],
+            [
+              "Speed pedelec (yellow plate)",
+              "45 km/h",
+              "Same as a moped: never the ordinary cycle path"
+            ],
+            [
+              "E-bike",
+              "Assistance to 25 km/h",
+              "Cycle path, like any bicycle"
+            ],
+            [
+              "Approved e-scooter",
+              "25 km/h",
+              "Cycle path"
+            ],
+            [
+              "Microcar",
+              "45 km/h",
+              "Carriageway, not motorways or expressways"
+            ],
+            [
+              "Invalid carriage",
+              "6 km/h on the pavement",
+              "Pavement, cycle path or carriageway"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Moped speed limits",
+          "ref": "RVV 1990 art. 20-22",
+          "md": "- On a cycle/moped path inside a built-up area: **30 km/h**\n- On a cycle/moped path outside a built-up area: **40 km/h**\n- On the carriageway: **45 km/h**"
+        },
+        {
+          "type": "rule",
+          "title": "Whose rules apply?",
+          "ref": "RVV 1990 art. 2, 2a and 2b",
+          "md": "- A **light moped** follows the rules for cyclists.\n- A **microcar** follows the rules for motor vehicles.\n- An **invalid carriage** on the pavement or on a zebra crossing follows the rules for pedestrians."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "G11",
+            "G12a"
+          ],
+          "md": "Bicycle only: compulsory cycle path, no mopeds with a yellow plate. Bicycle and moped: cycle/moped path."
+        },
+        {
+          "type": "trap",
+          "title": "It looks like a bicycle",
+          "trap": "who-is-who",
+          "md": "A **speed pedelec** rider sits upright and pedals calmly, but can do 45 km/h. You recognise it by the yellow plate, the mirror and the helmet. Before you turn across its path, judge the speed, not the looks."
+        },
+        {
+          "type": "text",
+          "md": "**E-scooters:** a motor-driven e-scooter may use the road only if the vehicle authority RDW has approved the model, and since July 2025 it also needs a number plate. Many unapproved ones are still around, so expect them anyway.\n\n**Helmets** are compulsory on mopeds, speed pedelecs and, since 2023, light mopeds. Not on e-bikes.\n\nYou will meet **motorcyclists** riding between slow queues on the motorway: check your mirrors before you change lanes in a traffic jam."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "snorfiets",
+              "en": "light moped (blue plate, 25 km/h)"
+            },
+            {
+              "nl": "bromfiets",
+              "en": "moped (yellow plate, 45 km/h)"
+            },
+            {
+              "nl": "brommobiel",
+              "en": "microcar"
+            },
+            {
+              "nl": "gehandicaptenvoertuig",
+              "en": "invalid carriage, for example a mobility scooter"
+            },
+            {
+              "nl": "fiets/bromfietspad",
+              "en": "cycle/moped path"
+            },
+            {
+              "nl": "e-step",
+              "en": "electric scooter"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "hazards-q022",
+        "hazards-q023",
+        "hazards-q024",
+        "hazards-q025",
+        "hazards-q026",
+        "hazards-q027",
+        "hazards-q028",
+        "hazards-q029"
+      ]
+    },
+    {
+      "id": "hazards-l04",
+      "title": "Pedestrians, children and people who need more time",
+      "minutes": 6,
+      "summary": "Pedestrians are not drivers, but in four situations they go first: at a zebra, when you turn, with a white cane or disability, and at a tram or bus stop.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Pedestrians are road users, but not drivers, so 'priority to the right' does not work for them. Still, four rules put them ahead of you. Each one is an exam favourite."
+        },
+        {
+          "type": "rule",
+          "title": "1. The zebra crossing",
+          "ref": "RVV 1990 art. 49 and 12",
+          "md": "Give way to pedestrians and drivers of invalid carriages who are crossing **or obviously waiting to cross**. Exception: not when their pedestrian light is red.\n\nYou may not overtake a vehicle just before or on a zebra crossing."
+        },
+        {
+          "type": "rule",
+          "title": "2. White cane or disability",
+          "ref": "RVV 1990 art. 49",
+          "md": "Blind people with a white cane with red rings, and all other people who move with difficulty, **always** go first. No zebra crossing needed."
+        },
+        {
+          "type": "rule",
+          "title": "3. When you turn",
+          "ref": "RVV 1990 art. 18",
+          "md": "Turning traffic gives way to traffic going straight on on the same road. That includes pedestrians who cross the side road you want to enter, with or without a zebra crossing."
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {},
+              "E": {},
+              "S": {},
+              "W": {}
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "E"
+              },
+              {
+                "id": "B",
+                "kind": "pedestrian",
+                "cross": "E",
+                "walk": "N"
+              }
+            ],
+            "alt": "Crossroads without signs and without a zebra crossing. You (car A) come from the south and turn right, into the east arm. Pedestrian B walks along your road in the same direction as you (northwards) and is crossing the east arm, the side road you want to enter."
+          },
+          "md": "You turn right. The pedestrian goes straight on along your road, so the pedestrian goes first."
+        },
+        {
+          "type": "rule",
+          "title": "4. Tram and bus stops",
+          "ref": "RVV 1990 art. 52 and 56",
+          "md": "If you pass a tram or bus at a stop on the side where passengers get on and off, you must give them the chance to do so. Where the doors open onto your lane, you stop.\n\nInside built-up areas you must also let a bus leave its stop when it indicates."
+        },
+        {
+          "type": "text",
+          "md": "**Children** cannot yet judge speed and distance, and they act on impulse: a ball, a friend across the road, a bus they want to catch. Expect them near schools at the start and end of the school day, and between parked cars.\n\n**Elderly people** need more time and may start to cross late. Never hurry anyone by rolling forward."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "J21",
+            "J22",
+            "L2"
+          ],
+          "md": "Triangle with children: children may be on the road. Triangle with zebra: crossing ahead. Blue square: the crossing is here."
+        },
+        {
+          "type": "trap",
+          "title": "Habits from home",
+          "trap": "home-country-habit",
+          "md": "In many countries you stop only for a pedestrian who is already on the crossing. Here 'obviously waiting' is enough. And 'no zebra, so no duty' is wrong when you turn, and wrong for a white cane."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "zebrapad",
+              "en": "zebra crossing"
+            },
+            {
+              "nl": "halte",
+              "en": "tram or bus stop"
+            },
+            {
+              "nl": "stoep / trottoir",
+              "en": "pavement"
+            },
+            {
+              "nl": "verkeersbrigadier",
+              "en": "school crossing patrol"
+            },
+            {
+              "nl": "witte stok",
+              "en": "white cane (with red rings: blind or partially sighted)"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "hazards-q030",
+        "hazards-q031",
+        "hazards-q032",
+        "hazards-q033",
+        "hazards-q035",
+        "hazards-q036",
+        "hazards-q037",
+        "hazards-q038"
+      ]
+    },
+    {
+      "id": "hazards-l05",
+      "title": "On rails, extra large and four-legged",
+      "minutes": 6,
+      "summary": "Trams cannot swerve, lorries cannot see you, tractors turn without warning and horses take fright.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A **tram** runs on rails: it cannot swerve, it is heavy and it needs a much longer distance to stop than a car. It is also quiet. Never count on a tram stopping for you.\n\nIn one line each: at a junction without signs every driver gives way to a tram. The turning rules do not bind tram drivers. Signs, shark's teeth and traffic lights do."
+        },
+        {
+          "type": "rule",
+          "title": "Around trams",
+          "ref": "RVV 1990 art. 11, 15 and 52",
+          "md": "- You may overtake a tram on the right.\n- At a stop without an island, let passengers get on and off first.\n- Do not stop on the rails in a queue.\n- Rails are slippery when wet: do not brake or steer hard on them. Cyclists cross rails at an angle and may swing out in front of you."
+        },
+        {
+          "type": "rule",
+          "title": "Lorries and buses: blind spots",
+          "ref": "Rijksoverheid (blind spot advice); Road Traffic Act 1994 art. 5",
+          "md": "A lorry has blind spots on the right-hand side, directly in front and directly behind. If you cannot see the driver's mirrors, the driver cannot see you.\n\nA long vehicle **swings left before it turns right**. The gap on its right is where the trailer will come. Believe the indicator and stay behind."
+        },
+        {
+          "type": "text",
+          "md": "In rain a lorry throws up a wall of spray, and in wind you get a sideways push when you pass its front. Overtake smoothly and do not stay beside it.\n\nNear a **bus** at a stop, expect people crossing in front of it and children running to catch it."
+        },
+        {
+          "type": "rule",
+          "title": "Agricultural vehicles",
+          "ref": "RVV 1990 art. 22a; Rijksoverheid",
+          "md": "Tractors are slow: at most 25 km/h, or 40 km/h with a registration plate on roads outside built-up areas. They are wide, leave mud on the road and turn into fields where you do not expect a turn. A wide trailer can hide the indicators.\n\nA flashing **amber** light warns you. It gives no priority."
+        },
+        {
+          "type": "text",
+          "md": "**Horses.** A rider is a driver, so priority from the right applies. Horses take fright easily: slow right down, pass wide, be ready to stop, and never use the horn or rev the engine.\n\n**Wild animals** cross mostly at dusk and dawn, and deer rarely come alone. Slow down and brake in a straight line; swerving usually ends worse."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "J14",
+            "J27",
+            "J28"
+          ],
+          "md": "Tram crossing ahead, wild animals, livestock: three warnings that tell you what may enter the road."
+        },
+        {
+          "type": "trap",
+          "title": "Who is who",
+          "trap": "who-is-who",
+          "md": "Neither a tram nor a horse is a motor vehicle, but both count in the priority rules. A horse rider is a driver like any other. A tram beats every other driver at a junction without signs, even when it comes from the left."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "trambaan",
+              "en": "tram track"
+            },
+            {
+              "nl": "vrachtauto",
+              "en": "lorry"
+            },
+            {
+              "nl": "landbouwvoertuig",
+              "en": "agricultural vehicle"
+            },
+            {
+              "nl": "ruiter",
+              "en": "horse rider"
+            },
+            {
+              "nl": "overstekend wild",
+              "en": "wild animals crossing"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "hazards-q040",
+        "hazards-q041",
+        "hazards-q042",
+        "hazards-q043",
+        "hazards-q044",
+        "hazards-q045",
+        "hazards-q046",
+        "hazards-q047"
+      ]
+    },
+    {
+      "id": "hazards-l06",
+      "title": "Weather and light",
+      "minutes": 7,
+      "summary": "Your speed follows what you can see and how much grip you have, never just the number on the sign.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Rain, fog, ice, wind, low sun and darkness all change two things: how far you can see and how much grip you have. Article 19 covers them all: you must be able to stop within the distance you can see to be clear."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Condition",
+            "Main risk",
+            "What you do"
+          ],
+          "rows": [
+            [
+              "Rain",
+              "Longer braking distance, spray, aquaplaning",
+              "Slow down, more distance"
+            ],
+            [
+              "Fog",
+              "You see less than you think",
+              "Dipped lights, speed to match your view"
+            ],
+            [
+              "Snow and ice",
+              "Almost no grip",
+              "Everything gently, much more distance"
+            ],
+            [
+              "Side wind",
+              "Sudden push sideways",
+              "Two hands, lower speed"
+            ],
+            [
+              "Low sun",
+              "Dazzle, others cannot see you",
+              "Visor, clean windscreen, slow down"
+            ],
+            [
+              "Night",
+              "You see only what your lamps show",
+              "Speed to match your headlights"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Aquaplaning",
+          "ref": "ANWB advice; RVV 1990 art. 19",
+          "md": "The tyres float on a film of water: the steering goes light. Then:\n\n- ease off the accelerator **gradually**\n- press the clutch (manual gearbox)\n- keep the steering wheel **straight**\n- do **not** brake or steer sharply until the tyres grip again\n\nSpeed, worn tyres and water in ruts make it more likely. The first rain after a dry spell is extra slippery."
+        },
+        {
+          "type": "rule",
+          "title": "Fog",
+          "ref": "RVV 1990 art. 19, 32 and 34",
+          "md": "Use dipped headlights, never main beam. Front fog lamps are allowed when fog, snow or rain seriously reduce visibility. The **rear fog lamp** only in fog or snowfall with less than **50 metres** of view, and never in rain.\n\nHectometre posts stand 100 metres apart: use them to judge your view. Do not hang on to the tail lights ahead."
+        },
+        {
+          "type": "text",
+          "md": "**Ice.** Bridges and viaducts freeze first. Steer, brake and accelerate gently and leave a very long gap. Winter tyres are not compulsory in the Netherlands, so do not expect others to have them.\n\n**Wind.** The gust hits when you leave shelter: past a lorry, after a viaduct, in a gap between buildings. Give cyclists and motorcyclists extra room; they get blown sideways."
+        },
+        {
+          "type": "text",
+          "md": "**Low sun.** If the sun is behind you, you see well, but oncoming drivers and people crossing are dazzled and may not see you.\n\n**Night.** Dip your main beam for oncoming traffic and when you follow someone closely. If you are dazzled: slow down and look towards the right-hand side of your own lane, not into the lights."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "J20",
+            "J31",
+            "J35",
+            "J36"
+          ],
+          "md": "Slippery road, side winds, poor visibility, ice or snow: warning signs that tell you to lower your speed before you feel the problem."
+        },
+        {
+          "type": "trap",
+          "title": "Legal is not the same as safe",
+          "trap": "looks-safe",
+          "md": "'The limit is 100 km/h and my fog lamps are on' sounds legal. With 50 metres of view it is neither safe nor allowed: article 19 overrules the number on the sign."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "gladheid",
+              "en": "slippery roads"
+            },
+            {
+              "nl": "ijzel",
+              "en": "freezing rain that forms black ice"
+            },
+            {
+              "nl": "mist",
+              "en": "fog"
+            },
+            {
+              "nl": "zijwind",
+              "en": "side wind"
+            },
+            {
+              "nl": "slecht zicht",
+              "en": "poor visibility"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "hazards-q049",
+        "hazards-q050",
+        "hazards-q051",
+        "hazards-q052",
+        "hazards-q054",
+        "hazards-q055",
+        "hazards-q056",
+        "hazards-q057"
+      ]
+    },
+    {
+      "id": "hazards-l07",
+      "title": "Level crossings, bridges, road works, tunnels and breakdowns",
+      "minutes": 7,
+      "summary": "Red flashing lights mean stop, never stand on a crossing, and after a motorway breakdown everyone waits behind the barrier.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Level crossings",
+          "ref": "RVV 1990 art. 15a, 23 and 71",
+          "md": "- Flashing **red**: stop, for as long as it flashes, also after a train has passed. A second train may be coming.\n- Flashing **white**: no train is approaching.\n- Drive on only if you can clear the crossing completely. Never stand still on it."
+        },
+        {
+          "type": "text",
+          "md": "Barriers closing while you are still on the crossing? **Drive on**, through the barrier if you must: rail manager ProRail says a barrier gives way. If the car will not move, everyone gets out, moves well away from the track and calls 112."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "J10",
+            "J11",
+            "J15",
+            "J16"
+          ],
+          "md": "Level crossing with barriers, level crossing without barriers, opening bridge, road works."
+        },
+        {
+          "type": "rule",
+          "title": "Opening bridges",
+          "ref": "RVV 1990 art. 72",
+          "md": "A red or flashing red light at a bridge means stop, also while the barriers are still up. When the bridge reopens, a crowd of cyclists and mopeds sets off at once: let them go."
+        },
+        {
+          "type": "rule",
+          "title": "Road works",
+          "ref": "RVV 1990 art. 63a, 82 and 84",
+          "md": "Temporary **yellow** markings overrule the white ones. Lower speed limits protect the road workers, and lanes are narrower. Instructions from a traffic controller come before traffic lights, signs and rules."
+        },
+        {
+          "type": "text",
+          "md": "**Tunnels.** Lights on, sunglasses off, keep your distance. Stopping in a tunnel is forbidden. If you see smoke or fire: leave your car and walk to the nearest emergency door, away from the smoke. Listen to the loudspeakers and the radio."
+        },
+        {
+          "type": "rule",
+          "title": "Breakdown on the motorway",
+          "ref": "Rijkswaterstaat advice; RVV 1990 art. 43",
+          "md": "- Hazard lights on. Try to reach an exit, a service area or an emergency refuge.\n- Otherwise: hard shoulder, as far right as you can, front wheels turned to the right.\n- **Everyone out on the right**, and wait behind the crash barrier. Never cross the motorway.\n- Call your breakdown service and give the details on the nearest hectometre post.\n- **112** is for acute danger, such as a car stranded in a running lane."
+        },
+        {
+          "type": "trap",
+          "title": "May or must?",
+          "trap": "may-vs-must",
+          "md": "A warning triangle stands about **30 metres** from the vehicle, facing the traffic. You **must** place one only if your vehicle is a danger and your hazard lights are not on. With hazard lights on, you **may**. In the Netherlands you do not even have to carry a triangle or a safety vest."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "overweg",
+              "en": "level crossing"
+            },
+            {
+              "nl": "slagbomen",
+              "en": "barriers"
+            },
+            {
+              "nl": "werk in uitvoering",
+              "en": "road works in progress"
+            },
+            {
+              "nl": "vluchtstrook",
+              "en": "hard shoulder"
+            },
+            {
+              "nl": "pechhaven / vluchthaven",
+              "en": "emergency refuge"
+            },
+            {
+              "nl": "pech",
+              "en": "breakdown"
+            },
+            {
+              "nl": "gevarendriehoek",
+              "en": "warning triangle"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "hazards-q059",
+        "hazards-q060",
+        "hazards-q061",
+        "hazards-q062",
+        "hazards-q064",
+        "hazards-q065",
+        "hazards-q066",
+        "hazards-q067"
+      ]
+    },
+    {
+      "id": "hazards-l08",
+      "title": "The driver: tired, distracted, angry or under pressure",
+      "minutes": 5,
+      "summary": "The biggest hazard sits behind the wheel: sleep is the only cure for fatigue, and legal distraction is still distraction.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Most hazards in this topic come from outside the car. This lesson is about the one inside it. The exam tests whether you know your own limits."
+        },
+        {
+          "type": "rule",
+          "title": "Fatigue",
+          "ref": "SWOV; ANWB advice",
+          "md": "**Signs:** yawning again and again, heavy eyelids, losing concentration, drifting in your lane, missing an exit.\n\n**What helps:** sleep. Stop at a parking area, never on the hard shoulder, and take a short nap of about 20 minutes, or let someone else drive. Coffee helps a little and only for a short time.\n\n**What does not cure it:** an open window, loud music, chewing gum."
+        },
+        {
+          "type": "rule",
+          "title": "Distraction",
+          "ref": "RVV 1990 art. 61a",
+          "md": "You may not **hold** a phone or other electronic device while you drive. Hands-free calling and a phone in a holder are legal, but your attention still leaves the road. Set the navigation before you leave and let messages wait."
+        },
+        {
+          "type": "text",
+          "md": "**Emotions.** Anger, stress and hurry narrow your view and make you take risks. If another driver provokes you, do not answer: make space and let it go. If you are very upset, do not drive.\n\n**Passengers.** Friends who want you to go faster do not share your responsibility. The driver decides.\n\nAlcohol, drugs and some medicines make all of this worse. The limits are in the law topic; the safe rule is simple: if in doubt, do not drive."
+        },
+        {
+          "type": "trap",
+          "title": "Experience is not protection",
+          "trap": "home-country-habit",
+          "md": "Experienced drivers tend to overestimate themselves. Experience does not shorten your reaction time or your braking distance. And habits that worked elsewhere, such as expecting cyclists to wait for you, fail in Dutch traffic."
+        },
+        {
+          "type": "rule",
+          "title": "Defensive driving",
+          "ref": "Road Traffic Act 1994 art. 5",
+          "md": "Expect other people to make mistakes, keep space around your car, and give up your priority when that avoids a crash. Being right does not repair anything afterwards."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Tired, tense or texting? Take a break.** If one of the three is true, you stop or slow everything down before the road forces you to."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "vermoeidheid",
+              "en": "fatigue"
+            },
+            {
+              "nl": "afleiding",
+              "en": "distraction"
+            },
+            {
+              "nl": "handsfree",
+              "en": "hands-free"
+            },
+            {
+              "nl": "verkeersagressie",
+              "en": "road rage"
+            },
+            {
+              "nl": "defensief rijden",
+              "en": "defensive driving"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "hazards-q069",
+        "hazards-q070",
+        "hazards-q071",
+        "hazards-q072",
+        "hazards-q073",
+        "hazards-q074",
+        "hazards-q075"
+      ]
+    }
+  ]
+}

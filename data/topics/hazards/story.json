@@ -1,0 +1,264 @@
+{
+  "topic": "hazards",
+  "chapter": 6,
+  "title": "Amsterdam, or a thousand bicycles",
+  "location": "Amsterdam",
+  "teaser": "Canals, trams, tourists and Sjoerd. Annie says this city will finish your licence, and the appeltaart is as good as hers.",
+  "scenes": [
+    {
+      "id": "hazards-s01",
+      "narration": [
+        "Truus rattles into Amsterdam under a grey sky. Canals on the left, parked cars on the right, bicycles everywhere. Annie folds her arms. \"In this city,\" she says, \"the question is never what you see. It is what happens next.\" Ahead, a football rolls out from between two parked cars."
+      ],
+      "choice": {
+        "prompt": "A football rolls into your narrow street, a short distance ahead. What do you do?",
+        "options": [
+          {
+            "text": "Brake.",
+            "correct": true,
+            "outcome": "A small boy runs out after it and stops at your bumper, staring at Truus. A concrete danger means you brake at once."
+          },
+          {
+            "text": "Ease off and see what follows.",
+            "correct": false,
+            "outcome": "What follows is a boy, and you are still rolling. Easing off is for unclear situations; a ball this close is not one."
+          },
+          {
+            "text": "Steer round the ball and carry on.",
+            "correct": false,
+            "outcome": "Annie shouts and you stop with a jerk, inches from a boy. A ball is very often followed by a child."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazards-s02",
+      "narration": [
+        "At a green light you want to turn right. Your indicator ticks. In the mirror: nothing. A familiar whistle sounds somewhere close. \"Mirrors,\" says Annie, studying her nails, \"are very good at showing you most things.\""
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {
+              "light": "green"
+            },
+            "E": {
+              "light": "red"
+            },
+            "S": {
+              "light": "green"
+            },
+            "W": {
+              "light": "red"
+            }
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "E"
+            },
+            {
+              "id": "B",
+              "kind": "bicycle",
+              "from": "S",
+              "to": "N"
+            }
+          ],
+          "alt": "Crossroads with traffic lights. Your light (south arm) is green. You (car A) come from the south and turn right, into the east arm. Cyclist B rides beside you on your right, also coming from the south with a green light, and goes straight on to the north."
+        }
+      },
+      "choice": {
+        "prompt": "Your light is green and you are about to steer right. What do you do first?",
+        "options": [
+          {
+            "text": "Look over your right shoulder and let anyone going straight on pass.",
+            "correct": true,
+            "outcome": "Sjoerd glides past your door with a parcel on his back and salutes. Turning traffic gives way to traffic going straight on beside it."
+          },
+          {
+            "text": "Turn now, because the mirror was empty.",
+            "correct": false,
+            "outcome": "Sjoerd bangs on your roof as he swerves. The blind spot hides riders, so you look over your shoulder before you steer."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazards-s03",
+      "narration": [
+        "Sjoerd rides beside your window. \"You owe me coffee,\" he says cheerfully. The next street has red asphalt and a sign: *fietsstraat, auto te gast*, a cycle street where the car is a guest. Two students ride side by side in front of you, talking about exams. A bend comes up."
+      ],
+      "choice": {
+        "prompt": "You are in a hurry. What do you do?",
+        "options": [
+          {
+            "text": "Stay behind them until there is clear space to pass widely.",
+            "correct": true,
+            "outcome": "After the bend they drift into single file and wave you by. They may ride two abreast, and you pass only without danger or hindrance."
+          },
+          {
+            "text": "Sound the horn so that they move into single file.",
+            "correct": false,
+            "outcome": "Both students look round, wobble and say something not found in the exam. The horn is only for emergencies, and riding two abreast is allowed."
+          },
+          {
+            "text": "Squeeze past: there is no legal passing distance anyway.",
+            "correct": false,
+            "outcome": "A handlebar ticks your mirror. There is no fixed figure in metres, but causing danger is still forbidden."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazards-s04",
+      "narration": [
+        "A tram stands at a stop in the middle of the road. There is no platform. Its doors fold open onto your lane and a crowd of tourists with wheeled suitcases prepares to step down. \"I once failed a man here,\" says Annie. \"He said he was only passing slowly.\""
+      ],
+      "media": {
+        "sign": "L3c"
+      },
+      "choice": {
+        "prompt": "The tram doors open onto your lane. What do you do?",
+        "options": [
+          {
+            "text": "Stop and let passengers get on and off.",
+            "correct": true,
+            "outcome": "Twelve suitcases rumble across in front of Truus. You must give passengers the chance to board and alight before you pass."
+          },
+          {
+            "text": "Pass at walking pace, watching carefully.",
+            "correct": false,
+            "outcome": "A tourist steps back and drops a bag of cheese. Passing slowly still denies people their chance to get off."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazards-s05",
+      "narration": [
+        "It begins to rain. A speed pedelec comes the other way while you wait to turn left. The rider sits upright in a long coat and pedals as if on the way to a museum. The number plate is yellow."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {},
+            "E": {},
+            "S": {},
+            "W": {}
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "W"
+            },
+            {
+              "id": "B",
+              "kind": "moped",
+              "from": "N",
+              "to": "S"
+            }
+          ],
+          "alt": "Crossroads without signs. You (car A) come from the south and want to turn left, into the west arm. Rider B comes towards you from the north and goes straight on to the south. B is a speed pedelec (drawn as a moped): it looks like a bicycle but has a yellow number plate, and it is about 50 metres away."
+        }
+      },
+      "choice": {
+        "prompt": "Do you turn now?",
+        "options": [
+          {
+            "text": "No: wait until the rider has passed.",
+            "correct": true,
+            "outcome": "The coat flies past almost at once. A speed pedelec can do 45 kilometres per hour, and traffic going straight on goes first."
+          },
+          {
+            "text": "Yes: it is only a bicycle and it is far away.",
+            "correct": false,
+            "outcome": "You brake halfway round and the rider shakes a fist. A yellow plate means moped speed, whatever it looks like."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazards-s06",
+      "narration": [
+        "Near a school, a lorry ahead of you indicates right and then moves towards the left of the lane. A wide space opens along its right side. Sjoerd stops his bicycle well behind it and looks at you with one raised eyebrow."
+      ],
+      "choice": {
+        "prompt": "There is room on the right of the lorry. What do you do?",
+        "options": [
+          {
+            "text": "Stay behind until the lorry has turned.",
+            "correct": true,
+            "outcome": "The trailer sweeps the whole space you might have used. A long vehicle swings left before turning right, and its driver may not see you there."
+          },
+          {
+            "text": "Drive up into the space on the right.",
+            "correct": false,
+            "outcome": "The trailer closes in and you reverse in a panic while Annie holds the cake tin. That space is a blind spot, and it is about to disappear."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazards-s07",
+      "narration": [
+        "Evening. The rain stops and a low sun breaks out directly behind you, lighting every brick. You have never seen so clearly. A car ahead waits to turn left across your path. Its driver squints and shades his eyes."
+      ],
+      "choice": {
+        "prompt": "You can see perfectly. What do you do?",
+        "options": [
+          {
+            "text": "Ease off and be ready: the other driver may not see you.",
+            "correct": true,
+            "outcome": "He starts to turn, then stops with a start. You were already slowing. Low sun behind you dazzles everyone who faces you."
+          },
+          {
+            "text": "Carry on: you have priority and a clear view.",
+            "correct": false,
+            "outcome": "He turns across you and both cars screech. Your clear view is not his, and priority does not prevent a crash you could avoid."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazards-s08",
+      "narration": [
+        "On the ring road home you yawn three times in a minute. Annie, who has been asleep, opens one eye. Truus has drifted onto the line. \"Open the window,\" you suggest. \"Radio?\" Annie closes the eye again. \"Interesting theory.\""
+      ],
+      "choice": {
+        "prompt": "What really helps?",
+        "options": [
+          {
+            "text": "Stop at the next parking area and sleep for a short while.",
+            "correct": true,
+            "outcome": "Twenty minutes later you wake refreshed, and Annie has eaten a biscuit she swears she did not have. Only sleep cures sleepiness."
+          },
+          {
+            "text": "Open the window and turn the radio up.",
+            "correct": false,
+            "outcome": "Five minutes later you miss your exit. Cold air and noise hide tiredness for a moment but do not remove it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "hazards-s09",
+      "narration": [
+        "That night, over coffee for Sjoerd, Annie opens her notebook. \"You did not run over anyone,\" she says. \"In Amsterdam that is a distinction.\" She looks at the *appeltaart* tin. \"I may have to bake a second one. Next, Eindhoven. Bring a torch: we are looking at your lamps.\""
+      ]
+    }
+  ],
+  "debrief": [
+    "Brake for concrete danger, ease off when it is unclear, carry on when nothing concerns you.",
+    "Turning right: mirrors, then your right shoulder. Cyclists going straight on go first.",
+    "Judge small vehicles by plate and speed, not by looks, and never fill the space beside a turning lorry.",
+    "Priority and a clear view do not make you safe. Drive as if others may not have seen you."
+  ]
+}

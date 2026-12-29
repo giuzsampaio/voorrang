@@ -1,0 +1,20 @@
+{
+  "topic": "strategy",
+  "title": "Exam strategy",
+  "intro": "Test content.",
+  "lessons": [
+    {
+      "id": "strategy-l01",
+      "title": "Read the question twice",
+      "minutes": 3,
+      "summary": "Slow down on small words.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Look for **not**, **except** and **only**."
+        }
+      ],
+      "quiz": []
+    }
+  ]
+}

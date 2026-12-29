@@ -1,0 +1,12 @@
+[
+  {
+    "id": "driver-vs-road-user",
+    "name": "Driver vs road user",
+    "nl": "bestuurder / weggebruiker",
+    "how": "The question swaps two words.",
+    "beat": "Ask: is this person driving or walking?",
+    "examples": [
+      "Must you give way to a pedestrian from the right?"
+    ]
+  }
+]

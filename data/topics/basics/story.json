@@ -1,0 +1,292 @@
+{
+  "topic": "basics",
+  "chapter": 1,
+  "title": "The Leiden bet",
+  "location": "Leiden",
+  "teaser": "Your neighbour bets a home-made appeltaart that someone who already drives will fail the Dutch theory exam.",
+  "scenes": [
+    {
+      "id": "basics-s01",
+      "narration": [
+        "You have been in the Netherlands for five weeks and you have been driving for years. So when your new neighbour in Leiden asks why you are frowning at a letter, you shrug. \"Theory exam,\" you say. \"I already drive.\" Annie de Wit, 68, retired CBR examiner, puts down her watering can. \"Oh dear,\" she says. \"Those are the ones who fail.\"",
+        "She points at a home-made *appeltaart* on her windowsill. \"I bet that pie you do not pass. If you do, it is yours.\" Then she smiles. \"And I will teach you, because I like a fair fight. We start tomorrow, early, and you will bring coffee.\""
+      ]
+    },
+    {
+      "id": "basics-s02",
+      "narration": [
+        "Next morning an orange 1974 DAF 66 coughs at your door. \"This is Truus,\" says Annie. \"Be polite to her.\" You are going on a road trip through eight places, one for every topic. First stop is three streets away. A young man rides past on a cargo bike, stops, gets off and pushes it along the pavement. \"Sjoerd,\" says Annie. \"Courier. Always right. It is very irritating.\""
+      ],
+      "choice": {
+        "prompt": "Annie asks: \"What is Sjoerd right now, in traffic law?\"",
+        "options": [
+          {
+            "text": "A pedestrian, because he is pushing the bicycle.",
+            "correct": true,
+            "outcome": "Annie nods. Someone who pushes a bicycle or moped follows the rules for pedestrians."
+          },
+          {
+            "text": "A driver, because he has a vehicle with him.",
+            "correct": false,
+            "outcome": "Annie clicks her tongue. While he pushes, pedestrian rules apply. He becomes a driver again when he rides."
+          },
+          {
+            "text": "A cyclist, because a cargo bike is still a bike.",
+            "correct": false,
+            "outcome": "Sjoerd grins. The bike is still a bike, but he is not riding it, so he is a pedestrian."
+          }
+        ]
+      }
+    },
+    {
+      "id": "basics-s03",
+      "narration": [
+        "Annie takes the wheel to the edge of town. At a crossing without signs, a woman on a horse waits on your right and a tram bell rings somewhere far away. \"Quick one,\" says Annie. \"Who is a driver?\" She looks at you over her glasses. Sjoerd, who has somehow arrived first, leans on a fence and waits for your answer."
+      ],
+      "media": {
+        "scene": {
+          "center": "plain",
+          "arms": {
+            "N": {},
+            "E": {},
+            "S": {},
+            "W": {}
+          },
+          "actors": [
+            {
+              "id": "A",
+              "kind": "car",
+              "you": true,
+              "from": "S",
+              "to": "N"
+            },
+            {
+              "id": "B",
+              "kind": "horse",
+              "from": "E",
+              "to": "W"
+            }
+          ],
+          "alt": "Crossroads without signs. You come from the south. A horse rider comes from the east, your right."
+        }
+      },
+      "choice": {
+        "prompt": "Which of these is true?",
+        "options": [
+          {
+            "text": "The horse rider is a driver, and so is a cyclist.",
+            "correct": true,
+            "outcome": "\"Good,\" says Annie. \"Every road user except a pedestrian is a driver.\""
+          },
+          {
+            "text": "Only people in motor vehicles are drivers.",
+            "correct": false,
+            "outcome": "\"In some countries,\" says Annie. Here a horse rider and a cyclist are drivers too."
+          },
+          {
+            "text": "The horse rider is a pedestrian with a tall friend.",
+            "correct": false,
+            "outcome": "Sjoerd laughs so much that the horse looks offended. A rider is a driver, not a pedestrian."
+          }
+        ]
+      }
+    },
+    {
+      "id": "basics-s04",
+      "narration": [
+        "Further on, a sign with a bicycle and a moped stands beside a path. A scooter with a blue plate hums past you on it, and behind it a fast electric bike with a small yellow plate. \"Speed pedelec,\" says Annie. \"Looks like a bicycle. It is not.\" She pats Truus on the dashboard. \"Truus is also slower than she looks.\""
+      ],
+      "media": {
+        "sign": "G12a"
+      },
+      "choice": {
+        "prompt": "Where does the speed pedelec belong, if this cycle/moped path exists?",
+        "options": [
+          {
+            "text": "On this path, because in law it is a moped.",
+            "correct": true,
+            "outcome": "Right. Moped riders use the cycle/moped path where there is one, and a speed pedelec is a moped."
+          },
+          {
+            "text": "On the carriageway, because it can do 45 km/h.",
+            "correct": false,
+            "outcome": "Not when a cycle/moped path is there. The carriageway is for when no such path exists."
+          },
+          {
+            "text": "On any path, because it has pedals.",
+            "correct": false,
+            "outcome": "Pedals do not make it a bicycle. A path for bicycles only is closed to it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "basics-s05",
+      "narration": [
+        "In a narrow street you need to pass a parked van, but a bus is coming the other way. Beside you runs a cycle lane with a continuous line, completely empty. Annie says nothing. This is the worst kind of silence. She opens the pie tin, looks at the pie, and closes it again."
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Wait behind the van until the bus has passed.",
+            "correct": true,
+            "outcome": "Annie almost smiles. A cycle lane with a continuous line is not for you, however empty it is."
+          },
+          {
+            "text": "Use the cycle lane for a few metres, nobody is in it.",
+            "correct": false,
+            "outcome": "\"Continuous line,\" says Annie. Cars may not use it. With a broken line you could, if you hinder no cyclist."
+          },
+          {
+            "text": "Drive onto the pavement to make space.",
+            "correct": false,
+            "outcome": "The pavement is for pedestrians. You wait."
+          }
+        ]
+      }
+    },
+    {
+      "id": "basics-s06",
+      "narration": [
+        "Outside town Annie takes a road with two lanes in your direction. Truus sits happily in the left lane at a steady pace. The right lane is empty. \"In my old country,\" you begin, \"in town you can choose any lane.\" Annie turns her whole head. It is a slow, long turn."
+      ],
+      "choice": {
+        "prompt": "What should you do now?",
+        "options": [
+          {
+            "text": "Move back to the right lane.",
+            "correct": true,
+            "outcome": "Here you keep as far right as possible, in town and outside it, unless you have a reason."
+          },
+          {
+            "text": "Stay left, because you are not slower than anyone.",
+            "correct": false,
+            "outcome": "Keeping right is not about speed. An empty right lane is where you belong."
+          },
+          {
+            "text": "Stay left if you turn left in a few kilometres.",
+            "correct": false,
+            "outcome": "Pre-sorting is done in good time, not kilometres early. Move right now."
+          }
+        ]
+      }
+    },
+    {
+      "id": "basics-s07",
+      "narration": [
+        "A turbo roundabout appears. Arrows on the road, raised lines between the lanes, and a sign overhead. Truus slows with a long sigh. \"Once,\" says Annie, \"a candidate changed lane in the middle of one of these. I still dream about it.\" You want the third exit, and you are not sure that your lane goes there."
+      ],
+      "media": {
+        "sign": "L4"
+      },
+      "choice": {
+        "prompt": "When do you choose your lane?",
+        "options": [
+          {
+            "text": "Before entering, by reading the arrows, and then stay in it.",
+            "correct": true,
+            "outcome": "On a turbo roundabout the lanes are fixed. Choose early and follow your lane."
+          },
+          {
+            "text": "On the roundabout, when you see your exit.",
+            "correct": false,
+            "outcome": "By then continuous lines keep you in your lane. You may not cross them."
+          },
+          {
+            "text": "Any time, because you may use every lane on a roundabout.",
+            "correct": false,
+            "outcome": "You may use other lanes, but you may not cross continuous lines."
+          }
+        ]
+      }
+    },
+    {
+      "id": "basics-s08",
+      "narration": [
+        "At a big junction your light turns green. A police officer stands in the middle and holds up a hand to you. Sjoerd stands on the pavement, pointing at the green light and then at the officer, delighted to see what you will do."
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Stop, because the officer beats the light.",
+            "correct": true,
+            "outcome": "Instructions come first, then lights, then signs, then general rules."
+          },
+          {
+            "text": "Drive on, because green is green.",
+            "correct": false,
+            "outcome": "The officer beats every light. Annie writes something in her notebook."
+          },
+          {
+            "text": "Creep forward so that he sees you are polite.",
+            "correct": false,
+            "outcome": "Creeping past a stop signal is still not stopping."
+          }
+        ]
+      }
+    },
+    {
+      "id": "basics-s09",
+      "narration": [
+        "Late afternoon, near the hospital, a long line of army lorries crosses a junction. The first one carried a blue flag. There is a gap after the fifth lorry, big enough for Truus and her dignity. Annie unwraps a sandwich. \"We have time,\" she says. It sounds like a test, because it is."
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Wait until the lorry with the green flag has passed.",
+            "correct": true,
+            "outcome": "You may not cut across a military column. The green flag marks its end."
+          },
+          {
+            "text": "Drive through the gap, your light is green.",
+            "correct": false,
+            "outcome": "Green does not let you cut across a column."
+          },
+          {
+            "text": "Drive through if the next lorry is slow.",
+            "correct": false,
+            "outcome": "A slow lorry changes nothing. The column is one unit."
+          }
+        ]
+      }
+    },
+    {
+      "id": "basics-s10",
+      "narration": [
+        "Back in Leiden, Annie parks Truus in a street with children and chalk drawings. A sign shows a house and a child at play. Sjoerd is already there, eating a biscuit. \"You still have seven places to go,\" Annie says, and locks the pie tin. \"Tomorrow, Utrecht. Priority. Bring your humility.\""
+      ],
+      "media": {
+        "sign": "G5"
+      },
+      "choice": {
+        "prompt": "What is the speed limit in this street?",
+        "options": [
+          {
+            "text": "15 km/h.",
+            "correct": true,
+            "outcome": "\"An *erf*, or home zone,\" says Annie. \"Fifteen. Pedestrians may use the full width.\""
+          },
+          {
+            "text": "30 km/h.",
+            "correct": false,
+            "outcome": "That is a 30 zone, which has a different sign. A home zone is 15."
+          },
+          {
+            "text": "50 km/h, it is in town.",
+            "correct": false,
+            "outcome": "The built-up limit does not apply in a home zone. It is 15."
+          }
+        ]
+      }
+    }
+  ],
+  "debrief": [
+    "A driver is every road user except a pedestrian. Push your bicycle and you are a pedestrian.",
+    "Path, lane and line decide where each vehicle may be: a continuous cycle lane line keeps cars out.",
+    "Keep as far right as possible, and choose your lane before a turbo roundabout.",
+    "Order of authority: instructions, traffic lights, signs, general rules. Never cut a column or funeral procession."
+  ]
+}
