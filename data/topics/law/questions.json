@@ -1,0 +1,1796 @@
+[
+  {
+    "id": "law-q001",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "single",
+    "prompt": "You could still brake in time. What does the law expect of you?",
+    "context": "You drive on a priority road. A car comes out of a side road with shark's teeth and clearly is not going to stop.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {
+            "priority": true
+          },
+          "E": {
+            "sharkTeeth": true
+          },
+          "S": {
+            "priority": true
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "E",
+            "to": "S"
+          }
+        ],
+        "alt": "T-junction. You (car A) come from the south on the priority road and go straight on to the north. Car B comes from the side road on the east, which has shark's teeth, and turns left towards the south."
+      }
+    },
+    "options": [
+      "Brake and let it go: you may never cause danger, even when you have priority",
+      "Drive on: the other driver must give way, so a collision is his fault only",
+      "Sound the horn and keep your speed: priority rules come before everything else"
+    ],
+    "answer": 0,
+    "explanation": "Art. 5 of the Road Traffic Act forbids every behaviour that causes danger or could cause it. Priority is something others must give you, not something you may take by force. If you drive on while you could have avoided the crash, you break art. 5 as well.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": "priority-illusion",
+    "trapNote": "Having priority feels like a right to drive on, but the ban on causing danger always comes first.",
+    "difficulty": 2,
+    "tags": [
+      "art-5",
+      "priority",
+      "defensive-driving"
+    ]
+  },
+  {
+    "id": "law-q002",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "yesno",
+    "prompt": "Does the ban on causing danger or hindrance on the road (Road Traffic Act art. 5) also apply to pedestrians?",
+    "answer": true,
+    "explanation": "Art. 5 applies to every road user, and pedestrians are road users. A pedestrian who suddenly steps onto the road and forces a cyclist to swerve breaks it too. It is not a rule for drivers only.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Art. 5 is written for road users, which is wider than drivers.",
+    "difficulty": 1,
+    "tags": [
+      "art-5",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "law-q003",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "single",
+    "prompt": "What can this mean for you?",
+    "context": "You look at your navigation screen for several seconds, drift to the right and hit a cyclist. She is seriously injured.",
+    "options": [
+      "Nothing beyond the insurance claim: an accident is not an offence",
+      "A fixed fine by post, the same as for a parking offence",
+      "You can be prosecuted for causing a serious accident, which is a crime"
+    ],
+    "answer": 2,
+    "explanation": "Art. 6 of the Road Traffic Act forbids behaviour through which you cause, by your own fault, an accident in which someone is killed or seriously injured. That is a crime, and a prison sentence and a driving disqualification are possible. The insurance only deals with the money; it does not replace the criminal case.",
+    "rule": "Road Traffic Act 1994 art. 6",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "art-6",
+      "serious-accident",
+      "distraction"
+    ]
+  },
+  {
+    "id": "law-q004",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "Waiting at a red light late in the evening, a driver revs his engine loudly a few times to greet friends on a terrace.",
+    "answer": false,
+    "explanation": "Drivers of motor vehicles and mopeds must make sure that their vehicle causes no unnecessary noise. Revving for fun is unnecessary noise, also when the car is standing still. It is a traffic offence, not just bad manners.",
+    "rule": "RVV 1990 art. 57",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "noise",
+      "nuisance"
+    ]
+  },
+  {
+    "id": "law-q005",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "Your traffic light is green. A police officer in uniform stands in the junction and gives you a clear stop signal.",
+    "options": [
+      "Drive on only if the cross traffic is standing still",
+      "Stop: the officer's instruction comes before the traffic light",
+      "Drive on carefully: green means go"
+    ],
+    "answer": 1,
+    "explanation": "Instructions from authorised persons always take precedence over traffic lights, traffic signs and rules. The officer may know something the lights do not, such as an accident further on. Green only counts as long as nobody with authority tells you otherwise.",
+    "rule": "RVV 1990 art. 82, 84",
+    "trap": "rule-hierarchy",
+    "trapNote": "A green light feels final, but an officer's instruction ranks above lights, signs and rules.",
+    "difficulty": 1,
+    "tags": [
+      "police",
+      "hierarchy",
+      "traffic-light"
+    ]
+  },
+  {
+    "id": "law-q006",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "multi",
+    "prompt": "Whose instructions must you follow in traffic? Choose all that apply.",
+    "options": [
+      "A cyclist who waves you through at a junction",
+      "A police officer you can recognise as police",
+      "A traffic controller (verkeersregelaar) in official clothing",
+      "A member of the Royal Military Police",
+      "A driver who got out of his car to direct traffic past his breakdown"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Road users must follow instructions from authorised officials, the Royal Military Police and authorised traffic controllers who are recognisable as such. A helpful driver or cyclist has no authority: you may accept the help, but you stay responsible and the normal rules still apply.",
+    "rule": "RVV 1990 art. 82",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "authorised-persons",
+      "traffic-controller"
+    ]
+  },
+  {
+    "id": "law-q007",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "single",
+    "prompt": "What must you do?",
+    "context": "An ordinary-looking grey car pulls in front of you. In its rear window a sign lights up: STOP POLITIE, in red letters.",
+    "options": [
+      "Carry on: only marked police cars may stop you",
+      "Overtake it and drive to the nearest police station",
+      "Stop at the first safe place"
+    ],
+    "answer": 2,
+    "explanation": "You must stop when a police vehicle shows a red light or a lit sign with STOP or STOP POLITIE in red letters. The rule does not require police markings on the car, and unmarked cars are used a lot. Stop where it is safe; officers in plain clothes will show you their police identification.",
+    "rule": "RVV 1990 art. 83",
+    "trap": "home-country-habit",
+    "trapNote": "You may expect a marked car with blue lights, but a lit STOP POLITIE sign on an unmarked police car is a valid stop signal.",
+    "difficulty": 2,
+    "tags": [
+      "police",
+      "stop-signal",
+      "unmarked-car"
+    ]
+  },
+  {
+    "id": "law-q008",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "yesno",
+    "prompt": "Must you stop?",
+    "context": "Near a primary school a child of about 11 in a bright orange vest stands at the kerb and holds up this sign towards you.",
+    "media": {
+      "sign": "F10"
+    },
+    "answer": true,
+    "explanation": "This is a school crossing patrol (verkeersbrigadier). Drivers must obey the stop sign of a recognisable crossing patrol, however young the person holding it is. Children from the age of 10 can do this job after training by the police.",
+    "rule": "RVV 1990 art. 82",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "school-crossing-patrol",
+      "stop-signal"
+    ]
+  },
+  {
+    "id": "law-q009",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "pick",
+    "prompt": "Which vehicle goes first?",
+    "context": "Your light is green. The ambulance approaches with blue flashing lights and siren, against a red light.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {
+            "light": "red"
+          },
+          "S": {
+            "light": "green"
+          },
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "ambulance",
+            "from": "E",
+            "to": "W",
+            "signals": true
+          }
+        ],
+        "alt": "Crossroads with traffic lights. You (car A) come from the south with a green light and go straight on. Ambulance B comes from the east with blue lights and siren; its light is red."
+      }
+    },
+    "answer": "B",
+    "explanation": "Blue flashing lights together with a siren make the ambulance a priority vehicle, and you must give it priority at all times. Your green light does not change that. Wait before the junction until it has passed.",
+    "rule": "RVV 1990 art. 29, 50",
+    "trap": "rule-hierarchy",
+    "trapNote": "A green light does not beat a priority vehicle with blue lights and siren.",
+    "difficulty": 2,
+    "tags": [
+      "emergency-vehicle",
+      "traffic-light"
+    ]
+  },
+  {
+    "id": "law-q010",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "pick",
+    "prompt": "Which vehicle goes first?",
+    "context": "No signs, no lights. The police car has no blue lights or siren on.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "police",
+            "from": "W",
+            "to": "E"
+          }
+        ],
+        "alt": "Equal crossroads without signs. You (car A) come from the south and go straight on. Police car B, without blue lights or siren, comes from the west, which is your left."
+      }
+    },
+    "answer": "A",
+    "explanation": "Without blue lights and siren a police car is an ordinary vehicle. It comes from your left, so you are on its right and you go first. A police badge on the door gives no priority by itself.",
+    "rule": "RVV 1990 art. 15, 50",
+    "trap": "picture-detail",
+    "trapNote": "The police car has its signals off, so the normal rules apply.",
+    "difficulty": 3,
+    "tags": [
+      "police",
+      "equal-junction"
+    ]
+  },
+  {
+    "id": "law-q011",
+    "topic": "law",
+    "lesson": "law-l01",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You wait first at a red light. An ambulance with blue lights and siren comes up right behind you.",
+    "options": [
+      "Turn on your hazard lights and drive across slowly",
+      "Stay behind the stop line and make room as far as you can without passing the red light",
+      "Drive through the red light into the junction to clear the way"
+    ],
+    "answer": 1,
+    "explanation": "You may not pass a red light, not even to help an ambulance. Make room where you can, for example by moving aside, and wait for the police or the ambulance crew to direct you if they need more. Hazard lights give you no right to cross.",
+    "rule": "RVV 1990 art. 50, 68",
+    "trap": "looks-safe",
+    "trapNote": "Driving on feels helpful, but the red light still applies to you.",
+    "difficulty": 3,
+    "tags": [
+      "emergency-vehicle",
+      "red-light"
+    ]
+  },
+  {
+    "id": "law-q012",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "number",
+    "prompt": "What is the legal blood alcohol limit for an experienced driver in the Netherlands?",
+    "context": "An experienced driver is no longer in the novice period.",
+    "answer": 0.5,
+    "unit": "‰",
+    "explanation": "You may not drive with more than 0.5‰ alcohol in your blood, which equals 220 micrograms per litre of breath. 0.2‰ is the stricter limit for novice drivers, and 1.3‰ is the level above which the police take the licence.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": "number-swap",
+    "trapNote": "0.2, 0.5, 0.8 and 1.3 all appear in alcohol questions; only 0.5 is the driving limit for experienced drivers.",
+    "difficulty": 1,
+    "tags": [
+      "alcohol",
+      "limit"
+    ]
+  },
+  {
+    "id": "law-q013",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "number",
+    "prompt": "What is the legal blood alcohol limit for a novice driver?",
+    "answer": 0.2,
+    "unit": "‰",
+    "explanation": "During the novice period you may not drive with more than 0.2‰, which equals 88 micrograms per litre of breath. For many people one glass is already enough to pass it. The 0.5‰ limit only applies once the novice period is over.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": "number-swap",
+    "trapNote": "0.5‰ is the limit everybody remembers; for novice drivers it is 0.2‰.",
+    "difficulty": 1,
+    "tags": [
+      "alcohol",
+      "limit",
+      "novice-driver"
+    ]
+  },
+  {
+    "id": "law-q014",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "number",
+    "prompt": "For how many years does she count as a novice driver?",
+    "context": "Sanne gets her first driving licence, for a car, at the age of 24.",
+    "answer": 5,
+    "unit": "years",
+    "explanation": "A first car licence issued at 24 makes her a novice for 5 years. Being older does not shorten the period. The longer period of 7 years is for people whose first licence came at 16, or was a moped (AM) or tractor licence at 17, and who get the car licence at 18 or later.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "novice-driver"
+    ]
+  },
+  {
+    "id": "law-q015",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "single",
+    "prompt": "For how long does the alcohol limit of 0.2‰ apply to her, counted from that licence?",
+    "context": "Mila got a moped licence (AM) at 16. It was her first driving licence, and she will not get a car licence before she is 18.",
+    "options": [
+      "5 years",
+      "2 years",
+      "Until her 21st birthday",
+      "7 years"
+    ],
+    "answer": 3,
+    "explanation": "A first licence issued at 16 makes you a novice for 7 years, and an AM moped licence is the usual example. The well-known 5 years applies when the first licence is a car licence at 17 or later. One exception: someone who then gets the car licence at 17 counts 5 years from that car licence. Age limits such as 21 play no role.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": "exception-word",
+    "trapNote": "The well-known 5 years has an exception for a first licence at 16.",
+    "difficulty": 3,
+    "tags": [
+      "novice-driver",
+      "alcohol",
+      "moped-licence"
+    ]
+  },
+  {
+    "id": "law-q016",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "yesno",
+    "prompt": "Is he over the legal limit?",
+    "context": "Tom passed his driving test 2 years ago; it was his first licence. At a police check his breath test corresponds to 0.3‰.",
+    "answer": true,
+    "explanation": "Tom is still a novice driver, so his limit is 0.2‰ and not 0.5‰. With 0.3‰ he is punishable. The 0.5‰ limit only applies after the novice period of 5 years.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": "number-swap",
+    "trapNote": "0.3‰ sounds safe if you only remember 0.5‰; first check whether the driver is a novice.",
+    "difficulty": 2,
+    "tags": [
+      "alcohol",
+      "novice-driver"
+    ]
+  },
+  {
+    "id": "law-q017",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "single",
+    "prompt": "What is the consequence?",
+    "context": "At a roadside check the police ask a driver to blow into the breath tester. He refuses: \"I have not been drinking, so I do not have to.\"",
+    "options": [
+      "Nothing: without a suspicion the test is voluntary",
+      "He only has to give his name and may then drive on",
+      "Refusing is an offence in itself, and his licence can be taken"
+    ],
+    "answer": 2,
+    "explanation": "Every driver must co-operate with an alcohol test when the police ask; they do not need a suspicion first. Refusing is punishable, and the police can take the licence just as with a very high reading. So refusing never saves you.",
+    "rule": "Road Traffic Act 1994 art. 160, 163",
+    "trap": "home-country-habit",
+    "trapNote": "In some countries the police need a reason before testing; in the Netherlands any driver can be tested.",
+    "difficulty": 2,
+    "tags": [
+      "alcohol",
+      "breath-test",
+      "police"
+    ]
+  },
+  {
+    "id": "law-q018",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "single",
+    "prompt": "Above which blood alcohol level do the police take an experienced driver's licence on the spot?",
+    "options": [
+      "2.0‰",
+      "1.3‰",
+      "0.5‰",
+      "0.8‰"
+    ],
+    "answer": 1,
+    "explanation": "Above 0.5‰ an experienced driver is punishable, but the licence is taken on the spot above 1.3‰. For novice drivers that level is 0.8‰. Do not mix up \"may not drive\" with \"licence taken\".",
+    "rule": "Road Traffic Act 1994; Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "0.5‰ is the driving limit and 0.8‰ is the confiscation level for novices; for experienced drivers it is 1.3‰.",
+    "difficulty": 3,
+    "tags": [
+      "alcohol",
+      "licence-confiscation"
+    ]
+  },
+  {
+    "id": "law-q019",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "yesno",
+    "prompt": "Can the police take her licence on the spot?",
+    "context": "Lotte has had her first licence for one year. She is stopped with 0.9‰ alcohol in her blood.",
+    "answer": true,
+    "explanation": "For novice drivers the licence is taken on the spot above 0.8‰; for experienced drivers above 1.3‰. Lotte is far over her driving limit of 0.2‰ and also over 0.8‰, so she loses her licence at once.",
+    "rule": "Road Traffic Act 1994; Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "1.3‰ is the confiscation level for experienced drivers only; for novices it is 0.8‰.",
+    "difficulty": 3,
+    "tags": [
+      "alcohol",
+      "novice-driver",
+      "licence-confiscation"
+    ]
+  },
+  {
+    "id": "law-q020",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "yesno",
+    "prompt": "Can you be sure that you are under the limit now?",
+    "context": "You drank a lot at a party until 02:00. At 08:00, after six hours of sleep, a shower and strong coffee, you want to drive to work.",
+    "answer": false,
+    "explanation": "The body breaks down alcohol slowly, roughly one glass every 1 to 1.5 hours, and sleep, coffee or a shower do not speed that up. After many glasses there can easily be alcohol left the next morning (residual alcohol). The police measure what is in your breath, not how fresh you feel.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": "looks-safe",
+    "trapNote": "Feeling fit after sleep and coffee is not the same as having no alcohol left.",
+    "difficulty": 2,
+    "tags": [
+      "alcohol",
+      "residual-alcohol"
+    ]
+  },
+  {
+    "id": "law-q021",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "multi",
+    "prompt": "Which statements about alcohol and driving are correct? Choose all that apply.",
+    "options": [
+      "A large meal after drinking removes the alcohol from your blood",
+      "If you combine alcohol with drugs, the limit for both is zero",
+      "Coffee does not make your body break down alcohol faster",
+      "After a heavy evening you can still be over the limit the next morning"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Only time removes alcohol; coffee, food or fresh air do not. That is why residual alcohol the next morning is a real risk. And when alcohol is combined with drugs, zero limits apply: any measurable amount is punishable.",
+    "rule": "Road Traffic Act 1994 art. 8; Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "alcohol",
+      "residual-alcohol",
+      "combination"
+    ]
+  },
+  {
+    "id": "law-q022",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "single",
+    "prompt": "Who commits an offence?",
+    "context": "Your friend has clearly had too much to drink. He asks for the keys of your car to drive home, and you give them to him.",
+    "options": [
+      "Only your friend: the driver alone is responsible",
+      "Only you: the owner is responsible for the car",
+      "Both of you: he drives under the influence and you let him drive"
+    ],
+    "answer": 2,
+    "explanation": "It is forbidden to drive under the influence, and it is also forbidden to let someone drive when you know, or should know, that he is under the influence. So a person who knowingly hands over the keys can be punished as well. Keep the keys and call a taxi.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "alcohol",
+      "responsibility"
+    ]
+  },
+  {
+    "id": "law-q023",
+    "topic": "law",
+    "lesson": "law-l02",
+    "type": "single",
+    "prompt": "What can the police do?",
+    "context": "After a party you cycle home with about 1.0‰ alcohol in your blood. The police stop you.",
+    "options": [
+      "Take your driving licence on the spot, as they would in a car",
+      "Fine you and forbid you to ride or drive on for some hours, but not take your driving licence",
+      "Nothing: alcohol limits only apply to motor vehicles"
+    ],
+    "answer": 1,
+    "explanation": "The 0.5‰ limit also applies on a bicycle, so you are punishable. The police cannot take your driving licence for drunk cycling, but you can get a fine and a driving ban for some hours. Thinking that nothing can happen on a bicycle is the mistake.",
+    "rule": "Road Traffic Act 1994 art. 8; Rijksoverheid",
+    "trap": "scope",
+    "trapNote": "The alcohol rule covers cyclists too, but taking the licence on the spot does not.",
+    "difficulty": 3,
+    "tags": [
+      "alcohol",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "law-q024",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "single",
+    "prompt": "May he drive?",
+    "context": "An experienced driver smoked a little cannabis in the afternoon and drinks one beer in the evening. Each amount on its own would stay under its legal limit.",
+    "options": [
+      "No: when alcohol and drugs are combined, the limit for both is zero",
+      "Yes: each substance is under its own limit",
+      "Yes, if he waits one hour after the beer"
+    ],
+    "answer": 0,
+    "explanation": "For combined use of drugs, or of drugs and alcohol, zero limits apply: every measurable amount is punishable. Together the substances make each other's effect stronger, so a little of both is a dangerous mix. Waiting an hour changes nothing.",
+    "rule": "Road Traffic Act 1994 art. 8; Rijksoverheid",
+    "trap": "exception-word",
+    "trapNote": "The separate limits disappear as soon as substances are combined.",
+    "difficulty": 3,
+    "tags": [
+      "drugs",
+      "alcohol",
+      "combination"
+    ]
+  },
+  {
+    "id": "law-q025",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "single",
+    "prompt": "How do the police test a driver for drugs at the roadside?",
+    "options": [
+      "With the same breath test as for alcohol",
+      "With a urine test in the police car",
+      "With a saliva test, followed by a blood test if it is positive"
+    ],
+    "answer": 2,
+    "explanation": "Drugs do not show up in a breath test. The police use a saliva test, or check your eyes, speech and co-ordination; if that points to drug use, blood is taken and a laboratory measures the exact amount.",
+    "rule": "Road Traffic Act 1994 art. 8; Rijksoverheid",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "drugs",
+      "police-check"
+    ]
+  },
+  {
+    "id": "law-q026",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "single",
+    "prompt": "Which statement is correct?",
+    "context": "Ruben smokes cannabis several times a week. He says: \"I never drive straight after a joint, so I am always fine.\"",
+    "options": [
+      "He is only punishable if the police see him driving badly",
+      "He is probably over the legal limit all the time, also on days when he has not smoked",
+      "He is fine as long as he waits two hours after smoking"
+    ],
+    "answer": 1,
+    "explanation": "The limits for drugs are measured in the blood and are very low. With cannabis use several times a week the substance stays in the body, so the chance is high that you are always over the limit. You are then punishable even if your driving looks normal.",
+    "rule": "Road Traffic Act 1994 art. 8; Rijksoverheid",
+    "trap": "looks-safe",
+    "trapNote": "Feeling sober is not the legal test; the amount in the blood is.",
+    "difficulty": 3,
+    "tags": [
+      "drugs",
+      "cannabis"
+    ]
+  },
+  {
+    "id": "law-q027",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "single",
+    "prompt": "What should you do before you drive?",
+    "context": "The pharmacist gives you new tablets against hay fever. On the box is a yellow warning sticker.",
+    "options": [
+      "Read the warning and ask whether, and from when, you can drive safely with it",
+      "Nothing: medicine from a pharmacy is always safe in traffic",
+      "Take a double dose in the evening so that it has worn off by morning"
+    ],
+    "answer": 0,
+    "explanation": "The yellow sticker warns that the medicine can affect your reactions. With some medicines you may not drive at all, with others not in the first days. You must check this yourself with the leaflet, your doctor or the pharmacist; changing the dose on your own is dangerous.",
+    "rule": "Road Traffic Act 1994 art. 8; Rijksoverheid",
+    "trap": "absolute-words",
+    "trapNote": "The words \"always safe\" are the giveaway: some legal medicines make driving a punishable offence.",
+    "difficulty": 1,
+    "tags": [
+      "medicines",
+      "yellow-sticker"
+    ]
+  },
+  {
+    "id": "law-q028",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "yesno",
+    "prompt": "Can you be punished for driving in this state?",
+    "context": "Your doctor prescribed strong sleeping tablets. The next morning you still feel drowsy, but you drive to work.",
+    "answer": true,
+    "explanation": "The law forbids driving under the influence of any substance that you know, or should know, reduces your ability to drive. That includes legally prescribed medicines. A prescription explains why you use the medicine; it is not permission to drive while it still works.",
+    "rule": "Road Traffic Act 1994 art. 8",
+    "trap": "scope",
+    "trapNote": "Art. 8 is not only about alcohol and illegal drugs; medicines fall under it too.",
+    "difficulty": 2,
+    "tags": [
+      "medicines",
+      "art-8"
+    ]
+  },
+  {
+    "id": "law-q029",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "yesno",
+    "prompt": "Is driving under the influence of laughing gas punishable?",
+    "context": "A passenger says that laughing gas (lachgas) from a balloon wears off in a few minutes, so the driver can take some at a red light.",
+    "answer": true,
+    "explanation": "Driving under the influence of any substance that reduces your driving ability is forbidden, and laughing gas makes you dizzy and confused. It has also been banned as a recreational drug since 2023. A short effect is no excuse.",
+    "rule": "Road Traffic Act 1994 art. 8; Opium Act",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "drugs",
+      "laughing-gas"
+    ]
+  },
+  {
+    "id": "law-q030",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "single",
+    "prompt": "What is the best thing to do?",
+    "context": "On a long motorway drive at night you keep yawning, and you realise that you cannot remember the last few kilometres.",
+    "options": [
+      "Open the window and turn up the music",
+      "Drive a little faster so that you are home sooner",
+      "Leave the motorway at the next rest area and take a break or a short sleep"
+    ],
+    "answer": 2,
+    "explanation": "These are warning signs that you are about to fall asleep. Fresh air and loud music help for a few minutes at most; only rest takes tiredness away. Driving faster makes a moment of sleep even more deadly.",
+    "rule": "Road Traffic Act 1994 art. 5; CBR",
+    "trap": "looks-safe",
+    "trapNote": "The quick fixes feel active and sensible, but they do not remove tiredness.",
+    "difficulty": 1,
+    "tags": [
+      "fatigue",
+      "fitness-to-drive"
+    ]
+  },
+  {
+    "id": "law-q031",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "number",
+    "prompt": "From which age do you need a medical examination to renew your category B driving licence?",
+    "answer": 75,
+    "unit": "years",
+    "explanation": "If your licence expires on or after your 75th birthday, you can renew it only after a medical examination: you fill in a health declaration and see a doctor, and the CBR decides. Below that age no examination is needed for a normal car licence, unless there is a medical reason.",
+    "rule": "Rijksoverheid; CBR",
+    "trap": "number-swap",
+    "trapNote": "65, 70 and 75 all play a role in licence renewal; the medical examination starts at 75.",
+    "difficulty": 2,
+    "tags": [
+      "licence-renewal",
+      "medical-examination"
+    ]
+  },
+  {
+    "id": "law-q032",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "single",
+    "prompt": "What is the right thing to do?",
+    "context": "You are 52 and your licence is valid for six more years. Your eye specialist tells you that your eyesight has become much worse.",
+    "options": [
+      "Hand in your licence at the town hall: with an eye disease you may never drive again",
+      "Discuss with your doctor whether you can still drive, and have the CBR assess your fitness",
+      "Nothing until the licence expires: it is valid, so you may drive"
+    ],
+    "answer": 1,
+    "explanation": "A valid licence does not prove that you are fit to drive today. You are responsible yourself: talk to your doctor and let the CBR judge with a health declaration. Often driving stays possible, sometimes with conditions, so giving up at once is not needed either.",
+    "rule": "CBR; Rijksoverheid (fitness to drive)",
+    "trap": "looks-safe",
+    "trapNote": "A valid card looks like permission, but being fit to drive is a separate responsibility.",
+    "difficulty": 3,
+    "tags": [
+      "fitness-to-drive",
+      "eyesight",
+      "health-declaration"
+    ]
+  },
+  {
+    "id": "law-q033",
+    "topic": "law",
+    "lesson": "law-l03",
+    "type": "multi",
+    "prompt": "When do you have to send the CBR a health declaration? Choose all that apply.",
+    "options": [
+      "When you renew your licence at the age of 75 or older",
+      "Every time you renew a car licence, whatever your age",
+      "When you move to another municipality",
+      "When you apply for your practical car driving test"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "explanation": "The CBR judges fitness to drive at the first driving test and again at renewal from 75, and also in special cases such as licences for heavy vehicles or a report by the police. A normal renewal before 75 or a change of address needs no health declaration.",
+    "rule": "Rijksoverheid; CBR",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "health-declaration",
+      "cbr"
+    ]
+  },
+  {
+    "id": "law-q034",
+    "topic": "law",
+    "lesson": "law-l04",
+    "type": "single",
+    "prompt": "Which of these is forbidden while you are driving a car?",
+    "options": [
+      "Holding your phone in your hand",
+      "Making a hands-free call through the car's system",
+      "Listening to music",
+      "Using voice control to start the navigation"
+    ],
+    "answer": 0,
+    "explanation": "While driving you may not hold a mobile electronic device. Hands-free calling, voice control and music are allowed because you do not hold anything. Whether they are wise at that moment is still your own responsibility.",
+    "rule": "RVV 1990 art. 61a",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "phone",
+      "handheld"
+    ]
+  },
+  {
+    "id": "law-q035",
+    "topic": "law",
+    "lesson": "law-l04",
+    "type": "yesno",
+    "prompt": "Does the law forbid holding your phone at this moment?",
+    "context": "You are the fifth car at a red light. Your car stands completely still, and you pick up your phone to read a message.",
+    "answer": false,
+    "explanation": "The ban on holding a device applies while driving. When the vehicle stands completely still, for example at a red light or in a stationary queue, holding it is not forbidden. But as soon as the car rolls you break the rule, and you must be ready when the light turns green, so leaving the phone alone is the wise choice.",
+    "rule": "RVV 1990 art. 61a; Rijksoverheid",
+    "trap": "stop-vs-park",
+    "trapNote": "Standing still in traffic is not driving for this rule, although in some other countries the ban applies there too.",
+    "difficulty": 3,
+    "tags": [
+      "phone",
+      "standstill"
+    ]
+  },
+  {
+    "id": "law-q036",
+    "topic": "law",
+    "lesson": "law-l04",
+    "type": "single",
+    "prompt": "Is this allowed?",
+    "context": "The queue on the ring road moves at walking pace: roll a few metres, stop, roll again. While his car is rolling, a driver holds his phone to read a message.",
+    "options": [
+      "Yes: in a queue the ban does not apply",
+      "No: as long as the car is moving, however slowly, he may not hold the phone",
+      "Yes: below walking pace it does not count as driving"
+    ],
+    "answer": 1,
+    "explanation": "Rolling slowly is still driving, so holding the phone is forbidden. Only when the car stands completely still does the ban not apply. Stop-and-go traffic is exactly where one second of looking down ends in a rear-end collision.",
+    "rule": "RVV 1990 art. 61a",
+    "trap": "picture-detail",
+    "trapNote": "The answer hangs on one detail: is the vehicle moving or completely still?",
+    "difficulty": 2,
+    "tags": [
+      "phone",
+      "queue"
+    ]
+  },
+  {
+    "id": "law-q037",
+    "topic": "law",
+    "lesson": "law-l04",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "A driver keeps both hands on the wheel and clamps his phone between his ear and his shoulder during a call.",
+    "answer": false,
+    "explanation": "Clamping the phone between ear and shoulder counts as holding it, so it is forbidden while driving. It also fixes your head in one position, so you cannot look around properly. Use a real hands-free set.",
+    "rule": "RVV 1990 art. 61a; Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "phone",
+      "handheld"
+    ]
+  },
+  {
+    "id": "law-q038",
+    "topic": "law",
+    "lesson": "law-l04",
+    "type": "multi",
+    "prompt": "To whom does the ban on holding a mobile electronic device while driving apply? Choose all that apply.",
+    "options": [
+      "Car drivers",
+      "Cyclists",
+      "Moped riders",
+      "Pedestrians",
+      "Passengers in a car"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "The ban applies to anyone driving a motor vehicle, moped, bicycle or motorised invalid carriage. Pedestrians and passengers are not driving a vehicle, so the rule does not cover them. Cyclists are often forgotten, but they are drivers too.",
+    "rule": "RVV 1990 art. 61a",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Cyclists are drivers and fall under the ban; pedestrians are road users but not drivers.",
+    "difficulty": 2,
+    "tags": [
+      "phone",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "law-q039",
+    "topic": "law",
+    "lesson": "law-l04",
+    "type": "yesno",
+    "prompt": "Is this an offence?",
+    "context": "While driving, Noor holds a small tablet in her right hand to choose a playlist. She is not phoning anyone.",
+    "answer": true,
+    "explanation": "The ban is not limited to phones or to calling. It covers every mobile electronic device for communication or information processing, such as a tablet or a music player, and simply holding it while driving is enough.",
+    "rule": "RVV 1990 art. 61a",
+    "trap": "scope",
+    "trapNote": "The rule is about holding any such device, not about phoning.",
+    "difficulty": 2,
+    "tags": [
+      "phone",
+      "tablet"
+    ]
+  },
+  {
+    "id": "law-q040",
+    "topic": "law",
+    "lesson": "law-l04",
+    "type": "single",
+    "prompt": "Can she be punished?",
+    "context": "During a long, emotional hands-free call, a driver fails to notice a red light and only just misses a cyclist.",
+    "options": [
+      "No: hands-free calling is allowed, so nothing she did was illegal",
+      "Only if the cyclist was actually hit",
+      "Yes: hands-free calling is legal, but causing danger is always an offence"
+    ],
+    "answer": 2,
+    "explanation": "The phone rule only forbids holding a device. But art. 5 of the Road Traffic Act forbids all behaviour that causes danger or could cause it, and passing a red light is an offence anyway. Legal equipment does not excuse dangerous driving, and no collision is needed.",
+    "rule": "Road Traffic Act 1994 art. 5; RVV 1990 art. 61a",
+    "trap": "looks-safe",
+    "trapNote": "Allowed is not the same as safe: distraction stays your responsibility.",
+    "difficulty": 3,
+    "tags": [
+      "phone",
+      "hands-free",
+      "art-5"
+    ]
+  },
+  {
+    "id": "law-q041",
+    "topic": "law",
+    "lesson": "law-l04",
+    "type": "single",
+    "prompt": "May you do this?",
+    "context": "Your phone sits in a holder on the dashboard and shows the route. In quiet traffic you tap the screen once to accept a faster route.",
+    "options": [
+      "Only at speeds below 30 km/h",
+      "Yes: you may operate a device that is fixed in a holder, as long as you drive safely",
+      "No: touching a phone while driving is always forbidden"
+    ],
+    "answer": 1,
+    "explanation": "The law forbids holding the device, not touching it. A phone in a holder may be operated, although every glance away from the road is a risk that you must judge yourself. There is no speed below which other rules apply.",
+    "rule": "RVV 1990 art. 61a; Rijksoverheid",
+    "trap": "absolute-words",
+    "trapNote": "The answer with \"always forbidden\" goes too far: the ban is on holding, not on touching.",
+    "difficulty": 2,
+    "tags": [
+      "phone",
+      "holder"
+    ]
+  },
+  {
+    "id": "law-q042",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "number",
+    "prompt": "What is the maximum authorised mass of a car you may drive with a normal category B licence?",
+    "answer": 3500,
+    "unit": "kg",
+    "explanation": "A category B licence covers cars and vans up to 3,500 kg maximum mass, load included. Heavier vehicles need a lorry licence, apart from special exceptions for some alternative-fuel vehicles. It is the permitted maximum that counts, not what the vehicle weighs today.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "licence-category",
+      "mass"
+    ]
+  },
+  {
+    "id": "law-q043",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "number",
+    "prompt": "How many passengers may you carry at most with a category B licence, not counting yourself?",
+    "answer": 8,
+    "unit": "passengers",
+    "explanation": "Category B allows at most 8 passengers besides the driver. For more you need a bus licence (D or D1). Each person also needs a seat and belt where the car has them.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "The limit is 8 passengers plus the driver, so 9 people, not 8 people in total.",
+    "difficulty": 1,
+    "tags": [
+      "licence-category",
+      "passengers"
+    ]
+  },
+  {
+    "id": "law-q044",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "multi",
+    "prompt": "Which may you drive with only a Dutch category B licence? Choose all that apply.",
+    "options": [
+      "A light quadricycle (brommobiel)",
+      "A 125 cc motorcycle",
+      "A van with a maximum mass of 3,000 kg",
+      "A minibus with seats for 12 passengers",
+      "A moped"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "A category B licence comes with category AM, so mopeds and the brommobiel are included, as are cars and vans up to 3,500 kg. A motorcycle needs a category A licence, and more than 8 passengers needs a bus licence.",
+    "rule": "Rijksoverheid",
+    "trap": "scope",
+    "trapNote": "B includes AM, but it does not include any motorcycle.",
+    "difficulty": 2,
+    "tags": [
+      "licence-category",
+      "am"
+    ]
+  },
+  {
+    "id": "law-q045",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "number",
+    "prompt": "For how many years is a car driving licence normally valid, if you are under 65?",
+    "answer": 10,
+    "unit": "years",
+    "explanation": "A normal car licence is valid for 10 years; the expiry date is on the front of the card. After that date you may not drive until you have a new one. Older drivers can get a shorter validity.",
+    "rule": "RDW",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "licence-validity"
+    ]
+  },
+  {
+    "id": "law-q046",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "yesno",
+    "prompt": "May she drive to the municipal office in her own car to renew it?",
+    "context": "Ines notices that her driving licence expired yesterday.",
+    "answer": false,
+    "explanation": "An expired licence is no licence: you may not drive until you have a new one. The errand is no exception. Renew before the date on the front of the card.",
+    "rule": "Rijksoverheid",
+    "trap": "exception-word",
+    "trapNote": "There is no exception for the drive to renew it.",
+    "difficulty": 2,
+    "tags": [
+      "licence-validity"
+    ]
+  },
+  {
+    "id": "law-q047",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "number",
+    "prompt": "From which age may you take the Dutch car theory exam?",
+    "answer": 16,
+    "unit": "years",
+    "explanation": "Under accompanied driving (2toDrive) you may sit the theory exam from 16, take lessons from 16 and a half and take the driving test from 17. Until 18 you then drive only with a coach.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "2todrive"
+    ]
+  },
+  {
+    "id": "law-q048",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "number",
+    "prompt": "What is the minimum age for the coach who sits next to a 17-year-old driver?",
+    "answer": 27,
+    "unit": "years",
+    "explanation": "A normal coach is at least 27 and has held a car licence for at least 5 years, and must be registered with the RDW. Holders of a driving instructor pass have lighter conditions.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "Do not mix up the coach age of 27 with the 5 years of licence or the age of 18.",
+    "difficulty": 2,
+    "tags": [
+      "2todrive",
+      "coach"
+    ]
+  },
+  {
+    "id": "law-q049",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "yesno",
+    "prompt": "May he drive this way?",
+    "context": "Daan is 17 and has just passed his driving test. His uncle, a driver for 30 years but not registered as his coach, sits next to him.",
+    "answer": false,
+    "explanation": "Until 18 you may only drive with a coach who is registered for you, and you must carry the pass with your coaches on it. An experienced uncle who is not registered does not count, however good his driving.",
+    "rule": "Rijksoverheid",
+    "trap": "who-is-who",
+    "trapNote": "Experience is not enough; the coach must be registered and named on the pass.",
+    "difficulty": 2,
+    "tags": [
+      "2todrive",
+      "coach"
+    ]
+  },
+  {
+    "id": "law-q050",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "multi",
+    "prompt": "What is required of a registered coach during accompanied driving? Choose all that apply.",
+    "options": [
+      "Being registered with the RDW",
+      "Being a driving instructor",
+      "Not being under the influence of alcohol, drugs or medicines",
+      "Carrying a valid driving licence",
+      "Being a parent of the young driver"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "The coach must be registered, must be able to show a valid licence and may not be under the influence. A coach does not have to be a parent or an instructor.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "2todrive",
+      "coach"
+    ]
+  },
+  {
+    "id": "law-q051",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "number",
+    "prompt": "On a motorway, a novice driver gets a penalty point for driving more than how many km/h over the limit?",
+    "answer": 40,
+    "unit": "km/h",
+    "explanation": "On motorways the point follows from more than 40 km/h over the limit; on other roads from more than 30 km/h over. Lower speeding still gets a fine, so this is not a free margin.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "Motorway 40 and other roads 30 are easy to swap.",
+    "difficulty": 3,
+    "tags": [
+      "novice-driver",
+      "speeding"
+    ]
+  },
+  {
+    "id": "law-q052",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "yesno",
+    "prompt": "Can this give a novice driver a penalty point?",
+    "context": "A novice driver follows very closely behind another car at 100 km/h. Nothing happens, but the police stop him.",
+    "answer": true,
+    "explanation": "Tailgating at more than 80 km/h is on the list of offences for the novice licence, as are causing danger or hindrance and serious speeding. It is not only about crashes or speed.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "novice-driver",
+      "tailgating"
+    ]
+  },
+  {
+    "id": "law-q053",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "single",
+    "prompt": "What happens to a novice driver who gets a second penalty point?",
+    "options": [
+      "The novice period simply starts again, with no other consequences",
+      "The licence is taken in and the CBR investigates whether the driver can still drive",
+      "Only a higher fine follows"
+    ],
+    "answer": 1,
+    "explanation": "With two points the police and prosecutor report the driver to the CBR, which investigates driving ability. If the outcome is bad, the licence becomes invalid and you must pass the exam again.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "novice-driver",
+      "cbr"
+    ]
+  },
+  {
+    "id": "law-q054",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "number",
+    "prompt": "From how many km/h over the speed limit can the police take a car driver's licence on the spot?",
+    "answer": 50,
+    "unit": "km/h",
+    "explanation": "At 50 km/h or more over the limit the police can take your licence at the roadside, and the CBR can order a behaviour course. For mopeds the threshold is 30 km/h. The public prosecutor decides within 10 days whether you get it back.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "30, 40 and 50 all appear: 50 is the on-the-spot confiscation level for cars.",
+    "difficulty": 2,
+    "tags": [
+      "licence-confiscation",
+      "speeding"
+    ]
+  },
+  {
+    "id": "law-q055",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "single",
+    "prompt": "What can follow?",
+    "context": "A driver is stopped for dangerous tailgating and overtaking on the right.",
+    "options": [
+      "A compulsory CBR course that he pays for himself, besides any fine or punishment",
+      "Nothing more than the fine",
+      "A free refresher course offered by the police"
+    ],
+    "answer": 0,
+    "explanation": "Very dangerous driving, such as heavy speeding or tailgating, can lead the CBR to impose an educational measure. It comes on top of the criminal penalty, you pay for it, and if you refuse or do not pay, your licence becomes invalid.",
+    "rule": "Rijksoverheid; CBR",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "cbr",
+      "course"
+    ]
+  },
+  {
+    "id": "law-q056",
+    "topic": "law",
+    "lesson": "law-l05",
+    "type": "yesno",
+    "prompt": "May he drive his tractor to work while the police have his car licence?",
+    "context": "The police took Bram's driving licence yesterday for heavy speeding.",
+    "answer": false,
+    "explanation": "While your licence has been taken in, you may not drive any motor vehicle, not even one needed for work. A different kind of vehicle is no way around it.",
+    "rule": "Rijksoverheid",
+    "trap": "scope",
+    "trapNote": "The ban covers every motor vehicle, not only the one used in the offence.",
+    "difficulty": 2,
+    "tags": [
+      "licence-confiscation"
+    ]
+  },
+  {
+    "id": "law-q057",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "multi",
+    "prompt": "What must you be able to show when the police check you as a car driver? Choose all that apply.",
+    "options": [
+      "Your insurance policy",
+      "Your driving licence",
+      "The registration card of the car",
+      "Your APK report"
+    ],
+    "answer": [
+      1,
+      2
+    ],
+    "explanation": "A car driver must be able to show an original driving licence and the registration document (card). The APK status and insurance are held in registers, so you are not asked to carry those papers.",
+    "rule": "Road Traffic Act 1994 art. 107, 160",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "documents",
+      "police"
+    ]
+  },
+  {
+    "id": "law-q058",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "yesno",
+    "prompt": "Is a clear photo of your driving licence on your phone enough at a police check?",
+    "answer": false,
+    "explanation": "You must show an original, valid driving licence. A copy or a photo does not count. Without it you risk a fine, even when you have the right to drive.",
+    "rule": "Rijksoverheid",
+    "trap": "home-country-habit",
+    "trapNote": "Some countries accept a digital copy; here the original is required.",
+    "difficulty": 1,
+    "tags": [
+      "documents",
+      "licence"
+    ]
+  },
+  {
+    "id": "law-q059",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "number",
+    "prompt": "From what age must everyone be able to show a valid identity document to the police?",
+    "answer": 14,
+    "unit": "years",
+    "explanation": "From 14 you must be able to show a valid identity document when the police or another official with that power ask. They need a reason to ask. A driving licence is one of the documents you show as a driver.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "identity"
+    ]
+  },
+  {
+    "id": "law-q060",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "yesno",
+    "prompt": "Must the car be insured?",
+    "context": "Your car has stood unused in your own street for four months. You do not plan to drive it.",
+    "answer": true,
+    "explanation": "Third-party (WA) insurance is compulsory for a registered vehicle, even when it just stands in the street unused. Only if the registration is suspended with the RDW can you stop the insurance.",
+    "rule": "Rijksoverheid; WAM",
+    "trap": "looks-safe",
+    "trapNote": "Not driving does not end the duty to insure.",
+    "difficulty": 2,
+    "tags": [
+      "insurance",
+      "wa"
+    ]
+  },
+  {
+    "id": "law-q061",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "single",
+    "prompt": "What is the effect of suspending (schorsen) your registration at the RDW?",
+    "options": [
+      "You may drive, but only short distances",
+      "You pay no road tax or WA insurance, but the car may not be used or parked on the public road",
+      "You pay no road tax, and you may still park on the street"
+    ],
+    "answer": 1,
+    "explanation": "During suspension there is no road tax, compulsory insurance or APK duty. The price is that the car has no business on the public road, not even parked. The suspension is meant for a car you do not use for a longer time.",
+    "rule": "Rijksoverheid; RDW",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "registration",
+      "suspension"
+    ]
+  },
+  {
+    "id": "law-q062",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "single",
+    "prompt": "What should you do?",
+    "context": "You sell your car to a stranger.",
+    "options": [
+      "Make sure the registration is transferred into the buyer's name before you let the car go",
+      "Give the buyer the keys; the paperwork can wait",
+      "Just cancel your insurance"
+    ],
+    "answer": 0,
+    "explanation": "As long as the registration stays in your name, you remain responsible for tax, APK, insurance and many fines. Transfer the registration at once and only then cancel or move your insurance.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "registration",
+      "selling"
+    ]
+  },
+  {
+    "id": "law-q063",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "single",
+    "prompt": "What must you do first?",
+    "context": "You collide with another car. The cars are in the traffic lane.",
+    "options": [
+      "Move both cars to the side and drive home",
+      "Call your insurer",
+      "Make the scene safe and check whether anyone is hurt"
+    ],
+    "answer": 2,
+    "explanation": "First stop, protect yourself and others, for example with hazard lights, and check for injuries. Then help, call 112 if needed, and only later deal with the paperwork.",
+    "rule": "Road Traffic Act 1994 art. 7",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "accident",
+      "safety"
+    ]
+  },
+  {
+    "id": "law-q064",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "yesno",
+    "prompt": "May you simply drive away?",
+    "context": "While parking, you scratch a parked car. Nobody is there and nobody saw it.",
+    "answer": false,
+    "explanation": "Leaving the scene without giving the other party the chance to learn who you are and which vehicle you drove is a criminal offence. This also applies to material damage only. Leave your details or contact the police.",
+    "rule": "Road Traffic Act 1994 art. 7",
+    "trap": "looks-safe",
+    "trapNote": "A small scratch and no witness do not change the duty to make yourself known.",
+    "difficulty": 2,
+    "tags": [
+      "accident",
+      "hit-and-run"
+    ]
+  },
+  {
+    "id": "law-q065",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "single",
+    "prompt": "What does signing the European accident statement form mean?",
+    "options": [
+      "You give up the right to tell your own story to your insurer",
+      "You agree that the facts written on it are correct; it is not an admission of guilt",
+      "You admit that the accident was your fault"
+    ],
+    "answer": 1,
+    "explanation": "The form records facts: people, vehicles, a sketch and the circumstances. It is not an admission of liability. Still, do not sign anything you disagree with, and fill it in completely, because changes later are hard.",
+    "rule": "CBR; insurers (European Accident Statement)",
+    "trap": "absolute-words",
+    "trapNote": "Signing does not decide who is at fault.",
+    "difficulty": 2,
+    "tags": [
+      "accident",
+      "form"
+    ]
+  },
+  {
+    "id": "law-q066",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "single",
+    "prompt": "When should you certainly call 112 after a collision?",
+    "options": [
+      "When someone is injured or there is immediate danger",
+      "Whenever any car has a scratch",
+      "Only when the other driver asks you to"
+    ],
+    "answer": 0,
+    "explanation": "The number 112 is for emergencies: injury, danger, or an acute threat. For minor damage you exchange details and use the accident form. For police help that is not urgent there is a separate number, 0900-8844.",
+    "rule": "Police; Rijksoverheid",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "112",
+      "accident"
+    ]
+  },
+  {
+    "id": "law-q067",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "multi",
+    "prompt": "What is true after an accident on a road where your car blocks a lane? Choose all that apply.",
+    "options": [
+      "A warning triangle is compulsory if you cannot use the hazard lights and others could not see you in time",
+      "A safety vest is compulsory in the Netherlands",
+      "A warning triangle is placed about 30 metres from the vehicle",
+      "The triangle goes on the roof of the car",
+      "Switching on the hazard lights warns others"
+    ],
+    "answer": [
+      0,
+      2,
+      4
+    ],
+    "explanation": "Use the hazard lights, and without them a triangle about 30 metres away if approaching traffic cannot see the car in time. In the Netherlands a safety vest is sensible but not compulsory.",
+    "rule": "RVV 1990 art. 58; Rijksoverheid",
+    "trap": "home-country-habit",
+    "trapNote": "A safety vest is compulsory in many countries, but not in the Netherlands.",
+    "difficulty": 3,
+    "tags": [
+      "accident",
+      "warning-triangle"
+    ]
+  },
+  {
+    "id": "law-q068",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "single",
+    "prompt": "What is the right course?",
+    "context": "A driver sits injured in his car after a crash and complains of neck pain.",
+    "options": [
+      "Drive him to hospital yourself",
+      "Leave him where he is and keep him still, and warn traffic, unless there is direct danger",
+      "Pull him out of the car at once and lay him on the verge"
+    ],
+    "answer": 1,
+    "explanation": "Do not move an injured person unless there is direct danger such as fire or traffic you cannot stop: moving may worsen an injury to the neck or back. Make the scene safe and call 112.",
+    "rule": "First aid guidelines",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "first-aid",
+      "casualty"
+    ]
+  },
+  {
+    "id": "law-q069",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "single",
+    "prompt": "What happens to your car if the police or an expert report very heavy damage?",
+    "options": [
+      "It can be blocked from the road until the RDW has inspected and approved it",
+      "Nothing changes until the next APK",
+      "Only the insurer can forbid its use"
+    ],
+    "answer": 0,
+    "explanation": "The police, customs or a damage expert can put a marker on the registration. The car then waits for an RDW inspection (WOK status) and may not be used on the road until it is approved.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "registration",
+      "damage"
+    ]
+  },
+  {
+    "id": "law-q070",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "single",
+    "prompt": "What can you expect at the place where this sign stands?",
+    "media": {
+      "sign": "L18"
+    },
+    "options": [
+      "A first aid room that is open day and night",
+      "A police station",
+      "An emergency telephone and a fire extinguisher"
+    ],
+    "answer": 2,
+    "explanation": "The symbols show an emergency telephone and a fire extinguisher. They are there for breakdowns, fires and accidents, not for a rest or a private call.",
+    "rule": "RVV 1990 Appendix 1, sign L18",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "emergency-phone",
+      "sign"
+    ]
+  },
+  {
+    "id": "law-q071",
+    "topic": "law",
+    "lesson": "law-l06",
+    "type": "yesno",
+    "prompt": "May you stop here just to read your messages?",
+    "context": "You drive on a motorway and see this sign at a paved space beside the road.",
+    "media": {
+      "sign": "L14"
+    },
+    "answer": false,
+    "explanation": "This sign marks a place for emergencies only, such as a breakdown. A message is no emergency; drive on to a service area.",
+    "rule": "RVV 1990 art. 43; Appendix 1, sign L14",
+    "trap": "looks-safe",
+    "trapNote": "Stopping to read feels safer than reading while driving, but this space is for emergencies.",
+    "difficulty": 2,
+    "tags": [
+      "emergency-lay-by",
+      "sign"
+    ]
+  },
+  {
+    "id": "law-q072",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "multi",
+    "prompt": "Which statements about acting at an accident are correct? Choose all that apply.",
+    "options": [
+      "Call 112 when someone is seriously hurt",
+      "Give the casualty a drink before calling for help",
+      "Check whether the casualty responds and breathes",
+      "Your own safety comes first"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Make sure you are safe, look at the situation, check the casualty, call 112 and give first aid. You give an injured person nothing to eat or drink.",
+    "rule": "First aid guidelines (NREH)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "first-aid",
+      "112"
+    ]
+  },
+  {
+    "id": "law-q073",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "A casualty does not respond when you speak and shake gently, and is not breathing normally.",
+    "options": [
+      "Call 112, or have someone call, and start resuscitation with chest compressions",
+      "Give him water and wait for him to wake up",
+      "Sit him upright in the seat and drive him to a doctor"
+    ],
+    "answer": 0,
+    "explanation": "No response and no normal breathing means a cardiac arrest is likely: call 112 on speaker and start CPR. The operator will guide you. Waiting costs lives.",
+    "rule": "First aid guidelines (NREH)",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "first-aid",
+      "cpr"
+    ]
+  },
+  {
+    "id": "law-q074",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "single",
+    "prompt": "What is the best first action?",
+    "options": [
+      "Rinse the wound and wait before doing anything",
+      "Give the person something sweet to drink",
+      "Press firmly on the wound with your hand or a cloth and keep pressing"
+    ],
+    "answer": 2,
+    "explanation": "Severe bleeding is stopped with direct pressure, and you keep it up until help arrives. Call 112. Use gloves if you have them.",
+    "rule": "Red Cross; first aid guidelines",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "first-aid",
+      "bleeding"
+    ]
+  },
+  {
+    "id": "law-q075",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "single",
+    "prompt": "What do you do with his helmet?",
+    "context": "A motorcyclist has fallen. He is breathing normally and talking.",
+    "options": [
+      "Take it off and give him something to drink",
+      "Leave it on, unless it must come off so that he can breathe or be resuscitated",
+      "Always take it off at once so he gets air"
+    ],
+    "answer": 1,
+    "explanation": "Removing a helmet can move the neck and make an injury worse. Leave it on while he breathes normally; open the visor and talk to him. Only when breathing is blocked or you must resuscitate does it need to come off, very carefully.",
+    "rule": "First aid guidelines",
+    "trap": "looks-safe",
+    "trapNote": "Taking the helmet off feels helpful but can harm the neck.",
+    "difficulty": 3,
+    "tags": [
+      "first-aid",
+      "helmet"
+    ]
+  },
+  {
+    "id": "law-q076",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "single",
+    "prompt": "What do you do for a burn?",
+    "options": [
+      "Cool it with lukewarm running water for 10 to 20 minutes",
+      "Put butter or oil on it",
+      "Hold ice directly against it"
+    ],
+    "answer": 0,
+    "explanation": "Water comes first: lukewarm, gently running, for 10 to 20 minutes, on the burn only so the person does not get too cold. Ice, butter and creams damage the skin or hold the heat in. Call 112 for serious burns.",
+    "rule": "First aid guidelines (NREH 2026)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "first-aid",
+      "burns"
+    ]
+  },
+  {
+    "id": "law-q077",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "yesno",
+    "prompt": "May you give an injured person in shock a cup of water?",
+    "answer": false,
+    "explanation": "Do not give anything to eat or drink: surgery may be needed, and the person may choke. Help them lie down, keep them warm and calm, and call 112.",
+    "rule": "Red Cross; first aid guidelines",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "first-aid",
+      "shock"
+    ]
+  },
+  {
+    "id": "law-q078",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "number",
+    "prompt": "What is the emergency number in the Netherlands for police, ambulance and fire brigade?",
+    "answer": 112,
+    "unit": "emergency number",
+    "explanation": "Call 112 when there is immediate danger or someone is seriously hurt. It works across the European Union.",
+    "rule": "Government (emergency number 112)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "112"
+    ]
+  },
+  {
+    "id": "law-q079",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "single",
+    "prompt": "Who is likely to pay at least part of her damage?",
+    "context": "An adult cyclist ignores a give-way sign and is hit by your car. You were driving correctly.",
+    "options": [
+      "Nobody: she made the mistake herself",
+      "Only her own insurer, as long as the driver had priority",
+      "The owner of the car, at least half, unless the driver can show he could not have prevented it at all"
+    ],
+    "answer": 2,
+    "explanation": "A motorist is in principle liable for damage to cyclists and pedestrians. For victims of 14 and older the law and case law give at least 50%, unless there was force majeure, which is very hard to prove. Priority alone does not free the motorist.",
+    "rule": "Road Traffic Act 1994 art. 185",
+    "trap": "priority-illusion",
+    "trapNote": "Having priority does not remove the motorist's share of liability.",
+    "difficulty": 3,
+    "tags": [
+      "liability",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "law-q080",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "yesno",
+    "prompt": "Is the motorist in principle liable for all of the child's injury damage?",
+    "context": "A boy of 11 suddenly cycles out of a driveway and is injured by a car that was driving calmly.",
+    "answer": true,
+    "explanation": "For pedestrians and cyclists under 14 the motorist pays in principle 100%, even when the child made a mistake. Only deliberate conduct, or recklessness close to it, changes that.",
+    "rule": "Road Traffic Act 1994 art. 185",
+    "trap": "who-is-who",
+    "trapNote": "Age 14 is the line: under it the rule is 100%, from 14 it is at least 50%.",
+    "difficulty": 3,
+    "tags": [
+      "liability",
+      "child"
+    ]
+  },
+  {
+    "id": "law-q081",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "number",
+    "prompt": "Under which age does a motorist in principle pay all injury damage of a pedestrian or cyclist he hits?",
+    "answer": 14,
+    "unit": "years",
+    "explanation": "The full (100%) rule covers children under 14. From 14 the motorist usually pays at least half. Only intent or near-intent by the child changes it.",
+    "rule": "Road Traffic Act 1994 art. 185",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "liability",
+      "child"
+    ]
+  },
+  {
+    "id": "law-q082",
+    "topic": "law",
+    "lesson": "law-l07",
+    "type": "yesno",
+    "prompt": "Does this liability rule in art. 185 protect a car driver who is damaged by another car?",
+    "answer": false,
+    "explanation": "Art. 185 protects road users who are not in a motor vehicle, such as cyclists and pedestrians. Between two motor vehicles the ordinary rules of fault apply.",
+    "rule": "Road Traffic Act 1994 art. 185",
+    "trap": "scope",
+    "trapNote": "The special protection is for cyclists and pedestrians, not for motorists.",
+    "difficulty": 2,
+    "tags": [
+      "liability"
+    ]
+  }
+]

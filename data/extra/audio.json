@@ -85,11 +85,11 @@
         },
         {
           "v": "B",
-          "text": "And mopeds?"
+          "text": "And mopeds with a yellow plate?"
         },
         {
           "v": "A",
-          "text": "Only if the plate shows a moped too. Read the small plate first, then the big sign."
+          "text": "They may only if the plate shows a moped too. Read the small plate first, then the big sign."
         },
         {
           "v": "B",
@@ -538,14 +538,14 @@
         },
         {
           "v": "A",
-          "text": "To use a motorway, your vehicle must be able to go faster than what speed?"
+          "text": "To use a motorway, your motor vehicle must be able and allowed to drive at least how fast?"
         },
         {
           "pause": 4
         },
         {
           "v": "B",
-          "text": "60 kilometres per hour. Slow vehicles would be a danger there."
+          "text": "At least 60 kilometres per hour. Slow vehicles would be a danger there."
         },
         {
           "v": "A",
@@ -556,7 +556,7 @@
         },
         {
           "v": "B",
-          "text": "50 kilometres per hour."
+          "text": "At least 50 kilometres per hour."
         },
         {
           "v": "A",
@@ -670,14 +670,14 @@
         },
         {
           "v": "A",
-          "text": "A tractor without any special rule. What is its basic maximum speed?"
+          "text": "A farm tractor on an ordinary road outside a built up area. What is its maximum speed?"
         },
         {
           "pause": 4
         },
         {
           "v": "B",
-          "text": "25 kilometres per hour. So expect to meet slow vehicles on ordinary roads."
+          "text": "40 kilometres per hour. In many streets inside town it is only 25. So expect slow vehicles on ordinary roads."
         },
         {
           "v": "A",
@@ -859,7 +859,7 @@
         },
         {
           "v": "B",
-          "text": "50 in a built up area. 80 outside. 100 on an expressway. On the motorway 100 by day, and up to 130 where signs allow. 15 in a home zone. 90 with a light trailer."
+          "text": "50 in a built up area. 80 outside. 100 on an expressway. On the motorway 100 by day, and up to 130 where signs allow. 15 in a home zone. 90 with a trailer of up to 3500 kilograms."
         },
         {
           "v": "A",
@@ -983,7 +983,7 @@
         },
         {
           "v": "A",
-          "text": "Then you book again, and the result tells you which subjects cost you points. You may look briefly at your wrong answers right after the exam, so use that moment. But I do not plan on it. Neither should you."
+          "text": "Then you book again, and the result tells you which subjects cost you points. Do not count on seeing the questions again, so learn from the subjects on that form. But I do not plan on it. Neither should you."
         },
         {
           "v": "B",

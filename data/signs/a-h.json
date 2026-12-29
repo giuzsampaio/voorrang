@@ -3,14 +3,14 @@
     "code": "A1",
     "series": "A",
     "file": "assets/signs/A1.svg",
-    "name": "Maximum speed limit",
+    "name": "Speed limit (here 50 km/h)",
     "meaning": "You may not drive faster than the number shown, in km/h (here 50). It is a legal limit, not advice.",
     "nl": "Maximumsnelheid",
     "shape": "circle",
     "confusedWith": [
       "A4",
       "A2",
-      "A1-50"
+      "A3"
     ],
     "tip": "If a vehicle class has a lower legal limit (e.g. car with trailer: 90), that lower limit still applies, even when the sign shows more.",
     "exam": 3
@@ -26,7 +26,7 @@
     "confusedWith": [
       "A4",
       "A2",
-      "A1-50"
+      "A1"
     ],
     "tip": "A single round 30 sign is not a 30 zone: a zone board (with the word ZONE) holds for the whole area until the end-of-zone board.",
     "exam": 3
@@ -63,22 +63,6 @@
     "exam": 2
   },
   {
-    "code": "A1-50",
-    "series": "A",
-    "file": "assets/signs/A1-50.svg",
-    "name": "Speed limit 50 km/h",
-    "meaning": "You may not drive faster than 50 km/h. It applies until another speed sign or an end-of-limit sign changes it.",
-    "nl": "Maximumsnelheid 50 km per uur",
-    "shape": "circle",
-    "confusedWith": [
-      "A4",
-      "A2",
-      "A1-30"
-    ],
-    "tip": "50 is already the general limit for motor vehicles in a built-up area; on a road outside town the sign lowers the limit from 80 or more.",
-    "exam": 3
-  },
-  {
     "code": "A1-60",
     "series": "A",
     "file": "assets/signs/A1-60.svg",
@@ -89,7 +73,7 @@
     "confusedWith": [
       "A4",
       "A2",
-      "A1-50"
+      "A1"
     ],
     "tip": "Typical for rural access roads. The general limit outside built-up areas is 80 km/h, so without this sign or a 60 zone you may not assume 60.",
     "exam": 2
@@ -120,7 +104,7 @@
     "confusedWith": [
       "A4",
       "A2",
-      "A1-50"
+      "A1"
     ],
     "tip": "Used to lower the limit outside, or raise it inside, a built-up area. A car is bound by it in both cases.",
     "exam": 2
@@ -136,9 +120,9 @@
     "confusedWith": [
       "A4",
       "A2",
-      "A1-50"
+      "A1"
     ],
-    "tip": "80 is the general limit on ordinary roads outside built-up areas; main highways are 100 and motorways 130 unless signed lower.",
+    "tip": "80 is the general limit on ordinary roads outside built-up areas; expressways are 100 and motorways 130 unless signed lower.",
     "exam": 2
   },
   {
@@ -152,9 +136,9 @@
     "confusedWith": [
       "A4",
       "A2",
-      "A1-50"
+      "A1"
     ],
-    "tip": "100 is the general limit on a main highway (autoweg); on motorways it often appears with a sub-plate giving the hours it applies.",
+    "tip": "100 is the general limit on an expressway (autoweg); on motorways it often appears with a sub-plate giving the hours it applies.",
     "exam": 2
   },
   {
@@ -168,7 +152,7 @@
     "confusedWith": [
       "A4",
       "A2",
-      "A1-50"
+      "A1"
     ],
     "tip": "A posted 120 does not help a car with trailer: its own limit of 90 km/h (up to 3500 kg trailer) still applies.",
     "exam": 1
@@ -184,7 +168,7 @@
     "confusedWith": [
       "A4",
       "A2",
-      "A1-50"
+      "A1"
     ],
     "tip": "130 is the highest general limit, only on motorways. Check sub-plates: many stretches allow it only at certain hours.",
     "exam": 1
@@ -200,9 +184,10 @@
     "confusedWith": [
       "F8",
       "A1",
-      "A5"
+      "A5",
+      "B2"
     ],
-    "tip": "It does not mean unlimited speed: 50 in built-up areas, 80 on ordinary roads, 100 on main highways, 130 on motorways for a car.",
+    "tip": "It does not mean unlimited speed: 50 in built-up areas, 80 on ordinary roads, 100 on expressways, 130 on motorways for a car.",
     "exam": 3
   },
   {
@@ -232,7 +217,7 @@
     "confusedWith": [
       "A1",
       "A5",
-      "A1-50"
+      "A3"
     ],
     "tip": "Blue square = advice, red circle = legal limit. You must still adapt your speed to what you can see and stop within that distance.",
     "exam": 3
@@ -435,7 +420,8 @@
     "shape": "square",
     "confusedWith": [
       "F6",
-      "J29"
+      "J29",
+      "F5"
     ],
     "tip": "Both arrows are white: nobody gets priority. With one red arrow it is F6, which gives you priority over oncoming traffic.",
     "exam": 1
@@ -451,7 +437,8 @@
     "confusedWith": [
       "C12",
       "C11",
-      "G3"
+      "G3",
+      "C22e"
     ],
     "tip": "The car symbol does not mean \"all motor vehicles\": motorcycles, mopeds and bicycles may still pass.",
     "exam": 3
@@ -466,7 +453,9 @@
     "shape": "circle",
     "confusedWith": [
       "C7b",
-      "C7a"
+      "C7a",
+      "C10",
+      "C22"
     ],
     "tip": "A van with a permitted maximum weight up to 3500 kg is not a lorry, and a car (B licence) is not affected.",
     "exam": 2
@@ -555,7 +544,8 @@
     "shape": "circle",
     "confusedWith": [
       "C13",
-      "C12"
+      "C12",
+      "C6"
     ],
     "tip": "A rider with a helmet means motorcycle. The moped symbol (no rider) is C13.",
     "exam": 2
@@ -571,7 +561,8 @@
     "confusedWith": [
       "C6",
       "C1",
-      "C11"
+      "C11",
+      "C10"
     ],
     "tip": "Mopeds and bicycles are not \"motor vehicles\" in the regulations, so they may enter.",
     "exam": 3
@@ -618,7 +609,9 @@
     "confusedWith": [
       "C14",
       "C13",
-      "G12a"
+      "G12a",
+      "C9",
+      "E3"
     ],
     "tip": "Do not confuse with G12a, the blue disc that sends cyclists and mopeds onto that path.",
     "exam": 2
@@ -730,31 +723,46 @@
     "code": "C22a",
     "series": "C",
     "file": "assets/signs/C22a.svg",
-    "name": "Environmental zone",
-    "meaning": "Environmental zone: closed to motor vehicles that do not meet the emission requirements of article 86d. Sub-plates show which vehicles and emission classes are affected.",
-    "nl": "Gesloten voor motorvoertuigen die niet voldoen aan de eisen van artikel 86d (milieuzone)",
+    "name": "Environmental zone (old sign)",
+    "meaning": "Old design: it closed an environmental zone to diesel vehicles that did not meet the emission rules. Since 2026 such zones have a new sign (C22e) with plates.",
+    "nl": "Milieuzone (oud bord)",
     "shape": "circle",
     "confusedWith": [
       "C22b",
-      "C1"
+      "C22e"
     ],
-    "tip": "The rule targets diesel vehicles, including diesel passenger cars; it is not only about lorries. Read the sub-plate.",
-    "exam": 2
+    "tip": "Do not expect this as the current sign: since 2026 look for the new zone sign with a car and exhaust, and read the plates below it.",
+    "exam": 1
   },
   {
     "code": "C22b",
     "series": "C",
     "file": "assets/signs/C22b.svg",
-    "name": "End of environmental zone",
-    "meaning": "The environmental-zone closure ends here.",
-    "nl": "Einde milieuzone",
+    "name": "End of environmental zone (old sign)",
+    "meaning": "Old design that marked the end of an environmental zone.",
+    "nl": "Einde milieuzone (oud bord)",
     "shape": "circle",
     "confusedWith": [
       "C22a",
       "F8"
     ],
-    "tip": "Grey lettering with three black bars means the restriction ends.",
+    "tip": "Since 2026 zones are signed with a new sign, C22e at the start and C22f at the end. Three black bars mean a restriction ends.",
     "exam": 1
+  },
+  {
+    "code": "C22e",
+    "series": "C",
+    "file": "assets/signs/C22e.svg",
+    "name": "Emission zone (new sign from 2026)",
+    "meaning": "Start of an emission zone (environmental or zero-emission zone). The plates below show which vehicles and emission classes may not enter.",
+    "nl": "Geslotenverklaring vanwege emissie-eisen (zone)",
+    "shape": "rectangle",
+    "confusedWith": [
+      "C22a",
+      "C6"
+    ],
+    "tip": "It does not close the road to every car: the plates decide who is banned. The same sign is used for both kinds of zone. Our drawing is simplified: on the street, read the plates.",
+    "exam": 2
   },
   {
     "code": "C23-01",
@@ -870,7 +878,8 @@
     "shape": "circle",
     "confusedWith": [
       "C4",
-      "D2"
+      "D2",
+      "D8"
     ],
     "tip": "Check sub-plates: cyclists or buses are often exempted and may go other ways.",
     "exam": 3
@@ -930,7 +939,8 @@
     "shape": "circle",
     "confusedWith": [
       "E2",
-      "E1-zone"
+      "E1-zone",
+      "E3"
     ],
     "tip": "One bar = no parking, cross = no stopping. Waiting for someone who is not getting in right now counts as parking.",
     "exam": 3
@@ -1005,9 +1015,13 @@
     "shape": "square",
     "confusedWith": [
       "E8",
-      "E9"
+      "E9",
+      "E7",
+      "E10",
+      "E12",
+      "E13"
     ],
-    "tip": "Times on the lower section apply to the permission or ban shown. If bays are marked, park only inside them.",
+    "tip": "Read the sub-plate: times or vehicle types limit who may park and when. If bays are marked, park only inside them.",
     "exam": 2
   },
   {
@@ -1065,7 +1079,10 @@
     "shape": "rectangle",
     "confusedWith": [
       "E4",
-      "E9"
+      "E9",
+      "E5",
+      "E6",
+      "E7"
     ],
     "tip": "If your vehicle is not the category on the sign, you may not park there.",
     "exam": 2
@@ -1080,7 +1097,9 @@
     "shape": "rectangle",
     "confusedWith": [
       "E8",
-      "E6"
+      "E6",
+      "E4",
+      "E5"
     ],
     "tip": "\"Vergunninghouders\" means permit holders: a visitor without that permit may not park.",
     "exam": 2
@@ -1263,7 +1282,9 @@
     "confusedWith": [
       "A2",
       "F9",
-      "F2"
+      "F2",
+      "B2",
+      "C22b"
     ],
     "tip": "General rules remain: the legal speed limit for the road, and the rules on parking and priority, still apply.",
     "exam": 2
@@ -1304,14 +1325,14 @@
     "series": "G",
     "file": "assets/signs/G1.svg",
     "name": "Motorway",
-    "meaning": "Start of a motorway. Only drivers of vehicles able to drive faster than 60 km/h may use it. No stopping, reversing or U-turns.",
+    "meaning": "Start of a motorway. Only for motor vehicles that can and may drive at least 60 km/h. No stopping on the carriageway, no reversing, no U-turns.",
     "nl": "Autosnelweg",
     "shape": "rectangle",
     "confusedWith": [
       "G3",
       "G2"
     ],
-    "tip": "The threshold is \"more than 60 km/h\" for a motorway and \"more than 50 km/h\" for a main highway.",
+    "tip": "Motorway: at least 60 km/h. Expressway: at least 50 km/h. The vehicle must both be able and be allowed to drive that fast.",
     "exam": 3
   },
   {
@@ -1333,8 +1354,8 @@
     "code": "G3",
     "series": "G",
     "file": "assets/signs/G3.svg",
-    "name": "Main highway (autoweg)",
-    "meaning": "Start of a main highway. Only drivers of vehicles able to drive faster than 50 km/h may use it. The general limit is 100 km/h.",
+    "name": "Expressway (autoweg)",
+    "meaning": "Start of an expressway. Only for motor vehicles that can and may drive at least 50 km/h. The general limit is 100 km/h.",
     "nl": "Autoweg",
     "shape": "square",
     "confusedWith": [
@@ -1349,8 +1370,8 @@
     "code": "G4",
     "series": "G",
     "file": "assets/signs/G4.svg",
-    "name": "End of main highway",
-    "meaning": "The main highway ends here.",
+    "name": "End of expressway",
+    "meaning": "The expressway ends here.",
     "nl": "Einde autoweg",
     "shape": "square",
     "confusedWith": [
@@ -1430,7 +1451,7 @@
     "confusedWith": [
       "G10"
     ],
-    "tip": "Not for cars or cyclists; riders use the roadside only where the path is interrupted.",
+    "tip": "Horse riders must use this path. Cars and cyclists do not belong on it.",
     "exam": 1
   },
   {
@@ -1458,7 +1479,8 @@
     "confusedWith": [
       "G12a",
       "G13",
-      "C14"
+      "C14",
+      "G12"
     ],
     "tip": "Riders of ordinary mopeds (yellow plate) may not use it; 25 km/h mopeds (blue plate) follow the bicycle rules unless stated otherwise.",
     "exam": 3
@@ -1488,7 +1510,9 @@
     "shape": "circle",
     "confusedWith": [
       "G11",
-      "C15"
+      "C15",
+      "C13",
+      "G12b"
     ],
     "tip": "Mopeds belong here, not on the road. On this path the moped limit is 30 km/h in a built-up area and 40 km/h outside.",
     "exam": 3

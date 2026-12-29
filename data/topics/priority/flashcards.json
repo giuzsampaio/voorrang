@@ -336,7 +336,7 @@
     "topic": "priority",
     "lesson": "priority-l05",
     "front": "How do you recognise an exit (uitrit)?",
-    "back": "The pavement or cycle track continues across it, the kerb stones slope, or it clearly leads only to a house, garage, car park or site.",
+    "back": "Cues: the pavement or cycle track continues across it, kerb stones slope, or it clearly leads only to a house, garage, car park or site.",
     "tags": [
       "exit"
     ]
@@ -357,7 +357,7 @@
     "topic": "priority",
     "lesson": "priority-l05",
     "front": "Does the sign 'end of erf' oblige you to give way?",
-    "back": "Not by itself. The exit construction at the end of nearly every erf does: then all other traffic goes first.",
+    "back": "Not by itself. But an erf usually ends in an exit construction, and then all other traffic goes first.",
     "sign": "G6",
     "tags": [
       "erf",

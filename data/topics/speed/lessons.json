@@ -1,0 +1,717 @@
+{
+  "topic": "speed",
+  "title": "Speed, overtaking & motorways",
+  "intro": "This topic is full of exact numbers, and the exam loves numbers that are almost right. It also holds the rules that differ most from other countries: 100 by day on motorways, 80 outside towns and no passing on the right.",
+  "lessons": [
+    {
+      "id": "speed-l01",
+      "title": "The basic limits: the road decides",
+      "minutes": 5,
+      "summary": "Without signs a car may drive 50 in a built-up area, 80 outside it, 100 on an expressway and 130 on a motorway; a home zone is 15.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Dutch law gives every type of road its own maximum speed. Signs can lower it (and sometimes raise it), but if you see no sign, the type of road decides. Learn the list below by heart: the exam asks for these numbers on a keypad."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Where you drive",
+            "Limit for a car"
+          ],
+          "rows": [
+            [
+              "Built-up area",
+              "50 km/h"
+            ],
+            [
+              "Outside the built-up area, ordinary road",
+              "80 km/h"
+            ],
+            [
+              "Expressway",
+              "100 km/h"
+            ],
+            [
+              "Motorway",
+              "130 km/h by law (see next lesson)"
+            ],
+            [
+              "Home zone",
+              "15 km/h"
+            ],
+            [
+              "30 zone / 60 zone",
+              "30 km/h / 60 km/h"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "The rule",
+          "md": "In a built-up area motor vehicles may drive **50 km/h**. Outside it the limits are **130** on motorways, **100** on expressways and **80** on all other roads. In a home zone no driver may go faster than **15 km/h**.",
+          "ref": "RVV 1990 art. 20, 21 and 45"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "H1",
+            "H2",
+            "G5",
+            "A1-30zone",
+            "A1-60zone"
+          ],
+          "md": "The place-name sign starts the built-up area and the 50 limit. No number is shown. The same sign with a red line ends it: 80 again. The blue home-zone sign means 15. A zone sign applies in the whole area, also in side streets, until you pass the end-of-zone sign."
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "Walking pace in a home zone has an exact legal figure: **15 km/h**. Not 5, not 10, not 20. And outside the built-up area the answer is **80**, not the 90 or 100 you may know from home.",
+          "trap": "number-swap"
+        },
+        {
+          "type": "text",
+          "md": "A round sign with a grey number and black stripes ends a limit that an earlier sign gave. It does not mean \"no limit\". The general limit for that type of road applies again.\n\nRoad markings can help you to recognise the road. A double centre line with **green** between the lines marks a 100 km/h road. Signs always go before markings."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "bebouwde kom",
+              "en": "built-up area (starts at the place-name sign)"
+            },
+            {
+              "nl": "autoweg",
+              "en": "expressway: blue sign with a white car, 100 km/h"
+            },
+            {
+              "nl": "autosnelweg",
+              "en": "motorway: blue sign with two lanes and a bridge"
+            },
+            {
+              "nl": "erf / woonerf",
+              "en": "home zone: 15 km/h, pedestrians may use the whole road"
+            },
+            {
+              "nl": "zone",
+              "en": "the sign applies in the whole area until the end-of-zone sign"
+            }
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "md": "Say the ladder out loud: **15 - 30 - 50 - 60 - 80 - 100 - 130**. Home zone, 30 zone, town, 60 zone, country road, expressway, motorway."
+        },
+        {
+          "type": "abroad",
+          "md": "In many countries the limit outside towns is 90 or 100. In the Netherlands it is 80. A town sign with only a name already means 50 here. You will not get a round 50 sign as a reminder."
+        }
+      ],
+      "quiz": [
+        "speed-q001",
+        "speed-q002",
+        "speed-q003",
+        "speed-q004",
+        "speed-q005",
+        "speed-q008",
+        "speed-q009",
+        "speed-q010"
+      ]
+    },
+    {
+      "id": "speed-l02",
+      "title": "The motorway clock and electronic signs",
+      "minutes": 5,
+      "summary": "On most motorways signs set 100 km/h between 06:00 and 19:00; a number on an electronic sign is always a limit and the lowest limit wins.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The law says 130 km/h on motorways. In real life you will mostly drive 100. Since 2020 signs on almost all motorways show **100** with a sub-plate **6 - 19 h**. Between 06:00 and 19:00 the limit is 100. In the evening and at night the limit is 130, unless a second sign shows 120 or 100."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "A1-100",
+            "A1-120",
+            "A1-130"
+          ],
+          "md": "Read the sub-plate. \"6 - 19 h\" means that the sign counts only in the daytime. A second sign with \"19 - 6 h\" gives the night limit. No night sign? Then the law decides: 130."
+        },
+        {
+          "type": "rule",
+          "title": "The rule",
+          "md": "You must obey signs that give an order or a ban. If a fixed sign and an electronic sign show different limits, the **lowest** limit applies.",
+          "ref": "RVV 1990 art. 21, 62 and 63b"
+        },
+        {
+          "type": "text",
+          "md": "Some stretches are different. Since April 2025 a few quiet motorways are signed **130 all day**, for example the A7 across the Afsluitdijk. Near some cities the limit is 80 or 100 day and night. So never answer from habit: read the sign and the clock in the question."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "A3",
+            "A4",
+            "A5"
+          ],
+          "md": "A number on an electronic sign above your lane is a maximum speed, with or without a red ring. The blue square is different: it shows a recommended speed. The blue square with a red line ends the recommendation."
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "No red ring does **not** mean advice. Every speed on an electronic sign is a limit. Only the **blue square** sign is advice. In some countries a round blue sign with a number means a minimum speed. Dutch law has no such sign.",
+          "trap": "sign-lookalike"
+        },
+        {
+          "type": "text",
+          "md": "Amber lights that flash next to the number mean extra danger ahead, often the tail of a queue. Slow down at once and expect to stop.\n\nAre the electronic signs dark? Then the fixed signs and the general limits apply."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "matrixbord",
+              "en": "electronic sign above a lane"
+            },
+            {
+              "nl": "adviessnelheid",
+              "en": "recommended speed (blue square sign)"
+            },
+            {
+              "nl": "6 - 19 h",
+              "en": "sub-plate: applies from 06:00 to 19:00"
+            },
+            {
+              "nl": "trajectcontrole",
+              "en": "average speed check between two camera points"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Many drivers know 120 or 130 as a fixed motorway limit. Here the limit depends on the clock, so the same road can be 100 at 18:55 and 130 at 19:05."
+        }
+      ],
+      "quiz": [
+        "speed-q011",
+        "speed-q012",
+        "speed-q013",
+        "speed-q014",
+        "speed-q015",
+        "speed-q016",
+        "speed-q017",
+        "speed-q018"
+      ]
+    },
+    {
+      "id": "speed-l03",
+      "title": "Your vehicle has its own limit",
+      "minutes": 5,
+      "summary": "A car with a trailer may never drive faster than 90, a heavy commercial-registered camper van (over 3,500 kg) never faster than 80, and slow vehicles may not enter motorways or expressways.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "The road gives one limit. Your vehicle can give a second, lower one. The exam often shows a 100 or 130 sign and then asks about a car with a caravan. The sign is not the answer."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Vehicle",
+            "Motorway",
+            "Expressway",
+            "Other roads outside town"
+          ],
+          "rows": [
+            [
+              "Car, van, motorcycle",
+              "130",
+              "100",
+              "80"
+            ],
+            [
+              "Car with trailer or caravan, up to 3,500 kg",
+              "90",
+              "90",
+              "80"
+            ],
+            [
+              "Car with trailer over 3,500 kg",
+              "80",
+              "80",
+              "80"
+            ],
+            [
+              "Camper over 3,500 kg, commercial registration",
+              "80",
+              "80",
+              "80"
+            ],
+            [
+              "Lorry, bus",
+              "80",
+              "80",
+              "80"
+            ],
+            [
+              "Microcar",
+              "not allowed",
+              "not allowed",
+              "45"
+            ],
+            [
+              "Moped on the carriageway",
+              "not allowed",
+              "not allowed",
+              "45"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "The 80 limit counts for camper vans over 3,500 kg that the registration certificate lists as a commercial vehicle (*bedrijfsauto*)."
+        },
+        {
+          "type": "rule",
+          "title": "The rule",
+          "md": "A passenger car, van or motorcycle that tows a trailer with a permitted maximum mass of up to 3,500 kg may drive **90 km/h** at most. With a heavier trailer the limit is **80 km/h**. Camper vans over 3,500 kg that are registered as commercial vehicles, lorries and buses may drive **80 km/h** at most. If a sign shows a higher speed than your vehicle's own limit, the lowest one applies.",
+          "ref": "RVV 1990 art. 22 and 63b"
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "The trailer limit of 90 only matters where the road allows more than 90: on motorways and expressways. On an ordinary road outside the built-up area the answer stays **80**, and in town 50.",
+          "trap": "scope"
+        },
+        {
+          "type": "text",
+          "md": "In a built-up area all these vehicles keep to 50 or less. A light moped (blue number plate) may never go faster than 25 km/h. A moped (yellow plate) may do 45 on the carriageway. On a cycle/moped path it may do 30 in a built-up area and 40 outside it. A coach approved for 100 km/h may drive 100 on motorways. Tractors may do 25 or 40."
+        },
+        {
+          "type": "rule",
+          "title": "Who may enter",
+          "md": "A **motorway** is only for motor vehicles that can and may drive at least **60 km/h**. For an **expressway** the figure is **50 km/h**. This is about what the vehicle can do. It is not a minimum driving speed.",
+          "ref": "RVV 1990 art. 42"
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "A microcar looks like a small car, but it can only do 45 km/h. So it may not use an expressway or a motorway. A moped is not a motor vehicle at all under the traffic rules. A tractor is a motor vehicle, but it is too slow.",
+          "trap": "who-is-who"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "aanhangwagen",
+              "en": "trailer (a caravan counts as one)"
+            },
+            {
+              "nl": "kampeerauto / camper",
+              "en": "camper van, motorhome"
+            },
+            {
+              "nl": "bromfiets",
+              "en": "moped, yellow plate, 45 km/h"
+            },
+            {
+              "nl": "snorfiets",
+              "en": "light moped, blue plate, 25 km/h"
+            },
+            {
+              "nl": "brommobiel",
+              "en": "microcar, 45 km/h"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Check the trailer number: it is 80 in several countries and 100 in others. In the Netherlands it is 90, and only on motorways and expressways."
+        }
+      ],
+      "quiz": [
+        "speed-q021",
+        "speed-q022",
+        "speed-q023",
+        "speed-q024",
+        "speed-q026",
+        "speed-q029",
+        "speed-q030",
+        "speed-q031"
+      ]
+    },
+    {
+      "id": "speed-l04",
+      "title": "Safe speed: stop in what you can see",
+      "minutes": 5,
+      "summary": "A limit is a maximum, not a target: you must always be able to stop within the distance you can see to be clear.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "The rule",
+          "md": "A driver must always be able to bring the vehicle to a stop within the distance that he can see to be clear.",
+          "ref": "RVV 1990 art. 19"
+        },
+        {
+          "type": "text",
+          "md": "This rule sits above every speed sign. Fog, heavy rain, darkness, a blind bend, parked vans near a junction, children near a school: in each case the safe speed is lower than the limit. If the exam asks \"may you drive 80 here?\", look at the picture first and at the sign second."
+        },
+        {
+          "type": "text",
+          "md": "**Stopping distance = reaction distance + braking distance.**\n\n- Reaction distance: what you travel before your foot is on the brake. An alert driver needs about 1 second. Tiredness, alcohol, medicines and distraction make it longer.\n- Braking distance: what you travel while you brake. Speed, tyres, brakes, load and the road surface decide it. On a wet road it is much longer."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Speed",
+            "Reaction (1 s)",
+            "Braking (good dry road)",
+            "Stopping (about)"
+          ],
+          "rows": [
+            [
+              "50 km/h",
+              "14 m",
+              "12 m",
+              "26 m"
+            ],
+            [
+              "100 km/h",
+              "28 m",
+              "48 m",
+              "76 m"
+            ]
+          ]
+        },
+        {
+          "type": "mnemonic",
+          "md": "Reaction rule of thumb: **speed / 10 x 3** metres. For braking, remember **double the speed, four times the distance**.\n\nThe table shows rounded figures from the road safety organisation VVN for an alert driver on a good, dry road. They are a guide, not law. Other books use other braking formulas and get other numbers."
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "Double the speed and the reaction distance doubles, but the braking distance becomes **four times** as long. Look at the table: from 50 to 100 the braking distance goes from about 12 to about 48 metres.",
+          "trap": "number-swap"
+        },
+        {
+          "type": "text",
+          "md": "**Two-second rule.** Choose a fixed point, such as a marker post. When the vehicle in front passes it, count \"twenty-one, twenty-two\". If you reach the point before you finish, you are too close. Two seconds is the minimum in good weather. Leave more in rain or fog."
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "Slow is not always safe or legal. The Netherlands has **no minimum speed**, also not on motorways. But if you drive much too slowly for no reason and hinder others, you can be fined for causing hindrance.",
+          "trap": "looks-safe"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "stopafstand",
+              "en": "stopping distance"
+            },
+            {
+              "nl": "reactieafstand",
+              "en": "reaction distance (also: reactieweg)"
+            },
+            {
+              "nl": "remweg",
+              "en": "braking distance"
+            },
+            {
+              "nl": "bumperkleven",
+              "en": "tailgating"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "speed-q032",
+        "speed-q033",
+        "speed-q034",
+        "speed-q036",
+        "speed-q037",
+        "speed-q038",
+        "speed-q040",
+        "speed-q041"
+      ]
+    },
+    {
+      "id": "speed-l05",
+      "title": "Overtaking: on the left, with a few exceptions",
+      "minutes": 5,
+      "summary": "You overtake on the left, never just before or on a zebra crossing, and on the right only in the cases the law names.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "The rule",
+          "md": "Overtaking is done on the **left**. It is forbidden to overtake a vehicle just before or on a pedestrian crossing.",
+          "ref": "RVV 1990 art. 11 and 12"
+        },
+        {
+          "type": "text",
+          "md": "When may you go past moving traffic on the **right**?\n\n- The driver ahead has moved to the left and signals a left turn. You **must** then pass on the right.\n- You pass a tram. You **may** pass it on the right.\n- Traffic is queuing in lanes.\n- You are on the right of a block marking, for example on an exit lane.\n- When you enter or drive round a roundabout.\n\nCyclists may overtake other drivers on the right, so check your right mirror in slow traffic."
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "N": {},
+              "E": {},
+              "S": {},
+              "W": {}
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "N"
+              },
+              {
+                "id": "B",
+                "kind": "car",
+                "from": "S",
+                "to": "W",
+                "indicator": "left"
+              }
+            ],
+            "alt": "Crossroads. Car B is in front of you on the south arm. It has moved to the middle of the road and signals left to turn west. You (car A) are behind B and go straight on to the north. There is room on the right of B."
+          },
+          "md": "Car B is in position to turn left and signals. You go straight on, so you overtake B on the right."
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "**Overtaking** is going past road users who move in the same direction. **Passing** is going past something that stands still, such as a parked van or road works. A no-overtaking sign does not forbid passing a parked vehicle.",
+          "trap": "overtake-vs-pass"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "F1",
+            "F2",
+            "F3",
+            "F4"
+          ],
+          "md": "Two cars side by side: motor vehicles may not overtake each other. A tractor and a motorcycle are motor vehicles too. A moped and a bicycle are not, so you may still overtake them. The sign with a red lorry is only for lorry drivers. The grey signs end the ban."
+        },
+        {
+          "type": "text",
+          "md": "More rules for a safe overtake:\n\n- You may not cross a solid line on your side of the road.\n- Signal before you move out and before you move back.\n- Horn and headlight flashes are only for warning of danger. You may not use them to say \"I am coming past\".\n- Being overtaken? Keep to the right and do not speed up."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "inhalen",
+              "en": "to overtake (moving traffic)"
+            },
+            {
+              "nl": "inhaalverbod",
+              "en": "no-overtaking rule or sign"
+            },
+            {
+              "nl": "doorgetrokken streep",
+              "en": "solid line"
+            },
+            {
+              "nl": "blokmarkering",
+              "en": "block marking: short, wide blocks next to an entry or exit lane"
+            },
+            {
+              "nl": "voorsorteren",
+              "en": "to get in lane before a turn"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "In some countries you may pass on the right on any road with several lanes, or flash your headlights before you overtake. Both are wrong here. A driver who stays in the middle lane for no reason is at fault, but you still have to pass on the left."
+        }
+      ],
+      "quiz": [
+        "speed-q043",
+        "speed-q044",
+        "speed-q045",
+        "speed-q046",
+        "speed-q048",
+        "speed-q050",
+        "speed-q051",
+        "speed-q052"
+      ]
+    },
+    {
+      "id": "speed-l06",
+      "title": "Motorways and expressways",
+      "minutes": 5,
+      "summary": "Joining and leaving are special manoeuvres, so you give way; stopping, reversing and U-turns are forbidden and the hard shoulder is for emergencies only.",
+      "blocks": [
+        {
+          "type": "sign",
+          "codes": [
+            "G1",
+            "G2",
+            "G3",
+            "G4"
+          ],
+          "md": "A motorway starts at the blue sign with two lanes and a bridge. An expressway starts at the blue sign with a white car. The signs with a red line end them."
+        },
+        {
+          "type": "rule",
+          "title": "The rule",
+          "md": "On a motorway or an expressway you may not make a U-turn or reverse, and you may not stop on the carriageway. The hard shoulder, an emergency refuge and the verge may be used **only in an emergency**.",
+          "ref": "RVV 1990 art. 43"
+        },
+        {
+          "type": "text",
+          "md": "**Joining.** Use the acceleration lane to match your speed to the traffic and to find a gap. Signal. Joining is a special manoeuvre, so you give way to traffic on the main carriageway. Drivers there may make room for you. They do not have to.\n\n**Leaving.** Signal in time, move onto the exit lane at its start and brake there, not on the main carriageway. Missed your exit? Drive on to the next one.\n\n**Weaving section.** Here one lane is used both to join and to leave. All drivers are changing lanes, so nobody has priority. Give each other room."
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "A long acceleration lane, a fast car or a signal that is already on gives you **no priority**. And a missed exit is never an emergency: stopping, reversing and crossing the striped area are all forbidden.",
+          "trap": "priority-illusion"
+        },
+        {
+          "type": "text",
+          "md": "**Lane discipline.** Keep as far to the right as possible. The other lanes are for overtaking. Passing on the right is allowed only in a queue or on the right of a block marking.\n\nWith a trailer or caravan, is your combination longer than 7 metres? On a motorway with three or more lanes in your direction you may then use only the two right-hand lanes."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "L14"
+          ],
+          "md": "An emergency refuge is a short bay next to the road. Like the hard shoulder it is for emergencies such as a breakdown. It is not for a phone call, a rest or a look at the map."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "invoegstrook",
+              "en": "acceleration lane, entry lane"
+            },
+            {
+              "nl": "uitrijstrook",
+              "en": "deceleration lane, exit lane"
+            },
+            {
+              "nl": "weefvak",
+              "en": "weaving section"
+            },
+            {
+              "nl": "vluchtstrook",
+              "en": "hard shoulder"
+            },
+            {
+              "nl": "vluchthaven",
+              "en": "emergency refuge"
+            },
+            {
+              "nl": "afrit",
+              "en": "exit"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Some countries let you choose any lane on a motorway. In the Netherlands driving on the left or in the middle for no reason is an offence."
+        }
+      ],
+      "quiz": [
+        "speed-q056",
+        "speed-q058",
+        "speed-q059",
+        "speed-q060",
+        "speed-q061",
+        "speed-q062",
+        "speed-q063",
+        "speed-q065"
+      ]
+    },
+    {
+      "id": "speed-l07",
+      "title": "Queues, lane signals and tunnels",
+      "minutes": 5,
+      "summary": "In a queue you may pass on the right, a red cross closes a lane even when it looks empty, and in a tunnel you never turn round or reverse.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "The rule",
+          "md": "When traffic queues on a carriageway with several lanes in the same direction, you do not have to keep to the right-hand lane, and queues may be overtaken on the right.",
+          "ref": "RVV 1990 art. 13"
+        },
+        {
+          "type": "text",
+          "md": "**Lane signals** on electronic signs above the road:\n\n- **Green arrow** or a **speed**: you may use the lane.\n- **White arrow** pointing sideways: a red cross is coming. Change lanes now.\n- **Red cross**: the lane is closed. You may not drive in it."
+        },
+        {
+          "type": "trap",
+          "title": "Watch out",
+          "md": "A red cross above an empty lane looks like a mistake. It is not. There may be a broken-down car, a road worker or an object that you cannot see yet. The cross also keeps the lane free for emergency services.",
+          "trap": "looks-safe"
+        },
+        {
+          "type": "text",
+          "md": "**Rush-hour lanes.** On some motorways the hard shoulder opens as an extra lane when traffic is busy. Signs and a green arrow tell you that it is open. With a red cross above it, it is a hard shoulder again: emergencies only. An extra narrow lane on the left works the same way. The speed limit is often lower while such a lane is open."
+        },
+        {
+          "type": "text",
+          "md": "**Emergency services.** You must always let a priority vehicle with blue lights and siren through. Dutch law has no general duty to form an emergency corridor as soon as a queue forms. Emergency services often use the hard shoulder. That is one more reason to keep it free."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "L13",
+            "L19"
+          ],
+          "md": "The tunnel sign marks the start of a tunnel and can show its length. Green signs inside show the way to the nearest emergency exits."
+        },
+        {
+          "type": "text",
+          "md": "**Tunnels.** Switch on dipped headlights, take off your sunglasses, keep your distance and keep to the limit. Stopping in a tunnel is forbidden. In a queue, leave space in front of you. If there is fire or smoke: switch off the engine, leave the key in the car and walk to the nearest emergency exit. Follow the instructions from the loudspeakers. Never turn round and never reverse."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "file",
+              "en": "traffic queue"
+            },
+            {
+              "nl": "spitsstrook",
+              "en": "rush-hour lane (the hard shoulder used as a lane)"
+            },
+            {
+              "nl": "plusstrook",
+              "en": "extra narrow lane on the left, open at busy times"
+            },
+            {
+              "nl": "rood kruis",
+              "en": "red cross: lane closed"
+            },
+            {
+              "nl": "nooduitgang / vluchtdeur",
+              "en": "emergency exit / escape door in a tunnel"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Germany and Belgium oblige drivers to open an emergency corridor when traffic queues on a motorway. The Netherlands does not. Here the rule is simpler: priority vehicles first, and stay off the hard shoulder."
+        }
+      ],
+      "quiz": [
+        "speed-q067",
+        "speed-q068",
+        "speed-q069",
+        "speed-q070",
+        "speed-q071",
+        "speed-q072",
+        "speed-q074",
+        "speed-q075"
+      ]
+    }
+  ]
+}

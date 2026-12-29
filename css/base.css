@@ -114,7 +114,7 @@ html:not(.is-focus) { --safe-bottom: 0px; }
 .brand__word { padding-top: 3px; }
 
 /* status chips in the root top bar */
-.status { display: inline-flex; align-items: center; gap: 4px; min-height: 36px; padding: 0 10px 0 8px; border-radius: var(--r-pill);
+.status { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; padding: 0 10px 0 8px; border-radius: var(--r-pill);
   font-weight: 800; font-size: var(--fs-md); font-variant-numeric: tabular-nums; color: var(--ink-2); background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
 .status span { padding-top: 2px; }
 .status--streak .icon { color: var(--ink-3); }

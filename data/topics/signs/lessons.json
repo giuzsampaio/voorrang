@@ -145,12 +145,12 @@
               "Goods vehicles over 3,500 kg"
             ],
             [
-              "Car with caravan or trailer",
+              "Trailer",
               "Motor vehicles towing a trailer"
             ],
             [
               "Tractor",
-              "Motor vehicles that cannot go faster than 25 km/h"
+              "Motor vehicles that cannot or may not go faster than 25 km/h"
             ]
           ]
         },
@@ -167,12 +167,12 @@
         {
           "type": "trap",
           "title": "Motor vehicle",
-          "md": "In Dutch law a moped is **not** a motor vehicle. A motorcycle and a tractor are.",
+          "md": "In Dutch law a moped is **not** a motor vehicle. A motorcycle and a tractor are. A microcar is legally a moped, but follows the rules for motor vehicles.",
           "trap": "who-is-who"
         },
         {
           "type": "text",
-          "md": "Exceptions come on plates. **Uitgezonderd bestemmingsverkeer** lets in traffic with a destination there, not short cuts.\n\nEmission zones: since 2026 the Netherlands uses one new sign for environmental and zero-emission zones, with plates that say which vehicles may enter. Older pictures show the previous design."
+          "md": "Exceptions come on plates. **Uitgezonderd bestemmingsverkeer** lets in traffic with a destination there, not short cuts.\n\nEmission zones: since 1 January 2026 one new zone sign, with a matching end-of-zone sign, covers both environmental and zero-emission zones. Plates under it show the vehicle types and emission classes. The older *milieuzone* signs in many pictures are no longer current."
         },
         {
           "type": "text",
@@ -250,7 +250,7 @@
         {
           "type": "rule",
           "title": "End signs",
-          "md": "End of all restrictions removes bans from earlier signs. The general rules, such as the normal speed limit, remain. If a fixed and an electronic sign show different speeds, the lowest counts.",
+          "md": "End of all restrictions removes bans from earlier signs. The general rules, such as the normal speed limit, remain. A speed on an electronic sign above the road is binding, with or without a red ring. If a fixed and an electronic sign show different speeds, the lowest counts.",
           "ref": "RVV 1990 art. 63b, Appendix 1 (F8)"
         },
         {
@@ -402,7 +402,7 @@
             "G1",
             "G3"
           ],
-          "md": "Motorway: vehicles able to go faster than **60** km/h. Main highway (*autoweg*): faster than **50** km/h."
+          "md": "Motorway: only motor vehicles that can and may drive at least **60** km/h. Main highway (*autoweg*): at least **50** km/h."
         },
         {
           "type": "rule",
@@ -619,7 +619,7 @@
         },
         {
           "type": "text",
-          "md": "Long white dashes with short gaps are usually a **warning line**: a continuous line or hazard is coming. Yellow temporary markings at road works come before the normal white ones."
+          "md": "Long white dashes with short gaps form a **warning line**: it usually announces a continuous line or another danger. You may cross it, but with extra care, so finish overtaking in good time. Yellow temporary markings at road works come before the normal white ones."
         },
         {
           "type": "trap",
@@ -685,7 +685,7 @@
           "rows": [
             [
               "Green arrow or speed above lane",
-              "Lane open"
+              "Lane open (a speed is a binding limit)"
             ],
             [
               "White arrow above lane",
@@ -711,7 +711,7 @@
         },
         {
           "type": "text",
-          "md": "Officer signals: a **raised arm** means stop. **Arms stretched sideways** stop traffic in front of and behind the officer. One arm moving up and down: slow down. A traffic controller may hold a round stop sign."
+          "md": "Officer signals. Sides are the **officer's** own left and right.\n\n- One arm straight up: the general stop signal.\n- Left arm out sideways: stop for traffic in front of the officer.\n- Right arm out sideways: stop for traffic behind.\n- Both arms out sideways: stop for front and behind.\n- An arm held forward: stop for traffic from the officer's right.\n- An arm moving up and down: slow down.\n\nA second raised-arm signal, hand turned sideways, stops traffic in the directions that were moving. Others go on with caution and the junction is cleared. A traffic controller may hold a round stop sign."
         },
         {
           "type": "rule",

@@ -97,7 +97,7 @@ try {
       else if (id === 'priority-q005') await click('.q svg g[data-actor="A"] .vr-tag');
       else if (id === 'priority-q006') {
         await page.locator('.q svg g[data-actor="B"]').focus(); await page.keyboard.press('Enter');   // keyboard on the picture
-        await click('.actor[data-actor="A"]'); await click('.q__confirm');
+        await click('.achip[data-actor="A"]'); await click('.q__confirm');
       } else await option('Give way');
       await page.waitForSelector('.q.is-answered');
       const right = await page.$eval('.q', el => el.classList.contains('is-correct'));

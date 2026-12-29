@@ -23,6 +23,7 @@ export const XP = Object.freeze({
   exam: 40, examPass: 60,
   card: { again: 1, hard: 2, good: 3, easy: 3 },
   sign: 2, audio: 15,
+  game: { round: 2, correct: 1, max: 12 },
 });
 
 const clamp01 = x => Math.max(0, Math.min(1, x));
@@ -199,6 +200,7 @@ export function history(n = 7) {
 /** Run a state change and report what it earned: { xp, levelUp, achievements, …extra }. */
 function transact(fn) {
   let out = null;
+  lastCard = null; // an undo is only valid for the very latest change
   store.update(s => {
     const beforeXp = s.xp;
     const extra = fn(s) || {};
@@ -334,32 +336,82 @@ export function dueCount() {
 
 // ---- flashcards --------------------------------------------------------------------------
 
+/** The scheduling rule of one card grade, without side effects. */
+function scheduleCard(box, grade, t) {
+  if (grade === 'again') return { box: 1, due: t + 60000 };
+  if (grade === 'hard') {
+    const same = Math.max(1, box);
+    return { box: same, due: t + Math.max(10 * 60000, INTERVALS[same] * DAY_MS * 0.5) };
+  }
+  const up = Math.min(MAX_BOX, Math.max(box, 1) + (grade === 'easy' ? 2 : 1));
+  return { box: up, due: t + INTERVALS[up] * DAY_MS };
+}
+
+/** When a card would come back for this grade, without recording anything: { box, due, ms }. */
+export function previewCard(cardId, grade) {
+  const t = now();
+  const next = scheduleCard(cardStats(cardId).box, grade, t);
+  return { ...next, ms: next.due - t };
+}
+
+let lastCard = null; // snapshot taken by recordCard, dropped by any other progress change
+const copy = v => (v === undefined ? undefined : JSON.parse(JSON.stringify(v)));
+
 /**
  * Record a flashcard review. grade: 'again' | 'hard' | 'good' | 'easy'.
  * again → box 1, back in a minute · hard → same box, half the interval · good → next box · easy → two boxes up.
  */
 export function recordCard(cardId, grade) {
   if (!cardId || !XP.card[grade]) return { xp: 0, levelUp: null, achievements: [], box: 0, due: 0 };
-  return transact(s => {
+  let snap = null;
+  const out = transact(s => {
     const t = now();
+    const key = dayKey(t);
+    snap = copy({ id: cardId, key, card: s.cards[cardId], day: s.days[key], xp: s.xp, streak: s.streak, counters: s.counters, ach: Object.keys(s.ach) });
     const st = s.cards[cardId] || (s.cards[cardId] = { seen: 0, box: 0, due: 0, last: 0, lapses: 0 });
     st.seen += 1;
     st.last = t;
-    if (grade === 'again') {
-      if (st.box > 1) st.lapses += 1;
-      st.box = 1;
-      st.due = t + 60000;
-    } else if (grade === 'hard') {
-      st.box = Math.max(1, st.box);
-      st.due = t + Math.max(10 * 60000, INTERVALS[st.box] * DAY_MS * 0.5);
-    } else {
-      st.box = Math.min(MAX_BOX, Math.max(st.box, 1) + (grade === 'easy' ? 2 : 1));
-      st.due = t + INTERVALS[st.box] * DAY_MS;
-    }
+    if (grade === 'again' && st.box > 1) st.lapses += 1;
+    Object.assign(st, scheduleCard(st.box, grade, t));
     s.counters.cards += 1;
     day(s).cards = (day(s).cards || 0) + 1;
     grant(s, XP.card[grade]);
     return { box: st.box, due: st.due };
+  });
+  lastCard = snap;
+  return out;
+}
+
+/** Take back the latest recordCard(), if nothing else was recorded since. Returns the card id or null. */
+export function undoCard() {
+  const u = lastCard;
+  if (!u) return null;
+  lastCard = null;
+  store.update(s => {
+    if (u.card) s.cards[u.id] = u.card; else delete s.cards[u.id];
+    if (u.day) s.days[u.key] = u.day; else delete s.days[u.key];
+    s.xp = u.xp;
+    s.streak = u.streak;
+    s.counters = u.counters;
+    for (const id of Object.keys(s.ach)) if (!u.ach.includes(id)) delete s.ach[id];
+  });
+  return u.id;
+}
+
+// ---- mini-games --------------------------------------------------------------------------
+
+/**
+ * A finished mini-game round ('trick', 'words', 'sign-name', …). Earns a little XP, so it counts for
+ * the daily goal and the streak. Sign games already earn XP per answer (recordSign), so they only get
+ * the round bonus. Nothing is earned for a round without any answer.
+ * @returns {{xp: number, levelUp: object|null, achievements: object[]}}
+ */
+export function gameRound({ game, correct = 0, total = 0 } = {}) {
+  if (!game || !(total > 0)) return { xp: 0, levelUp: null, achievements: [] };
+  return transact(s => {
+    const perAnswer = String(game).startsWith('sign') ? 0 : XP.game.correct * Math.max(0, Math.min(correct, total));
+    s.counters.games = (s.counters.games || 0) + 1;
+    grant(s, Math.min(XP.game.max, XP.game.round + perAnswer));
   });
 }
 

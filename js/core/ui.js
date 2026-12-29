@@ -26,7 +26,8 @@ function applyProps(el, props) {
   for (const [k, v] of Object.entries(props)) {
     if (v == null || v === false) continue;
     if (k === 'class' || k === 'className') {
-      const list = (Array.isArray(v) ? v : String(v).split(/\s+/)).filter(Boolean);
+      // strings may hold several names, also inside an array ('a b', ['x', 'a b', false])
+      const list = [v].flat(Infinity).filter(Boolean).flatMap(c => String(c).split(/\s+/)).filter(Boolean);
       if (list.length) el.classList.add(...list);
     } else if (k === 'style') {
       if (typeof v === 'string') el.style.cssText = v;

@@ -1,0 +1,474 @@
+[
+  {
+    "id": "vehicle-f001",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "front": "When may you use main beam instead of dipped beam?",
+    "back": "At night, unless road users come towards you or you follow closely. Never by day.",
+    "tags": [
+      "lights"
+    ]
+  },
+  {
+    "id": "vehicle-f002",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "front": "Is main beam forbidden just because you are in a built-up area?",
+    "back": "No. The Dutch rule looks at daytime, oncoming road users and following closely.",
+    "tags": [
+      "lights"
+    ]
+  },
+  {
+    "id": "vehicle-f003",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "front": "Rear fog lamp: which weather and visibility?",
+    "back": "Only fog or snowfall with visibility under 50 m. Never for rain.",
+    "tags": [
+      "lights"
+    ]
+  },
+  {
+    "id": "vehicle-f004",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "front": "Front fog lamps: which weather?",
+    "back": "Fog, snow or rain that seriously limits visibility.",
+    "tags": [
+      "lights"
+    ]
+  },
+  {
+    "id": "vehicle-f005",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "front": "What may a horn or headlamp flash be used for?",
+    "back": "Only to warn of danger.",
+    "tags": [
+      "lights"
+    ]
+  },
+  {
+    "id": "vehicle-f006",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "front": "What can be wrong with driving on daytime running lights in mist?",
+    "back": "The rear lights may be off. Use dipped beam when visibility is poor.",
+    "tags": [
+      "lights"
+    ]
+  },
+  {
+    "id": "vehicle-f007",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "front": "Must dipped beam be on if your front fog lamps are lit?",
+    "back": "No.",
+    "tags": [
+      "lights"
+    ]
+  },
+  {
+    "id": "vehicle-f008",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "front": "Distance of a warning triangle from your car?",
+    "back": "About 30 metres, facing the traffic in danger.",
+    "tags": [
+      "standing"
+    ]
+  },
+  {
+    "id": "vehicle-f009",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "front": "What replaces the warning triangle?",
+    "back": "Flashing hazard lights.",
+    "tags": [
+      "standing"
+    ]
+  },
+  {
+    "id": "vehicle-f010",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "front": "Which lights does a car show on a hard shoulder outside a built-up area at night?",
+    "back": "Parking lights and rear lights.",
+    "tags": [
+      "standing"
+    ]
+  },
+  {
+    "id": "vehicle-f011",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "front": "Maximum gap between a towing car and the towed car?",
+    "back": "5 metres.",
+    "tags": [
+      "standing"
+    ]
+  },
+  {
+    "id": "vehicle-f012",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "front": "Must you carry a triangle or safety vest in the Netherlands?",
+    "back": "No, neither is compulsory. The duty to warn others still applies.",
+    "tags": [
+      "standing"
+    ]
+  },
+  {
+    "id": "vehicle-f013",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "front": "May people ride in a caravan while driving?",
+    "back": "No.",
+    "tags": [
+      "standing"
+    ]
+  },
+  {
+    "id": "vehicle-f014",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "front": "Legal minimum tread depth for car tyres?",
+    "back": "1.6 mm. 4 mm is only advice for winter tyres.",
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "vehicle-f015",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "front": "Are winter tyres compulsory in the Netherlands?",
+    "back": "No. Studded tyres are banned.",
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "vehicle-f016",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "front": "Red warning lamp: what do you do?",
+    "back": "Stop safely as soon as possible.",
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "vehicle-f017",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "front": "Amber warning lamp: what does it mean?",
+    "back": "Check soon and adjust your driving.",
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "vehicle-f018",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "front": "First APK for a petrol or electric passenger car?",
+    "back": "After 4 years, then at 6 and 8 years, then yearly.",
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "vehicle-f019",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "front": "First APK for a diesel passenger car?",
+    "back": "After 3 years, then yearly.",
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "vehicle-f020",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "front": "Minimum light transmission of windscreen and front side windows?",
+    "back": "55%.",
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "vehicle-f021",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "front": "When do you measure tyre pressure?",
+    "back": "With cold tyres, about once a month.",
+    "tags": [
+      "maintenance"
+    ]
+  },
+  {
+    "id": "vehicle-f022",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "front": "Which children need a child seat or booster?",
+    "back": "Under 18 and shorter than 1.35 m.",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "id": "vehicle-f023",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "front": "Rear-facing seat next to the driver: when allowed?",
+    "back": "Only when that airbag is off, or switches off effectively by itself.",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "id": "vehicle-f024",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "front": "Who is fined for an unbelted child under 12?",
+    "back": "The driver.",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "id": "vehicle-f025",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "front": "Third child of 5, no room for a third seat: where?",
+    "back": "In the back with the seat belt.",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "id": "vehicle-f026",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "front": "How high should a head restraint be?",
+    "back": "About level with the top of your head, and close behind it.",
+    "tags": [
+      "safety"
+    ]
+  },
+  {
+    "id": "vehicle-f027",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "front": "How far may ordinary goods protrude behind a car?",
+    "back": "1 metre.",
+    "tags": [
+      "load"
+    ]
+  },
+  {
+    "id": "vehicle-f028",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "front": "May ordinary goods, such as boxes, stick out in front of a car?",
+    "back": "No. Only certain long one-piece loads have separate rules.",
+    "tags": [
+      "load"
+    ]
+  },
+  {
+    "id": "vehicle-f029",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "front": "Maximum height of a car including load?",
+    "back": "4 metres.",
+    "tags": [
+      "load"
+    ]
+  },
+  {
+    "id": "vehicle-f030",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "front": "General maximum vehicle width on paved roads?",
+    "back": "2.55 metres.",
+    "tags": [
+      "load"
+    ]
+  },
+  {
+    "id": "vehicle-f031",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "front": "C20 or C21: which is axle load?",
+    "back": "C20 is axle load. C21 is total weight.",
+    "tags": [
+      "load"
+    ],
+    "sign": "C20"
+  },
+  {
+    "id": "vehicle-f032",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "front": "Your bike carrier hides the number plate. What now?",
+    "back": "Fit a white plate with your registration number.",
+    "tags": [
+      "load"
+    ]
+  },
+  {
+    "id": "vehicle-f033",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "front": "Licence B: trailer without a combination check?",
+    "back": "Permitted maximum mass up to 750 kg.",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-f034",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "front": "Licence B: limit for car plus trailer over 750 kg?",
+    "back": "3,500 kg combined permitted mass.",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-f035",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "front": "Combined limit with code 96?",
+    "back": "4,250 kg.",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-f036",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "front": "Top speed for a car with a trailer on the motorway?",
+    "back": "90 km/h (trailer up to 3,500 kg).",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-f037",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "front": "From which mass does a trailer need its own registration?",
+    "back": "Above 750 kg.",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-f038",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "front": "Combination longer than 7 m on a three-lane motorway: which lanes?",
+    "back": "The two right-hand lanes.",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-f039",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "front": "A caravan sways. First reaction?",
+    "back": "Come off the accelerator and hold the wheel steady. Never accelerate.",
+    "tags": [
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-f040",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "front": "Who is responsible when driver assistance is on?",
+    "back": "The driver, always.",
+    "tags": [
+      "adas"
+    ]
+  },
+  {
+    "id": "vehicle-f041",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "front": "What does ABS let you do in an emergency stop?",
+    "back": "Keep steering, because the wheels do not lock.",
+    "tags": [
+      "adas"
+    ]
+  },
+  {
+    "id": "vehicle-f042",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "front": "What is eCall?",
+    "back": "An automatic 112 call after a serious crash; there is also a manual button.",
+    "tags": [
+      "adas"
+    ]
+  },
+  {
+    "id": "vehicle-f043",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "front": "Speed assistant or road sign: which counts?",
+    "back": "The road sign.",
+    "tags": [
+      "adas"
+    ]
+  },
+  {
+    "id": "vehicle-f044",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "front": "Economical shift point, petrol and diesel?",
+    "back": "About 2,500 rpm petrol, 2,000 rpm diesel.",
+    "tags": [
+      "eco"
+    ]
+  },
+  {
+    "id": "vehicle-f045",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "front": "Which vehicles do zero-emission zones target?",
+    "back": "Vans and lorries, not ordinary passenger cars.",
+    "tags": [
+      "eco"
+    ]
+  },
+  {
+    "id": "vehicle-f046",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "front": "On the new clean-air zone sign, what do the listed classes mean?",
+    "back": "Those emission classes may not enter.",
+    "tags": [
+      "eco",
+      "zones"
+    ]
+  },
+  {
+    "id": "vehicle-f047",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "front": "Orange cables on a crashed electric car?",
+    "back": "High voltage. Do not touch them.",
+    "tags": [
+      "eco"
+    ]
+  }
+]

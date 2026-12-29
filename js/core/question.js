@@ -462,8 +462,8 @@ export function mountQuestion(root, question, opts = {}) {
   function buildActors() {
     const set = type === 'order' ? orderSet(q) : (scene && scene.actors ? scene.actors.map(a => a.id) : []);
     const actors = set.map(id => (scene && scene.actors ? scene.actors.find(a => a.id === id) : null) || { id, kind: '' });
-    const chips = actors.map(actor => h('button.actor', { type: 'button', dataset: { actor: actor.id }, 'aria-pressed': 'false', onClick: () => tapActor(actor.id) },
-      h('span.actor__id', actor.id), h('span.actor__label', actorLabel(actor)), h('span.actor__pos', { 'aria-hidden': 'true' })));
+    const chips = actors.map(actor => h('button.achip', { type: 'button', dataset: { actor: actor.id }, 'aria-pressed': 'false', onClick: () => tapActor(actor.id) },
+      h('span.achip__id', actor.id), h('span.achip__label', actorLabel(actor)), h('span.achip__pos', { 'aria-hidden': 'true' })));
     const undo = type === 'order' ? button('Undo', { icon: 'undo', variant: 'ghost', onClick: () => { if (locked || !response.length) return; response = response.slice(0, -1); haptic('tap'); changed(); }, class: 'q__undo' }) : null;
     body.append(h('div.actors', { role: 'group', 'aria-label': type === 'order' ? 'Road users, tap in order' : 'Road users' }, chips));
     if (type === 'order') actions.append(h('div.q__actionrow', undo, learn && confirmButton()));
@@ -476,7 +476,7 @@ export function mountQuestion(root, question, opts = {}) {
           const pos = ids.indexOf(id);
           chip.classList.toggle('is-selected', pos >= 0);
           chip.setAttribute('aria-pressed', String(pos >= 0));
-          chip.querySelector('.actor__pos').textContent = type === 'order' && pos >= 0 ? String(pos + 1) : '';
+          chip.querySelector('.achip__pos').textContent = type === 'order' && pos >= 0 ? String(pos + 1) : '';
           chip.disabled = locked;
         });
         if (sceneCtrl && !shown) {

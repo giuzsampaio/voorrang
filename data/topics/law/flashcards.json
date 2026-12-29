@@ -1,0 +1,481 @@
+[
+  {
+    "id": "law-f001",
+    "topic": "law",
+    "lesson": "law-l01",
+    "front": "What does article 5 of the Road Traffic Act forbid?",
+    "back": "Any behaviour that causes, or could cause, danger or hindrance on the road. Also when you have priority.",
+    "tags": [
+      "art-5"
+    ]
+  },
+  {
+    "id": "law-f002",
+    "topic": "law",
+    "lesson": "law-l01",
+    "front": "Who must obey article 5?",
+    "back": "Every road user, pedestrians included.",
+    "tags": [
+      "art-5"
+    ]
+  },
+  {
+    "id": "law-f003",
+    "topic": "law",
+    "lesson": "law-l01",
+    "front": "What is article 6 of the Road Traffic Act about?",
+    "back": "Causing, by your own fault, an accident with death or serious injury. It is a crime.",
+    "tags": [
+      "art-6"
+    ]
+  },
+  {
+    "id": "law-f004",
+    "topic": "law",
+    "lesson": "law-l01",
+    "front": "Order of authority in traffic?",
+    "back": "Instructions of authorised persons, then traffic lights, then signs and markings, then general rules.",
+    "tags": [
+      "hierarchy"
+    ]
+  },
+  {
+    "id": "law-f005",
+    "topic": "law",
+    "lesson": "law-l01",
+    "front": "Red lit STOP POLITIE on an unmarked car: what now?",
+    "back": "Stop, at the first safe place. Markings on the car are not required.",
+    "tags": [
+      "police"
+    ]
+  },
+  {
+    "id": "law-f006",
+    "topic": "law",
+    "lesson": "law-l01",
+    "front": "When is an ambulance a priority vehicle?",
+    "back": "When it uses blue flashing lights and a siren together.",
+    "tags": [
+      "emergency-vehicle"
+    ]
+  },
+  {
+    "id": "law-f007",
+    "topic": "law",
+    "lesson": "law-l01",
+    "front": "Ambulance behind you at a red light: may you drive through?",
+    "back": "No. Make room where you can without passing the red light.",
+    "tags": [
+      "emergency-vehicle"
+    ]
+  },
+  {
+    "id": "law-f008",
+    "topic": "law",
+    "lesson": "law-l02",
+    "front": "Alcohol limit for an experienced driver?",
+    "back": "0.5‰ in blood, or 220 micrograms per litre of breath.",
+    "tags": [
+      "alcohol",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f009",
+    "topic": "law",
+    "lesson": "law-l02",
+    "front": "Alcohol limit for a novice driver?",
+    "back": "0.2‰ in blood, or 88 micrograms per litre of breath.",
+    "tags": [
+      "alcohol",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f010",
+    "topic": "law",
+    "lesson": "law-l02",
+    "front": "Licence taken on the spot for alcohol: above which level?",
+    "back": "Above 1.3‰; for novices above 0.8‰.",
+    "tags": [
+      "alcohol",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f011",
+    "topic": "law",
+    "lesson": "law-l02",
+    "front": "May you refuse a breath test if you drank nothing?",
+    "back": "No. Refusing is an offence and the licence can be taken.",
+    "tags": [
+      "alcohol",
+      "police"
+    ]
+  },
+  {
+    "id": "law-f012",
+    "topic": "law",
+    "lesson": "law-l02",
+    "front": "What makes alcohol leave your body faster?",
+    "back": "Nothing. Only time; about one glass in 1 to 1.5 hours.",
+    "tags": [
+      "alcohol"
+    ]
+  },
+  {
+    "id": "law-f013",
+    "topic": "law",
+    "lesson": "law-l02",
+    "front": "Does the alcohol limit apply on a bicycle?",
+    "back": "Yes, 0.5‰. The police cannot take your driving licence for it.",
+    "tags": [
+      "alcohol",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "law-f014",
+    "topic": "law",
+    "lesson": "law-l03",
+    "front": "Alcohol plus drugs: what is the limit?",
+    "back": "Zero for both.",
+    "tags": [
+      "drugs",
+      "combination"
+    ]
+  },
+  {
+    "id": "law-f015",
+    "topic": "law",
+    "lesson": "law-l03",
+    "front": "What does a yellow sticker on medicine mean?",
+    "back": "It can affect your driving. Check the leaflet or ask the pharmacist whether and when you may drive.",
+    "tags": [
+      "medicines"
+    ]
+  },
+  {
+    "id": "law-f016",
+    "topic": "law",
+    "lesson": "law-l03",
+    "front": "Does a doctor's prescription allow you to drive while drowsy?",
+    "back": "No. Driving while your ability is reduced is forbidden, medicine included.",
+    "tags": [
+      "medicines"
+    ]
+  },
+  {
+    "id": "law-f017",
+    "topic": "law",
+    "lesson": "law-l03",
+    "front": "What really cures tiredness at the wheel?",
+    "back": "Stopping and resting or sleeping. Fresh air and music only help briefly.",
+    "tags": [
+      "fatigue"
+    ]
+  },
+  {
+    "id": "law-f018",
+    "topic": "law",
+    "lesson": "law-l03",
+    "front": "From what age is a medical examination needed to renew a car licence?",
+    "back": "75.",
+    "tags": [
+      "licence",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f019",
+    "topic": "law",
+    "lesson": "law-l03",
+    "front": "Your eyesight worsens but your licence is valid. What now?",
+    "back": "Ask your doctor and, if needed, let the CBR judge your fitness with a health declaration.",
+    "tags": [
+      "fitness"
+    ]
+  },
+  {
+    "id": "law-f020",
+    "topic": "law",
+    "lesson": "law-l04",
+    "front": "May you hold your phone while stopped completely at a red light?",
+    "back": "Yes. The ban applies while driving. Once you roll, it is forbidden.",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "law-f021",
+    "topic": "law",
+    "lesson": "law-l04",
+    "front": "Which road users fall under the handheld ban?",
+    "back": "Drivers of motor vehicles, mopeds, bicycles and motorised invalid carriages. Not pedestrians.",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "law-f022",
+    "topic": "law",
+    "lesson": "law-l04",
+    "front": "May you operate a phone in a holder while driving?",
+    "back": "Yes, if you drive safely. The ban is on holding.",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "law-f023",
+    "topic": "law",
+    "lesson": "law-l04",
+    "front": "Phone between ear and shoulder: allowed?",
+    "back": "No. That counts as holding it.",
+    "tags": [
+      "phone"
+    ]
+  },
+  {
+    "id": "law-f024",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "Maximum mass and passengers with licence B?",
+    "back": "3,500 kg and 8 passengers plus the driver.",
+    "tags": [
+      "licence",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f025",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "Which other category comes with licence B?",
+    "back": "AM: mopeds and the brommobiel. No motorcycle.",
+    "tags": [
+      "licence"
+    ]
+  },
+  {
+    "id": "law-f026",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "How long is a normal car licence valid under 65?",
+    "back": "10 years.",
+    "tags": [
+      "licence",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f027",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "How long are you a novice driver?",
+    "back": "5 years. 7 years if the first licence came at 16, or was AM or tractor at 17; a car licence at 17 gives 5 years from that licence.",
+    "tags": [
+      "novice",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f028",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "Novice points for speeding: above which excess?",
+    "back": "More than 40 km/h on motorways, more than 30 km/h on other roads.",
+    "tags": [
+      "novice",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f029",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "Above which speed does tailgating give a novice point?",
+    "back": "More than 80 km/h.",
+    "tags": [
+      "novice",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f030",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "What happens at two novice points?",
+    "back": "The CBR investigates your driving ability; you may lose the licence and have to take the exam again.",
+    "tags": [
+      "novice"
+    ]
+  },
+  {
+    "id": "law-f031",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "Speeding by how much can cost a car driver the licence on the spot?",
+    "back": "50 km/h or more.",
+    "tags": [
+      "confiscation",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f032",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "2toDrive coach: minimum age and licence time?",
+    "back": "27 years old, with a car licence for at least 5 years, registered with the RDW.",
+    "tags": [
+      "2todrive",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f033",
+    "topic": "law",
+    "lesson": "law-l05",
+    "front": "2toDrive ages for theory, lessons, test?",
+    "back": "16, 16.5 and 17. With a coach until 18.",
+    "tags": [
+      "2todrive",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f034",
+    "topic": "law",
+    "lesson": "law-l06",
+    "front": "What two papers may police ask a car driver for?",
+    "back": "An original driving licence and the registration card.",
+    "tags": [
+      "documents"
+    ]
+  },
+  {
+    "id": "law-f035",
+    "topic": "law",
+    "lesson": "law-l06",
+    "front": "From what age must you be able to show identity?",
+    "back": "14.",
+    "tags": [
+      "documents",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f036",
+    "topic": "law",
+    "lesson": "law-l06",
+    "front": "Your unused car is registered. Insurance needed?",
+    "back": "Yes, third-party (WA) insurance, unless the registration is suspended.",
+    "tags": [
+      "insurance"
+    ]
+  },
+  {
+    "id": "law-f037",
+    "topic": "law",
+    "lesson": "law-l06",
+    "front": "May a suspended (geschorst) car stand on the public road?",
+    "back": "No.",
+    "tags": [
+      "registration"
+    ]
+  },
+  {
+    "id": "law-f038",
+    "topic": "law",
+    "lesson": "law-l06",
+    "front": "You hit a parked car and nobody is there. What now?",
+    "back": "Leave your details or report to the police. Driving off is an offence.",
+    "tags": [
+      "accident"
+    ]
+  },
+  {
+    "id": "law-f039",
+    "topic": "law",
+    "lesson": "law-l06",
+    "front": "Does signing the European accident form admit guilt?",
+    "back": "No. It records the facts you agree on.",
+    "tags": [
+      "accident"
+    ]
+  },
+  {
+    "id": "law-f040",
+    "topic": "law",
+    "lesson": "law-l06",
+    "front": "Where do you place a warning triangle?",
+    "back": "About 30 metres from the vehicle. Not needed while the hazard lights flash.",
+    "tags": [
+      "triangle",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f041",
+    "topic": "law",
+    "lesson": "law-l07",
+    "front": "First thing at an accident scene?",
+    "back": "Your own safety and securing the scene.",
+    "tags": [
+      "first-aid"
+    ]
+  },
+  {
+    "id": "law-f042",
+    "topic": "law",
+    "lesson": "law-l07",
+    "front": "Motorcyclist breathing normally: helmet off?",
+    "back": "No. Leave it on unless breathing or resuscitation requires removal.",
+    "tags": [
+      "first-aid",
+      "helmet"
+    ]
+  },
+  {
+    "id": "law-f043",
+    "topic": "law",
+    "lesson": "law-l07",
+    "front": "How long and with what do you cool a burn?",
+    "back": "10 to 20 minutes with lukewarm running water.",
+    "tags": [
+      "first-aid",
+      "number"
+    ]
+  },
+  {
+    "id": "law-f044",
+    "topic": "law",
+    "lesson": "law-l07",
+    "front": "How do you stop severe bleeding?",
+    "back": "Firm, continuous pressure on the wound, and call 112.",
+    "tags": [
+      "first-aid"
+    ]
+  },
+  {
+    "id": "law-f045",
+    "topic": "law",
+    "lesson": "law-l07",
+    "front": "Liability: child cyclist under 14 hit by a car?",
+    "back": "The motorist pays in principle 100%, unless intent or near-intent.",
+    "tags": [
+      "liability"
+    ]
+  },
+  {
+    "id": "law-f046",
+    "topic": "law",
+    "lesson": "law-l07",
+    "front": "Liability: adult cyclist who made a mistake?",
+    "back": "Usually at least 50% for the motorist, unless force majeure.",
+    "tags": [
+      "liability"
+    ]
+  }
+]

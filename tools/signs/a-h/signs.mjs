@@ -56,7 +56,7 @@ const bigP = (cx, baseline, h, fill = white) => text('P', fill, { h, x: cx, y: b
 // A — speed
 // ---------------------------------------------------------------------------------------------
 def('A1', () => speedSign(50));
-for (const n of [30, 50, 60, 70, 80, 100, 120, 130]) def(`A1-${n}`, () => speedSign(n));
+for (const n of [30, 60, 70, 80, 100, 120, 130]) def(`A1-${n}`, () => speedSign(n));
 
 const ZONE = { x: 28, y: 4, w: 144, h: 192 };
 const zoneWord = (fill, y = 181) => text('ZONE', fill, { h: 25, x: 100, y, font: 'semi', track: 0.1 });
@@ -157,6 +157,12 @@ def('C22', () => ringPlate() +
 const milieu = (fill) => text('Milieu', fill, { h: 23.5, x: 100, y: 93, font: 'heavy', track: 0.09 }) + text('zone', fill, { h: 23.5, x: 100, y: 128, font: 'heavy', track: 0.09 });
 def('C22a', () => ringPlate() + milieu(black));
 def('C22b', () => endPlate() + milieu(COL.grey) + endBars());
+
+// C22e: emission zone (the 2026 sign): car seen from the front with exhaust clouds in a red ring, on a zone board
+const puff = (x, y, r) => circle(x, y, r, black);
+const exhaust = (x, y, m) => puff(x, y, 3.4) + puff(x + m * 5.6, y - 2.2, 4.6) + puff(x + m * 12, y + 0.6, 5.4) + puff(x + m * 6, y + 3, 3.8);
+def('C22e', () => whiteBoard(ZONE.x, ZONE.y, ZONE.w, ZONE.h) + text('ZONE', black, { h: 25, x: 100, y: 44, font: 'semi', track: 0.1 }) +
+  ringPlate(100, 122, 0.66) + put(pic.carFront(black), 100, 114, 50) + exhaust(84, 143, -1) + exhaust(116, 143, 1));
 
 const LANES = { x: 4, y: 23, w: 192, h: 154 };
 const lanePlate = () => bluePlate(LANES.x, LANES.y, LANES.w, LANES.h, { rx: 12, edge: 4, lw: 2.6 });

@@ -53,7 +53,7 @@
       "You may only use it outside built-up areas"
     ],
     "answer": 0,
-    "explanation": "The rear fog lamp may be used only when fog or snowfall cuts visibility to less than 50 metres. That is a permission, not a duty: the duty is dipped headlights or front fog lamps when visibility is seriously reduced. In fog like this it is wise to use it, and the rule is the same inside and outside built-up areas.",
+    "explanation": "The rear fog lamp may be used only when fog or snowfall cuts visibility to less than 50 metres. That is a permission, not a duty. The duty in poor visibility is dipped headlights, although front fog lamps may take their place. In fog like this it is wise to use it, and the rule is the same inside and outside built-up areas.",
     "rule": "RVV 1990 art. 32, 34",
     "trap": "may-vs-must",
     "trapNote": "The rule says 'may only', so the sensible-sounding 'obliged' is wrong.",
@@ -305,7 +305,7 @@
     "prompt": "Must you give her priority?",
     "context": "At a junction without signs or markings, a woman on foot leads her horse by the reins. She comes from your right and wants to cross. You go straight on.",
     "answer": true,
-    "explanation": "Drivers are all road users except pedestrians, and the law counts a person leading an animal as a road user of its own kind, not as a pedestrian. So she is a driver and priority to the right applies. It feels like a pedestrian because she walks, but only people who push a bicycle or moped, or move on skates, follow the pedestrian rules.",
+    "explanation": "Drivers are all road users except pedestrians, and a person leading a riding animal or draught animal is not counted as a pedestrian. So she is a driver and priority to the right applies. It feels like a pedestrian because she walks, but it is people who push a bicycle or moped, or move on skates, who follow the pedestrian rules.",
     "rule": "RVV 1990 art. 1, 15",
     "trap": "driver-vs-road-user",
     "trapNote": "She walks, but someone leading an animal is a driver, not a pedestrian.",
@@ -1326,12 +1326,12 @@
       ]
     },
     "options": [
-      "Cyclists, but not moped riders",
-      "Cyclists and moped riders",
+      "Cyclists, but not riders of a moped with a yellow plate",
+      "Cyclists and riders of all mopeds",
       "Nobody on two wheels"
     ],
     "answer": 0,
-    "explanation": "The plate says \"except\" and shows only a bicycle. So the exception is for cyclists and the sign still applies to moped riders. A plate with a bicycle and a moped would let both in.",
+    "explanation": "The plate says \"except\" and shows only a bicycle. So the sign still applies to riders of a moped with a yellow plate. A plate with a bicycle and a moped would let those riders in too.",
     "rule": "RVV 1990 art. 67, sign C2",
     "trap": "picture-detail",
     "trapNote": "One small symbol is missing: the plate shows a bicycle and no moped.",
@@ -1556,7 +1556,7 @@
     "lesson": "strategy-l04",
     "type": "yesno",
     "prompt": "Must you follow the traffic controller's instruction?",
-    "context": "Your traffic light is red. At road works a traffic controller in a high-visibility jacket, not a police officer, waves you through the junction.",
+    "context": "Your traffic light is red. At road works an official traffic controller (verkeersregelaar) in recognisable clothing, not a police officer, waves you through the junction.",
     "answer": true,
     "explanation": "Road users must follow instructions from authorised traffic controllers who are recognisable as such, not only from the police. Instructions go above traffic lights, signs and rules. So you drive on, carefully, past the red light.",
     "rule": "RVV 1990 art. 82, 84",

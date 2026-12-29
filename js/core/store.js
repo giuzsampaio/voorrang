@@ -33,7 +33,7 @@ export function defaults() {
     traps: {},    // per trap id: { n, right, recent[] }
     days: {},     // per 'YYYY-MM-DD': { xp, n, right, ms, cards, goal }
     streak: { current: 0, best: 0, last: null, freezes: [] },
-    counters: { answers: 0, right: 0, run: 0, runBest: 0, fixed: 0, cards: 0, goalDays: 0, night: 0, early: 0 },
+    counters: { answers: 0, right: 0, run: 0, runBest: 0, fixed: 0, cards: 0, games: 0, goalDays: 0, night: 0, early: 0 },
     ach: {},      // achievement id -> unlock timestamp
     view: {},     // free space for views: view.<name> = anything JSON
   };

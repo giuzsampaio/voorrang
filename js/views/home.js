@@ -157,8 +157,12 @@ export default {
     if (!store.get('profile.onboarded')) {
       ctx.setFocus(true);
       ctx.setTitle(h('span.brand', logo(30), h('span.brand__word', 'Voorrang')));
-      onboarding(root, ctx, () => { showHome(); window.scrollTo(0, 0); });
-      await progress.ready();
+      onboarding(root, ctx, async () => {
+        showHome();
+        window.scrollTo(0, 0);
+        await progress.ready();
+        if (ctx.isActive()) dashboard(root);
+      });
       return;
     }
     showHome();

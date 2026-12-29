@@ -76,7 +76,7 @@
       "blocks": [
         {
           "type": "text",
-          "md": "In a photo or animation you are the **driver of the vehicle from which the picture is taken**, unless the question names another. Left and right are your left and right."
+          "md": "In a photo or animation you are usually the **driver of the vehicle from which the picture is taken**, unless the question names another. Left and right are then your left and right."
         },
         {
           "type": "rule",
@@ -95,7 +95,7 @@
         {
           "type": "trap",
           "title": "The small plate",
-          "md": "A sign can seem clear until you read the plate under it. A bicycle below \"except\" lets cyclists through, but not moped riders. Days and hours switch a parking ban on and off.",
+          "md": "A sign can seem clear until you read the plate under it. A bicycle below \"except\" lets cyclists through, but not riders of a moped with a yellow plate. Days and hours switch a parking ban on and off.",
           "trap": "exception-word"
         },
         {
@@ -291,7 +291,7 @@
         },
         {
           "type": "text",
-          "md": "Step 9 is not only a last step. Lights and lower steps do not cancel it: when you turn on a green light, you still let cyclists and pedestrians on your road go first. And for a left turn, an oncoming driver turning right goes before you. Priority signs can overrule a turning rule: an oncoming driver with shark's teeth waits for you on the priority road. The turning rules do not apply to tram drivers. Pedestrians at a zebra crossing also need their own check."
+          "md": "Step 9 is not only a last step. Lights and lower steps do not cancel it: when you turn on a green light, you still let cyclists and pedestrians on your road go first. And for a left turn, an oncoming driver turning right goes before you. Priority signs never cancel step 5: a driver who makes a U-turn or leaves an exit still waits, also next to a priority road. Priority signs can overrule a turning rule: an oncoming driver with shark's teeth waits for you on the priority road. The turning rules do not apply to tram drivers. Pedestrians at a zebra crossing also need their own check."
         },
         {
           "type": "scene",
@@ -457,7 +457,7 @@
               "100"
             ],
             [
-              "Motorway, 06:00 to 19:00, as signed on nearly all",
+              "Motorway, 06:00 to 19:00, as signed on almost all",
               "100"
             ],
             [
@@ -477,8 +477,8 @@
               "15"
             ],
             [
-              "Tractor (basic limit)",
-              "25"
+              "Tractor: outside built-up areas / most streets in town",
+              "40 / 25"
             ],
             [
               "Moped on the carriageway",
@@ -506,7 +506,7 @@
               "within 5 m"
             ],
             [
-              "No stopping at a bus stop sign without markings",
+              "No stopping at a bus stop without markings (passengers may get in or out)",
               "within 12 m"
             ],
             [
@@ -514,7 +514,7 @@
               "about 30 m"
             ],
             [
-              "Rear fog lamp allowed",
+              "Rear fog lamp allowed in fog or snowfall",
               "visibility under 50 m"
             ],
             [
@@ -526,11 +526,11 @@
               "longer than 7 m"
             ],
             [
-              "Motorway: vehicle must be able to go faster than",
+              "Motorway: vehicle can and may drive at least",
               "60 km/h"
             ],
             [
-              "Expressway: vehicle must be able to go faster than",
+              "Expressway: vehicle can and may drive at least",
               "50 km/h"
             ],
             [
@@ -538,7 +538,7 @@
               "0.5 promille"
             ],
             [
-              "Alcohol, novice (first 5 years)",
+              "Alcohol, novice (first 5 years; 7 if first licence was a moped under 18)",
               "0.2 promille"
             ],
             [

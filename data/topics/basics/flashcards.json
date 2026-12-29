@@ -206,7 +206,7 @@
     "topic": "basics",
     "lesson": "basics-l03",
     "front": "May a car drive on a cycle lane with a broken line?",
-    "back": "Yes if needed, without hindering cyclists. Never stop or wait there.",
+    "back": "Yes if needed, without hindering cyclists. Never stop on it or beside it.",
     "tags": [
       "cycle-lane"
     ]
@@ -325,7 +325,7 @@
     "id": "basics-f033",
     "topic": "basics",
     "lesson": "basics-l05",
-    "front": "Position before turning left on a one-way road?",
+    "front": "Position before turning left on a one-way road or one-direction carriageway?",
     "back": "As far left as possible.",
     "tags": [
       "turning"
@@ -436,8 +436,8 @@
     "id": "basics-f044",
     "topic": "basics",
     "lesson": "basics-l07",
-    "front": "Minimum design speed to use a motorway: more than ... km/h?",
-    "back": "More than 60 km/h. For an expressway it is more than 50 km/h.",
+    "front": "To use a motorway, a motor vehicle must be able and allowed to drive at least how fast?",
+    "back": "At least 60 km/h. For an expressway it is at least 50 km/h.",
     "tags": [
       "motorway"
     ]

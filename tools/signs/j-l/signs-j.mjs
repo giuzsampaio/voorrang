@@ -32,7 +32,7 @@ function looseChippings() {
   const stones = [[110, 117, 2], [117.6, 105.6, 1.7], [113, 131, 2.2], [123, 119, 1.8], [121, 130.4, 2.4], [131, 127, 1.8],
     [118, 141.6, 2], [128.6, 142, 2.3], [137.6, 143.4, 1.8], [106, 141, 1.7], [129, 152, 2], [112, 150.6, 1.6]]
     .map(([x, y, r]) => circle(x, y, r, { fill: BLACK })).join('');
-  return T({ under: at(P.carRear(), 72, 155, 1.42), over: rays + stones });
+  return T({ under: at(P.carRear(), 80, 155, 1.2), over: rays + stones });
 }
 
 function quay() {

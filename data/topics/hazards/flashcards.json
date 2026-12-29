@@ -33,7 +33,7 @@
     "id": "hazards-f004",
     "topic": "hazards",
     "lesson": "hazards-l01",
-    "front": "What is the minimum following time on a dry road?",
+    "front": "What following time is advised on a dry road?",
     "back": "2 seconds. Count from the moment the car ahead passes a fixed point. Take much more in rain, fog or ice.",
     "tags": [
       "following-distance"
@@ -127,7 +127,7 @@
     "topic": "hazards",
     "lesson": "hazards-l03",
     "front": "Which plate and top speed does a speed pedelec have?",
-    "back": "Yellow plate, 45 km/h. It is a moped: helmet, and not on the ordinary cycle path.",
+    "back": "Yellow plate, 45 km/h. It is a moped: helmet, and not on the ordinary cycle path unless a sub-plate allows it.",
     "tags": [
       "speed-pedelec"
     ]
@@ -190,7 +190,7 @@
     "topic": "hazards",
     "lesson": "hazards-l03",
     "front": "Which e-scooters may use the road?",
-    "back": "Motor-driven ones only if approved by the RDW and carrying a number plate. Expect illegal ones too.",
+    "back": "Self-driving ones only if RDW-approved, with number plate and insurance; rider 16 or older. Expect illegal ones too.",
     "tags": [
       "e-scooter"
     ]
@@ -439,7 +439,7 @@
     "topic": "hazards",
     "lesson": "hazards-l07",
     "front": "Smoke in a tunnel and traffic stopped. What do you do?",
-    "back": "Leave the car and walk to the nearest emergency exit, away from the smoke.",
+    "back": "Engine off, key left in the car, walk to the nearest emergency exit, away from the smoke.",
     "tags": [
       "tunnel"
     ]

@@ -32,7 +32,7 @@
     "examples": [
       "After a no-overtaking sign you catch up with a tractor at 25 km/h. May you overtake it?",
       "A delivery van is parked just before a zebra crossing. May you drive past it?",
-      "A tram drives in the middle of the road. On which side may you overtake it?"
+      "A tram drives in the middle of the road. May you overtake it on the right?"
     ]
   },
   {
@@ -54,7 +54,7 @@
     "how": "One small word turns the rule around: except, unless, only. On the road it is a sub-plate under a sign: *uitgezonderd* (except), *alleen* (only), days and hours. In the law it is a clause: a warning triangle is needed unless your hazard lights flash; you may not cross a continuous line unless there is a broken line on your side.",
     "beat": "Read the plate under the sign before the sign itself, and say the rule to yourself as 'X, except when Y'. If you cannot name the exception, look at the picture again.",
     "examples": [
-      "A no-entry sign has a plate 'uitgezonderd' with a bicycle. What can come towards you in that street?",
+      "A no-entry sign has a plate 'uitgezonderd' with a bicycle. Who may come towards you in that street?",
       "No parking, with a plate 'ma t/m vr 9-18 h'. It is Saturday morning. May you park?",
       "You break down at night and your hazard lights flash. Does the law still demand a warning triangle?"
     ]
@@ -183,7 +183,7 @@
     "id": "rule-hierarchy",
     "name": "Which rule wins",
     "nl": "aanwijzing > verkeerslicht > bord > regel",
-    "how": "Two things in the picture say something different. The order is fixed: instructions from police or traffic controllers go first, then traffic lights, then signs and markings, and last the general rules. Working traffic lights switch off priority signs; lights that flash amber or are off bring the signs back. Yellow temporary markings beat white ones, and the lowest speed shown wins.",
+    "how": "Two things in the picture say something different. The order is fixed: instructions from police or traffic controllers go first, then traffic lights, then signs and markings, and last the general rules. For priority, working traffic lights overrule priority signs; lights that flash amber or are off bring the signs back. Yellow temporary markings beat white ones, and the lowest speed shown wins.",
     "beat": "Climb down the ladder in one breath: officer, lights, signs, rules. Stop at the first step that is present in the picture and obey that one.",
     "examples": [
       "Your light is green, but a traffic controller signals you to stop. What do you do?",

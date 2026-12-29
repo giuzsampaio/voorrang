@@ -41,7 +41,7 @@
         },
         {
           "v": "A",
-          "text": "Good catch. No parking and no stopping signs are blue inside, but they have a red ring, so they are bans. Do not let the blue fool you. And a blue square with a number is only an advisory speed. A number in a red ring is a limit."
+          "text": "Good catch. No parking and no stopping signs are blue inside, but they have a red ring, so they are bans. Do not let the blue fool you. And a blue square with a number is only an advisory speed. A number in a red ring is a limit. So is a speed on an electronic sign above the road, with or without a red ring."
         },
         {
           "v": "B",
@@ -195,7 +195,19 @@
         },
         {
           "v": "A",
-          "text": "Officers beat everything. A raised arm means stop. Arms stretched out sideways stop traffic in front of and behind the officer. A flat hand moving up and down means slow down. A green light means nothing if an officer tells you to stop."
+          "text": "Officers beat everything. A raised arm means stop. Both arms stretched out sideways stop traffic in front of and behind the officer. A flat hand moving up and down means slow down. A green light means nothing if an officer tells you to stop."
+        },
+        {
+          "v": "B",
+          "text": "And with only one arm?"
+        },
+        {
+          "v": "A",
+          "text": "Think of the officer's own sides. Left arm out sideways stops the traffic in front. Right arm out sideways stops the traffic behind. An arm held forward stops the traffic coming from the officer's right."
+        },
+        {
+          "v": "A",
+          "text": "There is also a second raised arm signal, with the hand turned sideways. It stops the directions that were moving. The others go on with caution, so that the junction gets cleared."
         },
         {
           "v": "B",
@@ -214,7 +226,7 @@
         },
         {
           "v": "A",
-          "text": "On a motorway, only vehicles that can go faster than 60 kilometres per hour may enter. On a main highway, faster than 50. In a home zone with the house and child sign, you drive at most 15 kilometres per hour, and you park only in a marked space. A blue place name sign means 50 in town, without any number."
+          "text": "A motorway is only for motor vehicles that can and may drive at least 60 kilometres per hour. For a main highway it is at least 50. In a home zone with the house and child sign, you drive at most 15 kilometres per hour, and you park only in a marked space. A blue place name sign means 50 in town, without any number."
         },
         {
           "v": "B",
@@ -385,7 +397,7 @@
         },
         {
           "v": "A",
-          "text": "A legal limit has a red ring. Keep that in your head."
+          "text": "A limit sign at the roadside has a red ring. Keep that in your head."
         },
         {
           "v": "A",

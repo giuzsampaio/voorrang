@@ -47,6 +47,7 @@ export const ICONS = {
   volume: '<path d="M4 9.5v5h3.5l4.5 4v-13l-4.5 4H4z"/><path d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>',
 
   // content types
+  learn: '<path d="M12 6.5C10.3 5 7.8 4.5 3.5 4.8v13.4c4.3-.3 6.8.2 8.5 1.7 1.7-1.5 4.2-2 8.5-1.7V4.8c-4.3-.3-6.8.2-8.5 1.7z"/><path d="M12 6.5v13.4"/>',
   cards: '<rect x="4" y="7.5" width="12.5" height="12.5" rx="2.5"/><path d="M8 4h9.5A2.5 2.5 0 0 1 20 6.5V16"/>',
   story: '<path d="M12 6.5C10.5 5 8 4.5 4 4.5v13c4 0 6.5.5 8 2 1.5-1.5 4-2 8-2v-13c-4 0-6.5.5-8 2z"/><path d="M12 6.5v13"/>',
   exam: '<rect x="5" y="4.5" width="14" height="16.5" rx="2.5"/><path d="M9 4.5v-1h6v1"/><path d="m9 13 2.2 2.2 4.3-4.4"/>',
@@ -89,6 +90,7 @@ export const ICONS = {
 
 /** SVG markup of an icon as a string (for templates you build by hand). */
 export function iconMarkup(name, { size = 24, stroke = 2 } = {}) {
+  if (!Object.hasOwn(ICONS, name)) console.warn(`[icons] unknown icon "${name}"`);
   const body = ICONS[name] || ICONS.info;
   return `<svg xmlns="${SVG_NS}" viewBox="0 0 24 24" width="${size}" height="${size}" fill="none" stroke="currentColor" stroke-width="${stroke}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${body}</svg>`;
 }

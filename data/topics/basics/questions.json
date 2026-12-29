@@ -605,7 +605,7 @@
     "rule": "RVV 1990 art. 5 and 63; Rijksoverheid (rules for light mopeds)",
     "trap": "exception-word",
     "trapNote": "The sub-plate changes the normal place of the light moped.",
-    "difficulty": 3,
+    "difficulty": 2,
     "tags": [
       "light-moped",
       "sub-plate",
@@ -705,7 +705,7 @@
     "prompt": "May you drive partly on this cycle lane to make room for an oncoming lorry, without hindering cyclists?",
     "context": "The cycle lane has a broken line. No cyclist is near.",
     "answer": true,
-    "explanation": "A cycle lane with a broken line may be used by other drivers when needed, as long as cyclists are not hindered or endangered. With a continuous line this would be forbidden. Stopping or waiting in any cycle lane is never allowed.",
+    "explanation": "A cycle lane with a broken line may be used by other drivers when needed, as long as cyclists are not hindered or endangered. With a continuous line this would be forbidden. Stopping in a cycle lane, or on the carriageway beside it, is never allowed.",
     "rule": "RVV 1990 art. 10, 23 and 76",
     "trap": "picture-detail",
     "trapNote": "Broken or continuous: the line decides.",
@@ -782,7 +782,7 @@
     "topic": "basics",
     "lesson": "basics-l03",
     "type": "yesno",
-    "prompt": "May you drive in the lane on the far right now?",
+    "prompt": "May you drive on the hard shoulder now?",
     "context": "You drive on a motorway and see this sign above the road or beside it.",
     "media": {
       "sign": "C23-01"
@@ -985,7 +985,7 @@
     "topic": "basics",
     "lesson": "basics-l04",
     "type": "single",
-    "prompt": "What should you do?",
+    "prompt": "What is the advised way to merge?",
     "context": "Your lane ends ahead and traffic in both lanes is slow.",
     "media": {
       "sign": "L5"
@@ -1098,7 +1098,7 @@
     "rule": "RVV 1990 art. 76",
     "trap": "picture-detail",
     "trapNote": "Look which line is on your side.",
-    "difficulty": 3,
+    "difficulty": 2,
     "tags": [
       "continuous-line",
       "markings"
@@ -1189,7 +1189,7 @@
       "At the right side, then cross in the junction"
     ],
     "answer": 0,
-    "explanation": "On a one-way road you keep as far left as possible before turning left, because there is no oncoming traffic. On a two-way road you move close to the middle instead.",
+    "explanation": "Before turning left on a one-way road you keep as far left as possible. This counts for every carriageway with traffic in one direction only, because nobody comes towards you there. With two-way traffic you move close to the middle instead.",
     "rule": "RVV 1990 art. 17",
     "trap": "scope",
     "trapNote": "The rule for left turns differs on one-way roads.",
@@ -1355,7 +1355,7 @@
     "topic": "basics",
     "lesson": "basics-l05",
     "type": "single",
-    "prompt": "A sign with an arrow to the right stands on a traffic island in front of you. What must you do?",
+    "prompt": "A sign with one slanting arrow, pointing down to the right, stands on a traffic island in front of you. What must you do?",
     "media": {
       "sign": "D2"
     },
@@ -1525,7 +1525,7 @@
     "rule": "RVV 1990 art. 64",
     "trap": "rule-hierarchy",
     "trapNote": "The teeth are real, but the light wins.",
-    "difficulty": 3,
+    "difficulty": 2,
     "tags": [
       "hierarchy",
       "traffic-lights",
@@ -1678,12 +1678,12 @@
     "topic": "basics",
     "lesson": "basics-l06",
     "type": "yesno",
-    "prompt": "May you go on a green light when a police car shows red 'STOP POLICE' in its sign?",
+    "prompt": "May you go on a green light when a police car shows 'STOP' in red letters in its sign?",
     "answer": false,
-    "explanation": "A police vehicle that shows the word stop in red letters orders you to stop. That is an instruction, and it beats the green light.",
+    "explanation": "A police vehicle that shows the word STOP or STOP POLITIE in red letters orders you to stop. That is an instruction, and it beats the green light.",
     "rule": "RVV 1990 art. 83 and 84",
     "trap": "rule-hierarchy",
-    "trapNote": "The police display is above the light.",
+    "trapNote": "The police sign beats the green light.",
     "difficulty": 1,
     "tags": [
       "police",
@@ -1705,7 +1705,7 @@
       "Both apply, so you wait anyway"
     ],
     "answer": 0,
-    "explanation": "A traffic sign beats the general rule. On a priority road, drivers from side roads, cyclists included, must give way.",
+    "explanation": "A traffic sign beats the general rule. At this junction, drivers from the side roads, cyclists included, must give way.",
     "rule": "RVV 1990 art. 63 and 15",
     "trap": "rule-hierarchy",
     "trapNote": "The sign changes the basic rule.",
@@ -1811,17 +1811,17 @@
     "topic": "basics",
     "lesson": "basics-l07",
     "type": "number",
-    "prompt": "A vehicle may use a motorway only if it can and may go faster than what speed?",
+    "prompt": "To use a motorway, your motor vehicle must be able and allowed to drive at least how fast?",
     "media": {
       "sign": "G1"
     },
     "answer": 60,
     "unit": "km/h",
-    "explanation": "Motorways are only for vehicles that can go faster than 60 km/h. So a moped, a microcar and most tractors stay off. Expressways use 50 km/h.",
+    "explanation": "Motorways are only for motor vehicles that can and may drive at least 60 km/h. So a moped, a microcar and most tractors stay off. On an expressway the number is 50.",
     "rule": "RVV 1990 art. 42; sign G1",
     "trap": "number-swap",
     "trapNote": "60 is the motorway, 50 is the expressway.",
-    "difficulty": 1,
+    "difficulty": 2,
     "tags": [
       "motorway",
       "access"
@@ -1832,13 +1832,13 @@
     "topic": "basics",
     "lesson": "basics-l07",
     "type": "number",
-    "prompt": "An expressway (autoweg) is open only to drivers of vehicles that can go faster than what speed?",
+    "prompt": "An expressway (autoweg) is only for motor vehicles that can and may drive at least how fast?",
     "media": {
       "sign": "G3"
     },
     "answer": 50,
     "unit": "km/h",
-    "explanation": "On an expressway your vehicle must be able to go faster than 50 km/h. Motorways require more than 60 km/h. Both exclude cyclists, mopeds and pedestrians.",
+    "explanation": "On an expressway your motor vehicle must be able and allowed to drive at least 50 km/h. On a motorway the number is 60. Cyclists, mopeds and pedestrians may use neither road.",
     "rule": "RVV 1990 art. 42; sign G3",
     "trap": "number-swap",
     "trapNote": "Swapping 50 and 60 is the trap.",
@@ -1868,7 +1868,7 @@
       2,
       3
     ],
-    "explanation": "This is a motorway sign. Only drivers of vehicles able to go faster than 60 km/h may use it. Mopeds and microcars reach at most 45 km/h, and pedestrians are not drivers. A motorcycle may use it.",
+    "explanation": "This is a motorway sign. Only motor vehicles that can and may drive at least 60 km/h may use it. Mopeds and microcars reach at most 45 km/h, and pedestrians are not drivers. A motorcycle may use it.",
     "rule": "RVV 1990 art. 42; sign G1",
     "trap": "negation",
     "trapNote": "The question asks who may NOT.",

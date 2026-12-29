@@ -55,7 +55,7 @@
     "topic": "signs",
     "lesson": "signs-l01",
     "front": "Blue square with a number: limit or advice?",
-    "back": "Advisory speed. A legal limit has a red ring.",
+    "back": "Advisory speed. A limit has a red ring, or is shown on an electronic sign above the road.",
     "sign": "A4",
     "tags": [
       "basics"
@@ -228,7 +228,7 @@
     "topic": "signs",
     "lesson": "signs-l04",
     "front": "Is waiting for a friend in the car parking?",
-    "back": "Yes. Only immediate boarding or alighting is not parking.",
+    "back": "Yes. Only letting passengers get in or out, or loading and unloading goods, straight away is not parking.",
     "tags": [
       "parking"
     ]
@@ -279,8 +279,8 @@
     "id": "signs-f027",
     "topic": "signs",
     "lesson": "signs-l05",
-    "front": "Minimum design speed for motorway and main highway?",
-    "back": "Motorway: more than 60 km/h. Main highway: more than 50 km/h.",
+    "front": "Minimum speed to use a motorway and a main highway?",
+    "back": "Motorway: can and may drive at least 60 km/h. Main highway: at least 50 km/h.",
     "sign": "G1",
     "tags": [
       "areas"
@@ -500,6 +500,26 @@
     "lesson": "signs-l08",
     "front": "Officer's flat hand moving up and down?",
     "back": "Slow down.",
+    "tags": [
+      "signals"
+    ]
+  },
+  {
+    "id": "signs-f049",
+    "topic": "signs",
+    "lesson": "signs-l08",
+    "front": "Officer facing you holds only the left arm out sideways (it points to your right). Is it for you?",
+    "back": "Yes. It stops traffic in front of the officer. The right arm out sideways stops traffic behind the officer.",
+    "tags": [
+      "signals"
+    ]
+  },
+  {
+    "id": "signs-f050",
+    "topic": "signs",
+    "lesson": "signs-l08",
+    "front": "Officer holds an arm forward, without moving it. Which traffic must stop?",
+    "back": "Traffic approaching from the officer's right. An arm moving up and down means slow down.",
     "tags": [
       "signals"
     ]

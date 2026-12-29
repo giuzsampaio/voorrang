@@ -1,0 +1,2051 @@
+[
+  {
+    "id": "vehicle-q001",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "single",
+    "prompt": "It is a clear night on a lit street in a town. Which lights must your car show at least?",
+    "options": [
+      "Dipped headlights with rear lights",
+      "Side lights only, because the street is lit",
+      "Daytime running lights"
+    ],
+    "answer": 0,
+    "explanation": "At night a driving car uses dipped headlights (or main beam where allowed), with rear lights. Street lighting changes nothing, and side lights are not enough while you drive.",
+    "rule": "RVV 1990 art. 32",
+    "trap": "home-country-habit",
+    "trapNote": "In some countries side lights are enough on lit streets; not here.",
+    "difficulty": 1,
+    "tags": [
+      "dipped-beam",
+      "night"
+    ]
+  },
+  {
+    "id": "vehicle-q002",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "yesno",
+    "prompt": "It is night. You drive outside a built-up area with nobody ahead and nobody coming. May you use main beam?",
+    "answer": true,
+    "explanation": "Main beam may replace dipped beam at night when there is no oncoming road user and you are not following closely. You do not have to use it.",
+    "rule": "RVV 1990 art. 32",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "main-beam",
+      "night"
+    ]
+  },
+  {
+    "id": "vehicle-q003",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "yesno",
+    "prompt": "At night in a built-up area you meet and follow nobody. Do the general light rules forbid main beam here?",
+    "answer": false,
+    "explanation": "RVV 1990 bans main beam by day, with oncoming road users and when following closely. Being inside a built-up area is not one of those cases.",
+    "rule": "RVV 1990 art. 32",
+    "trap": "home-country-habit",
+    "trapNote": "Many countries ban main beam in towns; the Dutch rule looks at other road users.",
+    "difficulty": 3,
+    "tags": [
+      "main-beam",
+      "built-up"
+    ]
+  },
+  {
+    "id": "vehicle-q004",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "yesno",
+    "prompt": "At night a cyclist comes towards you and there are no cars. Must you stop using main beam?",
+    "media": {
+      "scene": {
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "N",
+            "to": "S"
+          }
+        ],
+        "alt": "Night, crossroads outside a built-up area. You are car A from the south, going straight on. Cyclist B comes towards you from the north. There are no cars."
+      }
+    },
+    "answer": true,
+    "explanation": "Main beam is forbidden with all oncoming road users, not only cars. A cyclist is blinded just as easily, so dip your lights.",
+    "rule": "RVV 1990 art. 32",
+    "trap": "driver-vs-road-user",
+    "trapNote": "People think only oncoming cars count.",
+    "difficulty": 2,
+    "tags": [
+      "main-beam",
+      "cyclist"
+    ]
+  },
+  {
+    "id": "vehicle-q005",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "multi",
+    "prompt": "When may you NOT use main beam? Choose all that apply.",
+    "options": [
+      "When road users come towards you",
+      "When you follow another vehicle closely",
+      "When you drive faster than 80 km/h",
+      "When the road has no street lights",
+      "By day"
+    ],
+    "answer": [
+      0,
+      1,
+      4
+    ],
+    "explanation": "Main beam is forbidden by day, with oncoming road users and when following closely. Speed and missing street lights do not forbid it.",
+    "rule": "RVV 1990 art. 32",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "main-beam"
+    ]
+  },
+  {
+    "id": "vehicle-q006",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "yesno",
+    "prompt": "It is daytime and fog seriously restricts your view. Are you obliged to show dipped headlights if no front fog lamps are on?",
+    "answer": true,
+    "explanation": "When visibility is seriously restricted you must use dipped beam, also by day. Daytime running lights are not a replacement, and they may leave your rear dark.",
+    "rule": "RVV 1990 art. 32 and 34",
+    "trap": "may-vs-must",
+    "trapNote": "By day in clear weather lights are optional, but in bad visibility they are a duty.",
+    "difficulty": 2,
+    "tags": [
+      "dipped-beam",
+      "fog"
+    ]
+  },
+  {
+    "id": "vehicle-q007",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "multi",
+    "prompt": "In which weather may you use your front fog lamps, if it seriously limits your view? Choose all that apply.",
+    "options": [
+      "Snowfall",
+      "Heavy rain",
+      "Darkness on a dry, clear night",
+      "Fog"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Front fog lamps may be used when fog, snow or rain seriously limit visibility. Darkness alone is no reason: they are not extra headlights.",
+    "rule": "RVV 1990 art. 34",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "front-fog"
+    ]
+  },
+  {
+    "id": "vehicle-q008",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "number",
+    "prompt": "In fog or snowfall, you may use the rear fog lamp only if visibility is less than how many metres?",
+    "answer": 50,
+    "unit": "m",
+    "explanation": "The rear fog lamp is allowed only in fog or snow with visibility under 50 m. Above that it dazzles the driver behind and hides your brake lights.",
+    "rule": "RVV 1990 art. 34; Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "Candidates mix 50 m up with 100 m or 200 m.",
+    "difficulty": 1,
+    "tags": [
+      "rear-fog"
+    ]
+  },
+  {
+    "id": "vehicle-q009",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "yesno",
+    "prompt": "Very heavy rain cuts your view to 40 metres. May you switch on the rear fog lamp?",
+    "answer": false,
+    "explanation": "Rain never allows the rear fog lamp, however little you can see. Front fog lamps and dipped beam are allowed.",
+    "rule": "RVV 1990 art. 34; Rijksoverheid",
+    "trap": "exception-word",
+    "trapNote": "Fog and snow count for the rear lamp; rain does not.",
+    "difficulty": 2,
+    "tags": [
+      "rear-fog",
+      "rain"
+    ]
+  },
+  {
+    "id": "vehicle-q010",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "yesno",
+    "prompt": "It is foggy and your front fog lamps are on. May you leave your dipped headlights off?",
+    "answer": true,
+    "explanation": "With front fog lamps on, dipped headlights are not required. Using both can even reflect light back into your eyes.",
+    "rule": "RVV 1990 art. 34",
+    "trap": "absolute-words",
+    "trapNote": "People think dipped beam must always be on in fog.",
+    "difficulty": 3,
+    "tags": [
+      "front-fog",
+      "dipped"
+    ]
+  },
+  {
+    "id": "vehicle-q011",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "single",
+    "prompt": "You drive in daylight with only daytime running lights. What should you know?",
+    "options": [
+      "Your rear lights are always on too",
+      "They may replace dipped beam in thick fog",
+      "Your rear lights may be off"
+    ],
+    "answer": 2,
+    "explanation": "Daytime running lights are front lights for daytime visibility. On many cars the rear stays dark, so switch to dipped beam when the view is poor.",
+    "rule": "RVV 1990 art. 41; Rijksoverheid",
+    "trap": "picture-detail",
+    "trapNote": "Lit fronts make people forget the dark rear.",
+    "difficulty": 2,
+    "tags": [
+      "daytime-running"
+    ]
+  },
+  {
+    "id": "vehicle-q012",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "single",
+    "prompt": "The light is green but the car in front does not move. There is no danger. May you sound your horn?",
+    "options": [
+      "Yes, one short beep is allowed",
+      "No, the horn is only to warn of danger",
+      "Yes, but only outside built-up areas"
+    ],
+    "answer": 1,
+    "explanation": "Horn and headlamp signals are only for warning of danger. Hurrying someone up is not a warning, however short the beep.",
+    "rule": "RVV 1990 art. 28",
+    "trap": "home-country-habit",
+    "trapNote": "A friendly beep is normal in many countries.",
+    "difficulty": 1,
+    "tags": [
+      "horn"
+    ]
+  },
+  {
+    "id": "vehicle-q013",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "yesno",
+    "prompt": "May you flash your headlights to tell another driver that he can go first?",
+    "answer": false,
+    "explanation": "Light signals may only warn of danger. A flash can be read as \"go\" or as \"watch out\", so it is not a legal courtesy signal.",
+    "rule": "RVV 1990 art. 28",
+    "trap": "home-country-habit",
+    "trapNote": "Flashing to say \"after you\" is a habit from abroad.",
+    "difficulty": 2,
+    "tags": [
+      "light-signal"
+    ]
+  },
+  {
+    "id": "vehicle-q014",
+    "topic": "vehicle",
+    "lesson": "vehicle-l01",
+    "type": "single",
+    "prompt": "You see this sign in thick weather. What fits best?",
+    "media": {
+      "sign": "J35"
+    },
+    "options": [
+      "Switch on main beam to see further",
+      "Slow down and use the lights that suit the visibility",
+      "Switch on the rear fog lamp whatever the weather"
+    ],
+    "answer": 1,
+    "explanation": "J35 warns of poor visibility. Main beam reflects in fog, and the rear fog lamp is only for fog or snow under 50 m.",
+    "rule": "RVV 1990 Appendix 1, sign J35",
+    "trap": "absolute-words",
+    "trapNote": "The rear fog lamp is not for every kind of poor view.",
+    "difficulty": 2,
+    "tags": [
+      "sign",
+      "visibility"
+    ]
+  },
+  {
+    "id": "vehicle-q015",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "yesno",
+    "prompt": "Your car is parked on the carriageway of a road outside a built-up area at night. Must it show lights?",
+    "answer": true,
+    "explanation": "Outside built-up areas a car standing on the road at night or in poor visibility must show parking lights at front and rear. Reflectors alone are not enough.",
+    "rule": "RVV 1990 art. 40; Rijksoverheid",
+    "trap": "scope",
+    "trapNote": "The duty depends on being outside the built-up area.",
+    "difficulty": 2,
+    "tags": [
+      "parking-lights"
+    ]
+  },
+  {
+    "id": "vehicle-q016",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "single",
+    "prompt": "Where must a stopped car show parking and rear lights after dark?",
+    "options": [
+      "In a parking bay or on a hard shoulder along a motorway",
+      "On every private driveway",
+      "In every parking space in a town"
+    ],
+    "answer": 0,
+    "explanation": "The duty applies outside built-up areas: on the carriageway, and on parking strips, parking bays, hard shoulders and refuges along motorways and expressways. A town parking space is not included.",
+    "rule": "RVV 1990 art. 38 and 40",
+    "trap": "scope",
+    "trapNote": "Inside and outside the built-up area are treated differently.",
+    "difficulty": 3,
+    "tags": [
+      "parking-lights"
+    ]
+  },
+  {
+    "id": "vehicle-q017",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "yesno",
+    "prompt": "A trailer stands in a parking bay along an expressway, outside a built-up area, at night. Must it show lights?",
+    "answer": true,
+    "explanation": "Standing trailers in such places must show rear and parking lights at night and in poor visibility. A trailer is not excused because nobody is in it.",
+    "rule": "RVV 1990 art. 39",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "trailer",
+      "parking-lights"
+    ]
+  },
+  {
+    "id": "vehicle-q018",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "yesno",
+    "prompt": "Your car has broken down where others cannot see it in time, and your hazard lights are flashing. Must you also place a warning triangle?",
+    "answer": false,
+    "explanation": "The triangle duty does not apply when the flashing hazard light is shown. Placing one as well may be wise, but it is not required.",
+    "rule": "RVV 1990 art. 58",
+    "trap": "may-vs-must",
+    "trapNote": "Extra is allowed, but the law requires only one of the two warnings.",
+    "difficulty": 2,
+    "tags": [
+      "hazard-lights",
+      "triangle"
+    ]
+  },
+  {
+    "id": "vehicle-q019",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "number",
+    "prompt": "About how many metres from your car must a warning triangle be placed?",
+    "answer": 30,
+    "unit": "m",
+    "explanation": "The triangle goes about 30 metres from the vehicle, facing the traffic that is in danger. Closer gives drivers too little time.",
+    "rule": "RVV 1990 art. 58",
+    "trap": "number-swap",
+    "trapNote": "30 m is often swapped with 50 m or 100 m.",
+    "difficulty": 1,
+    "tags": [
+      "triangle"
+    ]
+  },
+  {
+    "id": "vehicle-q020",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "yesno",
+    "prompt": "May you drive in the Netherlands without a warning triangle or safety vest in your car?",
+    "answer": true,
+    "explanation": "Neither is compulsory equipment here. You must still warn others if your standing car is a hazard, with a triangle or the hazard lights.",
+    "rule": "Rijksoverheid",
+    "trap": "home-country-habit",
+    "trapNote": "Many European countries require them in the car.",
+    "difficulty": 2,
+    "tags": [
+      "equipment",
+      "triangle"
+    ]
+  },
+  {
+    "id": "vehicle-q021",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "single",
+    "prompt": "Your engine fails at night and your hazard lights do not work. Other drivers cannot see your car in time. What must you do?",
+    "options": [
+      "Switch on main beam and wait in the car",
+      "Nothing, the rear reflectors are enough",
+      "Place a warning triangle about 30 metres back"
+    ],
+    "answer": 2,
+    "explanation": "A standing vehicle that is a hazard and hard to see must be marked with a triangle when no hazard lights are flashing. Reflectors alone do not meet that rule.",
+    "rule": "RVV 1990 art. 58",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "breakdown",
+      "triangle"
+    ]
+  },
+  {
+    "id": "vehicle-q022",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "yesno",
+    "prompt": "You stop on a no-stopping spot to run into a shop. Do your hazard lights make this legal?",
+    "answer": false,
+    "explanation": "Hazard lights warn of danger. They give no right to stop or park anywhere.",
+    "rule": "RVV 1990 art. 58",
+    "trap": "stop-vs-park",
+    "trapNote": "Flashers do not turn parking into \"just a moment\".",
+    "difficulty": 1,
+    "tags": [
+      "hazard-lights",
+      "stopping"
+    ]
+  },
+  {
+    "id": "vehicle-q023",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "number",
+    "prompt": "You tow a broken-down car. What is the maximum distance between the two vehicles?",
+    "answer": 5,
+    "unit": "m",
+    "explanation": "You may not tow if the gap between the rear of the front car and the front of the towed car is more than 5 metres.",
+    "rule": "RVV 1990 art. 53",
+    "trap": "number-swap",
+    "trapNote": "5 m is often swapped with 12 m.",
+    "difficulty": 2,
+    "tags": [
+      "towing"
+    ]
+  },
+  {
+    "id": "vehicle-q024",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "yesno",
+    "prompt": "A friend wants to ride in your caravan while you drive. Is that allowed?",
+    "answer": false,
+    "explanation": "Carrying people in or on a trailer behind a motor vehicle is forbidden. A caravan is a trailer, and it has no seat belts for the road.",
+    "rule": "RVV 1990 art. 61b",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "caravan",
+      "passengers"
+    ]
+  },
+  {
+    "id": "vehicle-q025",
+    "topic": "vehicle",
+    "lesson": "vehicle-l02",
+    "type": "single",
+    "prompt": "Your car breaks down on the motorway and you reach the hard shoulder at night. Which lights must the standing car show?",
+    "options": [
+      "Main beam and front fog lamps",
+      "Parking lights and rear lights",
+      "No lights, to save the battery"
+    ],
+    "answer": 1,
+    "explanation": "On a hard shoulder outside a built-up area a standing car shows rear and parking lights in the dark. Main beam would blind others.",
+    "rule": "RVV 1990 art. 38",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "breakdown",
+      "motorway"
+    ]
+  },
+  {
+    "id": "vehicle-q026",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "number",
+    "prompt": "What is the legal minimum tread depth of a car tyre?",
+    "answer": 1.6,
+    "unit": "mm",
+    "explanation": "The legal minimum is 1.6 mm, also for winter tyres. 4 mm is only advice for winter and all-season tyres.",
+    "rule": "Regeling voertuigen; ANWB",
+    "trap": "number-swap",
+    "trapNote": "4 mm is advice; 1.6 mm is the law.",
+    "difficulty": 1,
+    "tags": [
+      "tyres",
+      "tread"
+    ]
+  },
+  {
+    "id": "vehicle-q027",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "yesno",
+    "prompt": "Are winter tyres compulsory in the Netherlands when it snows?",
+    "answer": false,
+    "explanation": "Winter tyres are wise in winter weather but not compulsory here. Rules in other countries can differ.",
+    "rule": "Rijksoverheid",
+    "trap": "home-country-habit",
+    "trapNote": "Several countries do require them.",
+    "difficulty": 1,
+    "tags": [
+      "winter-tyres"
+    ]
+  },
+  {
+    "id": "vehicle-q028",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "yesno",
+    "prompt": "May you fit studded tyres to your car in the Netherlands?",
+    "answer": false,
+    "explanation": "Winter tyres with spikes are banned because they damage the road surface.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "studded-tyres"
+    ]
+  },
+  {
+    "id": "vehicle-q029",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "multi",
+    "prompt": "What can tyres with too little pressure lead to? Choose all that apply.",
+    "options": [
+      "Faster or uneven wear",
+      "A shorter braking distance",
+      "Higher fuel use",
+      "Worse handling"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Low pressure makes the tyre flex and roll heavily, which costs fuel, wears the tyre and makes steering vague. It does not help braking.",
+    "rule": "Rijksoverheid; vehicle knowledge",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "tyres",
+      "pressure"
+    ]
+  },
+  {
+    "id": "vehicle-q030",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "single",
+    "prompt": "When is the best moment to check tyre pressure?",
+    "options": [
+      "Right after a long motorway drive",
+      "When the tyres are cold",
+      "Only when the APK is done"
+    ],
+    "answer": 1,
+    "explanation": "Driving warms the air and raises the reading, so measure cold tyres. Once a year at the APK is far too seldom; check about monthly.",
+    "rule": "Vehicle knowledge (good practice)",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "tyres",
+      "pressure"
+    ]
+  },
+  {
+    "id": "vehicle-q031",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "single",
+    "prompt": "A red oil-can lamp lights up while you drive. What do you do?",
+    "options": [
+      "Stop safely as soon as possible and switch off the engine",
+      "Drive home and check the oil tonight",
+      "Carry on until the next service"
+    ],
+    "answer": 0,
+    "explanation": "Red means stop now. Low oil pressure can wreck the engine within a short distance.",
+    "rule": "ANWB",
+    "trap": "looks-safe",
+    "trapNote": "The car still runs normally, so it is tempting to carry on.",
+    "difficulty": 1,
+    "tags": [
+      "dashboard",
+      "oil"
+    ]
+  },
+  {
+    "id": "vehicle-q032",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "single",
+    "prompt": "An amber (orange) warning lamp comes on and stays on. What does that usually mean?",
+    "options": [
+      "Stop at once on the spot, wherever you are",
+      "A system is working normally, nothing to do",
+      "Something needs checking soon; adjust your driving"
+    ],
+    "answer": 2,
+    "explanation": "Amber asks you to check soon; you can often drive on carefully to a safe place or garage. Red means stop, green or blue is information.",
+    "rule": "ANWB",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "dashboard",
+      "amber"
+    ]
+  },
+  {
+    "id": "vehicle-q033",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "single",
+    "prompt": "The red temperature lamp comes on. What should you NOT do?",
+    "options": [
+      "Stop in a safe place",
+      "Open the cooling system cap straight away",
+      "Switch off the engine and let it cool"
+    ],
+    "answer": 1,
+    "explanation": "A hot cooling system is under pressure and can spray boiling liquid. Stop, switch off and let it cool first.",
+    "rule": "ANWB",
+    "trap": "negation",
+    "trapNote": "The question asks what you should NOT do.",
+    "difficulty": 2,
+    "tags": [
+      "dashboard",
+      "coolant"
+    ]
+  },
+  {
+    "id": "vehicle-q034",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "single",
+    "prompt": "The red battery lamp stays on while the engine is running. What is the sensible action?",
+    "options": [
+      "Ignore it: it only means the radio is on",
+      "Stop somewhere safe and get help",
+      "Switch on every electric device to use the charge"
+    ],
+    "answer": 1,
+    "explanation": "The lamp should go out after starting. If it stays on the battery is not being charged and the car may soon stop.",
+    "rule": "ANWB",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "dashboard",
+      "battery"
+    ]
+  },
+  {
+    "id": "vehicle-q035",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "number",
+    "prompt": "A new petrol passenger car has its first APK after how many years?",
+    "answer": 4,
+    "unit": "years",
+    "explanation": "Petrol and electric cars are first tested at 4 years. Diesel and gas cars are first tested at 3 years.",
+    "rule": "RDW",
+    "trap": "number-swap",
+    "trapNote": "3 and 4 years are swapped between fuel types.",
+    "difficulty": 2,
+    "tags": [
+      "apk"
+    ]
+  },
+  {
+    "id": "vehicle-q036",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "number",
+    "prompt": "A new diesel passenger car has its first APK after how many years?",
+    "answer": 3,
+    "unit": "years",
+    "explanation": "Diesel cars are tested for the first time at 3 years and then every year.",
+    "rule": "RDW",
+    "trap": "number-swap",
+    "trapNote": "The petrol figure is 4 years.",
+    "difficulty": 2,
+    "tags": [
+      "apk",
+      "diesel"
+    ]
+  },
+  {
+    "id": "vehicle-q037",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "single",
+    "prompt": "How often must a 10-year-old petrol car have an APK?",
+    "options": [
+      "Every year",
+      "Every 2 years",
+      "Every 4 years"
+    ],
+    "answer": 0,
+    "explanation": "A petrol car is tested at 4, 6 and 8 years, and from then on every year.",
+    "rule": "RDW",
+    "trap": "number-swap",
+    "trapNote": "The 2-year interval applies only to the early years.",
+    "difficulty": 3,
+    "tags": [
+      "apk"
+    ]
+  },
+  {
+    "id": "vehicle-q038",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "yesno",
+    "prompt": "Your car passed the APK last month, but now a brake light has failed. Must you repair it before the next APK?",
+    "answer": true,
+    "explanation": "The APK shows the state on one day. You are responsible for a safe, legal car every day, so repair the light now and do not wait.",
+    "rule": "Road Traffic Act; Vehicle Regulations",
+    "trap": "looks-safe",
+    "trapNote": "A valid certificate does not make a faulty car legal.",
+    "difficulty": 1,
+    "tags": [
+      "apk",
+      "responsibility"
+    ]
+  },
+  {
+    "id": "vehicle-q039",
+    "topic": "vehicle",
+    "lesson": "vehicle-l03",
+    "type": "single",
+    "prompt": "What is the minimum light transmission of the front side windows next to the driver?",
+    "options": [
+      "30%",
+      "No minimum applies",
+      "55%"
+    ],
+    "answer": 2,
+    "explanation": "The windscreen and the front side windows must let through at least 55% of the light. Darker film is only possible behind, if both outside mirrors are present.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "Rear windows may be darker than front ones.",
+    "difficulty": 3,
+    "tags": [
+      "windows",
+      "tint"
+    ]
+  },
+  {
+    "id": "vehicle-q040",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "number",
+    "prompt": "Below what height must a child travel in an approved child restraint in a car?",
+    "answer": 1.35,
+    "unit": "m",
+    "explanation": "Passengers under 18 who are shorter than 1.35 m need an approved child seat or booster. Age alone does not decide.",
+    "rule": "RVV 1990 art. 59",
+    "trap": "number-swap",
+    "trapNote": "Some countries use 1.50 m or an age limit.",
+    "difficulty": 1,
+    "tags": [
+      "child-seat",
+      "height"
+    ]
+  },
+  {
+    "id": "vehicle-q041",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "yesno",
+    "prompt": "An adult who is 1.30 m tall travels in your car. May this person use the seat belt without a child seat?",
+    "answer": true,
+    "explanation": "The child restraint rule applies only to people under 18. The adult must simply wear the belt.",
+    "rule": "RVV 1990 art. 59; Rijksoverheid",
+    "trap": "scope",
+    "trapNote": "Height counts only together with age under 18.",
+    "difficulty": 3,
+    "tags": [
+      "child-seat",
+      "adult"
+    ]
+  },
+  {
+    "id": "vehicle-q042",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "yesno",
+    "prompt": "May you place a rear-facing baby seat on the front passenger seat while its airbag is active?",
+    "answer": false,
+    "explanation": "A rear-facing seat may only stand there if the airbag is switched off, or is effectively switched off automatically. An inflating airbag can badly injure the baby.",
+    "rule": "RVV 1990 art. 59",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "airbag",
+      "baby-seat"
+    ]
+  },
+  {
+    "id": "vehicle-q043",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "yesno",
+    "prompt": "Must adults in the back seat of your car wear the seat belts that are available?",
+    "answer": true,
+    "explanation": "Drivers and passengers must use available belts, front and rear.",
+    "rule": "RVV 1990 art. 59",
+    "trap": "home-country-habit",
+    "trapNote": "In some countries rear belts are loosely enforced.",
+    "difficulty": 1,
+    "tags": [
+      "seat-belt"
+    ]
+  },
+  {
+    "id": "vehicle-q044",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "single",
+    "prompt": "Your car has three rear seats with three belts. Four adults want to sit there for a short ride. What is the rule?",
+    "options": [
+      "Allowed if two people share one belt",
+      "Not allowed: no more passengers than belts",
+      "Allowed for short distances"
+    ],
+    "answer": 1,
+    "explanation": "Where seats have belts you may not carry more passengers on them than there are belts. Sharing a belt is also dangerous.",
+    "rule": "RVV 1990 art. 59",
+    "trap": "exception-word",
+    "trapNote": "Short trips give no exception for adults.",
+    "difficulty": 2,
+    "tags": [
+      "seat-belt",
+      "passengers"
+    ]
+  },
+  {
+    "id": "vehicle-q045",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "single",
+    "prompt": "A passenger aged 10 in your car wears no belt. Who gets the fine?",
+    "options": [
+      "The child",
+      "You, the driver",
+      "Nobody, below 12 it is only advice"
+    ],
+    "answer": 1,
+    "explanation": "For children under 12 the driver is responsible. Older passengers are fined themselves.",
+    "rule": "RVV 1990 art. 59; Rijksoverheid",
+    "trap": "who-is-who",
+    "trapNote": "Under 12 it is the driver; older children answer for themselves.",
+    "difficulty": 2,
+    "tags": [
+      "seat-belt",
+      "responsibility"
+    ]
+  },
+  {
+    "id": "vehicle-q046",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "single",
+    "prompt": "Two child seats are in use in the back and a third will not fit. Where may a third child of 5 sit?",
+    "options": [
+      "In the back, using the seat belt",
+      "On the lap of an adult",
+      "In the boot on a cushion"
+    ],
+    "answer": 0,
+    "explanation": "A third child older than 3 may then use the belt in the back. A lap is never a safe or legal replacement.",
+    "rule": "RVV 1990 art. 59b",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "child-seat",
+      "third"
+    ]
+  },
+  {
+    "id": "vehicle-q047",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "single",
+    "prompt": "How should a head restraint be adjusted?",
+    "options": [
+      "As low as possible, to support your neck",
+      "Far back, so your head can move freely",
+      "High up, near the top of your head, and close behind it"
+    ],
+    "answer": 2,
+    "explanation": "A high and close restraint catches your head in a rear impact and limits neck injury. A low one can act as a pivot.",
+    "rule": "SWOV",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "head-restraint"
+    ]
+  },
+  {
+    "id": "vehicle-q048",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "yesno",
+    "prompt": "May you use a belt in a way that reduces its protection, such as putting the upper part under your arm?",
+    "answer": false,
+    "explanation": "Belts and child seats must be used so their protection is not reduced. Under the arm the belt presses on soft organs.",
+    "rule": "RVV 1990 art. 59",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "seat-belt",
+      "use"
+    ]
+  },
+  {
+    "id": "vehicle-q049",
+    "topic": "vehicle",
+    "lesson": "vehicle-l04",
+    "type": "multi",
+    "prompt": "Which belong to safe packing for the people in your car? Choose all that apply.",
+    "options": [
+      "A dog restrained or kept in a secured crate",
+      "Child seats fitted as the maker prescribes",
+      "A heavy box loose on the rear shelf",
+      "Heavy bags secured or placed low in the boot"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Loose things and animals keep moving forward in a crash and can hit people. A box on the rear shelf also blocks your view.",
+    "rule": "RVV 1990 art. 59; good practice",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "loose-load",
+      "safety"
+    ]
+  },
+  {
+    "id": "vehicle-q050",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "number",
+    "prompt": "How far may ordinary goods stick out behind your passenger car at most?",
+    "answer": 1,
+    "unit": "m",
+    "explanation": "Ordinary goods on a passenger car may protrude at most 1 metre at the rear. They must also be secured.",
+    "rule": "Regeling voertuigen art. 5.18; Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "1 m is often swapped with half a metre or 2 m.",
+    "difficulty": 2,
+    "tags": [
+      "load",
+      "rear-overhang"
+    ]
+  },
+  {
+    "id": "vehicle-q051",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "yesno",
+    "prompt": "May ordinary goods on your car, such as boxes on a rack, stick out past the front?",
+    "answer": false,
+    "explanation": "Ordinary goods may not protrude at the front. Only certain long one-piece loads have separate rules.",
+    "rule": "Rijksoverheid",
+    "trap": "looks-safe",
+    "trapNote": "A little overhang at the front looks harmless.",
+    "difficulty": 2,
+    "tags": [
+      "load",
+      "front"
+    ]
+  },
+  {
+    "id": "vehicle-q052",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "number",
+    "prompt": "What is the maximum height of a passenger car including its load?",
+    "answer": 4,
+    "unit": "m",
+    "explanation": "The limit is 4 metres, load included. Check bridge and tunnel signs well before that.",
+    "rule": "Regeling voertuigen; ANWB",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "dimensions",
+      "height"
+    ]
+  },
+  {
+    "id": "vehicle-q053",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "number",
+    "prompt": "What is the maximum width of a vehicle on a paved road, in general?",
+    "answer": 2.55,
+    "unit": "m",
+    "explanation": "The general maximum is 2.55 m, load included. Lower limits can be set by signs.",
+    "rule": "Regeling voertuigen; ANWB",
+    "trap": "number-swap",
+    "trapNote": "2.55 m is easy to confuse with 2.50 m or 2.20 m.",
+    "difficulty": 3,
+    "tags": [
+      "dimensions",
+      "width"
+    ]
+  },
+  {
+    "id": "vehicle-q054",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "number",
+    "prompt": "What is the maximum length of a passenger car, in general?",
+    "answer": 12,
+    "unit": "m",
+    "explanation": "A passenger car may be at most 12 metres long. Signs may set shorter limits.",
+    "rule": "Regeling voertuigen; ANWB",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "dimensions",
+      "length"
+    ]
+  },
+  {
+    "id": "vehicle-q055",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "single",
+    "prompt": "What does this sign limit?",
+    "media": {
+      "sign": "C19"
+    },
+    "options": [
+      "Width of the vehicle",
+      "Height of the vehicle including the load",
+      "Length of the vehicle"
+    ],
+    "answer": 1,
+    "explanation": "This C19 sign bans vehicles higher than the figure shown, including the load. A roof box or bikes on the roof count.",
+    "rule": "RVV 1990 Appendix 1, sign C19",
+    "trap": "sign-lookalike",
+    "trapNote": "C17, C18 and C19 look alike; read the arrows.",
+    "difficulty": 1,
+    "tags": [
+      "sign",
+      "height"
+    ]
+  },
+  {
+    "id": "vehicle-q056",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "single",
+    "prompt": "You drive towards this sign. What does the figure 2.3 m limit?",
+    "media": {
+      "sign": "C18"
+    },
+    "options": [
+      "Height, including the load",
+      "Width, including the load",
+      "The space between lanes"
+    ],
+    "answer": 1,
+    "explanation": "C18 bans vehicles wider than shown, including the load. Arrows at the sides mean width.",
+    "rule": "RVV 1990 Appendix 1, sign C18",
+    "trap": "sign-lookalike",
+    "trapNote": "Side arrows mean width; top and bottom arrows mean height.",
+    "difficulty": 1,
+    "tags": [
+      "sign",
+      "width"
+    ]
+  },
+  {
+    "id": "vehicle-q057",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "single",
+    "prompt": "Your car with trailer is 9 m long. This sign shows 10 m. May you pass it?",
+    "media": {
+      "sign": "C17"
+    },
+    "options": [
+      "Yes, the whole combination is shorter than 10 m",
+      "No, trailers are always banned",
+      "No, the limit counts for the car only"
+    ],
+    "answer": 0,
+    "explanation": "C17 limits the length of a vehicle or combination including load. At 9 m you are within it.",
+    "rule": "RVV 1990 Appendix 1, sign C17",
+    "trap": "absolute-words",
+    "trapNote": "The sign is about length, not about having a trailer.",
+    "difficulty": 2,
+    "tags": [
+      "sign",
+      "length",
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-q058",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "single",
+    "prompt": "What does the figure on this sign refer to?",
+    "media": {
+      "sign": "C20"
+    },
+    "options": [
+      "The total weight of the vehicle",
+      "The weight of the load only",
+      "The load on one axle"
+    ],
+    "answer": 2,
+    "explanation": "C20 limits the axle load. C21 is the sign for total weight of vehicle or combination.",
+    "rule": "RVV 1990 Appendix 1, sign C20",
+    "trap": "sign-lookalike",
+    "trapNote": "C20 and C21 both show tonnes.",
+    "difficulty": 3,
+    "tags": [
+      "sign",
+      "axle-load"
+    ]
+  },
+  {
+    "id": "vehicle-q059",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "yesno",
+    "prompt": "A bicycle carrier on your car hides the rear number plate. Must you fit an extra plate to the carrier?",
+    "answer": true,
+    "explanation": "If a carrier blocks the plate you need a white plate with your registration on the carrier. The lights must stay visible too.",
+    "rule": "Rijksoverheid",
+    "trap": "picture-detail",
+    "trapNote": "The detail is that the plate is hidden.",
+    "difficulty": 1,
+    "tags": [
+      "bike-carrier",
+      "plate"
+    ]
+  },
+  {
+    "id": "vehicle-q060",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "multi",
+    "prompt": "You load your car heavily for a holiday. What changes? Choose all that apply.",
+    "options": [
+      "The legal maximum mass rises",
+      "The braking distance can become longer",
+      "The handling changes",
+      "Fuel use can go up"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Extra weight affects braking, steering and fuel use. The maximum mass on your registration stays the same.",
+    "rule": "Vehicle knowledge (good practice)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "load",
+      "effects"
+    ]
+  },
+  {
+    "id": "vehicle-q061",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "single",
+    "prompt": "Where do you find the permitted maximum mass of your car?",
+    "options": [
+      "On the tyre sidewall",
+      "On the registration certificate",
+      "On the APK reminder only"
+    ],
+    "answer": 1,
+    "explanation": "The registration certificate, and the RDW register, give the permitted masses. A tyre shows only what that tyre can carry.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "mass",
+      "registration"
+    ]
+  },
+  {
+    "id": "vehicle-q062",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "single",
+    "prompt": "You drive a van with bikes on the roof towards an underpass with this sign. What must you check?",
+    "media": {
+      "sign": "L1"
+    },
+    "options": [
+      "Only the height of the empty van",
+      "That vehicle plus load is not higher than shown",
+      "Only that the width fits"
+    ],
+    "answer": 1,
+    "explanation": "L1 shows the clearance height. Whatever sits on the roof counts, so know your total height.",
+    "rule": "RVV 1990 Appendix 1, sign L1",
+    "trap": "picture-detail",
+    "trapNote": "The roof load is the detail that matters.",
+    "difficulty": 2,
+    "tags": [
+      "sign",
+      "clearance"
+    ]
+  },
+  {
+    "id": "vehicle-q063",
+    "topic": "vehicle",
+    "lesson": "vehicle-l05",
+    "type": "single",
+    "prompt": "What does the figure on this sign limit?",
+    "media": {
+      "sign": "C21"
+    },
+    "options": [
+      "The total weight of the vehicle or combination",
+      "The weight on one axle",
+      "The weight of the load only"
+    ],
+    "answer": 0,
+    "explanation": "C21 limits total weight of the vehicle or combination. C20 is the axle load sign.",
+    "rule": "RVV 1990 Appendix 1, sign C21",
+    "trap": "sign-lookalike",
+    "trapNote": "C20 and C21 look much the same.",
+    "difficulty": 3,
+    "tags": [
+      "sign",
+      "total-weight"
+    ]
+  },
+  {
+    "id": "vehicle-q064",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "number",
+    "prompt": "With licence B, up to what permitted maximum mass may you tow a trailer without adding the car's mass to it?",
+    "answer": 750,
+    "unit": "kg",
+    "explanation": "A licence B driver may tow a trailer with a permitted maximum mass of up to 750 kg. Heavier trailers are possible only within a combined limit.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "750 kg is often swapped with 3,500 kg.",
+    "difficulty": 1,
+    "tags": [
+      "licence-b",
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-q065",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "number",
+    "prompt": "With licence B and a trailer heavier than 750 kg, what is the maximum combined permitted mass?",
+    "answer": 3500,
+    "unit": "kg",
+    "explanation": "Car and trailer together may have permitted maximum masses of no more than 3,500 kg.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "4,250 kg needs code 96.",
+    "difficulty": 2,
+    "tags": [
+      "licence-b",
+      "combination"
+    ]
+  },
+  {
+    "id": "vehicle-q066",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "number",
+    "prompt": "What maximum combined mass does code 96 (B+) allow?",
+    "answer": 4250,
+    "unit": "kg",
+    "explanation": "With code 96 the car and trailer together may be up to 4,250 kg. Above that you need BE.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "code96"
+    ]
+  },
+  {
+    "id": "vehicle-q067",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "single",
+    "prompt": "Your car is 1,900 kg maximum mass. The caravan is 1,700 kg maximum mass. Which licence is enough?",
+    "options": [
+      "Plain licence B",
+      "Only a lorry licence C",
+      "B with code 96, or BE"
+    ],
+    "answer": 2,
+    "explanation": "Together 3,600 kg: over 3,500, so B is not enough, but within the 4,250 kg of code 96. BE also works.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "code96",
+      "combination"
+    ]
+  },
+  {
+    "id": "vehicle-q068",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "single",
+    "prompt": "Your empty trailer weighs 150 kg, its permitted maximum is 750 kg, and today it is empty. Which mass counts for your licence?",
+    "options": [
+      "150 kg, the real weight",
+      "750 kg, the permitted maximum",
+      "600 kg, the load capacity"
+    ],
+    "answer": 1,
+    "explanation": "Licence limits use the permitted maximum masses on the registration, not what you actually carry.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "Actual weight and permitted weight are different numbers.",
+    "difficulty": 2,
+    "tags": [
+      "trailer",
+      "mass"
+    ]
+  },
+  {
+    "id": "vehicle-q069",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "yesno",
+    "prompt": "Does a trailer with a permitted maximum mass of 1,000 kg need its own registration number?",
+    "answer": true,
+    "explanation": "Trailers heavier than 750 kg have their own yellow plate. Lighter ones carry a white copy of the car plate.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "trailer",
+      "plate"
+    ]
+  },
+  {
+    "id": "vehicle-q070",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "single",
+    "prompt": "Which plate does a 500 kg trailer carry?",
+    "options": [
+      "Its own yellow plate",
+      "A white plate with the number of the towing car",
+      "No plate at all"
+    ],
+    "answer": 1,
+    "explanation": "Up to 750 kg the trailer repeats the car registration on a white plate. Only heavier trailers have their own registration.",
+    "rule": "Rijksoverheid",
+    "trap": "number-swap",
+    "trapNote": "The border is 750 kg.",
+    "difficulty": 2,
+    "tags": [
+      "trailer",
+      "plate"
+    ]
+  },
+  {
+    "id": "vehicle-q071",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "number",
+    "prompt": "What is your maximum speed on a motorway with a car and a caravan of 1,400 kg permitted mass?",
+    "answer": 90,
+    "unit": "km/h",
+    "explanation": "A car pulling a trailer up to 3,500 kg may do 90 km/h at most on motorways and expressways, even where cars may go faster.",
+    "rule": "RVV 1990 art. 22",
+    "trap": "scope",
+    "trapNote": "The motorway figure for cars does not apply with a trailer.",
+    "difficulty": 2,
+    "tags": [
+      "speed",
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-q072",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "number",
+    "prompt": "What is your maximum speed on an ordinary 80 km/h road with a small trailer?",
+    "answer": 80,
+    "unit": "km/h",
+    "explanation": "The lower limit of the road still applies. The 90 km/h trailer figure never raises it.",
+    "rule": "RVV 1990 art. 21 and 22",
+    "trap": "number-swap",
+    "trapNote": "90 is the trailer maximum, but the road allows 80.",
+    "difficulty": 3,
+    "tags": [
+      "speed",
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-q073",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "yesno",
+    "prompt": "On a motorway with three lanes, your car and caravan are 9 m long. May you cruise in the left-hand lane?",
+    "answer": false,
+    "explanation": "Combinations longer than 7 m must use only the two right-hand lanes there, except while changing lanes as needed.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "number-swap",
+    "trapNote": "The length limit is 7 m.",
+    "difficulty": 3,
+    "tags": [
+      "motorway",
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-q074",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "single",
+    "prompt": "Your caravan starts to sway from side to side on the motorway. What do you do first?",
+    "options": [
+      "Ease off the accelerator and hold the wheel steady",
+      "Accelerate to pull the caravan straight",
+      "Steer quickly against each swing"
+    ],
+    "answer": 0,
+    "explanation": "Speed feeds the swaying, so come off the accelerator and avoid jerky steering; brake in a controlled way if needed. Accelerating or counter-steering makes it worse.",
+    "rule": "ANWB",
+    "trap": "looks-safe",
+    "trapNote": "Pulling it straight with power sounds logical but is dangerous.",
+    "difficulty": 2,
+    "tags": [
+      "snaking"
+    ]
+  },
+  {
+    "id": "vehicle-q075",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "single",
+    "prompt": "What can make a caravan start to sway?",
+    "options": [
+      "Tyres at the correct pressure",
+      "A load placed low and near the axle",
+      "Too little weight on the towball (low nose weight)"
+    ],
+    "answer": 2,
+    "explanation": "With too little nose weight the caravan is unstable, especially in side wind or when lorries pass. Keep heavy items low and near the axle and check the nose weight.",
+    "rule": "ANWB",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "nose-weight"
+    ]
+  },
+  {
+    "id": "vehicle-q076",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "yesno",
+    "prompt": "Does a braked trailer need a backup that acts if it breaks loose from the car?",
+    "answer": true,
+    "explanation": "A braked trailer has a breakaway cable that applies its brakes; an unbraked light trailer uses a safety cable. Connect it every time.",
+    "rule": "RDW; ANWB",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "breakaway"
+    ]
+  },
+  {
+    "id": "vehicle-q077",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "single",
+    "prompt": "What does this sign mean for your car with a trailer?",
+    "media": {
+      "sign": "C10"
+    },
+    "options": [
+      "Only trailers may enter",
+      "No entry for motor vehicles with a trailer",
+      "Trailers may not be parked here"
+    ],
+    "answer": 1,
+    "explanation": "C10 closes the road to motor vehicles towing a trailer. It is not a parking rule.",
+    "rule": "RVV 1990 Appendix 1, sign C10",
+    "trap": "sign-lookalike",
+    "trapNote": "A prohibition sign can be read as a parking ban.",
+    "difficulty": 1,
+    "tags": [
+      "sign",
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-q078",
+    "topic": "vehicle",
+    "lesson": "vehicle-l06",
+    "type": "single",
+    "prompt": "You tow a caravan and see this sign. What should you expect?",
+    "media": {
+      "sign": "J31"
+    },
+    "options": [
+      "A slippery road",
+      "Strong side winds",
+      "A lorry route"
+    ],
+    "answer": 1,
+    "explanation": "J31 warns of crosswinds. A caravan has a large side surface, so hold the wheel firmly and slow down.",
+    "rule": "RVV 1990 Appendix 1, sign J31",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "sign",
+      "crosswind",
+      "trailer"
+    ]
+  },
+  {
+    "id": "vehicle-q079",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "yesno",
+    "prompt": "Your car has adaptive cruise control that keeps distance. Are you still responsible for a safe following distance?",
+    "answer": true,
+    "explanation": "The driver stays responsible for the whole driving task. The system only helps and has limits.",
+    "rule": "CBR Rijprocedure B",
+    "trap": "looks-safe",
+    "trapNote": "A car that brakes by itself feels in charge.",
+    "difficulty": 1,
+    "tags": [
+      "adas",
+      "responsibility"
+    ]
+  },
+  {
+    "id": "vehicle-q080",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "single",
+    "prompt": "Your car brakes automatically in emergencies. How should this change your following distance?",
+    "options": [
+      "Not at all: keep the normal safe distance",
+      "You can follow closer, the car will brake",
+      "You only need distance above 100 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Relying on the system and driving closer is exactly the risk drivers must recognise. The system may fail or react too late.",
+    "rule": "CBR Rijprocedure B",
+    "trap": "looks-safe",
+    "trapNote": "Extra safety technology is not extra space.",
+    "difficulty": 2,
+    "tags": [
+      "adas",
+      "aeb"
+    ]
+  },
+  {
+    "id": "vehicle-q081",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "single",
+    "prompt": "What does adaptive cruise control do?",
+    "options": [
+      "Steers the car around obstacles",
+      "Reads your eyes to prevent sleep",
+      "Holds your speed and adjusts it to keep distance to the car ahead"
+    ],
+    "answer": 2,
+    "explanation": "Adaptive cruise control manages speed and distance. It does not steer around things and does not watch your fatigue.",
+    "rule": "Vehicle knowledge (good practice)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "adas",
+      "acc"
+    ]
+  },
+  {
+    "id": "vehicle-q082",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "single",
+    "prompt": "What does ABS do during hard braking?",
+    "options": [
+      "Always makes the braking distance very short",
+      "Stops the wheels locking, so you can still steer",
+      "Brakes for you without the pedal"
+    ],
+    "answer": 1,
+    "explanation": "ABS releases and reapplies brake pressure to prevent locked wheels, so you keep steering control. It is not a guarantee of a shorter stop.",
+    "rule": "Vehicle knowledge (good practice)",
+    "trap": "absolute-words",
+    "trapNote": "\"Always shorter\" is too strong.",
+    "difficulty": 2,
+    "tags": [
+      "abs"
+    ]
+  },
+  {
+    "id": "vehicle-q083",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "multi",
+    "prompt": "What can stop driver assistance sensors or cameras working well? Choose all that apply.",
+    "options": [
+      "A very low sun",
+      "Switching on the radio",
+      "Snow or dirt on the sensor",
+      "Faded or missing road lines"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Weather, dirt, glare and poor markings limit what the sensors see. Check for warning messages and be ready to do it yourself.",
+    "rule": "CBR Rijprocedure B",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "adas",
+      "limits"
+    ]
+  },
+  {
+    "id": "vehicle-q084",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "single",
+    "prompt": "Heavy rain begins while you use adaptive cruise control. What is wise?",
+    "options": [
+      "Trust it more, because it reacts faster than you",
+      "Consider switching it off and take control yourself",
+      "Shorten the set following distance"
+    ],
+    "answer": 1,
+    "explanation": "Weather can affect how assistance works. When you doubt it, drive yourself and leave more room.",
+    "rule": "CBR Rijprocedure B",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "adas",
+      "weather"
+    ]
+  },
+  {
+    "id": "vehicle-q085",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "yesno",
+    "prompt": "Your speed assistant shows 80 km/h but the road sign says 60. May you drive 80?",
+    "answer": false,
+    "explanation": "The road sign gives the limit that applies. Cameras and maps can be wrong or out of date, and you stay responsible.",
+    "rule": "RVV 1990 art. 62",
+    "trap": "rule-hierarchy",
+    "trapNote": "The sign beats the screen.",
+    "difficulty": 2,
+    "tags": [
+      "adas",
+      "isa"
+    ]
+  },
+  {
+    "id": "vehicle-q086",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "yesno",
+    "prompt": "Can a driver override or switch off intelligent speed assistance in a new car?",
+    "answer": true,
+    "explanation": "The system helps you keep to the limit but leaves you in control. It can be overridden and switched off.",
+    "rule": "Regulation (EU) 2019/2144",
+    "trap": "may-vs-must",
+    "trapNote": "Mandatory to fit is not the same as impossible to ignore.",
+    "difficulty": 2,
+    "tags": [
+      "isa"
+    ]
+  },
+  {
+    "id": "vehicle-q087",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "single",
+    "prompt": "What is eCall?",
+    "options": [
+      "A system that calls 112 after a serious crash",
+      "A service that books your APK",
+      "A warning for a low battery"
+    ],
+    "answer": 0,
+    "explanation": "eCall contacts the 112 centre automatically after a crash and sends the location. You can also press its button yourself.",
+    "rule": "Rijksoverheid",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "ecall"
+    ]
+  },
+  {
+    "id": "vehicle-q088",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "single",
+    "prompt": "Navigation tells you to turn right, but that road is one-way towards the junction. What do you do?",
+    "media": {
+      "scene": {
+        "arms": {
+          "N": {},
+          "E": {
+            "oneWay": "in"
+          },
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          }
+        ],
+        "alt": "Crossroads. You are car A coming from the south. The road to the east is one-way towards the junction only, so you may not turn into it. Your navigation says turn right."
+      }
+    },
+    "options": [
+      "Follow the navigation, it is newer",
+      "Turn right carefully if nobody comes",
+      "Obey the road rules and let the navigation reroute"
+    ],
+    "answer": 2,
+    "explanation": "You may not drive into a one-way road against its direction. Signs and road rules count; navigation is only advice.",
+    "rule": "RVV 1990 art. 62",
+    "trap": "rule-hierarchy",
+    "trapNote": "A voice instruction can feel like a command.",
+    "difficulty": 1,
+    "tags": [
+      "navigation"
+    ]
+  },
+  {
+    "id": "vehicle-q089",
+    "topic": "vehicle",
+    "lesson": "vehicle-l07",
+    "type": "single",
+    "prompt": "Car B turns left here without using its indicator. Blind-spot and lane warnings are on in car B. Was B correct?",
+    "media": {
+      "scene": {
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "N",
+            "to": "E",
+            "indicator": "none"
+          }
+        ],
+        "alt": "Crossroads. You are car A from the south, going straight. Car B comes from the north and turns left to the east without any indicator."
+      }
+    },
+    "options": [
+      "Yes, the sensors replace the signal",
+      "No, the driver must signal a turn",
+      "Yes, at a quiet junction no signal is needed"
+    ],
+    "answer": 1,
+    "explanation": "You must give advance warning of turning. Assistance systems do not signal for you or excuse you.",
+    "rule": "RVV 1990 art. 17",
+    "trap": "looks-safe",
+    "trapNote": "A quiet junction tempts drivers to skip the signal.",
+    "difficulty": 2,
+    "tags": [
+      "signalling",
+      "adas"
+    ]
+  },
+  {
+    "id": "vehicle-q090",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "single",
+    "prompt": "When should you shift up in a petrol car to drive economically?",
+    "options": [
+      "At about 4,000 rpm",
+      "At about 2,500 rpm or earlier",
+      "Only when the engine sounds very loud"
+    ],
+    "answer": 1,
+    "explanation": "Economical driving means shifting up early, about 2,500 rpm for petrol and about 2,000 for diesel. High revs burn extra fuel.",
+    "rule": "Het Nieuwe Rijden; TNO",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "eco",
+      "shifting"
+    ]
+  },
+  {
+    "id": "vehicle-q091",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "number",
+    "prompt": "According to the Dutch eco-driving programme (Het Nieuwe Rijden), at about how many revolutions per minute at the latest should a diesel driver shift up?",
+    "answer": 2000,
+    "unit": "rpm",
+    "explanation": "The usual advice is about 2,000 rpm for diesel and 2,500 for petrol.",
+    "rule": "Het Nieuwe Rijden; TNO",
+    "trap": "number-swap",
+    "trapNote": "2,500 is the petrol figure.",
+    "difficulty": 2,
+    "tags": [
+      "eco",
+      "diesel"
+    ]
+  },
+  {
+    "id": "vehicle-q092",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "multi",
+    "prompt": "Which habits save fuel? Choose all that apply.",
+    "options": [
+      "Removing an unused roof rack",
+      "Accelerating hard and then braking late",
+      "Looking far ahead and coasting in gear to a red light",
+      "Keeping tyres at the right pressure"
+    ],
+    "answer": [
+      0,
+      2,
+      3
+    ],
+    "explanation": "Smooth anticipation, correct pressure and less drag save fuel. Hard acceleration and late braking waste it.",
+    "rule": "Het Nieuwe Rijden",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "eco",
+      "habits"
+    ]
+  },
+  {
+    "id": "vehicle-q093",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "single",
+    "prompt": "You wait several minutes for an open bridge. What is the most environmentally friendly choice?",
+    "options": [
+      "Switch off the engine",
+      "Keep revving gently to stay warm",
+      "Leave it idling in first gear"
+    ],
+    "answer": 0,
+    "explanation": "At a longer stop an idling engine only burns fuel and makes fumes. Switch it off.",
+    "rule": "Het Nieuwe Rijden",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "eco",
+      "idling"
+    ]
+  },
+  {
+    "id": "vehicle-q094",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "yesno",
+    "prompt": "Does using the air conditioning increase the energy your car uses?",
+    "answer": true,
+    "explanation": "The system needs power, which costs fuel or battery range. Use it when you need it, but keep your windows clear.",
+    "rule": "Het Nieuwe Rijden",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "eco",
+      "aircon"
+    ]
+  },
+  {
+    "id": "vehicle-q095",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "single",
+    "prompt": "What does regenerative braking in an electric car do?",
+    "options": [
+      "Cools the battery with the brake fluid",
+      "Makes the normal brakes unnecessary",
+      "Turns part of the motion back into battery charge"
+    ],
+    "answer": 2,
+    "explanation": "When slowing, the motor acts as a generator and recharges the battery. You still need working friction brakes.",
+    "rule": "ANWB",
+    "trap": "absolute-words",
+    "trapNote": "The brake pedal is still needed.",
+    "difficulty": 1,
+    "tags": [
+      "electric",
+      "regen"
+    ]
+  },
+  {
+    "id": "vehicle-q096",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "single",
+    "prompt": "After a crash you see damaged orange cables on an electric car. What do you do?",
+    "options": [
+      "Push them back into place",
+      "Do not touch them and warn the emergency services",
+      "Pull them out to make the car safe"
+    ],
+    "answer": 1,
+    "explanation": "Orange cables usually mark high voltage. Keep away and tell the emergency services the car is electric.",
+    "rule": "RDW",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "electric",
+      "high-voltage"
+    ]
+  },
+  {
+    "id": "vehicle-q097",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "yesno",
+    "prompt": "May a diesel passenger car always enter every environmental zone?",
+    "answer": false,
+    "explanation": "Municipalities may keep older, more polluting diesel cars out. Check the sign and its sub-plate.",
+    "rule": "Rijksoverheid",
+    "trap": "absolute-words",
+    "trapNote": "\"Always\" is wrong for older diesels.",
+    "difficulty": 2,
+    "tags": [
+      "environmental-zone"
+    ]
+  },
+  {
+    "id": "vehicle-q098",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "yesno",
+    "prompt": "May an ordinary petrol passenger car drive into a zero-emission zone for vans and lorries?",
+    "answer": true,
+    "explanation": "Those zones restrict commercial vehicles and lorries. Ordinary passenger cars are not covered by the zero-emission rules.",
+    "rule": "RVV 1990 art. 86e; Rijksoverheid",
+    "trap": "scope",
+    "trapNote": "The zone applies only to some vehicle types.",
+    "difficulty": 3,
+    "tags": [
+      "zero-emission"
+    ]
+  },
+  {
+    "id": "vehicle-q099",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "single",
+    "prompt": "You reach the emission zone sign used since 2026. A plate under it lists vehicle types and emission classes. What do the classes mean?",
+    "options": [
+      "Only those classes may enter",
+      "Those classes may not enter",
+      "The classes that pay a toll"
+    ],
+    "answer": 1,
+    "explanation": "On the sign used since 2026 the sub-plate shows which emission classes no longer have access. The older style named the classes that were allowed.",
+    "rule": "RVV 1990, sign C22e (since 2026)",
+    "trap": "negation",
+    "trapNote": "The new plate lists who is kept out, not who is welcome.",
+    "difficulty": 3,
+    "tags": [
+      "emission-sign"
+    ]
+  },
+  {
+    "id": "vehicle-q101",
+    "topic": "vehicle",
+    "lesson": "vehicle-l08",
+    "type": "yesno",
+    "prompt": "Your broken exhaust is very loud, but the APK is still valid. Can the police act against this?",
+    "answer": true,
+    "explanation": "Drivers must not cause unnecessary noise, and police can act against a faulty exhaust at any time. A valid APK does not protect you.",
+    "rule": "RVV 1990 art. 57; Rijksoverheid",
+    "trap": "negation",
+    "trapNote": "Read the wording: the duty applies despite the APK.",
+    "difficulty": 2,
+    "tags": [
+      "noise",
+      "exhaust"
+    ]
+  }
+]

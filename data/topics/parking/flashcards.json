@@ -1,0 +1,452 @@
+[
+  {
+    "id": "parking-f001",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "front": "What is parking?",
+    "back": "Standing still longer than needed to let people in or out, or load or unload, right away.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f002",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "front": "Is there a time limit between stopping and parking?",
+    "back": "No. Only the purpose counts, not minutes, engine or driver.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f003",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "front": "You wait in the car for a friend. Stopping or parking?",
+    "back": "Parking.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f004",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "front": "You unload goods without a break for 8 minutes. Stopping or parking?",
+    "back": "Stopping: it is immediate unloading.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f005",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "front": "Is standing in a queue “stopping” under the bans?",
+    "back": "No. Traffic forces you; the bans are about standing still by choice.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f006",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "front": "Does a stopping ban also ban parking?",
+    "back": "Yes. Parking starts with standing still.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f007",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "front": "No stopping: how close to a pedestrian crossing?",
+    "back": "On it and within 5 metres.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f008",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "front": "No stopping at a bus stop without block markings?",
+    "back": "Within 12 metres of the sign.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f009",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "front": "Only exception to the bus stop stopping ban?",
+    "back": "Letting passengers get in or out right away. Not goods.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f010",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "front": "May you stop next to a cycle lane in your own lane?",
+    "back": "No. Not on the cycle lane and not alongside it.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f011",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "front": "May you stop next to a bus lane?",
+    "back": "No, not on the carriageway alongside a bus lane.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f012",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "front": "Continuous yellow line along the road?",
+    "back": "No stopping.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f013",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "front": "May you stop in a tunnel to let someone out?",
+    "back": "No.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f014",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "front": "Motorway hard shoulder: when may you use it?",
+    "back": "Only in an emergency.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f015",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "front": "Broken yellow line?",
+    "back": "No parking. A quick drop-off or loading is allowed.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f016",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "front": "No parking: how close to a junction?",
+    "back": "On it and within 5 metres.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f017",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "front": "No parking on a priority road: where exactly?",
+    "back": "Outside built-up areas, on the carriageway.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f018",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "front": "May you park across your own driveway?",
+    "back": "No. There is no exception for the owner.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f019",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "front": "What is double parking?",
+    "back": "Parking next to a parked vehicle. It is forbidden.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f020",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "front": "Two wheels on the pavement, no sign: allowed?",
+    "back": "No.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f021",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "front": "Where may a car park in an erf?",
+    "back": "Only in marked or signed parking spaces.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f022",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "front": "A car park has marked bays but all are full. Park outside them?",
+    "back": "No. Only in the bays.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f023",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "front": "One red bar or a red cross: which bans stopping?",
+    "back": "The cross. One bar bans parking only.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f024",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "front": "On which side does a normal no-parking sign apply?",
+    "back": "Only the side where it stands.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f025",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "front": "What does ZONE on a parking sign do?",
+    "back": "The rule applies in the whole area until the end-of-zone sign.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f026",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "front": "What does “uitgezonderd” mean?",
+    "back": "Except.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f027",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "front": "What does “ma t/m vr” mean?",
+    "back": "Monday up to and including Friday.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f028",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "front": "What does “vergunninghouders” mean?",
+    "back": "Permit holders only.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f029",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "front": "P+R: who is it for?",
+    "back": "People who leave the car and continue by public transport.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f030",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "front": "Parking disc: how may you round your arrival time?",
+    "back": "Up to the next half hour or whole hour.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f031",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "front": "You arrive at 10:35. What may you set at the latest?",
+    "back": "11:00.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f032",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "front": "Blue zone: where may you park at all?",
+    "back": "In marked or signed spaces, or along a blue line.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f033",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "front": "Disabled card at a parking ban sign: how long?",
+    "back": "At most 3 hours, with a parking disc.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f034",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "front": "Does a disabled card work along a continuous yellow line?",
+    "back": "No. It never lifts a stopping ban.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f035",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "front": "When may a disabled card be used?",
+    "back": "Only when transporting the person it was issued to.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f036",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "front": "Name five special manoeuvres.",
+    "back": "Pulling away, reversing, U-turn, leaving an exit, changing lanes (also: entering an entrance, merging).",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f037",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "front": "During a special manoeuvre, who goes first?",
+    "back": "All other traffic, including pedestrians.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f038",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "front": "Does your indicator give you priority?",
+    "back": "No. It only shows what you plan to do.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f039",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "front": "Where are U-turns and reversing always forbidden?",
+    "back": "On motorways and expressways.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f040",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "front": "Must you signal when pulling away?",
+    "back": "Yes.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f041",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "front": "Longest gap when towing?",
+    "back": "5 metres.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f042",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "front": "How far behind the car does a warning triangle go?",
+    "back": "About 30 metres.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f043",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "front": "Must you place a triangle if your hazard lights flash?",
+    "back": "No, though you may.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f044",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "front": "Car parked at night on a carriageway outside town: lights?",
+    "back": "Parking lights and rear lights.",
+    "tags": [
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-f045",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "front": "May you park facing oncoming traffic on a two-way street?",
+    "back": "Yes, the Dutch rules do not forbid it.",
+    "tags": [
+      "parking"
+    ]
+  }
+]

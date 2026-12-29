@@ -29,7 +29,7 @@ const J = [
   ['J27', 'Wild animals', 'Large wild animals such as deer may cross. Slow down, especially at dusk and at night.', 'Groot wild', 'J28', 2, 'A leaping deer means wild animals; the standing cow (J28) means farm livestock.'],
   ['J28', 'Livestock', 'Cattle or other livestock may be on the road. Slow down and be prepared to stop.', 'Vee', 'J27', 1, 'Expect mud on the road as well as animals.'],
   ['J29', 'Two-way traffic', 'You will meet oncoming traffic, for example after a one-way or divided section. Keep to the right and overtake only when safe.', 'Tegemoetkomend verkeer', 'F5,F6', 3, 'Equal black arrows are only a warning; the arrows in F5 and F6 are about priority at a narrow passage.'],
-  ['J30', 'Low-flying aircraft', 'Aircraft may pass low over the road. Do not let the noise or sight startle or distract you.', 'Laagvliegende vliegtuigen', 'G3', 1, 'It does not mean an airport exit and you do not have to stop.'],
+  ['J30', 'Low-flying aircraft', 'Aircraft may pass low over the road. Do not let the noise or sight startle or distract you.', 'Laagvliegende vliegtuigen', '', 1, 'It does not mean an airport exit and you do not have to stop.'],
   ['J31', 'Side winds', 'Strong crosswinds are likely. Hold the wheel firmly and slow down, especially with a trailer or caravan and when passing lorries.', 'Zijwind', '', 2, 'Gusts hit hardest when you leave the shelter of a lorry, bridge or noise barrier.'],
   ['J32', 'Traffic lights ahead', 'Traffic lights are coming. Be ready to stop, particularly where you might not expect them.', 'Verkeerslichten', '', 2, 'When the lights are out or flashing amber, signs, markings and the normal priority rules apply.'],
   ['J33', 'Queues likely', 'Traffic jams often form here. Slow down in time and keep your distance.', 'File', 'J35', 2, 'The row of cars warns of stationary traffic, not of a no-overtaking rule.'],
@@ -75,12 +75,12 @@ const L = [
   ['L11', 'Applies only to the lane(s) shown', 'The sign shown on the panel applies only to the lane or lanes indicated.', 'Informatie geldt voor aangegeven rijstroken', 'L12,L10', 2, 'Only the lane carrying the round sign is restricted; the other lanes are free.'],
   ['L12', 'Applies only to the lane below', 'The sign on the panel applies only to the single lane indicated by the arrow.', 'Informatie geldt voor aangegeven rijstrook', 'L11,C18', 2, 'A 2 m width limit is often for one lane at road works: a wider car must use another lane.', 'rectangle'],
   ['L13', 'Tunnel', 'A traffic tunnel begins, with its length shown. Use your lights and do not stop in the tunnel.', 'Verkeerstunnel', 'L1', 2, 'Stopping in a tunnel is not allowed except in an emergency.', 'rectangle'],
-  ['L14', 'Hard shoulder / emergency lay-by', 'Shows a hard shoulder or refuge where you may stop in an emergency only.', 'Vluchthaven', 'L15', 2, 'A phone call, a map check or a rest is not an emergency.'],
+  ['L14', 'Emergency lay-by (refuge)', 'Shows a hard shoulder or refuge where you may stop in an emergency only.', 'Vluchthaven', 'L15', 2, 'A phone call, a map check or a rest is not an emergency.'],
   ['L15', 'Lay-by with SOS phone and extinguisher', 'Emergency lay-by equipped with an emergency telephone and a fire extinguisher.', 'Vluchthaven met noodtelefoon en brandblusser', 'L14,L18', 2, 'The letters SOS add a phone and extinguisher to the plain lay-by sign. Emergencies only.', 'rectangle'],
   ['L16', 'Emergency telephone', 'An emergency telephone is located here.', 'Noodtelefoon', 'L17,L18', 1, 'In a tunnel or on a motorway the emergency phone tells the control room exactly where you are.'],
   ['L17', 'Fire extinguisher', 'A fire extinguisher is located here.', 'Brandblusapparaat', 'L16,L18', 1, 'This marks equipment, not a no-parking area for the fire brigade.'],
   ['L18', 'Emergency phone and extinguisher', 'Both an emergency telephone and a fire extinguisher are located here.', 'Noodtelefoon en brandblusapparaat', 'L16,L17,L15', 1, 'Both symbols together: phone and extinguisher at the same spot.', 'rectangle'],
-  ['L19', 'Emergency exit directions', 'Shows the direction and distance to the nearest and next emergency exit, typically in a tunnel.', 'Dichtstbijzijnde uitgang en afstand', '', 2, 'In a tunnel fire leave the car, keep the keys in it and walk to an exit.', 'rectangle']
+  ['L19', 'Emergency exit directions', 'Shows the direction and distance to the nearest and next emergency exit, typically in a tunnel.', 'Dichtstbijzijnde uitgang en afstand', '', 2, 'In a tunnel fire the usual advice is: leave the car with the key in it and walk to an emergency exit.', 'rectangle']
 ];
 
 const OB = [
@@ -88,7 +88,7 @@ const OB = [
   ['OB-uitgezonderd-fiets-bromfiets', 'Except bicycles and mopeds', 'The sign above does not apply to cyclists and moped riders.', 'Uitgezonderd fietsers en bromfietsers', 'OB-uitgezonderd-fiets', 3, 'Check which pictograms are on the plate: with only a bicycle, mopeds are not exempt.'],
   ['OB-bestemmingsverkeer', 'Except destination traffic', 'The sign above does not apply to traffic with a destination in the closed road or area.', 'Uitgezonderd bestemmingsverkeer', 'OB-laden-lossen,OB-vergunninghouders', 3, 'Driving through as a short cut is not destination traffic.'],
   ['OB-laden-lossen', 'Except loading and unloading', 'The sign above does not apply while you are loading or unloading goods.', 'Uitgezonderd laden en lossen', 'OB-bestemmingsverkeer', 2, 'Loading means moving goods without delay; going shopping or waiting does not count.'],
-  ['OB-vergunninghouders', 'Permit holders only', 'The parking place is reserved for vehicles with a permit.', 'Vergunninghouders', 'E9,OB-bestemmingsverkeer', 2, 'Without a permit you may not park, but stopping briefly to let someone in or out is not parking.'],
+  ['OB-vergunninghouders', 'Sub-plate: permit holders only', 'The parking place is reserved for vehicles with a permit.', 'Vergunninghouders', 'E9,OB-bestemmingsverkeer', 2, 'Without a permit you may not park, but stopping briefly to let someone in or out is not parking.'],
   ['OB-afstand', 'Distance to the hazard or rule', 'What the sign above announces begins at the distance shown, here 200 m ahead.', 'Afstandsaanduiding', 'OB-lengte', 2, '"200 m" is where it starts; arrows around a distance give the length over which it lasts.'],
   ['OB-lengte', 'Applies over the length shown', 'The sign above applies over the stretch shown, here the next 2 km.', 'Over de aangegeven lengte', 'OB-afstand', 2, 'With the arrows the figure is a length, not the distance to the start.'],
   ['OB-tijd', 'Applies only at these times', 'The sign above applies only on the days and hours shown, here Monday to Friday 7-9 h and 16-18 h.', 'Venstertijden', 'OB-nat-wegdek', 3, 'Outside these times, including weekends here, the sign above does not apply.'],
@@ -97,10 +97,10 @@ const OB = [
   ['OB-pijl-links', 'Applies to the left', 'The sign above applies in the direction of the arrow: to the left.', 'Geldt in de richting van de pijl (links)', 'OB-pijl-rechts,OB-pijl-beide', 2, 'With parking signs the arrow shows on which side of the sign the rule applies.'],
   ['OB-pijl-rechts', 'Applies to the right', 'The sign above applies in the direction of the arrow: to the right.', 'Geldt in de richting van de pijl (rechts)', 'OB-pijl-links,OB-pijl-beide', 2, 'With parking signs the arrow shows on which side of the sign the rule applies.'],
   ['OB-pijl-beide', 'Applies in both directions', 'The sign above applies on both sides, to the left and to the right of the sign.', 'Geldt in beide richtingen', 'OB-pijl-links,OB-pijl-rechts', 2, 'You are in the middle of the zone: parking just before the sign is covered too.'],
-  ['OB-voorrang-bocht', 'Priority road bends', 'The thick line shows the course of the priority road; the thin lines are side roads that must give way.', 'Verloop van de voorrangsweg', 'B1,J2,J3', 3, 'If you follow the bend you keep priority but use your indicator; going straight on means leaving the priority road.'],
+  ['OB-voorrang-bocht', 'Priority road bends', 'The thick line shows the course of the priority road; the thin lines are side roads that must give way.', 'Verloop van de voorrangsweg', 'B1,J2,J3', 3, 'If you follow the bend you keep priority and usually signal the bend; going straight on means leaving the priority road.'],
   ['OB-fietsers-beide-richtingen', 'Cyclists from both directions', 'Cyclists and moped riders may cross from the left and from the right.', 'Fietsers en bromfietsers uit beide richtingen', 'J24', 3, 'Look both ways, even on a one-way road or a cycle path beside it.'],
-  ['OB-vrachtauto', 'Lorries', 'The sign above concerns lorries; read it together with that sign.', 'Vrachtauto\'s', 'OB-aanhanger,C7', 2, 'Check for the word "uitgezonderd": without it the plate limits the rule to lorries.'],
-  ['OB-aanhanger', 'Trailers', 'The sign above concerns vehicles with a trailer; read it together with that sign.', 'Aanhangwagens', 'OB-vrachtauto', 2, 'Your car with a small trailer or caravan counts as a vehicle with a trailer.']
+  ['OB-vrachtauto', 'Sub-plate: lorries', 'The sign above concerns lorries; read it together with that sign.', 'Vrachtauto\'s', 'OB-aanhanger,C7', 2, 'Check for the word "uitgezonderd": without it the plate limits the rule to lorries.'],
+  ['OB-aanhanger', 'Sub-plate: trailers', 'The sign above concerns vehicles with a trailer; read it together with that sign.', 'Aanhangwagens', 'OB-vrachtauto', 2, 'Your car with a small trailer or caravan counts as a vehicle with a trailer.']
 ];
 
 const shapes = { J: 'triangle-up', K: 'rectangle', L: 'square', OB: 'rectangle' };
@@ -108,5 +108,13 @@ export const META = {};
 for (const [series, rows] of Object.entries({ J, K, L, OB })) {
   for (const [code, name, meaning, nl, confused, exam, tip, shape] of rows) {
     META[code] = { name, meaning, nl, shape: shape || shapes[series], confusedWith: confused ? confused.split(',') : [], tip, exam };
+  }
+}
+
+// Make look-alike links two-way within this file (speed-limit variants excluded, to keep lists short).
+for (const [code, m] of Object.entries(META)) {
+  for (const c of m.confusedWith) {
+    const o = META[c];
+    if (o && !/^A1/.test(code) && !o.confusedWith.includes(code)) o.confusedWith = [...o.confusedWith, code];
   }
 }

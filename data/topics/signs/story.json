@@ -19,7 +19,7 @@
           {
             "text": "Do not enter: your car is not excepted.",
             "correct": true,
-            "outcome": "You drive on. Sjoerd comes cycling out of that very street and tips his cap: no entry for you, but the plate frees cyclists."
+            "outcome": "You drive on. Sjoerd cycles past you, straight into that street, and tips his cap: no entry for you, but the plate frees cyclists."
           },
           {
             "text": "Turn in: the plate says there is an exception.",

@@ -1,0 +1,677 @@
+{
+  "topic": "parking",
+  "title": "Stopping, parking & manoeuvres",
+  "intro": "Small differences decide these points: stopping or parking, 5 metres or 12, broken line or continuous. Learn the exact words.",
+  "lessons": [
+    {
+      "id": "parking-l01",
+      "title": "Standing still, stopping, parking",
+      "minutes": 4,
+      "summary": "Why you stand still decides which rules apply, not how long or whether the engine runs.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "This chapter starts with three different things. Many exam mistakes come from mixing them up.\n\n- **Standing still because you must**: a queue, a red light, giving way.\n- **Stopping** (*stilstaan*) by choice to let someone get in or out, or to load or unload goods, straight away.\n- **Parking** (*parkeren*): standing still for longer, or for any other reason."
+        },
+        {
+          "type": "rule",
+          "title": "What parking is",
+          "md": "Parking is letting your vehicle stand still **longer than needed** to let people get in or out, or to load or unload goods, immediately.\n\nThere is **no time limit** in this definition. The engine and the driver’s seat do not matter.",
+          "ref": "RVV 1990 art. 1"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "What you do",
+            "What it is"
+          ],
+          "rows": [
+            [
+              "Drop a friend and drive on",
+              "Stopping"
+            ],
+            [
+              "Unload boxes without a break, 6 minutes",
+              "Stopping"
+            ],
+            [
+              "Wait in the car for a friend",
+              "Parking"
+            ],
+            [
+              "Post a letter, 1 minute",
+              "Parking"
+            ],
+            [
+              "Queue at a red light",
+              "Neither: traffic forces you"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "A ban on **parking** still lets you stop briefly for people or goods. A ban on **stopping** allows neither, and it covers parking too.\n\nA queue is not a choice. So standing in a traffic jam in a tunnel breaks no stopping ban. Do keep junctions and level crossings clear: only drive on when you can get off again."
+        },
+        {
+          "type": "trap",
+          "title": "Waiting is parking",
+          "md": "“I stay in the car with the engine on, so I am only stopping.” **Wrong.** If nobody is getting in or out right now, and you are not loading, you are parking.",
+          "trap": "stop-vs-park"
+        },
+        {
+          "type": "mnemonic",
+          "md": "Ask one question: **why am I still here?** Person or parcel, moving right now: stopping. Anything else: parking."
+        },
+        {
+          "type": "abroad",
+          "md": "Some countries give a few minutes of grace, or treat a driver at the wheel as “not parked”. The Dutch rules do neither."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "stilstaan",
+              "en": "to stand still; in the rules: stopping"
+            },
+            {
+              "nl": "parkeren",
+              "en": "to park"
+            },
+            {
+              "nl": "laden en lossen",
+              "en": "loading and unloading"
+            },
+            {
+              "nl": "in- en uitstappen",
+              "en": "getting in and out"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "parking-q001",
+        "parking-q002",
+        "parking-q003",
+        "parking-q004",
+        "parking-q005",
+        "parking-q006",
+        "parking-q007",
+        "parking-q009"
+      ]
+    },
+    {
+      "id": "parking-l02",
+      "title": "Where you may not stop",
+      "minutes": 5,
+      "summary": "Learn the stopping bans as one list: there you may not even let someone out.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Where stopping is banned, you may not drop off a passenger, unload a parcel or wait. Standing still because traffic forces you is still fine."
+        },
+        {
+          "type": "rule",
+          "title": "No stopping",
+          "md": "- on a **junction** or **level crossing**\n- on a **cycle lane**, and on the carriageway **alongside** it\n- on a **pedestrian crossing** and within **5 metres** of it\n- in a **tunnel**\n- at a **bus stop**: along the block markings, or else within **12 metres** of the sign\n- on the carriageway **alongside a bus lane**\n- along a **continuous yellow line**",
+          "ref": "RVV 1990 art. 23"
+        },
+        {
+          "type": "text",
+          "md": "**One exception:** at a bus stop you may let **passengers** get in or out right away. Not goods, and no waiting.\n\nThere are more places. On **motorways** and **expressways** you may not stop on the carriageway, and the hard shoulder and verge are for emergencies only. Signs can ban stopping too."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "E2",
+            "L3b"
+          ],
+          "md": "The red cross bans stopping. The bus stop sign marks the 12-metre area."
+        },
+        {
+          "type": "trap",
+          "title": "The cycle lane catches everyone",
+          "md": "You know you may not stand **on** a cycle lane. You may also not stand **next to** it in your own lane. Hazard lights change nothing.",
+          "trap": "home-country-habit"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**5 for feet, 12 for the bus.** Five metres for people crossing on foot, twelve for the bus stop."
+        },
+        {
+          "type": "abroad",
+          "md": "Pulling up beside a bike lane “for one second” is normal in many cities abroad. In the Netherlands it is forbidden."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "fietsstrook",
+              "en": "cycle lane marked on the road"
+            },
+            {
+              "nl": "gele doorgetrokken streep",
+              "en": "continuous yellow line: no stopping"
+            },
+            {
+              "nl": "bushalte",
+              "en": "bus stop"
+            },
+            {
+              "nl": "overweg",
+              "en": "level crossing"
+            },
+            {
+              "nl": "busstrook",
+              "en": "bus lane"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "parking-q010",
+        "parking-q011",
+        "parking-q012",
+        "parking-q013",
+        "parking-q015",
+        "parking-q016",
+        "parking-q018",
+        "parking-q020"
+      ]
+    },
+    {
+      "id": "parking-l03",
+      "title": "Where you may not park",
+      "minutes": 5,
+      "summary": "In these places a quick drop-off is fine, but leaving the car or waiting is not.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "No parking",
+          "md": "- on a junction, or within **5 metres** of it\n- in front of an **entrance or exit**\n- outside built-up areas: on the carriageway of a **priority road**\n- along a **broken yellow line**\n- in a **loading bay**\n- **double parking**: next to a parked vehicle\n- in a parking place in a way, for a vehicle or at a time the sign does not allow\n- in a permit holder space without that permit",
+          "ref": "RVV 1990 art. 24"
+        },
+        {
+          "type": "text",
+          "md": "Also:\n\n- Where bays are marked in a signed parking place, park **only in the bays**.\n- You may not use the **pavement**, footpath or cycle path for parking, not even with two wheels, unless signs or markings allow it.\n- In an **erf** (home zone), park a motor vehicle only in marked parking spaces.\n- You may park on a verge, unless a rule or sign forbids it."
+        },
+        {
+          "type": "trap",
+          "title": "Outside the built-up area",
+          "md": "The priority road ban has two conditions: **outside** built-up areas and **on the carriageway**. In town, parking along a priority road is allowed if nothing else forbids it.",
+          "trap": "scope"
+        },
+        {
+          "type": "trap",
+          "title": "Your own drive",
+          "md": "Parking across your own exit is still parking in front of an exit. The rule makes no exception for the owner.",
+          "trap": "looks-safe"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "B1",
+            "G5"
+          ],
+          "md": "Priority road and home zone: both change where you may park."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Broken line, brief stop.** A broken yellow line lets you stop for a moment. A continuous one gives you nothing."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "gele onderbroken streep",
+              "en": "broken yellow line: no parking"
+            },
+            {
+              "nl": "uitrit",
+              "en": "exit, driveway"
+            },
+            {
+              "nl": "voorrangsweg",
+              "en": "priority road"
+            },
+            {
+              "nl": "bebouwde kom",
+              "en": "built-up area"
+            },
+            {
+              "nl": "stoep",
+              "en": "pavement"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "parking-q022",
+        "parking-q023",
+        "parking-q025",
+        "parking-q026",
+        "parking-q028",
+        "parking-q030",
+        "parking-q032",
+        "parking-q035"
+      ]
+    },
+    {
+      "id": "parking-l04",
+      "title": "Parking signs and sub-plates",
+      "minutes": 5,
+      "summary": "One bar bans parking, a cross bans stopping, and the plate underneath can change everything.",
+      "blocks": [
+        {
+          "type": "sign",
+          "codes": [
+            "E1",
+            "E2",
+            "E3"
+          ],
+          "md": "E1: no parking. E2: no stopping. E3: no bicycles or mopeds left here."
+        },
+        {
+          "type": "rule",
+          "title": "Where they apply",
+          "md": "E1, E2 and E3 apply **only on the side of the road where they stand**. Places meant for parking, such as marked bays, stay available under a parking ban. With the word **ZONE**, the rule covers the whole area until the end-of-zone sign.",
+          "ref": "RVV 1990 art. 65 and 66"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Sign",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "E4",
+              "Parking place"
+            ],
+            [
+              "E5",
+              "Taxi rank"
+            ],
+            [
+              "E6",
+              "Disabled parking"
+            ],
+            [
+              "E7",
+              "Loading and unloading only"
+            ],
+            [
+              "E8",
+              "Only the vehicle type shown"
+            ],
+            [
+              "E9",
+              "Permit holders only"
+            ],
+            [
+              "E12",
+              "Park and ride (P+R)"
+            ],
+            [
+              "E13",
+              "Carpool parking"
+            ]
+          ]
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "E4",
+            "E7",
+            "E8",
+            "E9"
+          ],
+          "md": "Blue square signs tell you who may park and why."
+        },
+        {
+          "type": "text",
+          "md": "Plates below signs limit or change the rule. With days and hours, the rule applies only then. A plate with a vehicle picture limits it to that vehicle. The word **uitgezonderd** means except.\n\nArrows show in which direction from the sign the rule runs. Arrows both ways mean before and after the sign."
+        },
+        {
+          "type": "trap",
+          "title": "Read the bottom plate first",
+          "md": "“ma t/m vr 7-19 h” means Monday to Friday. On Sunday that ban is not active. “Uitgezonderd laden en lossen” under a stopping ban allows unloading.",
+          "trap": "exception-word"
+        },
+        {
+          "type": "text",
+          "md": "How to read a parking sign in three steps: first the sign itself (one bar, cross or blue square), then any word such as ZONE, then every plate below. Finally look down at the kerb for a yellow or blue line. The answer often hides in the last step."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**One line stops you parking, a cross stops you stopping.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "uitgezonderd",
+              "en": "except"
+            },
+            {
+              "nl": "vergunninghouders",
+              "en": "permit holders"
+            },
+            {
+              "nl": "ma t/m vr",
+              "en": "Monday to Friday inclusive"
+            },
+            {
+              "nl": "opladen",
+              "en": "charging"
+            },
+            {
+              "nl": "zone",
+              "en": "area where the sign applies"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "parking-q036",
+        "parking-q037",
+        "parking-q038",
+        "parking-q041",
+        "parking-q042",
+        "parking-q046",
+        "parking-q076",
+        "parking-q045"
+      ]
+    },
+    {
+      "id": "parking-l05",
+      "title": "Blue zone and disabled parking",
+      "minutes": 5,
+      "summary": "Round your arrival time up once, and know what a disabled card does and does not allow.",
+      "blocks": [
+        {
+          "type": "sign",
+          "codes": [
+            "E10",
+            "E11"
+          ],
+          "md": "Start and end of a parking disc zone."
+        },
+        {
+          "type": "rule",
+          "title": "The blue zone",
+          "md": "In a parking disc zone, park **only** in marked or signed spaces, or along a **blue line**. At a blue line, a motor vehicle with more than two wheels must show a **parking disc** behind the windscreen, set to the **arrival time**.\n\nYou may round up to the next **half hour or whole hour**. Never stay longer than allowed. A disc that moves by itself is forbidden.",
+          "ref": "RVV 1990 art. 25"
+        },
+        {
+          "type": "text",
+          "md": "Example: you arrive at **13:40** and set **14:00**. With a maximum of 2 hours you must be gone by **16:00**. If you arrive at 13:20, set 13:30, not 14:00.\n\nTurning the disc forward later does not start a new period."
+        },
+        {
+          "type": "rule",
+          "title": "Disabled parking card",
+          "md": "With a valid card, clearly shown, and only when transporting the card holder:\n\n- general disabled spaces (not one reserved for another number plate)\n- no time limit of the blue zone\n- up to **3 hours** at a parking ban sign (E1), along a broken yellow line, or outside marked spaces in an *erf*, with a parking disc\n\nA card never lifts a **stopping** ban.",
+          "ref": "RVV 1990 art. 26 and 85"
+        },
+        {
+          "type": "trap",
+          "title": "The card belongs to a person",
+          "md": "You may not use your relative’s card when that person is not travelling with you.",
+          "trap": "scope"
+        },
+        {
+          "type": "text",
+          "md": "A marked space **without** a blue line inside the zone needs no disc, unless a sign says otherwise. A disabled space with a number plate under the sign is for that one vehicle only, even if you have your own card."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Disc up, once.** The next half or full hour, never two steps."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "parkeerschijf",
+              "en": "parking disc"
+            },
+            {
+              "nl": "blauwe zone",
+              "en": "parking disc zone"
+            },
+            {
+              "nl": "gehandicaptenparkeerkaart",
+              "en": "disabled parking card"
+            },
+            {
+              "nl": "aankomsttijd",
+              "en": "arrival time"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "parking-q047",
+        "parking-q048",
+        "parking-q049",
+        "parking-q053",
+        "parking-q054",
+        "parking-q055",
+        "parking-q057",
+        "parking-q071"
+      ]
+    },
+    {
+      "id": "parking-l06",
+      "title": "Special manoeuvres and signalling",
+      "minutes": 5,
+      "summary": "When you pull out, reverse, turn round or change lanes, everyone else goes first.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Special manoeuvres",
+          "md": "Pulling away, reversing, coming out of an exit, turning into an entrance, making a U-turn, joining from an acceleration lane, moving onto an exit lane and changing lanes: you must let **all other traffic** go first.",
+          "ref": "RVV 1990 art. 54"
+        },
+        {
+          "type": "scene",
+          "scene": {
+            "center": "plain",
+            "arms": {
+              "W": {},
+              "E": {},
+              "S": {
+                "surface": "exit"
+              }
+            },
+            "actors": [
+              {
+                "id": "A",
+                "kind": "car",
+                "you": true,
+                "from": "S",
+                "to": "W"
+              },
+              {
+                "id": "B",
+                "kind": "pedestrian",
+                "cross": "S",
+                "walk": "E"
+              }
+            ],
+            "alt": "T-junction. A road runs from west to east. From the south an exit (a driveway with the pavement running across it) joins the road. You (car A) come out of the exit from the south and want to turn left, to the west. Pedestrian B walks east along the pavement and is crossing the mouth of the exit in front of you. There are no signs and there is no pedestrian crossing."
+          },
+          "md": "You come out of an exit: even the pedestrian on the pavement goes first."
+        },
+        {
+          "type": "text",
+          "md": "“All other traffic” includes cyclists and pedestrians. It does not matter who comes from the right. The usual priority rules between equal roads do not help you.\n\n- **Pulling away:** look in your mirrors and over your shoulder, signal, then wait for a real gap.\n- **Reversing:** look all round. Children and cyclists can be lower than your rear window.\n- **Joining a motorway:** match your speed on the acceleration lane. Traffic on the motorway does not have to move over.\n- **Turning into an entrance:** pedestrians on the pavement and cyclists beside you go first."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Question in the exam",
+            "Who waits?"
+          ],
+          "rows": [
+            [
+              "You leave a parking bay",
+              "You"
+            ],
+            [
+              "A car comes out of an exit on your right",
+              "The car from the exit"
+            ],
+            [
+              "You change lanes to get to your turn",
+              "You"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Use your indicator",
+          "md": "Signal when you pull away, overtake, join or leave the main carriageway, change lanes, make another important sideways move, and when you turn.",
+          "ref": "RVV 1990 art. 17 and 55"
+        },
+        {
+          "type": "trap",
+          "title": "An indicator is not a right",
+          "md": "Signalling tells others your plan. It does not make them wait. The same goes for reversing lights and hazard lights.",
+          "trap": "priority-illusion"
+        },
+        {
+          "type": "text",
+          "md": "Where it is banned: no **U-turn** and no **reversing** on a motorway or expressway. A no U-turn sign bans turning round, not turning left.\n\nOne special case: in built-up areas you must give a bus the chance to pull away from a stop when it signals."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "F7",
+            "G1",
+            "G3"
+          ],
+          "md": "No U-turns, motorway, expressway."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Start something new on the road? You wait.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "bijzondere manoeuvre",
+              "en": "special manoeuvre"
+            },
+            {
+              "nl": "achteruitrijden",
+              "en": "reversing"
+            },
+            {
+              "nl": "keren",
+              "en": "turning round"
+            },
+            {
+              "nl": "richting aangeven",
+              "en": "to signal direction"
+            },
+            {
+              "nl": "invoegen",
+              "en": "to join, merge"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "parking-q058",
+        "parking-q059",
+        "parking-q060",
+        "parking-q061",
+        "parking-q063",
+        "parking-q064",
+        "parking-q068",
+        "parking-q067"
+      ]
+    },
+    {
+      "id": "parking-l07",
+      "title": "Leaving the car, towing and breakdowns",
+      "minutes": 5,
+      "summary": "Lights, doors, towing distance and the warning triangle: small facts that earn points.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Lights while standing still",
+          "md": "A car standing **outside** built-up areas on the carriageway, or on a hard shoulder or parking strip of a motorway or expressway, shows **parking lights and rear lights** at night and in poor daytime visibility. In a street in town this is not required.",
+          "ref": "RVV 1990 art. 38"
+        },
+        {
+          "type": "text",
+          "md": "You may park facing either way in the Netherlands, also on the left of a two-way street. Pulling away again is a special manoeuvre.\n\nGood practice, not separate exam rules: before you open a door, check mirror and blind spot. Use your far hand (the *Dutch reach*). Let passengers out on the pavement side. Use the handbrake and a gear on a slope, and do not leave the engine running."
+        },
+        {
+          "type": "rule",
+          "title": "Towing",
+          "md": "The gap between the towing and the towed car is at most **5 metres**. The person steering the towed car needs a licence too.",
+          "ref": "RVV 1990 art. 53; ANWB"
+        },
+        {
+          "type": "rule",
+          "title": "Warning triangle",
+          "md": "A broken-down car that others may not see in time must be marked with a triangle about **30 metres** back, facing the traffic. This is **not required** while the hazard lights are flashing.",
+          "ref": "RVV 1990 art. 58"
+        },
+        {
+          "type": "trap",
+          "title": "Must or may?",
+          "md": "With working hazard lights a triangle is allowed, but not compulsory. Other countries are often stricter.",
+          "trap": "may-vs-must"
+        },
+        {
+          "type": "text",
+          "md": "Passing a stopped tram or bus on the side where people get on or off: give them the chance to do so."
+        },
+        {
+          "type": "text",
+          "md": "Do not mix up the numbers in this chapter: **5 metres** is a pedestrian crossing, a junction or a tow rope, **12 metres** is a bus stop sign, and **30 metres** is the triangle."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**5 metres of rope, 30 metres to the triangle.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "slepen",
+              "en": "to tow"
+            },
+            {
+              "nl": "gevarendriehoek",
+              "en": "warning triangle"
+            },
+            {
+              "nl": "alarmlichten",
+              "en": "hazard lights"
+            },
+            {
+              "nl": "stadslicht",
+              "en": "parking light, sidelight"
+            },
+            {
+              "nl": "pech",
+              "en": "breakdown"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "parking-q070",
+        "parking-q072",
+        "parking-q073",
+        "parking-q075",
+        "parking-q077",
+        "parking-q078"
+      ]
+    }
+  ]
+}

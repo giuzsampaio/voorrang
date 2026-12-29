@@ -8,7 +8,8 @@
     "nl": "Slecht wegdek",
     "shape": "triangle-up",
     "confusedWith": [
-      "J38"
+      "J38",
+      "J16"
     ],
     "tip": "J1 shows several bumps (bad surface); J38 shows one bump, a deliberate speed hump.",
     "exam": 1
@@ -23,7 +24,8 @@
     "shape": "triangle-up",
     "confusedWith": [
       "J3",
-      "J4"
+      "J4",
+      "OB-voorrang-bocht"
     ],
     "tip": "Read the arrow from bottom to top: its tip shows which way the road goes.",
     "exam": 1
@@ -38,7 +40,8 @@
     "shape": "triangle-up",
     "confusedWith": [
       "J2",
-      "J5"
+      "J5",
+      "OB-voorrang-bocht"
     ],
     "tip": "Read the shape from bottom to top: its tip shows which way the road goes.",
     "exam": 1
@@ -155,7 +158,8 @@
     "shape": "triangle-up",
     "confusedWith": [
       "J10",
-      "J14"
+      "J14",
+      "J12"
     ],
     "tip": "A steam locomotive does not mean a heritage railway: it means an unguarded crossing for any train.",
     "exam": 3
@@ -286,7 +290,10 @@
     "nl": "Slipgevaar",
     "shape": "triangle-up",
     "confusedWith": [
-      "J36"
+      "J36",
+      "J25",
+      "J34",
+      "OB-nat-wegdek"
     ],
     "tip": "J20 is about the road surface in general; the snowflake (J36) warns specifically of ice or snow.",
     "exam": 3
@@ -333,7 +340,8 @@
     "shape": "triangle-up",
     "confusedWith": [
       "J22",
-      "J21"
+      "J21",
+      "L2"
     ],
     "tip": "No zebra stripes under the figure means there is no crossing here, only a warning.",
     "exam": 2
@@ -349,7 +357,8 @@
     "confusedWith": [
       "G11",
       "G12a",
-      "C14"
+      "C14",
+      "OB-fietsers-beide-richtingen"
     ],
     "tip": "Only a bicycle is shown, but the warning covers moped riders too.",
     "exam": 3
@@ -433,9 +442,7 @@
     "meaning": "Aircraft may pass low over the road. Do not let the noise or sight startle or distract you.",
     "nl": "Laagvliegende vliegtuigen",
     "shape": "triangle-up",
-    "confusedWith": [
-      "G3"
-    ],
+    "confusedWith": [],
     "tip": "It does not mean an airport exit and you do not have to stop.",
     "exam": 1
   },
@@ -615,7 +622,8 @@
     "shape": "rectangle",
     "confusedWith": [
       "K11",
-      "K1"
+      "K1",
+      "K2"
     ],
     "tip": "Choose your lane early from the arrows; green E-numbers are European routes.",
     "exam": 2
@@ -731,7 +739,8 @@
     "nl": "Wijkwegwijzer met wijknamen",
     "shape": "rectangle",
     "confusedWith": [
-      "K13"
+      "K13",
+      "K10"
     ],
     "tip": "These are neighbourhoods inside the town, not separate places with their own speed limits.",
     "exam": 1
@@ -773,7 +782,8 @@
     "nl": "Hoogte onderdoorgang",
     "shape": "rectangle",
     "confusedWith": [
-      "C19"
+      "C19",
+      "L13"
     ],
     "tip": "Include roof box, bikes and load in your height. The round red C19 is the prohibition; L1 is the blue version at the structure.",
     "exam": 2
@@ -788,7 +798,8 @@
     "shape": "square",
     "confusedWith": [
       "J22",
-      "J23"
+      "J23",
+      "J21"
     ],
     "tip": "Do not overtake directly before or on the crossing, and do not stop on it or within 5 m of it.",
     "exam": 3
@@ -819,7 +830,8 @@
     "shape": "square",
     "confusedWith": [
       "L3b",
-      "L3c"
+      "L3c",
+      "L3"
     ],
     "tip": "Where there are no markings, the stopping ban reaches 12 m from the stop sign.",
     "exam": 2
@@ -834,7 +846,8 @@
     "shape": "square",
     "confusedWith": [
       "L3a",
-      "L3c"
+      "L3c",
+      "L3"
     ],
     "tip": "Picking up or dropping off is allowed, waiting or parking is not. In built-up areas let a signalling bus pull out.",
     "exam": 3
@@ -850,7 +863,8 @@
     "confusedWith": [
       "L3a",
       "L3b",
-      "J14"
+      "J14",
+      "L3"
     ],
     "tip": "The blue square marks a stop; the red triangle with a tram (J14) warns of a crossing tramway.",
     "exam": 2
@@ -866,7 +880,8 @@
     "confusedWith": [
       "L5",
       "L6",
-      "L7"
+      "L7",
+      "K11"
     ],
     "tip": "You must follow the arrow of the lane you are in once the line beside you is solid.",
     "exam": 2
@@ -881,7 +896,8 @@
     "shape": "square",
     "confusedWith": [
       "L6",
-      "L4"
+      "L4",
+      "L7"
     ],
     "tip": "The bending arrow joins the others: merging is a lane change, so you give way to traffic already in that lane.",
     "exam": 3
@@ -985,7 +1001,8 @@
     "shape": "rectangle",
     "confusedWith": [
       "L11",
-      "C18"
+      "C18",
+      "L10"
     ],
     "tip": "A 2 m width limit is often for one lane at road works: a wider car must use another lane.",
     "exam": 2
@@ -1008,7 +1025,7 @@
     "code": "L14",
     "series": "L",
     "file": "assets/signs/L14.svg",
-    "name": "Hard shoulder / emergency lay-by",
+    "name": "Emergency lay-by (refuge)",
     "meaning": "Shows a hard shoulder or refuge where you may stop in an emergency only.",
     "nl": "Vluchthaven",
     "shape": "square",
@@ -1088,7 +1105,7 @@
     "nl": "Dichtstbijzijnde uitgang en afstand",
     "shape": "rectangle",
     "confusedWith": [],
-    "tip": "In a tunnel fire leave the car, keep the keys in it and walk to an exit.",
+    "tip": "In a tunnel fire the usual advice is: leave the car with the key in it and walk to an emergency exit.",
     "exam": 2
   },
   {
@@ -1153,7 +1170,7 @@
     "code": "OB-vergunninghouders",
     "series": "OB",
     "file": "assets/signs/OB-vergunninghouders.svg",
-    "name": "Permit holders only",
+    "name": "Sub-plate: permit holders only",
     "meaning": "The parking place is reserved for vehicles with a permit.",
     "nl": "Vergunninghouders",
     "shape": "rectangle",
@@ -1293,7 +1310,7 @@
       "J2",
       "J3"
     ],
-    "tip": "If you follow the bend you keep priority but use your indicator; going straight on means leaving the priority road.",
+    "tip": "If you follow the bend you keep priority and usually signal the bend; going straight on means leaving the priority road.",
     "exam": 3
   },
   {
@@ -1314,7 +1331,7 @@
     "code": "OB-vrachtauto",
     "series": "OB",
     "file": "assets/signs/OB-vrachtauto.svg",
-    "name": "Lorries",
+    "name": "Sub-plate: lorries",
     "meaning": "The sign above concerns lorries; read it together with that sign.",
     "nl": "Vrachtauto's",
     "shape": "rectangle",
@@ -1329,7 +1346,7 @@
     "code": "OB-aanhanger",
     "series": "OB",
     "file": "assets/signs/OB-aanhanger.svg",
-    "name": "Trailers",
+    "name": "Sub-plate: trailers",
     "meaning": "The sign above concerns vehicles with a trailer; read it together with that sign.",
     "nl": "Aanhangwagens",
     "shape": "rectangle",

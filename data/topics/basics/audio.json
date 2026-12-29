@@ -84,7 +84,7 @@
         },
         {
           "v": "A",
-          "text": "Cyclists use the mandatory cycle path or the path shared with mopeds, and otherwise the carriageway. Mopeds use the shared path, and if there is none, the carriageway. A sign with only a bicycle means mopeds stay off."
+          "text": "Cyclists use the mandatory cycle path or the path shared with mopeds, and otherwise the carriageway. Mopeds use the shared path, and if there is none, the carriageway. A sign with only a bicycle means mopeds with a yellow plate stay off."
         },
         {
           "v": "B",
@@ -115,7 +115,7 @@
         },
         {
           "v": "A",
-          "text": "Look at the line. A continuous line means no. A broken line means you may if needed, as long as you do not hinder cyclists. You may never stop in it."
+          "text": "Look at the line. A continuous line means no. A broken line means you may if needed, as long as you do not hinder cyclists. You may never stop in it, or on the carriageway right next to it."
         },
         {
           "v": "B",
@@ -154,7 +154,7 @@
         },
         {
           "v": "A",
-          "text": "Right turn, move to the right side early. Left turn on a two way road, move close to the middle. Left turn on a one way road, move all the way to the left. Always signal."
+          "text": "Right turn, move to the right side early. Left turn on a two way road, move close to the middle. Left turn on a one way road, move all the way to the left. The same goes for any carriageway with traffic in one direction only. Always signal."
         },
         {
           "v": "B",
@@ -177,7 +177,7 @@
         },
         {
           "v": "A",
-          "text": "You stop. Now kinds of road. In a home zone, the Dutch call it an erf, you drive at most 15 kilometres per hour and people may use the whole width. Park only in marked places."
+          "text": "You stop. Now kinds of road. In a home zone, the Dutch call it an erf, you drive at most 15 kilometres per hour and people on foot may use the whole width. Park your car only in marked places."
         },
         {
           "v": "B",
@@ -185,7 +185,7 @@
         },
         {
           "v": "A",
-          "text": "Only for vehicles that can and may go faster than 60 kilometres per hour. An expressway, 50. On both, no U turns, no reversing, no stopping on the carriageway."
+          "text": "Only for motor vehicles that can and may drive at least 60 kilometres per hour. For an expressway it is at least 50. On both, no U turns, no reversing, no stopping on the carriageway."
         },
         {
           "v": "A",
@@ -201,7 +201,7 @@
         },
         {
           "v": "B",
-          "text": "So the word driver includes my neighbour's horse."
+          "text": "So the word driver includes anybody who rides my neighbour's horse."
         },
         {
           "v": "A",
@@ -489,14 +489,14 @@
         },
         {
           "v": "A",
-          "text": "Question 25. How fast must your vehicle be able to go to use a motorway?"
+          "text": "Question 25. How fast must a motor vehicle be able and allowed to drive to use a motorway?"
         },
         {
           "pause": 4
         },
         {
           "v": "B",
-          "text": "Faster than 60 kilometres per hour. For an expressway the number is 50."
+          "text": "At least 60 kilometres per hour. For an expressway it is at least 50."
         },
         {
           "v": "A",

@@ -2173,7 +2173,7 @@
   {
     "lesson": "priority-l05",
     "type": "single",
-    "prompt": "How can you recognise that an opening on your right is an exit and not a side road?",
+    "prompt": "Which of these is the strongest sign that an opening on your right is an exit and not a side road?",
     "options": [
       "The pavement continues across it, usually with sloping kerb stones",
       "It is narrower than the road you are on",
@@ -2181,10 +2181,10 @@
       "There is no street name sign"
     ],
     "answer": 0,
-    "explanation": "An exit must be clearly recognisable: a pavement or cycle track that continues across it and sloping kerb stones, or a place that obviously leads only to a house, garage, car park or petrol station. Width and surface material prove nothing: a narrow brick street can be an ordinary road with priority from the right.",
+    "explanation": "The law gives no list of features: what counts is that road users can clearly recognise an exit. A pavement or cycle track that continues across, often with sloping kerb stones, is the strongest cue. Width or brick paving alone proves nothing: a narrow brick street can be an ordinary road.",
     "rule": "RVV 1990 art. 54",
     "trap": "picture-detail",
-    "trapNote": "Narrow and brick suggest 'unimportant', but only the exit construction or the clear destination makes it an exit.",
+    "trapNote": "Narrow and brick suggest 'unimportant', but look for the continuing pavement or a clear destination such as a garage.",
     "difficulty": 2,
     "tags": [
       "exit",
@@ -2542,7 +2542,7 @@
       "You: a separate cycle track is not part of the roundabout"
     ],
     "answer": 0,
-    "explanation": "The shark's teeth are painted for you, so you give priority to the drivers on the cycle track that you cross, and a cyclist is a driver. This layout, with cyclists 'in priority', is the usual one inside built-up areas. Stop before the cycle track, not on it.",
+    "explanation": "The shark's teeth are painted for you, so you give priority to the drivers on the cycle track that you cross, and a cyclist is a driver. This layout, with cyclists 'in priority', is common road design inside built-up areas, not a law, so always read the markings. Stop before the cycle track, not on it.",
     "rule": "RVV 1990 art. 80",
     "trap": "picture-detail",
     "trapNote": "The answer is painted on the road: check on which side of the crossing the shark's teeth are.",

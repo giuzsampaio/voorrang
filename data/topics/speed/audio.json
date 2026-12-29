@@ -1,0 +1,598 @@
+{
+  "topic": "speed",
+  "episodes": [
+    {
+      "id": "speed-a01",
+      "kind": "briefing",
+      "title": "The clock, the trailer and the lowest number",
+      "summary": "Annie explains Dutch speed limits, safe stopping, overtaking and motorway rules.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Sit down, or keep washing up, whatever you are doing. Today is speed, overtaking and motorways. This is the part of the exam where clever people lose points, because they answer with the numbers from home."
+        },
+        {
+          "v": "B",
+          "text": "I have driven for years. I know what a speed limit is."
+        },
+        {
+          "v": "A",
+          "text": "You know what yours were. Let us try the Dutch ones. No signs anywhere, you are in a town. How fast?"
+        },
+        {
+          "v": "B",
+          "text": "50 kilometres per hour."
+        },
+        {
+          "v": "A",
+          "text": "Good. The sign with the name of the town is enough. You will not get a round 50 sign as a reminder. And outside the town, on an ordinary road?"
+        },
+        {
+          "v": "B",
+          "text": "90?"
+        },
+        {
+          "v": "A",
+          "text": "80 kilometres per hour. That one catches foreign drivers again and again. An expressway, the road with the blue sign showing a white car, is 100. A motorway is 130 by law. And a home zone, the blue sign with the house and the playing child, is 15."
+        },
+        {
+          "v": "B",
+          "text": "Not walking pace?"
+        },
+        {
+          "v": "A",
+          "text": "People say walking pace, but the law gives a number, and the number is 15. If the exam offers 5, 10 or 30, smile politely and type 15."
+        },
+        {
+          "v": "B",
+          "text": "And the 30 zones?"
+        },
+        {
+          "v": "A",
+          "text": "A sign with the word zone covers the whole area. You turn left, you turn right, it is still 30, until you pass the end of zone sign. The same goes for a 60 zone in the countryside."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "B",
+          "text": "Now explain motorways to me. I keep seeing 100, but you just told me 130."
+        },
+        {
+          "v": "A",
+          "text": "Both are true. 130 is the law. But on almost all motorways you will find a sign showing 100 with a little plate underneath that says 6 to 19 hours. So from 6 in the morning until 7 in the evening it is 100."
+        },
+        {
+          "v": "B",
+          "text": "And after 7 in the evening?"
+        },
+        {
+          "v": "A",
+          "text": "Then that sign sleeps. If no other sign says anything, you may drive 130. Often a second sign gives a night limit of 120 or 100. And a few stretches are signed 130 all day, the Afsluitdijk among them. So never answer from habit. Read the sign, then read the clock in the question."
+        },
+        {
+          "v": "B",
+          "text": "What about the numbers that light up above the lanes?"
+        },
+        {
+          "v": "A",
+          "text": "Every speed up there is a maximum. With a red ring or without, it makes no difference. Only the blue square sign with a number is advice. And if the fixed sign and the lit sign disagree, the lowest one wins."
+        },
+        {
+          "v": "B",
+          "text": "And the flashing amber lights?"
+        },
+        {
+          "v": "A",
+          "text": "They mean danger. Usually a queue just ahead. Slow down at once and be ready to stop."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Here is the next trap. Your vehicle can have its own limit. Hitch a trailer or a caravan to your car. What is your maximum on a motorway?"
+        },
+        {
+          "v": "B",
+          "text": "The same as the sign?"
+        },
+        {
+          "v": "A",
+          "text": "Never more than 90 kilometres per hour, even if the sign shouts 130. On an expressway also 90. But on an ordinary road outside town it stays 80, because the road is lower than your 90. A really heavy trailer, more than 3500 kilograms, means 80. And a heavy camper van, more than 3500 kilograms and registered as a commercial vehicle, gets 80, like a lorry."
+        },
+        {
+          "v": "B",
+          "text": "So 90 for the trailer, 80 for the lorry."
+        },
+        {
+          "v": "A",
+          "text": "Exactly. And who may use the motorway at all? Only motor vehicles that can and may drive at least 60. For the expressway it is 50. So no mopeds, no tractors, and no little microcars that stop at 45."
+        },
+        {
+          "v": "B",
+          "text": "Is there a minimum speed for me, then?"
+        },
+        {
+          "v": "A",
+          "text": "No. Those figures are about the vehicle. There is no minimum driving speed. But if you crawl for no reason and hold everyone up, you can still be fined."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "B",
+          "text": "Let us talk about braking. There are formulas, aren't there?"
+        },
+        {
+          "v": "A",
+          "text": "A few. First the rule above all rules. You must always be able to stop within the distance you can see to be clear. Fog, night, a blind bend, parked vans: then the safe speed is far below the limit."
+        },
+        {
+          "v": "A",
+          "text": "Stopping distance has two parts. First the reaction distance, while your brain wakes up your foot. Then the braking distance, while you brake. At 100 kilometres per hour and 1 second of reaction, you travel about 28 metres before you even touch the pedal."
+        },
+        {
+          "v": "B",
+          "text": "And if I drive twice as fast?"
+        },
+        {
+          "v": "A",
+          "text": "Your reaction distance doubles. Your braking distance becomes about 4 times as long. Tiredness, alcohol and your telephone stretch the reaction part. Rain, worn tyres and a heavy load stretch the braking part. The exam loves to swap those."
+        },
+        {
+          "v": "B",
+          "text": "And following distance?"
+        },
+        {
+          "v": "A",
+          "text": "At least 2 seconds. Watch the car in front pass a post and count. If you reach the post before you have counted 2 seconds, you are too close. In rain or fog, take more."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Now overtaking. On the left. That is the main rule. And never just before or on a zebra crossing, because the car in front may be slowing for someone you cannot see."
+        },
+        {
+          "v": "B",
+          "text": "Can I ever pass on the right?"
+        },
+        {
+          "v": "A",
+          "text": "Yes, and the exam asks exactly which times. A driver who has moved to the left and signals a left turn must be passed on the right. A tram may be passed on the right. In a queue you may pass on the right. You may also do it on a roundabout, and when you are on the right of a block marking next to an exit lane. And cyclists may slip past you on the right."
+        },
+        {
+          "v": "B",
+          "text": "What if someone just sits in the middle lane?"
+        },
+        {
+          "v": "A",
+          "text": "Then that driver is wrong, and you still go around on the left. One slow driver is not a queue."
+        },
+        {
+          "v": "B",
+          "text": "And the sign with two cars side by side?"
+        },
+        {
+          "v": "A",
+          "text": "Motor vehicles may not overtake each other. A tractor is a motor vehicle, so you stay behind it. A moped and a bicycle are not, so you may pass them if it is safe. A parked van is not being overtaken at all. You simply pass it. And the sign with the red lorry is only for lorry drivers."
+        },
+        {
+          "v": "B",
+          "text": "I flash my lights before overtaking at home."
+        },
+        {
+          "v": "A",
+          "text": "Not here. Lights and horn only warn of danger. Use your indicator, going out and coming back. And if someone overtakes you, keep right and do not speed up."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Last part, motorway manners. Joining from the acceleration lane, you give way. Leaving, you signal, move onto the exit lane and brake there. Missed your exit? Take the next one. Never stop, never reverse, never turn round."
+        },
+        {
+          "v": "B",
+          "text": "And the hard shoulder?"
+        },
+        {
+          "v": "A",
+          "text": "Emergencies only. A phone call is not an emergency. A queue is not an emergency. Some motorways open it as a rush hour lane, with a green arrow above it. When a red cross shows, it is a hard shoulder again."
+        },
+        {
+          "v": "B",
+          "text": "And a red cross above an ordinary lane?"
+        },
+        {
+          "v": "A",
+          "text": "Closed. Even if it looks empty, even for the last few metres. A white arrow warns you that the cross is coming, so change lanes."
+        },
+        {
+          "v": "B",
+          "text": "Germany makes drivers open a corridor for ambulances in a traffic jam. Here too?"
+        },
+        {
+          "v": "A",
+          "text": "Dutch law has no such general duty. You must let emergency vehicles with blue lights and siren go first, and you keep the hard shoulder free."
+        },
+        {
+          "v": "A",
+          "text": "In tunnels, use dipped headlights, keep your distance and do not stop unless you are forced to. With fire or smoke, engine off, leave the key in the car and walk to the emergency exit. Never turn round."
+        },
+        {
+          "v": "B",
+          "text": "So the answer to most of this is the lowest number and keep right."
+        },
+        {
+          "v": "A",
+          "text": "And read the plate under the sign. Do that and you may keep your share of the apple tart. For now."
+        }
+      ]
+    },
+    {
+      "id": "speed-a02",
+      "kind": "recall",
+      "title": "Speed rapid recall",
+      "summary": "30 quick questions on limits, overtaking and motorways.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Rapid recall on speed, overtaking and motorways. I ask, you answer out loud in the pause, then I give the answer with the reason. No mumbling."
+        },
+        {
+          "v": "B",
+          "text": "I am ready. Probably."
+        },
+        {
+          "v": "A",
+          "text": "Question 1. You are in a town and there are no speed signs. What is the limit?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "50 kilometres per hour. The town name sign starts it. No round sign is needed, so do not wait for one before you slow down."
+        },
+        {
+          "v": "A",
+          "text": "Question 2. An ordinary road outside town, no signs. What is the limit?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "80 kilometres per hour, not the 90 you may know from home. Only expressways and motorways are faster, and they have their own blue signs."
+        },
+        {
+          "v": "A",
+          "text": "Question 3. What is the general limit on an expressway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "100 kilometres per hour, because it is faster than other roads but below the motorway."
+        },
+        {
+          "v": "A",
+          "text": "Question 4. What is the maximum speed in a home zone?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "15 kilometres per hour. The law gives an exact figure. People walk and children play on the whole road there."
+        },
+        {
+          "v": "A",
+          "text": "Question 5. A motorway sign shows 100 with a plate saying 6 to 19 hours. It is 8 in the evening and there is nothing else. Your limit?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "130 kilometres per hour, because the plate switches the sign off at 7 in the evening. Between 6 in the morning and 7 in the evening it would have been 100."
+        },
+        {
+          "v": "A",
+          "text": "Question 6. The electronic sign shows 70 without a red ring. Is that advice?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. It is a maximum speed. Every number on those signs is a limit. The red ring is not what makes it compulsory."
+        },
+        {
+          "v": "A",
+          "text": "Question 7. Which sign shows only a recommended speed?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The blue square with a white number. It is advice, not law."
+        },
+        {
+          "v": "A",
+          "text": "Question 8. A fixed sign says 80 and the lit sign says 100. Which applies?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "80, because the lowest limit always wins. It does not matter that the lit sign is newer or above your head."
+        },
+        {
+          "v": "A",
+          "text": "Question 9. Your car pulls a caravan on a motorway. What is your maximum?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "90 kilometres per hour, whatever the signs allow. That is true on motorways and also on expressways."
+        },
+        {
+          "v": "A",
+          "text": "Question 10. The same caravan on an ordinary road outside town. What now?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "80 kilometres per hour, because the road itself allows no more. The figure of 90 is a ceiling for your trailer, never a bonus."
+        },
+        {
+          "v": "A",
+          "text": "Question 11. A heavy camper van over 3500 kilograms, registered as a commercial vehicle. Its maximum?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "80 kilometres per hour, the same as a lorry."
+        },
+        {
+          "v": "A",
+          "text": "Question 12. At least how fast must a vehicle be able to go to use a motorway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "60 kilometres per hour. For an expressway it is 50."
+        },
+        {
+          "v": "A",
+          "text": "Question 13. Is there a minimum driving speed on a Dutch motorway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. But needlessly hindering others is an offence."
+        },
+        {
+          "v": "A",
+          "text": "Question 14. What two distances make up the stopping distance?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The reaction distance and the braking distance."
+        },
+        {
+          "v": "A",
+          "text": "Question 15. You double your speed. What happens to the braking distance?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "It becomes about 4 times as long. Only the reaction distance just doubles. That is why a little extra speed costs a lot of extra road."
+        },
+        {
+          "v": "A",
+          "text": "Halfway there. Stretch your legs, not your reaction time."
+        },
+        {
+          "v": "A",
+          "text": "Question 16. About how far do you travel in 1 second at 100 kilometres per hour?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "About 28 metres, before you have even started to brake."
+        },
+        {
+          "v": "A",
+          "text": "Question 17. Fog lets you see 50 metres. The limit is 80. May you drive 80?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. You must be able to stop within the distance you can see to be clear."
+        },
+        {
+          "v": "A",
+          "text": "Question 18. What is the minimum following time in good weather?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "2 seconds. Count from a fixed point, and leave more in rain."
+        },
+        {
+          "v": "A",
+          "text": "Question 19. The driver ahead has moved left and signals left. Where do you pass?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "On the right. Here that is the rule, not a choice. Passing on the left would put you right in the path of the turning car."
+        },
+        {
+          "v": "A",
+          "text": "Question 20. Where is overtaking always forbidden, sign or no sign?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Just before and on a zebra crossing, because a pedestrian may be hidden."
+        },
+        {
+          "v": "A",
+          "text": "Question 21. The sign with two cars forbids overtaking. May you pass a tractor?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. A tractor is a motor vehicle too, however slow it is. Wait behind it until the ban ends."
+        },
+        {
+          "v": "A",
+          "text": "Question 22. The same sign. May you pass a moped?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes, if it is safe. A moped is not a motor vehicle under the traffic rules."
+        },
+        {
+          "v": "A",
+          "text": "Question 23. You are joining a motorway. Who gives way?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "You do, because joining is a special manoeuvre. Drivers on the motorway may make room, but they do not have to."
+        },
+        {
+          "v": "A",
+          "text": "Question 24. You missed your exit. What now?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Drive on to the next one. Never stop, reverse or turn round. Do not cross the striped area either."
+        },
+        {
+          "v": "A",
+          "text": "Question 25. When may you use the hard shoulder?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Only in an emergency. A queue or a phone call does not count."
+        },
+        {
+          "v": "A",
+          "text": "Question 26. A red cross is above an empty lane. May you use it for a short stretch?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. The lane is closed, and the danger may be out of sight. There could be road workers or a broken down car over the hill."
+        },
+        {
+          "v": "A",
+          "text": "Question 27. In a queue, your lane on the right moves faster. May you pass the cars on your left?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. Traffic queues may be passed on the right."
+        },
+        {
+          "v": "A",
+          "text": "Question 28. May a cyclist pass your car on the right?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. Cyclists pass other cyclists on the left, but they may pass other drivers on the right. Check your mirror before you turn."
+        },
+        {
+          "v": "A",
+          "text": "Question 29. May you flash your headlights to announce that you are going to overtake?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. Lights and horn may only warn of danger. Use your indicator instead, both when you move out and when you move back."
+        },
+        {
+          "v": "A",
+          "text": "Question 30. Fire in a tunnel and traffic has stopped. What about your engine and key?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Switch off the engine, leave the key in the car and walk to an emergency exit."
+        },
+        {
+          "v": "A",
+          "text": "That is all 30. If one of them made you hesitate, play this again tomorrow. The ones you almost knew are the ones the exam finds."
+        },
+        {
+          "v": "B",
+          "text": "And the apple tart?"
+        },
+        {
+          "v": "A",
+          "text": "Still under discussion."
+        }
+      ]
+    }
+  ]
+}

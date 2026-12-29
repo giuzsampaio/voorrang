@@ -1,0 +1,1761 @@
+[
+  {
+    "id": "speed-q001",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "number",
+    "prompt": "You drive a car in a built-up area. There are no speed signs. What is the maximum speed?",
+    "answer": 50,
+    "unit": "km/h",
+    "explanation": "In a built-up area the general limit for motor vehicles is 50 km/h. The place-name sign at the start of the town is enough: no round 50 sign is needed. A 30 km/h limit applies only where a sign or a zone sign shows it.",
+    "rule": "RVV 1990 art. 20",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "built-up-area",
+      "general-limit"
+    ]
+  },
+  {
+    "id": "speed-q002",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "number",
+    "prompt": "There are no speed signs. What is the maximum speed for your car?",
+    "context": "You drive outside the built-up area on an ordinary road. It is not a motorway and not an expressway.",
+    "answer": 80,
+    "unit": "km/h",
+    "explanation": "Outside the built-up area the limit is 80 km/h on every road that is not a motorway or an expressway. Many countries use 90 or 100 for such roads, so do not answer from habit.",
+    "rule": "RVV 1990 art. 21",
+    "trap": "home-country-habit",
+    "trapNote": "Drivers from abroad often type 90 or 100; the Dutch figure is 80.",
+    "difficulty": 1,
+    "tags": [
+      "outside-built-up",
+      "general-limit"
+    ]
+  },
+  {
+    "id": "speed-q003",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "number",
+    "prompt": "You pass this sign. There are no speed signs. What is the maximum speed for a car?",
+    "media": {
+      "sign": "G3"
+    },
+    "answer": 100,
+    "unit": "km/h",
+    "explanation": "This sign marks an expressway (autoweg). The general limit there is 100 km/h. 130 km/h belongs to motorways and 80 km/h to ordinary roads outside the built-up area.",
+    "rule": "RVV 1990 art. 21",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "expressway",
+      "general-limit"
+    ]
+  },
+  {
+    "id": "speed-q004",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "number",
+    "prompt": "What is the maximum speed?",
+    "context": "It is 23:00. You drive a car on a motorway. No sign limits the speed on this stretch at night and the electronic signs are off.",
+    "answer": 130,
+    "unit": "km/h",
+    "explanation": "The law sets 130 km/h for motorways. The well-known 100 km/h applies only where and when signs show it, normally between 06:00 and 19:00. With no sign and no electronic limit the legal limit of 130 applies.",
+    "rule": "RVV 1990 art. 21",
+    "trap": "scope",
+    "trapNote": "The 100 km/h daytime limit comes from signs with a time plate; it is not the general motorway limit.",
+    "difficulty": 2,
+    "tags": [
+      "motorway",
+      "general-limit",
+      "night"
+    ]
+  },
+  {
+    "id": "speed-q005",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "number",
+    "prompt": "You drive past this sign. What is the maximum speed from here?",
+    "media": {
+      "sign": "G5"
+    },
+    "answer": 15,
+    "unit": "km/h",
+    "explanation": "The sign marks a home zone (erf). Drivers may not go faster than 15 km/h there. People often say \"walking pace\", but the law gives the exact number 15, not 5, 10 or 30.",
+    "rule": "RVV 1990 art. 45",
+    "trap": "number-swap",
+    "trapNote": "The exam offers 5, 10, 20 and 30 as near misses; the legal figure is 15.",
+    "difficulty": 1,
+    "tags": [
+      "home-zone",
+      "erf"
+    ]
+  },
+  {
+    "id": "speed-q006",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "single",
+    "prompt": "You pass this sign with the name of a town. There is no other sign. What does it mean for your speed?",
+    "media": {
+      "sign": "H1"
+    },
+    "options": [
+      "The maximum speed is now 50 km/h",
+      "The maximum speed is now 30 km/h",
+      "Nothing changes until you see a round speed sign"
+    ],
+    "answer": 0,
+    "explanation": "The place-name sign marks the start of the built-up area. From there the general limit of 50 km/h applies, although no number is shown. 30 km/h applies only where a sign or zone sign says so.",
+    "rule": "RVV 1990 art. 20",
+    "trap": "home-country-habit",
+    "trapNote": "Do not wait for a round sign: the town sign itself brings the 50 km/h limit.",
+    "difficulty": 1,
+    "tags": [
+      "built-up-area",
+      "place-name-sign"
+    ]
+  },
+  {
+    "id": "speed-q007",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "single",
+    "prompt": "What is the maximum speed for your car now?",
+    "context": "You leave a village on an ordinary road and pass this sign. There are no other signs.",
+    "media": {
+      "sign": "H2"
+    },
+    "options": [
+      "60 km/h",
+      "80 km/h",
+      "100 km/h"
+    ],
+    "answer": 1,
+    "explanation": "The sign ends the built-up area, so the general limit for roads outside it applies: 80 km/h. 60 km/h applies only in a signed 60 zone, and 100 km/h only on an expressway.",
+    "rule": "RVV 1990 art. 21",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "outside-built-up",
+      "place-name-sign"
+    ]
+  },
+  {
+    "id": "speed-q008",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "yesno",
+    "prompt": "May you drive 50 km/h after this sign?",
+    "context": "You drive a car through a village and pass this sign. You are still inside the built-up area and there is no other sign.",
+    "media": {
+      "sign": "A1-30zoneEnd"
+    },
+    "answer": true,
+    "explanation": "The sign ends the 30 zone, so the general built-up limit of 50 km/h applies again. It does not end the built-up area, so 80 km/h would be wrong. You still have to slow down where the situation asks for it.",
+    "rule": "RVV 1990 art. 20 and 66",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "zone",
+      "30-zone"
+    ]
+  },
+  {
+    "id": "speed-q009",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "multi",
+    "prompt": "Which of these are general limits for a passenger car when no sign shows another speed? Choose all that apply.",
+    "options": [
+      "50 km/h in a built-up area",
+      "80 km/h on an ordinary road outside the built-up area",
+      "100 km/h on an expressway",
+      "120 km/h on a motorway"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "The legal limits are 50 in a built-up area, 80 on other roads outside it, 100 on expressways and 130 on motorways. 120 km/h is a common motorway limit abroad and it appears on some Dutch night-time signs, but it is not the general legal limit.",
+    "rule": "RVV 1990 art. 20 and 21",
+    "trap": "number-swap",
+    "trapNote": "120 looks familiar, but the legal motorway figure is 130.",
+    "difficulty": 2,
+    "tags": [
+      "general-limit",
+      "road-types"
+    ]
+  },
+  {
+    "id": "speed-q010",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "type": "single",
+    "prompt": "Which speed limit applies now?",
+    "context": "You drive on an ordinary road outside the built-up area. Earlier a sign limited you to 50 km/h. Now you pass this sign.",
+    "media": {
+      "sign": "A2"
+    },
+    "options": [
+      "80 km/h, the general limit for this road",
+      "There is no speed limit until the next sign",
+      "50 km/h, until you see a new speed sign"
+    ],
+    "answer": 0,
+    "explanation": "This sign ends the limit that the earlier sign gave. The general limit for the type of road then applies again, here 80 km/h. \"End of limit\" never means that you may drive as fast as you like.",
+    "rule": "RVV 1990 Appendix 1 sign A2; art. 21",
+    "trap": "home-country-habit",
+    "trapNote": "An end-of-limit sign gives you back the general limit, not unlimited speed.",
+    "difficulty": 2,
+    "tags": [
+      "end-of-limit",
+      "outside-built-up"
+    ]
+  },
+  {
+    "id": "speed-q011",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "single",
+    "prompt": "What is the maximum speed?",
+    "context": "You drive a car on a motorway. Under this sign is a sub-plate with the text \"6 - 19 h\". It is 14:00.",
+    "media": {
+      "sign": "A1-100"
+    },
+    "options": [
+      "100 km/h",
+      "120 km/h",
+      "130 km/h"
+    ],
+    "answer": 0,
+    "explanation": "The sub-plate limits the sign to the hours between 06:00 and 19:00. At 14:00 the sign applies, so the limit is 100 km/h. 130 km/h would be right in the evening and at night if no other sign is shown.",
+    "rule": "RVV 1990 art. 62 and 67",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "daytime-limit",
+      "sub-plate"
+    ]
+  },
+  {
+    "id": "speed-q012",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "number",
+    "prompt": "What is the maximum speed?",
+    "context": "You drive a car on a motorway. The only speed sign shows 100 with the sub-plate \"6 - 19 h\". The electronic signs are off. It is 21:30.",
+    "answer": 130,
+    "unit": "km/h",
+    "explanation": "After 19:00 the 100 sign no longer applies. No other sign gives a limit, so the legal motorway limit of 130 km/h applies. 120 km/h would be right only if a second sign showed it.",
+    "rule": "RVV 1990 art. 21 and 67",
+    "trap": "exception-word",
+    "trapNote": "The sub-plate \"6 - 19 h\" switches the sign off in the evening; many people keep answering 100.",
+    "difficulty": 3,
+    "tags": [
+      "motorway",
+      "night",
+      "sub-plate"
+    ]
+  },
+  {
+    "id": "speed-q013",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "single",
+    "prompt": "What is the maximum speed for your car now?",
+    "context": "Motorway, 21:30. You see these two signs. The first has the sub-plate \"6 - 19 h\". The second has the sub-plate \"19 - 6 h\".",
+    "media": {
+      "signs": [
+        "A1-100",
+        "A1-120"
+      ]
+    },
+    "options": [
+      "100 km/h",
+      "120 km/h",
+      "130 km/h"
+    ],
+    "answer": 1,
+    "explanation": "Each sign counts only during the hours on its sub-plate. At 21:30 the 120 sign applies. 130 km/h is wrong here, because a sign gives a lower limit for the night.",
+    "rule": "RVV 1990 art. 62 and 67",
+    "trap": "picture-detail",
+    "trapNote": "Two signs, two time plates: match the clock in the question to the right plate.",
+    "difficulty": 2,
+    "tags": [
+      "motorway",
+      "night",
+      "sub-plate"
+    ]
+  },
+  {
+    "id": "speed-q014",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "yesno",
+    "prompt": "May you drive 130 km/h here now?",
+    "context": "You drive a car on a motorway at 12:00 noon in good weather. This sign stands next to the road without any sub-plate. The electronic signs are off.",
+    "media": {
+      "sign": "A1-130"
+    },
+    "answer": true,
+    "explanation": "A sign without a time plate applies all day. Since April 2025 a few motorway stretches, such as the A7 across the Afsluitdijk, are signed 130 km/h in the daytime too. The 100 km/h daytime limit exists only where signs show it.",
+    "rule": "RVV 1990 art. 21 and 62; Rijksoverheid (speed limits)",
+    "trap": "absolute-words",
+    "trapNote": "\"Always 100 by day\" is too strong: the signs decide, and a few stretches show 130.",
+    "difficulty": 3,
+    "tags": [
+      "motorway",
+      "daytime-limit"
+    ]
+  },
+  {
+    "id": "speed-q015",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "yesno",
+    "prompt": "Is 70 km/h a maximum speed here?",
+    "context": "The electronic sign above your lane shows 70. There is no red ring around the number.",
+    "media": {
+      "sign": "A3"
+    },
+    "answer": true,
+    "explanation": "A speed on an electronic sign is a maximum speed, with or without a red ring. So you may not drive faster than 70 km/h here. A recommended speed looks different: it is shown on a blue square sign.",
+    "rule": "RVV 1990 Appendix 1 sign A3; art. 62",
+    "trap": "sign-lookalike",
+    "trapNote": "No red ring looks like advice, but only the blue square sign is advice.",
+    "difficulty": 2,
+    "tags": [
+      "electronic-sign",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q016",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "single",
+    "prompt": "Which limit applies now?",
+    "context": "A fixed sign next to the motorway shows 80. It is evening and the electronic sign above your lane shows 100.",
+    "options": [
+      "80 km/h",
+      "100 km/h",
+      "130 km/h"
+    ],
+    "answer": 0,
+    "explanation": "When a fixed sign and an electronic sign show different maximum speeds, the lowest one applies. It is wrong to think that the electronic sign always wins because it is newer or above your lane.",
+    "rule": "RVV 1990 art. 63b",
+    "trap": "rule-hierarchy",
+    "trapNote": "Electronic signs do not replace a lower fixed sign: the lowest number wins, whichever sign shows it.",
+    "difficulty": 3,
+    "tags": [
+      "electronic-sign",
+      "lowest-limit"
+    ]
+  },
+  {
+    "id": "speed-q017",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "single",
+    "prompt": "What is the maximum speed for your car after this sign?",
+    "context": "You drive on an ordinary road outside the built-up area. You have just taken a bend and now pass this sign.",
+    "media": {
+      "sign": "A5"
+    },
+    "options": [
+      "80 km/h",
+      "50 km/h",
+      "There is no limit until the next sign"
+    ],
+    "answer": 0,
+    "explanation": "This sign ends a recommended speed only. It never changes a legal limit, so on this road the limit is still 80 km/h. A recommended speed was advice, so its end gives you no new permission either.",
+    "rule": "RVV 1990 Appendix 1 sign A5; art. 21",
+    "trap": "sign-lookalike",
+    "trapNote": "The blue square with a red line ends advice, not a speed limit.",
+    "difficulty": 2,
+    "tags": [
+      "advisory-speed",
+      "signs"
+    ]
+  },
+  {
+    "id": "speed-q018",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "multi",
+    "prompt": "Which of these show a speed that you must not exceed? Choose all that apply.",
+    "options": [
+      "A round sign with a red border and the number 80",
+      "An electronic sign above your lane showing 90 without a red ring",
+      "A blue square sign with the number 60",
+      "An electronic sign showing 50 inside a red ring"
+    ],
+    "answer": [
+      0,
+      1,
+      3
+    ],
+    "explanation": "Round signs with a red border and all speeds on electronic signs are maximum speeds. The red ring on an electronic sign changes nothing about that. Only the blue square sign is advice.",
+    "rule": "RVV 1990 Appendix 1 signs A1, A3 and A4; art. 62",
+    "trap": "sign-lookalike",
+    "trapNote": "The electronic number without a ring is the one people wrongly leave out.",
+    "difficulty": 3,
+    "tags": [
+      "electronic-sign",
+      "advisory-speed"
+    ]
+  },
+  {
+    "id": "speed-q019",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "single",
+    "prompt": "What do the flashing lights tell you?",
+    "context": "The electronic signs above the motorway show 50. Amber lights flash at the corners of the signs.",
+    "options": [
+      "Extra warning: danger ahead, for example the tail of a queue",
+      "The speed shown is only advice",
+      "The signs are being tested and you may ignore them"
+    ],
+    "answer": 0,
+    "explanation": "A flashing amber light means: danger, take care. With a speed on an electronic sign it warns of an urgent hazard, often a queue or an accident just ahead. The number stays a maximum speed.",
+    "rule": "RVV 1990 art. 75; Rijkswaterstaat",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "electronic-sign",
+      "queue"
+    ]
+  },
+  {
+    "id": "speed-q020",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "type": "single",
+    "prompt": "Which speed limit applies?",
+    "context": "You drive on a motorway. The electronic signs above the lanes are dark.",
+    "options": [
+      "The limit on the fixed signs, or else the general limit",
+      "There is no limit while the signs are dark",
+      "50 km/h, because the signs may be broken"
+    ],
+    "answer": 0,
+    "explanation": "Dark electronic signs give no order. The fixed signs next to the road apply, and where there are none the general limit for that road applies. A dark sign never cancels the other limits.",
+    "rule": "RVV 1990 art. 21 and 62",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "electronic-sign",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q021",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "number",
+    "prompt": "What is your maximum speed?",
+    "context": "You tow a caravan with a permitted maximum mass of 1,500 kg behind your car. You drive on a motorway at 22:00. Signs allow 130 km/h.",
+    "answer": 90,
+    "unit": "km/h",
+    "explanation": "A car with a trailer of up to 3,500 kg may drive 90 km/h at most. A sign that shows a higher speed does not lift your vehicle's own limit: the lowest limit applies. 80 km/h is the limit for lorries and for trailers over 3,500 kg.",
+    "rule": "RVV 1990 art. 22 and 63b",
+    "trap": "scope",
+    "trapNote": "The 130 sign is for vehicles without their own lower limit; with a trailer you stay at 90.",
+    "difficulty": 3,
+    "tags": [
+      "trailer",
+      "caravan",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q022",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "single",
+    "prompt": "What is your maximum speed?",
+    "context": "You tow a small trailer behind your car on an ordinary road outside the built-up area. There are no speed signs.",
+    "options": [
+      "80 km/h",
+      "90 km/h",
+      "70 km/h"
+    ],
+    "answer": 0,
+    "explanation": "On this road the general limit is 80 km/h, also with a trailer. The special trailer limit of 90 km/h is a ceiling. It only matters on motorways and expressways, where cars without a trailer may go faster.",
+    "rule": "RVV 1990 art. 21 and 22",
+    "trap": "number-swap",
+    "trapNote": "\"Trailer = 90\" is a ceiling, not a permission: the road's own limit of 80 still applies.",
+    "difficulty": 3,
+    "tags": [
+      "trailer",
+      "outside-built-up"
+    ]
+  },
+  {
+    "id": "speed-q023",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "yesno",
+    "prompt": "May you drive 90 km/h here?",
+    "context": "You drive a car with a small loaded trailer on an expressway. There are no speed signs.",
+    "answer": true,
+    "explanation": "A car with a trailer of up to 3,500 kg may drive 90 km/h at most, and the expressway allows 100, so 90 is allowed. Do not answer 80 from habit: that is the figure for ordinary roads outside town and for heavier trailers. Without the trailer you could drive 100.",
+    "rule": "RVV 1990 art. 22",
+    "trap": "scope",
+    "trapNote": "Trailer limit 90, ordinary road limit 80, expressway limit 100: the question tests which one applies here.",
+    "difficulty": 2,
+    "tags": [
+      "trailer",
+      "expressway"
+    ]
+  },
+  {
+    "id": "speed-q024",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "number",
+    "prompt": "What is the maximum speed for this camper van?",
+    "context": "A camper van is registered as a commercial vehicle (bedrijfsauto). Its permitted maximum mass is 4,200 kg. It drives on a motorway at night. Signs allow 130 km/h.",
+    "answer": 80,
+    "unit": "km/h",
+    "explanation": "Such a camper van with a permitted maximum mass of more than 3,500 kg may drive 80 km/h at most, like a lorry. 90 km/h is the figure for a car with a trailer, which is a different rule.",
+    "rule": "RVV 1990 art. 22",
+    "trap": "number-swap",
+    "trapNote": "80 (heavy camper van, lorry) and 90 (car with trailer) are easy to swap.",
+    "difficulty": 2,
+    "tags": [
+      "camper-van",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q025",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "yesno",
+    "prompt": "May this camper van drive faster than 80 km/h here?",
+    "context": "A camper van has a permitted maximum mass of 3,300 kg. It tows nothing. It drives on a motorway where 130 km/h is allowed.",
+    "answer": true,
+    "explanation": "The special 80 km/h limit is only for camper vans of more than 3,500 kg that are registered as a commercial vehicle. A camper van of 3,300 kg has the same limits as a passenger car. The mass in the question decides the answer.",
+    "rule": "RVV 1990 art. 21 and 22",
+    "trap": "exception-word",
+    "trapNote": "\"More than 3,500 kg\" is the condition; a 3,300 kg camper van is treated like a car.",
+    "difficulty": 3,
+    "tags": [
+      "camper-van",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q026",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "number",
+    "prompt": "What is the maximum speed for this farm tractor?",
+    "context": "A farm tractor drives on an ordinary road outside the built-up area.",
+    "answer": 40,
+    "unit": "km/h",
+    "explanation": "Outside the built-up area a tractor may drive 40 km/h at most. The lower figure of 25 km/h applies in many built-up streets, for example where cyclists share the road. It is far below the 80 km/h for cars.",
+    "rule": "RVV 1990 art. 22a",
+    "trap": "number-swap",
+    "trapNote": "25 and 40 are both tractor figures; the place decides which one applies.",
+    "difficulty": 2,
+    "tags": [
+      "tractor",
+      "outside-built-up"
+    ]
+  },
+  {
+    "id": "speed-q027",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "single",
+    "prompt": "What is the maximum speed for this motorcycle?",
+    "context": "A motorcycle tows a small trailer on a motorway. Signs allow 130 km/h.",
+    "options": [
+      "90 km/h",
+      "80 km/h",
+      "130 km/h"
+    ],
+    "answer": 0,
+    "explanation": "A motorcycle with a trailer of up to 3,500 kg has the same special limit as a car with a trailer: 90 km/h. The 130 sign does not lift it. 80 km/h is the figure for lorries and buses.",
+    "rule": "RVV 1990 art. 22 and 63b",
+    "trap": "scope",
+    "trapNote": "The trailer limit is not only for cars: a motorcycle with a trailer also stops at 90.",
+    "difficulty": 2,
+    "tags": [
+      "trailer",
+      "motorcycle",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q028",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "single",
+    "prompt": "What is the legal maximum speed for the lorry?",
+    "context": "At night you follow a lorry on a motorway where signs allow 130 km/h.",
+    "options": [
+      "80 km/h",
+      "90 km/h",
+      "100 km/h"
+    ],
+    "answer": 0,
+    "explanation": "Lorries may drive 80 km/h at most on every road outside the built-up area, also on motorways. 90 km/h is the limit for a car with a trailer. Knowing this helps you to plan an overtake.",
+    "rule": "RVV 1990 art. 22",
+    "trap": "number-swap",
+    "trapNote": "80 for lorries and 90 for cars with trailers are often mixed up.",
+    "difficulty": 2,
+    "tags": [
+      "lorry",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q029",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "number",
+    "prompt": "This road is only for motor vehicles that can and may drive at least how many km/h?",
+    "media": {
+      "sign": "G1"
+    },
+    "answer": 60,
+    "unit": "km/h",
+    "explanation": "A motorway may be used only by motor vehicles that can and may drive at least 60 km/h. For an expressway the figure is 50 km/h. This is about the vehicle; it is not a minimum speed for driving.",
+    "rule": "RVV 1990 art. 42",
+    "trap": "number-swap",
+    "trapNote": "60 belongs to the motorway and 50 to the expressway.",
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "access"
+    ]
+  },
+  {
+    "id": "speed-q030",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "yesno",
+    "prompt": "May this vehicle use the expressway?",
+    "context": "A microcar (brommobiel) can drive 45 km/h at most. Its driver wants to take the road that starts at this sign.",
+    "media": {
+      "sign": "G3"
+    },
+    "answer": false,
+    "explanation": "An expressway is only for motor vehicles that can and may drive at least 50 km/h. A microcar can do 45, so it may not use it, although it looks like a small car.",
+    "rule": "RVV 1990 art. 42",
+    "trap": "who-is-who",
+    "trapNote": "A microcar looks like a car but is too slow for an expressway.",
+    "difficulty": 2,
+    "tags": [
+      "expressway",
+      "access",
+      "microcar"
+    ]
+  },
+  {
+    "id": "speed-q031",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "type": "multi",
+    "prompt": "Which of these may not use a motorway? Choose all that apply.",
+    "options": [
+      "A moped",
+      "A microcar that can drive 45 km/h",
+      "A tractor",
+      "A car towing a caravan",
+      "A motorcycle"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "A motorway is only for motor vehicles that can and may drive at least 60 km/h. A moped is not a motor vehicle, and a microcar and a tractor are too slow. A car with a caravan and a motorcycle are fast enough, so they may use it.",
+    "rule": "RVV 1990 art. 42 and art. 1",
+    "trap": "who-is-who",
+    "trapNote": "A microcar looks like a car and a tractor has a big engine, but both fail the 60 km/h test.",
+    "difficulty": 3,
+    "tags": [
+      "motorway",
+      "access",
+      "microcar"
+    ]
+  },
+  {
+    "id": "speed-q032",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "single",
+    "prompt": "Which rule about your speed applies on every road, whatever the speed limit is?",
+    "options": [
+      "You must be able to stop within the distance you can see to be clear",
+      "You must drive at least 10 km/h below the limit",
+      "You must drive at the same speed as the vehicle in front"
+    ],
+    "answer": 0,
+    "explanation": "A driver must always be able to stop within the distance that he can see to be clear. That is why the safe speed in fog, at night or near a blind bend can be far below the limit. The other two options are not rules.",
+    "rule": "RVV 1990 art. 19",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "safe-speed",
+      "stopping"
+    ]
+  },
+  {
+    "id": "speed-q033",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "yesno",
+    "prompt": "Must you drive slower than 80 km/h here?",
+    "context": "You drive outside the built-up area. The limit is 80 km/h. In thick fog you can see about 50 metres ahead.",
+    "answer": true,
+    "explanation": "You must be able to stop within the distance you can see to be clear. At 80 km/h an alert driver needs about 53 metres even on a good dry road (VVN figure), which is more than you can see. A speed limit is a maximum for good conditions, not a target.",
+    "rule": "RVV 1990 art. 19",
+    "trap": "looks-safe",
+    "trapNote": "Driving at the limit looks legal, but the limit does not replace the duty to stop within your view.",
+    "difficulty": 2,
+    "tags": [
+      "fog",
+      "safe-speed"
+    ]
+  },
+  {
+    "id": "speed-q034",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "yesno",
+    "prompt": "Is there a general minimum speed that you must drive on a Dutch motorway?",
+    "answer": false,
+    "explanation": "The Netherlands has no minimum speed, also not on motorways. The 60 km/h in the rules is about which vehicles may enter: they must be able and allowed to reach it. But if you drive very slowly for no reason and hinder others, you can still be fined.",
+    "rule": "RVV 1990 art. 42; Rijksoverheid (minimum speed)",
+    "trap": "home-country-habit",
+    "trapNote": "Minimum speeds exist in some countries; here the 60 km/h is a vehicle requirement, not a driving speed.",
+    "difficulty": 2,
+    "tags": [
+      "minimum-speed",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q035",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "yesno",
+    "prompt": "Can this driver be fined?",
+    "context": "On a clear, dry day a driver does 50 km/h on an 80 km/h road for no reason. A long line of traffic forms behind him and nobody can overtake.",
+    "answer": true,
+    "explanation": "There is no minimum speed, but no road user may hinder others without need. Driving far below the limit for no reason and holding up a line of traffic is hindrance. Slow driving is right only when the conditions ask for it.",
+    "rule": "Road Traffic Act 1994 art. 5",
+    "trap": "looks-safe",
+    "trapNote": "Slow looks safe, but needless hindrance is an offence too.",
+    "difficulty": 2,
+    "tags": [
+      "hindrance",
+      "slow-driving"
+    ]
+  },
+  {
+    "id": "speed-q036",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "single",
+    "prompt": "What is the stopping distance?",
+    "options": [
+      "The reaction distance plus the braking distance",
+      "The distance you travel while you are braking",
+      "The distance between you and the vehicle in front"
+    ],
+    "answer": 0,
+    "explanation": "Stopping distance has two parts: the distance you travel while you react, and the distance you travel while you brake. The second option is only the braking distance. The third is your following distance.",
+    "rule": "Driving theory: stopping distance",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "stopping-distance",
+      "definition"
+    ]
+  },
+  {
+    "id": "speed-q037",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "single",
+    "prompt": "What happens to your braking distance at 80 km/h?",
+    "context": "You drive 40 km/h. Later you drive 80 km/h on the same dry road in the same car.",
+    "options": [
+      "It is about four times as long",
+      "It is about twice as long",
+      "It is about three times as long"
+    ],
+    "answer": 0,
+    "explanation": "Braking distance grows with the square of the speed: twice the speed gives about four times the braking distance. Only the reaction distance doubles. That is why a small increase in speed costs so many extra metres.",
+    "rule": "Driving theory: braking distance",
+    "trap": "number-swap",
+    "trapNote": "\"Double speed, double distance\" is true for the reaction distance only.",
+    "difficulty": 2,
+    "tags": [
+      "braking-distance",
+      "speed"
+    ]
+  },
+  {
+    "id": "speed-q038",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "multi",
+    "prompt": "Which of these make your reaction distance longer? Choose all that apply.",
+    "options": [
+      "Tiredness",
+      "Alcohol",
+      "Reading a message on your phone",
+      "Worn tyres",
+      "A wet road"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "Reaction distance depends on your reaction time and your speed. Tiredness, alcohol and distraction make you react later. Worn tyres and a wet road make the braking distance longer, not the reaction distance.",
+    "rule": "Driving theory: reaction distance",
+    "trap": "scope",
+    "trapNote": "Tyres and road surface belong to braking distance; the question asks about reaction distance only.",
+    "difficulty": 3,
+    "tags": [
+      "reaction-distance",
+      "stopping-distance"
+    ]
+  },
+  {
+    "id": "speed-q039",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "single",
+    "prompt": "About how far do you travel before you start to brake?",
+    "context": "You drive 100 km/h. Your reaction time is 1 second.",
+    "options": [
+      "About 28 metres",
+      "About 10 metres",
+      "About 100 metres"
+    ],
+    "answer": 0,
+    "explanation": "100 km/h is about 28 metres per second, so in 1 second of reaction time you travel about 28 metres. The rule of thumb from theory lessons, speed divided by 10 and then times 3, gives 30 metres. Braking has not even started yet.",
+    "rule": "Driving theory: reaction distance",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "reaction-distance",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q040",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "yesno",
+    "prompt": "Is your reaction distance the same on both roads?",
+    "context": "You drive 80 km/h, first on a dry road and later on a wet road. You are just as alert both times.",
+    "answer": true,
+    "explanation": "Reaction distance depends on your speed and your reaction time, and both are the same here. The wet road makes your braking distance longer, so the total stopping distance grows. The question asks only about the reaction part.",
+    "rule": "Driving theory: stopping distance",
+    "trap": "scope",
+    "trapNote": "The wet road changes the braking distance; the question quietly asks about the reaction distance.",
+    "difficulty": 3,
+    "tags": [
+      "reaction-distance",
+      "wet-road"
+    ]
+  },
+  {
+    "id": "speed-q041",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "single",
+    "prompt": "How do you check the two-second rule?",
+    "options": [
+      "Count the time between the vehicle in front passing a fixed point and you passing it",
+      "Stay two car lengths behind the vehicle in front",
+      "Brake two seconds after the vehicle in front brakes"
+    ],
+    "answer": 0,
+    "explanation": "Pick a fixed point such as a marker post. When the vehicle in front passes it, count two seconds: you should not reach the point sooner. Car lengths do not work, because the safe gap grows with your speed.",
+    "rule": "Driving theory: following distance; Rijkswaterstaat",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "following-distance",
+      "two-second-rule"
+    ]
+  },
+  {
+    "id": "speed-q042",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "type": "single",
+    "prompt": "What do you do when you approach this junction?",
+    "context": "You drive 30 km/h in a 30 zone. Parked vans block your view to the right.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "Crossroads of equal roads in a 30 km/h zone. There are no signs or markings. You (car A) come from the south and go straight on. Cyclist B comes from the east, your right, and goes straight on to the west. Parked vans hide the road on your right until you are close to the junction."
+      }
+    },
+    "options": [
+      "Slow down so that you can stop for traffic from the right",
+      "Keep driving 30 km/h: that is the speed limit",
+      "Sound your horn and drive on"
+    ],
+    "answer": 0,
+    "explanation": "This is a junction of equal roads, so drivers from the right go first, also cyclist B. You must be able to stop within the distance you can see to be clear, and you cannot see to the right. The limit of 30 is a maximum, and the horn is only for warning of danger.",
+    "rule": "RVV 1990 art. 19 and 15",
+    "trap": "priority-illusion",
+    "trapNote": "Going straight on at the legal speed gives no priority at an equal junction.",
+    "difficulty": 2,
+    "tags": [
+      "safe-speed",
+      "equal-junction",
+      "30-zone"
+    ]
+  },
+  {
+    "id": "speed-q043",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "single",
+    "prompt": "Car B has moved to the middle of the road and signals left. You go straight on. On which side do you overtake B?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "S",
+            "to": "W",
+            "indicator": "left"
+          }
+        ],
+        "alt": "Crossroads. Car B is in front of you on the south arm. It has moved to the middle of the road and signals left to turn west. You (car A) are behind B and go straight on to the north. There is room on the right of B."
+      }
+    },
+    "options": [
+      "On the right",
+      "On the left",
+      "On either side: you may choose"
+    ],
+    "answer": 0,
+    "explanation": "A driver who has taken position on the left and signals a left turn must be overtaken on the right. Passing on the left would put you in the path of B's turn. This is one of the few cases where overtaking on the right is the rule.",
+    "rule": "RVV 1990 art. 11",
+    "trap": "may-vs-must",
+    "trapNote": "Here the right side is not a free choice: you must pass a left-turning driver on the right.",
+    "difficulty": 2,
+    "tags": [
+      "overtaking",
+      "overtake-on-right",
+      "left-turn"
+    ]
+  },
+  {
+    "id": "speed-q044",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "yesno",
+    "prompt": "May you overtake van B here?",
+    "context": "Van B drives in front of you and slows down just before the zebra crossing. There is room to go past it.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {
+            "zebra": true
+          },
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "van",
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "C",
+            "kind": "pedestrian",
+            "cross": "S",
+            "walk": "E"
+          }
+        ],
+        "alt": "Crossroads with a zebra crossing across the south arm, just before the junction. Van B drives ahead of you on the south arm towards the north and slows down just before the zebra crossing. You (car A) follow B. Pedestrian C starts to cross the zebra crossing from west to east and is hidden from you by the van."
+      }
+    },
+    "answer": false,
+    "explanation": "It is forbidden to overtake a vehicle just before or on a pedestrian crossing. The van may be slowing down for a pedestrian you cannot see, like pedestrian C here. Wait behind the van.",
+    "rule": "RVV 1990 art. 12",
+    "trap": "looks-safe",
+    "trapNote": "Free space next to the van looks like an invitation, but overtaking at a zebra crossing is forbidden.",
+    "difficulty": 2,
+    "tags": [
+      "overtaking",
+      "zebra-crossing",
+      "pedestrian"
+    ]
+  },
+  {
+    "id": "speed-q045",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "yesno",
+    "prompt": "May you overtake car B on the right here?",
+    "context": "You drive round a roundabout with two lanes. Car B drives in the inner lane, on your left, and is slower than you.",
+    "media": {
+      "scene": {
+        "center": "roundabout",
+        "arms": {
+          "N": {},
+          "E": {},
+          "S": {},
+          "W": {}
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "N"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "onRoundabout": true,
+            "at": "E",
+            "to": "W"
+          }
+        ],
+        "alt": "A large roundabout with two lanes. You (car A) come from the south and drive round in the outer lane towards the north exit. Car B drives more slowly in the inner lane, to your left, on its way to the west exit."
+      }
+    },
+    "answer": true,
+    "explanation": "Drivers may overtake on the right when they enter or drive round a roundabout. The rule \"overtake on the left\" has this exception. Watch for car B moving out to take its exit, because changing lanes means giving way.",
+    "rule": "RVV 1990 art. 48 and 54",
+    "trap": "exception-word",
+    "trapNote": "The roundabout is one of the places where passing on the right is allowed.",
+    "difficulty": 2,
+    "tags": [
+      "overtaking",
+      "roundabout",
+      "overtake-on-right"
+    ]
+  },
+  {
+    "id": "speed-q046",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "single",
+    "prompt": "May you overtake the tractor?",
+    "context": "You drive a car behind a tractor that does 25 km/h. You pass this sign. There is no sub-plate. The centre line is broken and the road ahead is clear.",
+    "media": {
+      "sign": "F1"
+    },
+    "options": [
+      "No: a tractor is a motor vehicle too",
+      "Yes: the sign only forbids overtaking cars",
+      "Yes: slow vehicles may always be overtaken"
+    ],
+    "answer": 0,
+    "explanation": "The sign forbids motor vehicles to overtake each other. A tractor is a motor vehicle, so the ban applies even though it is slow. You may still overtake mopeds and cyclists here, because they are not motor vehicles.",
+    "rule": "RVV 1990 Appendix 1 sign F1; art. 1",
+    "trap": "who-is-who",
+    "trapNote": "The picture shows two cars, but the ban covers every motor vehicle, the slow tractor too.",
+    "difficulty": 3,
+    "tags": [
+      "overtaking",
+      "no-overtaking-sign",
+      "tractor"
+    ]
+  },
+  {
+    "id": "speed-q047",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "yesno",
+    "prompt": "May you move out to overtake the car in front now?",
+    "context": "You want to overtake. In your mirror you see that the car behind you has already pulled out and is coming past you.",
+    "answer": false,
+    "explanation": "Moving out is a sideways move and a change of lane, so you must give way to other traffic. The driver behind is already overtaking. Wait until that car has passed, even if you signalled first.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "Your indicator announces your plan; it gives you no right to move out.",
+    "difficulty": 1,
+    "tags": [
+      "overtaking",
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "speed-q048",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "single",
+    "prompt": "May you drive past the van?",
+    "context": "You have passed this sign. A delivery van is parked half on the carriageway and the driver is unloading. The centre line is broken and nothing is coming.",
+    "media": {
+      "sign": "F1"
+    },
+    "options": [
+      "Yes: going past a parked vehicle is not overtaking",
+      "No: the sign forbids going past any vehicle",
+      "Only if the van has its hazard lights on"
+    ],
+    "answer": 0,
+    "explanation": "Overtaking means going past traffic that is moving in your direction. A parked van is an obstacle: you pass it, you do not overtake it. So the no-overtaking sign does not stop you, as long as the way is clear and it is safe.",
+    "rule": "RVV 1990 Appendix 1 sign F1; art. 11",
+    "trap": "overtake-vs-pass",
+    "trapNote": "Passing a stationary vehicle is not overtaking, so the sign does not apply.",
+    "difficulty": 3,
+    "tags": [
+      "overtaking",
+      "passing",
+      "no-overtaking-sign"
+    ]
+  },
+  {
+    "id": "speed-q049",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "yesno",
+    "prompt": "May you cross the solid line to overtake now?",
+    "context": "You pass this sign. The road then has a solid white centre line. A slow tractor is in front of you and nothing is coming.",
+    "media": {
+      "sign": "F2"
+    },
+    "answer": false,
+    "explanation": "This sign ends the overtaking ban, but it does not cancel the road marking. You may still not cross a solid line. Wait for a broken line before you overtake with a move to the left.",
+    "rule": "RVV 1990 art. 76; Appendix 1 sign F2",
+    "trap": "looks-safe",
+    "trapNote": "The end-of-ban sign feels like a green light, but the solid line still counts.",
+    "difficulty": 3,
+    "tags": [
+      "overtaking",
+      "solid-line",
+      "signs"
+    ]
+  },
+  {
+    "id": "speed-q050",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "single",
+    "prompt": "May you cross the centre lines to overtake?",
+    "context": "The centre of the road has a double line. The line on your side is solid. The line on the other side is broken. You want to overtake a slow car.",
+    "options": [
+      "No: the solid line is on your side",
+      "Yes: one of the two lines is broken",
+      "Yes, but only if the other car drives under 50 km/h"
+    ],
+    "answer": 0,
+    "explanation": "You may not cross a solid line. With a double line you look at the line on your own side: if that one is solid, you stay behind it. Drivers who come the other way have the broken line on their side and may cross.",
+    "rule": "RVV 1990 art. 76",
+    "trap": "picture-detail",
+    "trapNote": "With a double line only the line on your own side counts.",
+    "difficulty": 3,
+    "tags": [
+      "overtaking",
+      "solid-line",
+      "road-markings"
+    ]
+  },
+  {
+    "id": "speed-q051",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "yesno",
+    "prompt": "May you flash your headlights to tell the driver that you are going to overtake?",
+    "context": "It is dark. You drive outside the built-up area and want to overtake the car in front. There is no danger.",
+    "answer": false,
+    "explanation": "Drivers may give sound and light signals only to warn of danger. Announcing an overtake is not a warning of danger, so use your indicator instead. In some other countries this light signal is allowed, which is why it feels normal to many drivers.",
+    "rule": "RVV 1990 art. 28",
+    "trap": "home-country-habit",
+    "trapNote": "A light signal before overtaking is legal in some countries, but not in the Netherlands.",
+    "difficulty": 2,
+    "tags": [
+      "overtaking",
+      "light-signal",
+      "horn"
+    ]
+  },
+  {
+    "id": "speed-q052",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "multi",
+    "prompt": "In which situations may you go past moving traffic on the right? Choose all that apply.",
+    "options": [
+      "The driver ahead has taken position on the left and signals a left turn",
+      "The vehicle ahead is a tram",
+      "Traffic is queuing in lanes and your lane moves a little faster",
+      "A car in the lane on your left drives below the limit for no reason"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "The law allows overtaking on the right in a few named cases, such as a driver in position for a left turn, a tram and a queue. A slow driver in the left lane is at fault for not keeping right, but that gives you no right to pass on the right.",
+    "rule": "RVV 1990 art. 11 and 13",
+    "trap": "exception-word",
+    "trapNote": "Only the named exceptions count; an annoying slow driver on the left is not one of them.",
+    "difficulty": 3,
+    "tags": [
+      "overtaking",
+      "overtake-on-right",
+      "queue"
+    ]
+  },
+  {
+    "id": "speed-q053",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive on a road with one lane in each direction. A car behind you pulls out and starts to overtake you.",
+    "options": [
+      "Keep to the right and do not speed up",
+      "Speed up so that the overtake is over sooner",
+      "Move towards the centre line so that the driver sees you"
+    ],
+    "answer": 0,
+    "explanation": "Help the other driver to finish quickly and safely: stay on the right and keep a steady speed or ease off. Speeding up makes the overtake longer and can put both of you in danger, which the law forbids. Moving to the centre takes away the room the other driver needs.",
+    "rule": "RVV 1990 art. 3; Road Traffic Act 1994 art. 5",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "overtaking",
+      "being-overtaken"
+    ]
+  },
+  {
+    "id": "speed-q054",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "single",
+    "prompt": "When do you use your indicator?",
+    "context": "You are going to overtake a car on a road with one lane in each direction.",
+    "options": [
+      "Before you move out to the left and again before you move back to the right",
+      "Only when you move out to the left",
+      "Only if there is traffic behind you"
+    ],
+    "answer": 0,
+    "explanation": "Drivers of motor vehicles must signal when they intend to overtake and for every other sideways move. Moving back to the right is a sideways move too. The signal is also for the driver you overtake and for oncoming traffic, not only for traffic behind you.",
+    "rule": "RVV 1990 art. 55",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "overtaking",
+      "indicator"
+    ]
+  },
+  {
+    "id": "speed-q055",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "type": "yesno",
+    "prompt": "Is the cyclist allowed to do this?",
+    "context": "You drive slowly in a line of cars in a built-up area. A cyclist rides past your car on the right.",
+    "answer": true,
+    "explanation": "Cyclists must overtake other cyclists on the left, but they may overtake other drivers on the right. So expect cyclists on your right in slow traffic. Check your right mirror and blind spot before you turn right.",
+    "rule": "RVV 1990 art. 11",
+    "trap": "home-country-habit",
+    "trapNote": "Many drivers think the cyclist is in the wrong here; in the Netherlands the cyclist may pass on your right.",
+    "difficulty": 2,
+    "tags": [
+      "overtaking",
+      "cyclist",
+      "overtake-on-right"
+    ]
+  },
+  {
+    "id": "speed-q056",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "yesno",
+    "prompt": "Do you have to give way to the lorry?",
+    "context": "You drive on the acceleration lane with your indicator on. A lorry drives in the right-hand lane next to you.",
+    "answer": true,
+    "explanation": "Joining the main carriageway is a special manoeuvre, so you give way. The lorry driver may make room, but has no duty to do so. Adjust your speed and join behind or in front of the lorry when there is a safe gap.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "A signal and an acceleration lane do not give you the right to join.",
+    "difficulty": 2,
+    "tags": [
+      "motorway",
+      "joining",
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "speed-q057",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "single",
+    "prompt": "What is the acceleration lane of a motorway for?",
+    "options": [
+      "To match your speed to the traffic and find a gap",
+      "To stop and wait until the motorway is empty",
+      "To overtake slow traffic in the right-hand lane"
+    ],
+    "answer": 0,
+    "explanation": "On the acceleration lane you bring your speed close to that of the traffic on the main carriageway, so that you can join in a gap. Stopping there is dangerous, because traffic behind you expects you to speed up. It is not a lane for overtaking.",
+    "rule": "RVV 1990 art. 1 and 54",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "joining"
+    ]
+  },
+  {
+    "id": "speed-q058",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You drive on a motorway and notice too late that you have just passed your exit.",
+    "options": [
+      "Drive on to the next exit",
+      "Stop on the hard shoulder and reverse to the exit",
+      "Drive across the striped area to reach the exit lane"
+    ],
+    "answer": 0,
+    "explanation": "On a motorway you may not stop on the carriageway, reverse or make a U-turn, and the hard shoulder is for emergencies only. A missed exit is not an emergency. Driving over the striped area is forbidden too, so the next exit is the only correct choice.",
+    "rule": "RVV 1990 art. 43 and 77",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "exit",
+      "hard-shoulder"
+    ]
+  },
+  {
+    "id": "speed-q059",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "multi",
+    "prompt": "What is forbidden on the carriageway of both a motorway and an expressway? Choose all that apply.",
+    "options": [
+      "Stopping",
+      "Reversing",
+      "Making a U-turn",
+      "Overtaking a lorry"
+    ],
+    "answer": [
+      0,
+      1,
+      2
+    ],
+    "explanation": "On motorways and expressways you may not stop on the carriageway, reverse or make a U-turn. Overtaking is allowed, on the left, unless a sign forbids it.",
+    "rule": "RVV 1990 art. 43",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "expressway",
+      "bans"
+    ]
+  },
+  {
+    "id": "speed-q060",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "yesno",
+    "prompt": "May you stop on the hard shoulder to take the call?",
+    "context": "You drive on a motorway. Your phone rings and it is an important call. You have no hands-free set.",
+    "answer": false,
+    "explanation": "The hard shoulder may be used only in an emergency, such as a breakdown or sudden illness. A phone call is not an emergency. Drive to a parking area or a service area and call back from there.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "looks-safe",
+    "trapNote": "Stopping to phone seems the safe choice, but the hard shoulder is for emergencies only.",
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "hard-shoulder",
+      "phone"
+    ]
+  },
+  {
+    "id": "speed-q061",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "single",
+    "prompt": "Which lane do you use now?",
+    "context": "You drive on a quiet motorway with three lanes. You have just overtaken a lorry and the right-hand lane is free again.",
+    "options": [
+      "The right-hand lane",
+      "The middle lane: it is the normal lane for cars",
+      "Any lane: on a motorway you may choose"
+    ],
+    "answer": 0,
+    "explanation": "Drivers must keep as far to the right as possible, also on a motorway. The middle and left lanes are for overtaking. Staying in the middle lane for no reason is an offence, and it tempts others to pass on the wrong side.",
+    "rule": "RVV 1990 art. 3",
+    "trap": "home-country-habit",
+    "trapNote": "Free lane choice exists in some countries; here you return to the right after every overtake.",
+    "difficulty": 2,
+    "tags": [
+      "motorway",
+      "keep-right",
+      "lane-discipline"
+    ]
+  },
+  {
+    "id": "speed-q062",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "yesno",
+    "prompt": "May you go past this car in the right-hand lane?",
+    "context": "Traffic flows freely on a three-lane motorway. You drive 100 km/h in the right-hand lane. A car in the middle lane drives 90 km/h and does not move over.",
+    "answer": false,
+    "explanation": "Overtaking is done on the left. Passing on the right is allowed in a queue or on the right of a block marking, and neither is the case here. The other driver is at fault for not keeping right, but you must still move out to the left to overtake.",
+    "rule": "RVV 1990 art. 11 and 13",
+    "trap": "exception-word",
+    "trapNote": "The queue exception applies only when traffic is really queuing, not when one driver is slow.",
+    "difficulty": 2,
+    "tags": [
+      "motorway",
+      "overtake-on-right",
+      "lane-discipline"
+    ]
+  },
+  {
+    "id": "speed-q063",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "number",
+    "prompt": "You may use only the two right-hand lanes if your car and caravan together are longer than how many metres?",
+    "context": "You tow a caravan on a motorway with three lanes in your direction.",
+    "answer": 7,
+    "unit": "m",
+    "explanation": "On a motorway with three or more lanes, combinations longer than 7 metres and lorries may use only the two right-hand lanes. Almost every car with a caravan is longer than 7 metres. So with a caravan the lanes further to the left are closed to you.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "number-swap",
+    "trapNote": "7 metres is the length of the combination; do not mix it up with trailer masses or speeds.",
+    "difficulty": 3,
+    "tags": [
+      "motorway",
+      "trailer",
+      "caravan"
+    ]
+  },
+  {
+    "id": "speed-q064",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "single",
+    "prompt": "Where do you start to brake?",
+    "context": "You are going to leave the motorway at the next exit. Traffic flows freely.",
+    "options": [
+      "On the exit lane",
+      "On the main carriageway, well before the exit lane starts",
+      "On the hard shoulder before the exit lane"
+    ],
+    "answer": 0,
+    "explanation": "Signal in time, move onto the exit lane where it starts and slow down there. Braking on the main carriageway surprises the traffic behind you, which still drives at motorway speed. The hard shoulder is for emergencies only.",
+    "rule": "RVV 1990 art. 54 and 55; common driving advice",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "exit",
+      "leaving"
+    ]
+  },
+  {
+    "id": "speed-q065",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "yesno",
+    "prompt": "Do the drivers who join have priority over the drivers who leave?",
+    "context": "On a weaving section one lane is used by drivers who join the motorway and by drivers who leave it.",
+    "answer": false,
+    "explanation": "On a weaving section both groups are changing lanes. Changing lanes is a special manoeuvre, so nobody has priority over the other. Watch each other, adjust your speed and give each other room.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "There is no priority rule to find here: both drivers are doing a special manoeuvre.",
+    "difficulty": 3,
+    "tags": [
+      "motorway",
+      "weaving",
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "speed-q066",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "type": "single",
+    "prompt": "You see this sign on a motorway. What may you use this place for?",
+    "media": {
+      "sign": "L14"
+    },
+    "options": [
+      "Only for stopping in an emergency",
+      "For a short rest or a phone call",
+      "For letting a passenger get out"
+    ],
+    "answer": 0,
+    "explanation": "The sign marks an emergency refuge next to the road. Like the hard shoulder, it may be used only in an emergency such as a breakdown. For a rest, a call or a passenger you drive on to a parking area.",
+    "rule": "RVV 1990 art. 43; Appendix 1 sign L14",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "motorway",
+      "emergency-refuge"
+    ]
+  },
+  {
+    "id": "speed-q067",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "yesno",
+    "prompt": "May you use this lane for the last 200 metres to your exit?",
+    "context": "A red cross is shown above the right-hand lane. Your exit is on the right, a little further on. The lane looks empty.",
+    "answer": false,
+    "explanation": "A red cross means that the lane may not be used at all, not even for a short distance. Follow the signs: stay out of the closed lane, and if you cannot reach the exit safely, drive on to the next one.",
+    "rule": "RVV 1990 art. 73",
+    "trap": "absolute-words",
+    "trapNote": "There is no short-distance exception to a red cross.",
+    "difficulty": 2,
+    "tags": [
+      "lane-signals",
+      "red-cross",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q068",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "single",
+    "prompt": "What does this arrow mean?",
+    "context": "Above your lane an electronic sign shows a white arrow that points down towards the lane on your right.",
+    "options": [
+      "Change to that lane: a red cross above your lane follows",
+      "Your lane is the best lane for through traffic",
+      "The next exit is on the right"
+    ],
+    "answer": 0,
+    "explanation": "A white arrow on a lane signal is the early warning for a red cross. Move in good time to the lane it points to, with a signal and without cutting in. Further on your lane is closed.",
+    "rule": "RVV 1990 art. 73",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "lane-signals",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q069",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "yesno",
+    "prompt": "May you go past the cars on your left?",
+    "context": "All lanes of the motorway are full of slow, queuing traffic. Your right-hand lane moves a little faster than the lane on your left.",
+    "answer": true,
+    "explanation": "In a queue you do not have to keep to the right-hand lane, and queues may be overtaken on the right. So you may drive on in your own lane when it moves faster. Do not weave from lane to lane to gain a few places.",
+    "rule": "RVV 1990 art. 13",
+    "trap": "exception-word",
+    "trapNote": "\"Never pass on the right\" has a queue exception, and this is a real queue.",
+    "difficulty": 2,
+    "tags": [
+      "queue",
+      "overtake-on-right",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q070",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "yesno",
+    "prompt": "May you drive over the hard shoulder to reach the exit?",
+    "context": "You are in a queue on the motorway. Your exit is 300 metres ahead and the hard shoulder is empty.",
+    "answer": false,
+    "explanation": "The hard shoulder may be used only in an emergency, and a queue is not an emergency. Emergency services often use the hard shoulder to reach an accident. Stay in your lane until the exit lane starts.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "looks-safe",
+    "trapNote": "The empty hard shoulder looks like a harmless shortcut, but it is for emergencies only.",
+    "difficulty": 2,
+    "tags": [
+      "queue",
+      "hard-shoulder",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q071",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "single",
+    "prompt": "What is this lane at this moment?",
+    "context": "A motorway has a rush-hour lane on the right. Now a red cross is shown above it.",
+    "options": [
+      "A hard shoulder: for emergencies only",
+      "A lane for slow vehicles",
+      "A lane you may use to reach the next exit"
+    ],
+    "answer": 0,
+    "explanation": "A rush-hour lane is a hard shoulder that is opened as a lane at busy times. With a red cross it is closed, so it is an ordinary hard shoulder again. You may use it only in an emergency.",
+    "rule": "RVV 1990 art. 1, 43 and 73",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "rush-hour-lane",
+      "red-cross",
+      "hard-shoulder"
+    ]
+  },
+  {
+    "id": "speed-q072",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "yesno",
+    "prompt": "Does the law oblige you to form an emergency corridor between the lanes straight away?",
+    "context": "A queue forms on a Dutch motorway. No emergency vehicle is in sight.",
+    "answer": false,
+    "explanation": "Dutch traffic law has no general duty to form an emergency corridor as soon as traffic queues, as some other countries have. You must give way to a priority vehicle with blue lights and siren when it comes. And you keep the hard shoulder free, because emergency services often use it.",
+    "rule": "RVV 1990 art. 50 and 43",
+    "trap": "home-country-habit",
+    "trapNote": "The corridor duty is a rule from countries such as Germany; the Dutch duty is to let priority vehicles through.",
+    "difficulty": 3,
+    "tags": [
+      "queue",
+      "emergency-vehicles",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-q073",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "single",
+    "prompt": "On a sunny day you drive into a tunnel. What do you do?",
+    "options": [
+      "Switch on dipped headlights and keep your distance",
+      "Switch on your hazard lights",
+      "Switch on main beam so that you can see far ahead"
+    ],
+    "answer": 0,
+    "explanation": "In a tunnel you switch on dipped headlights so that others can see you, and you keep a safe distance and keep to the limit. Hazard lights are for warning of danger. Main beam dazzles the drivers in front of you.",
+    "rule": "Rijkswaterstaat (tunnel safety)",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "tunnel",
+      "lights"
+    ]
+  },
+  {
+    "id": "speed-q074",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "single",
+    "prompt": "Your car breaks down in a tunnel and you cannot drive out. What do you do after you park close to the wall?",
+    "options": [
+      "Switch off the engine, leave the key in and walk to an emergency post",
+      "Stay in the car and wait with the engine running",
+      "Cross the road to reach the nearest telephone"
+    ],
+    "answer": 0,
+    "explanation": "Switch on your hazard lights, switch off the engine and leave the key so that the car can be moved. Then use the telephone at an emergency post. Never cross the road, and do not stay in a running car in a tunnel.",
+    "rule": "Rijkswaterstaat (tunnel safety)",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "tunnel",
+      "breakdown"
+    ]
+  },
+  {
+    "id": "speed-q075",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "type": "multi",
+    "prompt": "Which lane signals tell you that your lane stays open? Choose all that apply.",
+    "options": [
+      "A green arrow pointing down",
+      "A maximum speed, such as 70",
+      "A white arrow pointing to another lane",
+      "A red cross"
+    ],
+    "answer": [
+      0,
+      1
+    ],
+    "explanation": "A green arrow or a maximum speed on the lane signal means that the lane may be used. A white arrow warns that a red cross follows, so you must change lanes. A red cross means that the lane is closed.",
+    "rule": "RVV 1990 art. 73",
+    "trap": "sign-lookalike",
+    "trapNote": "A speed number has no arrow, but it also means that the lane is open; the white arrow does not.",
+    "difficulty": 3,
+    "tags": [
+      "lane-signals",
+      "motorway"
+    ]
+  }
+]

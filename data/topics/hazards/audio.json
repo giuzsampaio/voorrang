@@ -25,7 +25,7 @@
         },
         {
           "v": "A",
-          "text": "Think of three. Brake, ease off the accelerator, or carry on. Brake when there is a concrete danger right now, or when you are certain that you must slow a lot or stop."
+          "text": "Here is our own rule of thumb. The old hazard test had exactly three answers: brake, ease off the accelerator, or carry on. Brake when there is a concrete danger right now, or when you are certain that you must slow a lot or stop."
         },
         {
           "v": "B",
@@ -161,11 +161,11 @@
         },
         {
           "v": "A",
-          "text": "Weather. Rain makes the road longer, because you need more distance to stop. If the car starts to float on water, that is aquaplaning. Ease off gently, press the clutch, keep the wheel straight, and do not brake hard or steer sharply."
+          "text": "Weather. In rain you need more distance to stop. If the car starts to float on water, that is aquaplaning. Ease off gently, press the clutch if you have a manual gearbox, keep the wheel straight, and do not brake hard or steer sharply."
         },
         {
           "v": "A",
-          "text": "In fog, dipped lights or front fog lamps, never main beam. The rear fog lamp only in fog or snow with less than 50 metres of view. Never in rain. The little posts beside the motorway are 100 metres apart, so use them."
+          "text": "In fog, dipped lights or front fog lamps, not main beam. The rear fog lamp only in fog or snow with less than 50 metres of view. Never in rain. The little posts beside the motorway are 100 metres apart, so use them."
         },
         {
           "v": "B",
@@ -184,11 +184,11 @@
         },
         {
           "v": "A",
-          "text": "At a level crossing, flashing red means stop, for as long as it flashes. After one train, another may come. Never drive on unless you can get right across. If you are trapped between the barriers, drive through. A barrier is cheaper than you. If the car will not move, everybody out, away from the track, and call 112."
+          "text": "At a level crossing, flashing red means stop, for as long as it flashes. After one train, another may come. Never drive on unless you can get right across. If you are trapped between the barriers, the rail manager's advice is to drive through. A barrier is cheaper than you. If the car will not move, everybody out, away from the track, and call 112."
         },
         {
           "v": "A",
-          "text": "A red light at an opening bridge means stop, even while the barriers are still up. At road works, yellow lines beat white ones, and a traffic controller beats the lights. In a tunnel with smoke, leave the car and walk to an emergency exit."
+          "text": "A red light at an opening bridge means stop, even while the barriers are still up. At road works, yellow lines beat white ones, and a traffic controller beats the lights. In a tunnel with smoke, switch off the engine, leave the key in, and walk to an emergency exit."
         },
         {
           "v": "B",
@@ -280,7 +280,7 @@
         },
         {
           "v": "A",
-          "text": "Question 4. What is the minimum following time on a dry road?"
+          "text": "Question 4. What following time do you keep on a dry road, at the least?"
         },
         {
           "pause": 4

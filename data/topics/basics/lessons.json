@@ -230,7 +230,7 @@
         {
           "type": "rule",
           "title": "Cycle lanes",
-          "md": "**Continuous line:** only cyclists, light mopeds and invalid carriages. **Broken line:** others may use it if they do not hinder cyclists. Never stop in a cycle lane.",
+          "md": "**Continuous line:** only cyclists, light mopeds and invalid carriages. **Broken line:** others may use it if they do not hinder cyclists. Never stop in a cycle lane or on the carriageway beside it.",
           "ref": "RVV 1990 art. 10, 23 and 76"
         },
         {
@@ -407,7 +407,7 @@
         {
           "type": "rule",
           "title": "Where to be",
-          "md": "**Right turn:** move to the right side as soon as possible. **Left turn:** move close to the middle of the road. **Left turn on a one-way road:** keep as far left as possible.",
+          "md": "**Right turn:** move to the right side as soon as possible. **Left turn:** move close to the middle of the road. **Left turn on a one-way road, or any carriageway with traffic in one direction only:** keep as far left as possible.",
           "ref": "RVV 1990 art. 17"
         },
         {
@@ -447,7 +447,7 @@
         },
         {
           "type": "text",
-          "md": "The reason behind the positions is simple. A car that is well to the right before a right turn leaves no surprise gap for a cyclist. A car that waits close to the middle before a left turn lets others pass on the right.\n\nYou may pass a driver on the right when that driver has moved to the left and signals left. Signals do not give you any priority: they only tell others what you plan to do.\n\nOn a roundabout with two lanes, watch for drivers in the inner lane who cross your lane to leave."
+          "md": "The reason behind the positions is simple. A car that is well to the right before a right turn leaves no surprise gap for a cyclist. A car that waits close to the middle before a left turn lets others pass on the right.\n\nWhen a driver has moved to the left and signals left, you overtake that driver on the right. Signals do not give you any priority: they only tell others what you plan to do.\n\nOn a roundabout with two lanes, watch for drivers in the inner lane who cross your lane to leave."
         },
         {
           "type": "dutch",
@@ -577,7 +577,7 @@
         },
         {
           "type": "trap",
-          "title": "Green is not a command from the officer",
+          "title": "Green light, officer says stop",
           "md": "If an officer says stop while your light is green, you stop.",
           "trap": "rule-hierarchy"
         },
@@ -587,7 +587,7 @@
         },
         {
           "type": "text",
-          "md": "Read each exam picture from the top of this ladder. Is there a person giving instructions? Then nothing else matters. Are there working traffic lights? Then ignore the give-way signs for the moment. No lights, or lights that only flash amber? Look for signs, shark's teeth and markings. Nothing at all? Then the general rules apply.\n\nInstructions also come from a police vehicle that shows *stop* in red letters, and from the escort of a rail vehicle with a red flag or red light. All road users, pedestrians too, must obey these."
+          "md": "Read each exam picture from the top of this ladder. Is there a person giving instructions? Then nothing else matters. Are there working traffic lights? Then ignore the give-way signs for the moment. No lights, or lights that only flash amber? Look for signs, shark's teeth and markings. Nothing at all? Then the general rules apply.\n\nInstructions also come from a police vehicle that shows *STOP* or *STOP POLITIE* in red letters, and from the escort of a rail vehicle with a red flag or red light. All road users, pedestrians too, must obey these."
         },
         {
           "type": "dutch",
@@ -639,7 +639,7 @@
         {
           "type": "rule",
           "title": "The erf",
-          "md": "In an *erf* (home zone) drive at most **15 km/h**. Pedestrians may use the full width. Park only in marked parking places.",
+          "md": "In an *erf* (home zone) drive at most **15 km/h**. Pedestrians may use the full width. Park a motor vehicle only in marked parking places.",
           "ref": "RVV 1990 art. 44 to 46"
         },
         {
@@ -655,16 +655,16 @@
           "type": "table",
           "headers": [
             "Road",
-            "Who may use it"
+            "Only for"
           ],
           "rows": [
             [
               "Motorway",
-              "Drivers of vehicles that can go faster than 60 km/h"
+              "Motor vehicles that can and may drive at least 60 km/h"
             ],
             [
               "Expressway",
-              "Drivers of vehicles that can go faster than 50 km/h"
+              "Motor vehicles that can and may drive at least 50 km/h"
             ]
           ]
         },
@@ -683,7 +683,7 @@
         {
           "type": "trap",
           "title": "50 or 60",
-          "md": "The motorway number is 60, the expressway number is 50. The speed limit is a different thing again.",
+          "md": "At least 60 for the motorway, at least 50 for the expressway. The speed limit is a different thing again.",
           "trap": "number-swap"
         },
         {

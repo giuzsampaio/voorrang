@@ -8,10 +8,32 @@ served from a sub-path on GitHub Pages). No requests to other origins.
     python3 -m http.server 8101            # from the project root
     http://localhost:8101/index.html?fixture=1     # test content; ?fixture=0 turns it off
     node tools/smoke.mjs                   # Playwright walk-through, uses port 8101
+    for f in tools/smoke*.mjs; do node $f; done   # every screen, one suite per area
+    node tools/e2e.mjs                     # the real content under /voorrang/, incl. offline and update
 
 Fixture mode (remembered for the browser session) reads `tools/fixtures/data/`, uses separate
 storage keys and skips the service worker. The smoke test fails on console errors, exceptions,
 horizontal overflow and unexpected 404s. Screenshots: `SHOTS=/some/dir node tools/smoke.mjs`.
+
+`e2e.mjs` works on a temporary copy (port 8120, `PORT=`), serves it under `/voorrang/` and runs
+four phases (`PHASES=journey,dark,bank,offline`): a first session through every screen, the same
+screens dark at 360 px, every question, lesson page and story scene, and the service worker
+(offline, a broken deploy, an update). Content problems go to `data-problems.md` (`PROBLEMS=`),
+screenshots to `SHOTS=`.
+
+## Deploy (GitHub Pages)
+
+    node tools/validate.mjs                # content: must report 0 errors
+    node tools/build-sw.mjs                # ALWAYS after any change to app, data or signs
+    for f in tools/smoke*.mjs; do node $f || break; done
+    node tools/e2e.mjs
+    node tools/build-sw.mjs                # once more if anything changed since
+    git add -A && git commit && git push
+
+Keep `.nojekyll` (without it Pages drops `js/views/_stub.js` and the install fails). The phone
+shows "Update available" on the next start; the new version runs after a tap on Reload. A deploy
+that is incomplete or was not rebuilt fails to install: the old version keeps working and the
+next start tries again.
 
 ## Rules
 - Do not edit core files (`index.html`, `css/{tokens,base,components}.css`, `js/app.js`,
@@ -50,14 +72,21 @@ export default {
 
 `ctx`: `route`, `args`, `params`, `navigate(hash, {replace})`, `back()`,
 `setTitle(title, sub)`, `setActions(...nodes)`, `setBack(hrefOrFn)`, `setFocus(bool)` (hides tabs
-and mini player: use while an exam, quiz or game runs), `onCleanup(fn)`, `isActive()`.
+and mini player: use while an exam, quiz or game runs), `onCleanup(fn)`, `isActive()`,
+`setLeaveGuard(fn)`.
+
+**Leave guard.** `ctx.setLeaveGuard(() => unsaved ? { title, body, ok, cancel } : null)`: when the
+hash changes away (Android Back, a link) and `fn` returns options, the router steps back to the
+view, asks with `ui.confirm(options)` and only leaves on yes. `navigate(…, { replace: true })` is
+not guarded. A view that leaves on its own after asking must make `fn` return null first. It cannot
+stop Back from closing the app when the view is the first history entry (a home-screen shortcut).
 
 The router draws the top bar (with Back on every screen that is not a tab). Export `bar: false`
 to draw your own with `ui.appBar()`. Changing the query (`navigate('#/quiz?mode=due')`)
 re-renders the view. A "Me" screen should link to `#/settings`.
 
 `js/core/player.js` is imported once at boot (optional). Render into `#miniplayer`; empty = hidden.
-`sw.js` is registered when the file exists. `manifest.webmanifest` and icons are linked by
+`sw.js` is registered at boot (not in fixture mode). `manifest.webmanifest` and icons are linked by
 `index.html` (add nothing there; ask if you need more tags).
 
 ## progress.js (`import * as progress from '../core/progress.js'`)
@@ -67,6 +96,12 @@ Every `record…/…Done` call returns `{ xp, levelUp, achievements }`; pass it 
 
 - `recordAnswer({question, correct, mode, ms})` (+ `first, box, due`); mode: 'quiz','review','trap',…
 - `recordCard(cardId, 'again'|'hard'|'good'|'easy')` (+ `box, due`)
+- `previewCard(cardId, grade)` → `{box, due, ms}` without recording; `undoCard()` takes back the
+  latest `recordCard` (XP, streak, counters, achievements) if nothing else was recorded since, and
+  returns its card id or null
+- `gameRound({game, correct, total})`: a finished mini-game round (`trick`, `words`, `sign-name`,
+  `sign-find`, `sign-duel`, `sign-blitz`). 2 XP plus 1 per right answer, at most 12; `sign-*` games
+  get only the 2 (each answer already earns through `recordSign`). Nothing when `total` is 0
 - `recordSign(code, correct)` (+ `known`: two right in a row), `signSeen(code)`, `signStats(code)`,
   `signKnown(code)`, `signsKnown()`
 - `lessonDone(id, {score,total})` → `stars 0–3`; `lessonState(id)`, `nextLesson()`, `lessonList()`

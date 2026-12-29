@@ -175,7 +175,7 @@
           "type": "trap",
           "title": "What does not count",
           "trap": "priority-illusion",
-          "md": "- A wider or busier road\n- A bigger or faster vehicle\n- Going straight on while the other driver turns\n- Staying on the through road at a T-junction\n\nNone of these gives priority. Only signs, markings, an exit, an unpaved surface or a tram can beat 'right goes first'."
+          "md": "- A wider or busier road\n- A bigger or faster vehicle\n- Going straight on while the other driver turns\n- Staying on the through road at a T-junction\n\nNone of these gives priority. Things that can beat 'right goes first' include an officer, lights, signs, markings, an exit, an unpaved surface, a tram and a priority vehicle."
         },
         {
           "type": "text",
@@ -462,7 +462,7 @@
         },
         {
           "type": "text",
-          "md": "**How do you recognise an exit (*uitrit*)?**\n- The pavement or cycle track **continues across** the opening.\n- There are sloping kerb stones instead of kerbs that curve around the corner.\n- Or the opening clearly leads only to a house, garage, car park, petrol station or company site.\n\nIf it looks like an ordinary side street, with kerbs that go round the corner, treat it as a junction: right goes first."
+          "md": "**How do you recognise an exit (*uitrit*)?** The law gives no list; what counts is that it is clearly recognisable. Useful cues:\n- The pavement or cycle track **continues across** the opening.\n- There are often sloping kerb stones instead of kerbs that curve around the corner.\n- Or the opening clearly leads only to a house, garage, car park, petrol station or company site.\n\nIf it looks like an ordinary side street, with kerbs that go round the corner, treat it as a junction."
         },
         {
           "type": "scene",
@@ -497,7 +497,7 @@
         {
           "type": "rule",
           "title": "Leaving an erf",
-          "md": "Inside an *erf* (home zone) the normal priority rules apply. The sign at the end of the erf says nothing about priority. But an erf nearly always joins the next street through an **exit construction**, and then you are leaving an exit: everyone else goes first. Only where the erf ends in an ordinary junction do the normal rules apply.",
+          "md": "Inside an *erf* (home zone) the normal priority rules apply. The sign at the end of the erf says nothing about priority. But an erf usually joins the next street through an **exit construction**, and then you are leaving an exit: everyone else goes first. Only where the erf ends in an ordinary junction do the normal rules apply.",
           "ref": "RVV 1990 art. 54"
         },
         {
@@ -619,7 +619,7 @@
           "type": "trap",
           "title": "Cyclists: look at the paint",
           "trap": "picture-detail",
-          "md": "Around many roundabouts there is a **separate cycle track**. Who goes first where it crosses your exit or entry?\n- Shark's teeth **on your lane**, before the cycle track: the cyclists go first. This is usual inside built-up areas.\n- Shark's teeth **on the cycle track**: the cyclists wait for you. This is usual outside built-up areas.\n\nDo not guess from habit. Read the markings every time."
+          "md": "Around many roundabouts there is a **separate cycle track**. Who goes first where it crosses your exit or entry?\n- Shark's teeth **on your lane**, before the cycle track: the cyclists go first. This is common inside built-up areas.\n- Shark's teeth **on the cycle track**: the cyclists wait for you. This is common outside built-up areas.\n\nThat pattern is road design practice, not a law. Do not guess from habit. Read the markings every time."
         },
         {
           "type": "text",
@@ -820,7 +820,7 @@
         },
         {
           "type": "text",
-          "md": "**Recognising them.** In a military column the first vehicle carries a blue flag and the last one a green flag, and all drive with dipped headlights. Cars in a funeral procession carry black flags."
+          "md": "**Recognising them.** In a military column the first vehicle carries a blue flag and the last one a green flag, on the left at the front. Vehicles in between may carry a blue flag too. All drive with at least dipped headlights, day and night. Cars in a funeral procession carry black flags."
         },
         {
           "type": "sign",

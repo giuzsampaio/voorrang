@@ -1,0 +1,35 @@
+{
+  "topic": "basics",
+  "chapter": 1,
+  "title": "Fixture chapter",
+  "teaser": "A tiny chapter for tests.",
+  "location": "Test street",
+  "scenes": [
+    {
+      "id": "basics-s01",
+      "narration": [
+        "Get in. We drive on the **right**."
+      ],
+      "choice": {
+        "prompt": "Which side do we drive on?",
+        "options": [
+          {
+            "text": "The right",
+            "correct": true,
+            "outcome": "Good."
+          },
+          {
+            "text": "The left",
+            "correct": false,
+            "outcome": "Not here."
+          }
+        ]
+      }
+    }
+  ],
+  "debrief": [
+    "Drive on the right.",
+    "Look first.",
+    "Stay calm."
+  ]
+}

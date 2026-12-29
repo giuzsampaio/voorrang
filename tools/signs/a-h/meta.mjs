@@ -6,17 +6,16 @@ function m(code, name, shape, exam, conf, nl, meaning, tip) {
 }
 
 // ---- A: speed ------------------------------------------------------------------------------
-m('A1', 'Maximum speed limit', 'circle', 3, 'A4 A2 A1-50', 'Maximumsnelheid',
+m('A1', 'Speed limit (here 50 km/h)', 'circle', 3, 'A4 A2 A3', 'Maximumsnelheid',
   'You may not drive faster than the number shown, in km/h (here 50). It is a legal limit, not advice.',
   'If a vehicle class has a lower legal limit (e.g. car with trailer: 90), that lower limit still applies, even when the sign shows more.');
-const limit = (n, exam, tip) => m(`A1-${n}`, `Speed limit ${n} km/h`, 'circle', exam, n === 50 ? 'A4 A2 A1-30' : 'A4 A2 A1-50', `Maximumsnelheid ${n} km per uur`,
+const limit = (n, exam, tip) => m(`A1-${n}`, `Speed limit ${n} km/h`, 'circle', exam, 'A4 A2 A1', `Maximumsnelheid ${n} km per uur`,
   `You may not drive faster than ${n} km/h. It applies until another speed sign or an end-of-limit sign changes it.`, tip);
 limit(30, 3, 'A single round 30 sign is not a 30 zone: a zone board (with the word ZONE) holds for the whole area until the end-of-zone board.');
-limit(50, 3, '50 is already the general limit for motor vehicles in a built-up area; on a road outside town the sign lowers the limit from 80 or more.');
 limit(60, 2, 'Typical for rural access roads. The general limit outside built-up areas is 80 km/h, so without this sign or a 60 zone you may not assume 60.');
 limit(70, 2, 'Used to lower the limit outside, or raise it inside, a built-up area. A car is bound by it in both cases.');
-limit(80, 2, '80 is the general limit on ordinary roads outside built-up areas; main highways are 100 and motorways 130 unless signed lower.');
-limit(100, 2, '100 is the general limit on a main highway (autoweg); on motorways it often appears with a sub-plate giving the hours it applies.');
+limit(80, 2, '80 is the general limit on ordinary roads outside built-up areas; expressways are 100 and motorways 130 unless signed lower.');
+limit(100, 2, '100 is the general limit on an expressway (autoweg); on motorways it often appears with a sub-plate giving the hours it applies.');
 limit(120, 1, 'A posted 120 does not help a car with trailer: its own limit of 90 km/h (up to 3500 kg trailer) still applies.');
 limit(130, 1, '130 is the highest general limit, only on motorways. Check sub-plates: many stretches allow it only at certain hours.');
 m('A1-30zone', '30 km/h zone', 'rectangle', 3, 'A1-30 G5 A1-60zone', 'Zone met maximumsnelheid van 30 km per uur',
@@ -30,11 +29,11 @@ m('A1-60zone', '60 km/h zone', 'rectangle', 2, 'A1-60 A1-30zone', 'Zone met maxi
   'The sign is not repeated at each junction: the 60 km/h limit keeps applying after you turn, as long as you stay in the zone.');
 m('A2', 'End of speed limit', 'circle', 3, 'F8 A1 A5', 'Einde maximumsnelheid',
   'The posted speed limit ends here. The general limit for the road and your vehicle applies again.',
-  'It does not mean unlimited speed: 50 in built-up areas, 80 on ordinary roads, 100 on main highways, 130 on motorways for a car.');
+  'It does not mean unlimited speed: 50 in built-up areas, 80 on ordinary roads, 100 on expressways, 130 on motorways for a car.');
 m('A3', 'Electronic speed limit', 'square', 2, 'A1 F9 A4', 'Maximumsnelheid op een elektronisch signaleringsbord',
   'Speed limit shown on an electronic panel (here 70). It is a compulsory maximum for the road or lane it applies to.',
   'If a fixed sign and an electronic panel show different limits, the lowest one applies.');
-m('A4', 'Advisory speed', 'square', 3, 'A1 A5 A1-50', 'Adviessnelheid',
+m('A4', 'Advisory speed', 'square', 3, 'A1 A5', 'Adviessnelheid',
   'Recommended speed (here 50 km/h), for example before a bend. It is advice: driving faster is not by itself a speeding offence, if you can still stop in time.',
   'Blue square = advice, red circle = legal limit. You must still adapt your speed to what you can see and stop within that distance.');
 m('A5', 'End of advisory speed', 'square', 2, 'A2 A4 G4', 'Einde adviessnelheid',
@@ -131,11 +130,15 @@ m('C21', 'Maximum total weight', 'circle', 2, 'C20', 'Gesloten voor voertuigen e
   'For a combination, car and trailer weights are added together.');
 m('C22', 'No hazardous-substance transport', 'circle', 1, 'C7 K14', 'Gesloten voor voertuigen met bepaalde gevaarlijke stoffen',
   'No access for vehicles carrying hazardous substances.', 'The red panel on the vehicle symbol marks dangerous goods; it is not about lorries in general.');
-m('C22a', 'Environmental zone', 'circle', 2, 'C22b C1', 'Gesloten voor motorvoertuigen die niet voldoen aan de eisen van artikel 86d (milieuzone)',
-  'Environmental zone: closed to motor vehicles that do not meet the emission requirements of article 86d. Sub-plates show which vehicles and emission classes are affected.',
-  'The rule targets diesel vehicles, including diesel passenger cars; it is not only about lorries. Read the sub-plate.');
-m('C22b', 'End of environmental zone', 'circle', 1, 'C22a F8', 'Einde milieuzone',
-  'The environmental-zone closure ends here.', 'Grey lettering with three black bars means the restriction ends.');
+m('C22a', 'Environmental zone (old sign)', 'circle', 1, 'C22b C22e', 'Milieuzone (oud bord)',
+  'Old design: it closed an environmental zone to diesel vehicles that did not meet the emission rules. Since 2026 such zones have a new sign (C22e) with plates.',
+  'Do not expect this as the current sign: since 2026 look for the new zone sign with a car and exhaust, and read the plates below it.');
+m('C22b', 'End of environmental zone (old sign)', 'circle', 1, 'C22a F8', 'Einde milieuzone (oud bord)',
+  'Old design that marked the end of an environmental zone.',
+  'Since 2026 zones are signed with a new sign, C22e at the start and C22f at the end. Three black bars mean a restriction ends.');
+m('C22e', 'Emission zone (new sign from 2026)', 'rectangle', 2, 'C22a C6', 'Geslotenverklaring vanwege emissie-eisen (zone)',
+  'Start of an emission zone (environmental or zero-emission zone). The plates below show which vehicles and emission classes may not enter.',
+  'It does not close the road to every car: the plates decide who is banned. The same sign is used for both kinds of zone. Our drawing is simplified: on the street, read the plates.');
 m('C23-01', 'Rush-hour lane open', 'rectangle', 2, 'C23-02 C23-03', 'Spitsstrook open',
   'The hard shoulder is open as a rush-hour lane and may be driven on.',
   'You may only use the shoulder as a lane while the sign shows it open.');
@@ -183,7 +186,7 @@ m('E1-zoneEnd', 'End of no-parking zone', 'rectangle', 1, 'E1-zone E11', 'Einde 
   'The no-parking zone ends here.', 'Normal parking rules still apply, e.g. no parking within 5 metres of a junction.');
 m('E4', 'Parking area', 'square', 2, 'E8 E9', 'Parkeergelegenheid',
   'Parking area. A sub-plate may limit the days or hours, or how you must park.',
-  'Times on the lower section apply to the permission or ban shown. If bays are marked, park only inside them.');
+  'Read the sub-plate: times or vehicle types limit who may park and when. If bays are marked, park only inside them.');
 m('E5', 'Taxi rank', 'rectangle', 1, 'E8 E9', 'Taxistandplaats',
   'Parking place reserved for taxis.', 'You may not park here with a private car, but stopping briefly to let a passenger out is not parking.');
 m('E6', 'Disabled parking', 'rectangle', 2, 'E8 E9', 'Gehandicaptenparkeerplaats',
@@ -236,15 +239,15 @@ m('F10', 'Stop (checkpoint or official)', 'circle', 1, 'B7 C2 C1', 'Stop; in het
 
 // ---- G: road types -------------------------------------------------------------------------
 m('G1', 'Motorway', 'rectangle', 3, 'G3 G2', 'Autosnelweg',
-  'Start of a motorway. Only drivers of vehicles able to drive faster than 60 km/h may use it. No stopping, reversing or U-turns.',
-  'The threshold is "more than 60 km/h" for a motorway and "more than 50 km/h" for a main highway.');
+  'Start of a motorway. Only for motor vehicles that can and may drive at least 60 km/h. No stopping on the carriageway, no reversing, no U-turns.',
+  'Motorway: at least 60 km/h. Expressway: at least 50 km/h. The vehicle must both be able and be allowed to drive that fast.');
 m('G2', 'End of motorway', 'rectangle', 2, 'G1 G4', 'Einde autosnelweg',
   'The motorway ends here; the rules of the next road apply.', 'Reduce speed: the motorway limit and rules no longer apply beyond this sign.');
-m('G3', 'Main highway (autoweg)', 'square', 3, 'G1 C6 G4', 'Autoweg',
-  'Start of a main highway. Only drivers of vehicles able to drive faster than 50 km/h may use it. The general limit is 100 km/h.',
+m('G3', 'Expressway (autoweg)', 'square', 3, 'G1 C6 G4', 'Autoweg',
+  'Start of an expressway. Only for motor vehicles that can and may drive at least 50 km/h. The general limit is 100 km/h.',
   'White car on blue = autoweg; the same car in a red ring (C6) is a ban. No stopping, U-turns or reversing here.');
-m('G4', 'End of main highway', 'square', 2, 'G3 G2 A5', 'Einde autoweg',
-  'The main highway ends here.', 'Without further signs you are then on an ordinary road, 80 km/h outside built-up areas.');
+m('G4', 'End of expressway', 'square', 2, 'G3 G2 A5', 'Einde autoweg',
+  'The expressway ends here.', 'Without further signs you are then on an ordinary road, 80 km/h outside built-up areas.');
 m('G5', 'Home zone (erf)', 'rectangle', 3, 'G6 A1-30zone', 'Erf',
   'Start of a home zone (erf). Drive no faster than 15 km/h; pedestrians may use the full width of the road.',
   'Motor vehicles may only park in spaces marked with a P. The limit is 15 km/h, not 30.');
@@ -255,7 +258,7 @@ m('G7', 'Footpath', 'circle', 2, 'C16 G8', 'Voetpad',
 m('G8', 'End of footpath', 'circle', 1, 'G7', 'Einde voetpad',
   'The footpath ends here.', 'The red slash means "end of", not "no pedestrians" (that is C16).');
 m('G9', 'Bridle path', 'circle', 1, 'G10', 'Ruiterpad',
-  'Path for horse riders, who must use it.', 'Not for cars or cyclists; riders use the roadside only where the path is interrupted.');
+  'Path for horse riders, who must use it.', 'Horse riders must use this path. Cars and cyclists do not belong on it.');
 m('G10', 'End of bridle path', 'circle', 1, 'G9', 'Einde ruiterpad',
   'The bridle path ends here.', 'Expect horses joining the road or its verge after this point.');
 m('G11', 'Compulsory cycle path', 'circle', 3, 'G12a G13 C14', 'Verplicht fietspad',
@@ -281,3 +284,11 @@ m('H1', 'Start of built-up area', 'rectangle', 3, 'H2', 'Bebouwde kom',
 m('H2', 'End of built-up area', 'rectangle', 3, 'H1 G14', 'Einde bebouwde kom',
   'The built-up area ends here; rules for roads outside built-up areas apply.',
   'On an ordinary road the limit becomes 80 km/h, unless a sign or zone says otherwise.');
+
+// Make look-alike links two-way within this file (speed-limit variants excluded, to keep lists short).
+for (const [code, m] of Object.entries(META)) {
+  for (const c of m.confusedWith) {
+    const o = META[c];
+    if (o && !/^A1/.test(code) && !o.confusedWith.includes(code)) o.confusedWith = [...o.confusedWith, code];
+  }
+}

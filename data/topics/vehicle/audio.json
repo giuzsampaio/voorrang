@@ -1,0 +1,602 @@
+{
+  "topic": "vehicle",
+  "episodes": [
+    {
+      "id": "vehicle-a01",
+      "kind": "briefing",
+      "title": "Lamps, loads and the clever car",
+      "summary": "Annie and you go through lights, tyres, belts, trailers, assistance systems and clean-air zones.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Welcome to Eindhoven, the city of light. Today we do your car. Lamps, tyres, belts, loads, trailers, and all those clever systems that Truus has never heard of."
+        },
+        {
+          "v": "B",
+          "text": "I have been driving for years. Surely I know how to switch on a light."
+        },
+        {
+          "v": "A",
+          "text": "You know how. The exam asks when. Start with the dark. At night you drive with dipped headlights, and by day too when visibility is seriously reduced. A lit street changes nothing."
+        },
+        {
+          "v": "B",
+          "text": "And main beam? At home it is forbidden in town."
+        },
+        {
+          "v": "A",
+          "text": "Not by that rule here. You may use main beam instead of dipped beam, unless it is daytime, unless someone is coming towards you, or unless you follow another vehicle closely."
+        },
+        {
+          "v": "A",
+          "text": "Someone means everybody. A cyclist coming towards you is blinded just as well as a lorry driver."
+        },
+        {
+          "v": "B",
+          "text": "And the fog lamps? I always get them mixed up."
+        },
+        {
+          "v": "A",
+          "text": "Front fog lamps may go on in fog, snow or rain that seriously limits your view. The rear fog lamp is much stricter. Only fog or snow, and only when you can see less than 50 metres."
+        },
+        {
+          "v": "B",
+          "text": "So not in a cloudburst?"
+        },
+        {
+          "v": "A",
+          "text": "Never for rain. It dazzles the driver behind and hides your brake lights. Also, with front fog lamps on, you do not need your dipped headlights."
+        },
+        {
+          "v": "B",
+          "text": "And daytime running lights?"
+        },
+        {
+          "v": "A",
+          "text": "Fine by day in clear weather. But many cars keep the rear dark with them. In mist, switch to dipped beam. And the horn and the flash of your lamps are only for warning of danger. No hurrying, no thank you, no after you."
+        },
+        {
+          "v": "B",
+          "text": "That is going to hurt. I flash people all the time."
+        },
+        {
+          "v": "A",
+          "text": "Here is a little picture to keep. A flash from you can be read as go ahead, or as watch out. Two drivers, two meanings, one crash. So the law keeps it for danger."
+        },
+        {
+          "v": "A",
+          "text": "You will survive. Now you have stopped. Outside a built-up area, at night or in bad visibility, a car on the road or the hard shoulder shows parking lights and rear lights. A trailer too."
+        },
+        {
+          "v": "B",
+          "text": "And if I break down?"
+        },
+        {
+          "v": "A",
+          "text": "If others might not see you in time, you warn them. A warning triangle about 30 metres behind, or your flashing hazard lights. With the hazard lights on, the triangle is not compulsory."
+        },
+        {
+          "v": "A",
+          "text": "Nor are you obliged to carry a triangle or a vest here, though I would. And if you tow a broken car, no more than 5 metres between the two."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Next, tyres. The legal minimum tread depth is 1.6 millimetres. For winter tyres 4 millimetres is good advice, not law. Winter tyres are not compulsory, and studded tyres are banned."
+        },
+        {
+          "v": "A",
+          "text": "Check the pressure about monthly, with cold tyres. Low pressure wastes fuel, wears rubber and makes the steering vague."
+        },
+        {
+          "v": "A",
+          "text": "Little tread on a wet road can make the car float on the water. That is called aquaplaning. If it happens, ease off and keep the wheel straight. No sudden braking and no sudden steering."
+        },
+        {
+          "v": "B",
+          "text": "And the little lamps on the dashboard?"
+        },
+        {
+          "v": "A",
+          "text": "Red means stop safely now. Oil, coolant, charging. Amber means check soon. Green or blue just tells you something is on."
+        },
+        {
+          "v": "A",
+          "text": "With a hot engine, do not open the cooling system. It is under pressure and can spray boiling liquid. Stop, switch off, let it cool, and then look or call for help."
+        },
+        {
+          "v": "B",
+          "text": "What about the periodic test?"
+        },
+        {
+          "v": "A",
+          "text": "The APK. A petrol or electric car is first tested at 4 years, then at 6 and 8, then every year. A diesel or gas car at 3 years, then every year. And remember that the test is one day. A broken lamp next week is your problem."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Now your passengers. Everyone wears the belt that is there. Where there are belts, no more people than belts. Children under 18 who are shorter than 1 metre 35 need an approved child seat or booster."
+        },
+        {
+          "v": "B",
+          "text": "And an adult who is very short?"
+        },
+        {
+          "v": "A",
+          "text": "Just the belt. A rear facing baby seat in front only when that airbag is switched off. And set your head restraint high, close behind your head."
+        },
+        {
+          "v": "A",
+          "text": "If two child seats leave no room for a third, a child of 3 or older may use the belt in the back. And for children under 12, the fine goes to you, the driver. Dogs and boxes need to be secured too, because in a crash they do not stop when the car does."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Loads. Ordinary goods on your car may not stick out in front, and at most 1 metre behind. Keep them within the sides of the car too. A car with its load may be 4 metres high at most, and 2 metres 55 wide on a paved road."
+        },
+        {
+          "v": "A",
+          "text": "If a bike carrier hides your number plate, you need a white plate on the carrier."
+        },
+        {
+          "v": "A",
+          "text": "A roof box, a rack and a heavy boot all change your car. You may use more fuel, take longer to stop and feel it move more in corners. Check the tyre pressure and the aim of your headlamps when the car is loaded, and know your total height before you drive into a car park."
+        },
+        {
+          "v": "B",
+          "text": "Trailers. I want to borrow a caravan this summer."
+        },
+        {
+          "v": "A",
+          "text": "Then listen. With licence B you may tow a trailer of up to 750 kilograms permitted mass. A heavier one is fine if car and trailer together stay at 3500 kilograms. With code 96 that becomes 4250."
+        },
+        {
+          "v": "A",
+          "text": "Permitted mass, from the registration. Not what is in it today. With a trailer your maximum on the motorway is 90 kilometres per hour, and on an 80 road you still do 80."
+        },
+        {
+          "v": "B",
+          "text": "What if the caravan starts to swing?"
+        },
+        {
+          "v": "A",
+          "text": "Come off the accelerator and hold the wheel steady. Never accelerate, never fight it with quick steering. Brake in a controlled way if you must. And put heavy things low, near the axle, with enough weight on the towbar."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "B",
+          "text": "And the clever systems?"
+        },
+        {
+          "v": "A",
+          "text": "They are part of the exam, and since October 2026 the questions focus on how you behave while using them. The rule is simple. You drive. The car does not."
+        },
+        {
+          "v": "A",
+          "text": "Know what each system does and where it fails. Snow, dirt, low sun, heavy rain and faded lines confuse cameras. Anti lock brakes let you keep steering. They do not always shorten the stop."
+        },
+        {
+          "v": "A",
+          "text": "Adaptive cruise control keeps a speed and a distance. Lane keeping needs clear lines. Parking sensors can miss a thin post or a small child. And eCall can phone 112 by itself after a serious crash, so help knows where you are."
+        },
+        {
+          "v": "A",
+          "text": "And never follow closer because the car can brake for you. The road sign beats the navigation and the speed assistant."
+        },
+        {
+          "pause": 2
+        },
+        {
+          "v": "A",
+          "text": "Last, the air. Shift up early, about 2500 revolutions for petrol and 2000 for diesel. Look ahead, coast in gear, switch off at long stops and remove an empty roof rack."
+        },
+        {
+          "v": "A",
+          "text": "Environmental zones can keep older diesels out. Zero emission zones are for vans and lorries, not your passenger car. And note this. On the new zone sign, the little plate lists the emission classes that may not enter."
+        },
+        {
+          "v": "A",
+          "text": "Electric cars win back energy when they slow down, but you still need the brake pedal. They are very quiet, so a pedestrian may not hear you coming. After a crash, stay away from orange cables."
+        },
+        {
+          "v": "B",
+          "text": "So the old sign told me who was welcome, and the new one tells me who is not."
+        },
+        {
+          "v": "A",
+          "text": "Exactly. Read the plate twice. Sjoerd, of course, reads nothing and rides a bicycle."
+        }
+      ]
+    },
+    {
+      "id": "vehicle-a02",
+      "kind": "recall",
+      "title": "Rapid recall: numbers under pressure",
+      "summary": "Quick questions with a pause to answer before you hear the rule.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Rapid recall. I ask, you answer out loud in the pause, then I give the rule. No peeking, you have no page anyway."
+        },
+        {
+          "v": "B",
+          "text": "Ready when you are."
+        },
+        {
+          "v": "A",
+          "text": "A word before we start. Say the whole answer, with the number and the unit. A vague answer in your head will not help you on the keypad."
+        },
+        {
+          "v": "B",
+          "text": "Numbers and units. Understood."
+        },
+        {
+          "v": "A",
+          "text": "Question 1. Which lights do you need at night while driving?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Dipped headlights, with rear lights. Street lamps change nothing. The lights are there to see and to be seen."
+        },
+        {
+          "v": "A",
+          "text": "Question 2. May you use main beam with an oncoming cyclist?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. All oncoming road users count. A cyclist has eyes too."
+        },
+        {
+          "v": "A",
+          "text": "Question 3. May you use the rear fog lamp in heavy rain?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. Only fog or snow under 50 metres. Rain sends the light straight back to the driver behind you."
+        },
+        {
+          "v": "A",
+          "text": "Question 4. When may front fog lamps be on?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "In fog, snow or rain that seriously limits the view. They help you see and be seen."
+        },
+        {
+          "v": "A",
+          "text": "Question 5. What may the horn be used for?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Only to warn of danger. Saying hello or hurrying someone is not danger."
+        },
+        {
+          "v": "A",
+          "text": "Question 6. May you leave dipped headlights off with front fog lamps on?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Yes. Fog lamps are enough. The extra beam would only bounce back off the fog."
+        },
+        {
+          "v": "A",
+          "text": "Question 7. How far from your car goes the warning triangle?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "About 30 metres, so drivers have time to react. That gives others time to slow down and steer around you."
+        },
+        {
+          "v": "A",
+          "text": "Question 8. What can replace the triangle?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Flashing hazard lights, which give the same warning. The hazard lights do the warning, so the triangle may stay in the boot."
+        },
+        {
+          "v": "A",
+          "text": "Question 9. What is the longest gap allowed when towing a car?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "5 metres. More is not permitted. A longer gap would invite others to drive between you."
+        },
+        {
+          "v": "A",
+          "text": "Question 10. What is the minimum tread depth?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "1.6 millimetres. The 4 millimetres for winter tyres is only advice. Less tread means less grip on a wet road."
+        },
+        {
+          "v": "B",
+          "text": "Ten done. My head restraint is nodding."
+        },
+        {
+          "v": "A",
+          "text": "Keep going. Halfway is not a pass mark."
+        },
+        {
+          "v": "A",
+          "text": "Question 11. Are winter tyres compulsory in the Netherlands?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. They are wise in winter, but not required. Other countries may have their own rules, so check before a winter trip."
+        },
+        {
+          "v": "A",
+          "text": "Question 12. What does a red dashboard lamp ask you to do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Stop safely as soon as you can, because damage or danger is near. Red is the colour of urgency, so never drive home on hope."
+        },
+        {
+          "v": "A",
+          "text": "Question 13. When is the first test for a petrol car?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "At 4 years. The later tests follow at 6 and 8 years, then every year."
+        },
+        {
+          "v": "A",
+          "text": "Question 14. And for a diesel car?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "At 3 years, then every year. Diesel starts one year earlier than petrol."
+        },
+        {
+          "v": "A",
+          "text": "Question 15. Below what height does a child need a child seat?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "1 metre 35, for anyone under 18. Age does not decide on its own, height counts too."
+        },
+        {
+          "v": "A",
+          "text": "Question 16. May a rear facing seat stand before a live airbag?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. The airbag must be off, because it could injure the baby. An airbag opens with great force."
+        },
+        {
+          "v": "A",
+          "text": "Question 17. Who is fined when a child of 10 wears no belt?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "The driver, for children under 12. Older passengers answer for themselves."
+        },
+        {
+          "v": "A",
+          "text": "Question 18. How far may ordinary goods stick out at the back?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "1 metre at most. Longer loads need special rules, so do not guess."
+        },
+        {
+          "v": "A",
+          "text": "Question 19. What is the maximum height of your car with load?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "4 metres. Bikes on the roof count as part of that height."
+        },
+        {
+          "v": "A",
+          "text": "Question 20. How heavy a trailer may you always tow with licence B?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Up to 750 kilograms permitted mass. That is the permitted mass on the papers, not what you carry today."
+        },
+        {
+          "v": "B",
+          "text": "Twenty. I am starting to see numbers in my sleep."
+        },
+        {
+          "v": "A",
+          "text": "Good. That is where they belong before an exam."
+        },
+        {
+          "v": "A",
+          "text": "Question 21. For a heavier trailer, what is the combined limit with licence B?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "3500 kilograms of permitted mass. Car and trailer are added together for this."
+        },
+        {
+          "v": "A",
+          "text": "Question 22. And with code 96?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "4250 kilograms. Above that you need the BE licence."
+        },
+        {
+          "v": "A",
+          "text": "Question 23. Your top speed on the motorway with a caravan?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "90 kilometres per hour. On slower roads, the lower road limit still wins."
+        },
+        {
+          "v": "A",
+          "text": "Question 24. The caravan begins to sway. What first?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Ease off the accelerator and hold the wheel steady. Never try to pull it straight with more speed."
+        },
+        {
+          "v": "A",
+          "text": "Question 25. Who is responsible when cruise control is on?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "You. The system only helps. So keep your eyes and your foot ready."
+        },
+        {
+          "v": "A",
+          "text": "Question 26. What do anti lock brakes let you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Keep steering while braking hard. It does not promise a shorter stop."
+        },
+        {
+          "v": "A",
+          "text": "Question 27. Which wins, the speed assistant or the road sign?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "The sign. Cameras and maps can be wrong. The sign gives the limit that applies right here."
+        },
+        {
+          "v": "A",
+          "text": "Question 28. At what engine speed do you shift up in a petrol car?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "About 2500 revolutions per minute or earlier. Diesel drivers shift at about 2000."
+        },
+        {
+          "v": "A",
+          "text": "Question 29. Which vehicles are zero emission zones meant for?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Vans and lorries, not passenger cars. Ordinary passenger cars are not covered by them."
+        },
+        {
+          "v": "A",
+          "text": "Question 30. On the new zone sign, what do the listed classes mean?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Those classes may not enter. The older sign named the classes that were welcome."
+        },
+        {
+          "v": "B",
+          "text": "That was quick."
+        },
+        {
+          "v": "A",
+          "text": "The exam is not slow either. Say these again tomorrow: 50 metres for the rear fog lamp, 30 for the triangle, 1.6 for tread, 1 metre 35 for children, and 750, 3500 and 4250 for trailers."
+        },
+        {
+          "v": "A",
+          "text": "And keep three habits. Ask who can be dazzled before you use main beam. Ask who can see you when you stop. And ask who is really driving when the car offers to help. The answer to the last one is always you. Then go and annoy Sjoerd."
+        }
+      ]
+    }
+  ]
+}

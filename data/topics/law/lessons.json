@@ -1,0 +1,516 @@
+{
+  "topic": "law",
+  "title": "Driver, licence, law, accidents & first aid",
+  "intro": "Small numbers and fine distinctions decide this topic: who is a novice, when a phone is forbidden, and what you must do after a crash.",
+  "lessons": [
+    {
+      "id": "law-l01",
+      "title": "The basic duties, police and sirens",
+      "minutes": 5,
+      "summary": "Never cause danger or hindrance, and obey people with authority before lights and signs.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Behind every traffic rule stands the *Wegenverkeerswet 1994*, the **Road Traffic Act**. It applies to every road user, pedestrians included. When a question describes correct behaviour that still ends in danger, think of this Act."
+        },
+        {
+          "type": "rule",
+          "title": "Article 5: the safety net",
+          "md": "You may not behave in a way that **causes, or could cause, danger or hindrance** on the road. It applies even when you have priority.",
+          "ref": "Road Traffic Act 1994 art. 5"
+        },
+        {
+          "type": "text",
+          "md": "**Article 6** is much heavier: if by your own fault you cause an accident in which someone is killed or seriously injured, that is a crime."
+        },
+        {
+          "type": "trap",
+          "title": "Priority is not a shield",
+          "md": "If another driver clearly takes your priority and you can still brake, you brake. Priority is something others give; you may not force it.",
+          "trap": "priority-illusion"
+        },
+        {
+          "type": "rule",
+          "title": "People beat lights",
+          "md": "Follow instructions from police, the Royal Military Police and recognisable traffic controllers, including school crossing patrols. Instructions go above traffic lights, signs and rules. A police car showing **STOP** or **STOP POLITIE** in red letters means stop, even if the car has no markings.",
+          "ref": "RVV 1990 art. 82-84"
+        },
+        {
+          "type": "text",
+          "md": "**Emergency vehicles** with blue flashing lights **and** siren always get priority. Make room, but do not drive through a red light to do it. Without both signals a police car or ambulance is an ordinary vehicle.\n\nDrivers of motor vehicles and mopeds may also not cause **unnecessary noise**."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**People, lights, signs, rules.** And above every \"I had priority\": **no danger, no hindrance.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "politie",
+              "en": "police"
+            },
+            {
+              "nl": "verkeersregelaar",
+              "en": "traffic controller"
+            },
+            {
+              "nl": "gevaar of hinder",
+              "en": "danger or hindrance"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "law-q001",
+        "law-q002",
+        "law-q003",
+        "law-q005",
+        "law-q006",
+        "law-q007",
+        "law-q008",
+        "law-q009"
+      ]
+    },
+    {
+      "id": "law-l02",
+      "title": "Alcohol",
+      "minutes": 5,
+      "summary": "0.5 promille for experienced drivers, 0.2 for novices, and only time removes alcohol.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Alcohol limits are measured in **promille** (‰) in your blood, or in micrograms per litre of breath. They apply to car drivers, riders and also cyclists."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "",
+            "Experienced",
+            "Novice"
+          ],
+          "rows": [
+            [
+              "May not drive above",
+              "0.5‰ (220 µg/l)",
+              "0.2‰ (88 µg/l)"
+            ],
+            [
+              "Licence taken on the spot above",
+              "1.3‰",
+              "0.8‰"
+            ],
+            [
+              "CBR course possible above",
+              "0.8‰",
+              "0.5‰"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Three offences",
+          "md": "You may not drive under the influence, you may not let someone drive who clearly is, and you may not refuse an alcohol test. The police need no suspicion to ask for a test.",
+          "ref": "Road Traffic Act 1994 art. 8, 160, 163"
+        },
+        {
+          "type": "trap",
+          "title": "Which number?",
+          "md": "First ask: **is this driver a novice?** Then ask: does the question mean the limit, or the level at which the licence is taken? Those are different numbers.",
+          "trap": "number-swap"
+        },
+        {
+          "type": "text",
+          "md": "The body breaks down roughly one glass in 1 to 1.5 hours. Coffee, food, sleep and showers do not speed this up, so you can still be over the limit **the next morning**.\n\nTwo convictions for drink driving within 5 years, the second above 1.3‰, make your licence invalid: you then have to pass the exams again. A new law that will replace this rule has been passed, but no start date was found in December 2026, so learn the current rule."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Two-five, eight-thirteen:** novices 0.2 and 0.8, experienced 0.5 and 1.3."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "promille",
+              "en": "parts per thousand, the unit for alcohol in blood"
+            },
+            {
+              "nl": "blaastest",
+              "en": "breath test"
+            },
+            {
+              "nl": "beginnende bestuurder",
+              "en": "novice driver"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "Some countries allow 0.8‰ or need a reason to test you. Here the limit is lower and any driver can be tested."
+        }
+      ],
+      "quiz": [
+        "law-q012",
+        "law-q013",
+        "law-q014",
+        "law-q016",
+        "law-q017",
+        "law-q018",
+        "law-q020",
+        "law-q022"
+      ]
+    },
+    {
+      "id": "law-l03",
+      "title": "Drugs, medicines and fitness to drive",
+      "minutes": 5,
+      "summary": "Being legal is not the same as being fit to drive: that is your own responsibility.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Article 8 covers **any substance** that you know, or should know, makes you a worse driver: alcohol, drugs, medicines and laughing gas (*lachgas*)."
+        },
+        {
+          "type": "rule",
+          "title": "Drugs and combinations",
+          "md": "Many drugs have a very low legal limit in the blood. When you **combine** drugs, or drugs with alcohol, the limits are **zero**. The police use a saliva test or a test of your eyes, speech and co-ordination, then a blood test.",
+          "ref": "Road Traffic Act 1994 art. 8"
+        },
+        {
+          "type": "text",
+          "md": "A **yellow sticker** on a medicine warns that it can affect driving. Read the leaflet and ask your doctor or pharmacist. A prescription is not permission to drive while the medicine still works."
+        },
+        {
+          "type": "trap",
+          "title": "\"I feel fine\"",
+          "md": "Feeling sober or rested is not the legal test, and it is not proof that you are safe. Someone who uses cannabis several times a week is probably over the limit all the time.",
+          "trap": "looks-safe"
+        },
+        {
+          "type": "text",
+          "md": "**Tiredness:** yawning, heavy eyes and forgotten kilometres mean stop and sleep. An open window or loud music does not help for long.\n\n**Health:** if an illness or your eyesight changes, discuss it with a doctor and, if needed, send the CBR a health declaration, even when your licence is still valid. A health declaration is also needed for your first driving test, and at renewal from 75 a medical examination follows."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Body, bottle, box:** check your body, your bottle and the box your medicine came in."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "rijgeschikt",
+              "en": "medically and mentally fit to drive"
+            },
+            {
+              "nl": "Gezondheidsverklaring",
+              "en": "health declaration"
+            },
+            {
+              "nl": "geneesmiddel",
+              "en": "medicine"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "law-q024",
+        "law-q025",
+        "law-q027",
+        "law-q028",
+        "law-q030",
+        "law-q031",
+        "law-q032"
+      ]
+    },
+    {
+      "id": "law-l04",
+      "title": "Phones and distraction",
+      "minutes": 4,
+      "summary": "Do not hold an electronic device while you are moving.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "The handheld ban",
+          "md": "While driving you may not **hold** a mobile electronic device used for communication or information: phone, tablet, music player. This covers drivers of motor vehicles, mopeds, bicycles and motorised invalid carriages.",
+          "ref": "RVV 1990 art. 61a"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Situation",
+            "Allowed?"
+          ],
+          "rows": [
+            [
+              "Holding the phone while rolling slowly",
+              "No"
+            ],
+            [
+              "Holding it while completely stopped at a red light",
+              "Yes"
+            ],
+            [
+              "Clamping it between ear and shoulder",
+              "No"
+            ],
+            [
+              "Operating it in a holder",
+              "Yes, safely"
+            ],
+            [
+              "Hands-free call or voice control",
+              "Yes"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "title": "Stopped or rolling?",
+          "md": "The ban ends only when the vehicle stands **completely still**. A queue that creeps forward counts as driving. Pedestrians and passengers are not covered.",
+          "trap": "stop-vs-park"
+        },
+        {
+          "type": "text",
+          "md": "Allowed does not mean safe. A long or emotional call takes your eyes and mind away from the road. If that leads to danger, you break **article 5**, whatever device you used. The best habit: phone on \"do not disturb\" before you leave, and set the navigation first.\n\nNeed to make or take a long call on the motorway? Leave the road first. The hard shoulder is for emergencies only."
+        },
+        {
+          "type": "text",
+          "md": "In exam situations, look for one detail: **is the vehicle moving?** Then look for what is in the hand. A cyclist with a phone in one hand is breaking the rule; a pedestrian doing the same is not. A tablet or music player counts just like a phone."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Rolling? No holding.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "handsfree",
+              "en": "hands-free"
+            },
+            {
+              "nl": "vasthouden",
+              "en": "to hold"
+            },
+            {
+              "nl": "telefoonhouder",
+              "en": "phone holder"
+            }
+          ]
+        },
+        {
+          "type": "abroad",
+          "md": "In some countries the ban also applies when you wait at a red light. The Dutch rule is about driving, but the exam likes the difference."
+        }
+      ],
+      "quiz": [
+        "law-q034",
+        "law-q035",
+        "law-q036",
+        "law-q037",
+        "law-q038",
+        "law-q040"
+      ]
+    },
+    {
+      "id": "law-l05",
+      "title": "Your licence, novice rules and measures",
+      "minutes": 6,
+      "summary": "Know what category B covers, how long you are a novice and what gets a licence taken.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Category B:** cars and vans up to **3,500 kg** maximum mass, at most **8 passengers** plus the driver. It includes **AM** (mopeds and the small *brommobiel*), but no motorcycle. A licence is normally valid for **10 years**; older drivers may get less. From **75** you need a medical examination to renew. An expired licence means no driving.\n\nYou live here now with a foreign licence? Whether you can exchange it, and until when you may use it, depends on the country: check **rdw.nl**."
+        },
+        {
+          "type": "rule",
+          "title": "2toDrive",
+          "md": "Theory from **16**, lessons from **16.5**, driving test from **17**. Until 18 you drive only with a registered coach: at least **27**, licence for at least **5 years**, not under the influence.",
+          "ref": "Road Traffic Act 1994; RDW"
+        },
+        {
+          "type": "rule",
+          "title": "Novice licence",
+          "md": "You are a novice for **5 years**. It is **7 years** if your first licence came at 16, or was a moped (AM) or tractor licence at 17. But a car licence at 17 means 5 years, counted from that car licence. A point can follow from causing danger, a serious accident, tailgating above **80 km/h**, or speeding by more than **40** on a motorway or **30** elsewhere. **Two points:** the CBR investigates you.",
+          "ref": "Road Traffic Act 1994; Rijksoverheid"
+        },
+        {
+          "type": "text",
+          "md": "The police can take your licence on the spot for, among other things, **50 km/h or more** too fast in a car, high alcohol, refusing a test or dangerous driving. The CBR can also order a course that you pay for yourself."
+        },
+        {
+          "type": "trap",
+          "title": "Numbers that look alike",
+          "md": "30 and 40 are novice point limits; 50 is the confiscation limit for cars. Read which question is asked.",
+          "trap": "number-swap"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**30-40 points, 50 gone.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "rijbewijs",
+              "en": "driving licence"
+            },
+            {
+              "nl": "invorderen",
+              "en": "to take in (a licence)"
+            },
+            {
+              "nl": "begeleider",
+              "en": "coach for a 17-year-old"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "law-q042",
+        "law-q043",
+        "law-q044",
+        "law-q048",
+        "law-q049",
+        "law-q051",
+        "law-q053",
+        "law-q054"
+      ]
+    },
+    {
+      "id": "law-l06",
+      "title": "Documents, insurance and what to do after a crash",
+      "minutes": 6,
+      "summary": "Carry the right papers, keep the car insured and never leave an accident without giving your details.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "Show on request: your **original driving licence** and the **registration card**. From **14** everyone must be able to show identity. A photo of your licence is not enough.\n\nThe car needs **third-party insurance** (WA) as long as its registration is active, even when it stands still. It also needs an **APK** when due, and road tax is paid on it. When you sell, transfer the registration at once. A *schorsing* stops these duties, but then the car may not be on the public road."
+        },
+        {
+          "type": "rule",
+          "title": "Do not drive away",
+          "md": "After an accident you may not leave without giving others the chance to learn who you are and which vehicle you drove, also with damage only. Never leave an injured person helpless.",
+          "ref": "Road Traffic Act 1994 art. 7"
+        },
+        {
+          "type": "text",
+          "md": "**Order:** stop, secure the scene (hazard lights; without them a triangle about 30 metres back if others could not see you in time), help casualties, call **112** for injury or danger, then exchange details. Urgent police help is 112; other police matters 0900-8844. A safety vest is wise, not compulsory.\n\nThe **European accident statement form** records facts and a sketch. Signing it is not admitting guilt, but never sign what you disagree with."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "L18"
+          ],
+          "md": "Emergency telephone and fire extinguisher."
+        },
+        {
+          "type": "trap",
+          "title": "Small damage, empty street",
+          "md": "A scratched parked car and no witness still means: leave your details or tell the police.",
+          "trap": "looks-safe"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Stop, secure, support, swap** details."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "kentekenbewijs",
+              "en": "registration document"
+            },
+            {
+              "nl": "schadeformulier",
+              "en": "accident statement form"
+            },
+            {
+              "nl": "aansprakelijk",
+              "en": "liable"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "law-q057",
+        "law-q058",
+        "law-q060",
+        "law-q062",
+        "law-q063",
+        "law-q064",
+        "law-q065",
+        "law-q066"
+      ]
+    },
+    {
+      "id": "law-l07",
+      "title": "First aid and liability",
+      "minutes": 5,
+      "summary": "Your safety first, then 112, then simple life-saving steps; motorists carry extra liability.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**1.** Keep yourself safe and secure the scene. **2.** Look and check: does the person respond and breathe normally? **3.** Call **112** on speaker. **4.** Give first aid.\n\nNo normal breathing: start resuscitation; the operator helps you. Breathing but unconscious: stay, keep the airway open, keep watching the breathing, and roll the person onto the side if they vomit."
+        },
+        {
+          "type": "rule",
+          "title": "Simple actions",
+          "md": "**Severe bleeding:** press firmly and keep pressing. **Burns:** lukewarm running water, 10 to 20 minutes. **Shock:** lie down, keep warm, nothing to eat or drink. **Motorcycle helmet:** leave it on unless breathing requires removal. **Do not move** casualties unless there is direct danger.",
+          "ref": "Dutch first aid guidelines; Red Cross"
+        },
+        {
+          "type": "trap",
+          "title": "Well-meant but wrong",
+          "md": "Water to drink, butter on a burn, pulling off a helmet or dragging someone out of a car all feel helpful. They can harm.",
+          "trap": "looks-safe"
+        },
+        {
+          "type": "rule",
+          "title": "Cyclists and pedestrians",
+          "md": "A motorist is in principle liable for their damage: for victims under **14** fully, except for intent or near-intent; from 14 at least **half**, unless the driver truly could not have prevented it.",
+          "ref": "Road Traffic Act 1994 art. 185"
+        },
+        {
+          "type": "text",
+          "md": "This is why the Dutch drive carefully around bicycles. Being right about priority does not mean paying nothing. Between two motor vehicles the normal rules of fault apply."
+        },
+        {
+          "type": "text",
+          "md": "Exam answers follow the calm, safe choice. When you are unsure, do not move an injured person and do not leave them alone. Tell the 112 operator where you are, how many people are hurt and what you see, and stay on the line until they say you can hang up."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Safe, see, summon, support.** Liability: under 14 all, from 14 at least half."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "eerste hulp",
+              "en": "first aid"
+            },
+            {
+              "nl": "reanimatie",
+              "en": "resuscitation"
+            },
+            {
+              "nl": "overmacht",
+              "en": "force majeure: you could do nothing about it"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "law-q072",
+        "law-q073",
+        "law-q074",
+        "law-q075",
+        "law-q076",
+        "law-q077",
+        "law-q079",
+        "law-q080"
+      ]
+    }
+  ]
+}

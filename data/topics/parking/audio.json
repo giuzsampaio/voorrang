@@ -1,0 +1,603 @@
+{
+  "topic": "parking",
+  "episodes": [
+    {
+      "id": "parking-a01",
+      "kind": "briefing",
+      "title": "Stopping, parking and the art of waiting",
+      "summary": "Annie and you sort out stopping, parking, signs, blue zones and manoeuvres.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Welcome back. Today we are in Delft, where the streets are narrow and the rules are precise. The subject is stopping, parking and manoeuvres."
+        },
+        {
+          "v": "B",
+          "text": "I already drive. I know how to park. Surely this is the easy chapter."
+        },
+        {
+          "v": "A",
+          "text": "You know how to put a car in a space. The exam asks whether you may be there at all. Let us start with three words. Standing still, stopping, and parking."
+        },
+        {
+          "v": "B",
+          "text": "Those sound like the same thing."
+        },
+        {
+          "v": "A",
+          "text": "They are not. If traffic forces you to stand still, in a queue or at a red light, that is one thing. It breaks no stopping ban. Stopping is when you choose to stand still to let someone get in or out, or to load or unload goods, straight away."
+        },
+        {
+          "v": "B",
+          "text": "And parking?"
+        },
+        {
+          "v": "A",
+          "text": "Parking is standing still for longer than that, or for any other reason. Notice what is missing. There is no time limit. There is nothing about the engine. There is nothing about who sits behind the wheel."
+        },
+        {
+          "v": "B",
+          "text": "So if I wait in the car with the engine running for my friend, I am parked?"
+        },
+        {
+          "v": "A",
+          "text": "You are parked. If she is not getting in right now, you are waiting, and waiting is parking. And if you unload boxes without a break for 8 minutes, that is still only stopping."
+        },
+        {
+          "v": "B",
+          "text": "That is the opposite of how I think about it."
+        },
+        {
+          "v": "A",
+          "text": "Good. That is why it is on the exam. A ban on parking still lets you stop briefly. A ban on stopping allows nothing, and it covers parking too."
+        },
+        {
+          "v": "B",
+          "text": "Where may I not stop?"
+        },
+        {
+          "v": "A",
+          "text": "On a junction or a level crossing. In a tunnel. On a cycle lane, and also on the road right beside a cycle lane. On the road beside a bus lane. Along a continuous yellow line."
+        },
+        {
+          "v": "B",
+          "text": "Wait. Beside a cycle lane? Even in my own lane?"
+        },
+        {
+          "v": "A",
+          "text": "Even in your own lane. Hazard lights do not help. Then two numbers. On a pedestrian crossing, and within 5 metres of it, no stopping. At a bus stop, along the block markings, or if there are none, within 12 metres of the sign."
+        },
+        {
+          "v": "B",
+          "text": "Five for the crossing, twelve for the bus."
+        },
+        {
+          "v": "A",
+          "text": "Exactly. The bus stop has one exception. You may let passengers get in or out right away. Passengers only. Not parcels, and no waiting."
+        },
+        {
+          "v": "B",
+          "text": "And where may I not park?"
+        },
+        {
+          "v": "A",
+          "text": "Within 5 metres of a junction. In front of an entrance or exit, even your own drive. Along a broken yellow line. In a loading bay. Next to a parked car, which is double parking. And outside built up areas, on the road itself of a priority road."
+        },
+        {
+          "v": "B",
+          "text": "So inside town a priority road is fine?"
+        },
+        {
+          "v": "A",
+          "text": "Fine, if nothing else forbids it. Also remember the pavement. Not even two wheels on it, unless a sign or markings allow it. In a home zone, park only in marked spaces."
+        },
+        {
+          "v": "B",
+          "text": "Now the signs."
+        },
+        {
+          "v": "A",
+          "text": "A round blue sign with a red edge and one red bar means no parking. With a red cross it means no stopping. A cross crosses out everything. These signs work only on the side of the road where they stand."
+        },
+        {
+          "v": "B",
+          "text": "Unless it says zone."
+        },
+        {
+          "v": "A",
+          "text": "Well done. Then the rule covers the whole area until the end of zone sign. And always read the plate underneath. It can give days and hours. It can say except loading and unloading. It can limit a space to permit holders or to electric cars that are charging."
+        },
+        {
+          "v": "B",
+          "text": "What about the blue zone?"
+        },
+        {
+          "v": "A",
+          "text": "In a parking disc zone you park only in marked spaces or along a blue line. Along the blue line you show a parking disc behind the windscreen with your arrival time. You may round it up to the next half hour or whole hour."
+        },
+        {
+          "v": "B",
+          "text": "So I arrive at 13:40 and set 14:00."
+        },
+        {
+          "v": "A",
+          "text": "Yes, and with 2 hours you leave by 16:00. But if you arrive at 13:20, you set 13:30, not 14:00."
+        },
+        {
+          "v": "B",
+          "text": "And the disabled parking card?"
+        },
+        {
+          "v": "A",
+          "text": "It opens general disabled spaces, lifts the blue zone limits, and allows up to 3 hours at a no parking sign, a broken yellow line, or outside marked spaces in a home zone, with a disc. It never lifts a stopping ban. And it only counts when the card holder is travelling with you."
+        },
+        {
+          "v": "B",
+          "text": "Now manoeuvres. I signal, and then I go."
+        },
+        {
+          "v": "A",
+          "text": "You signal, and then you wait. Pulling away, reversing, turning round, leaving an exit, turning into an entrance, changing lanes and joining a motorway are special manoeuvres. All other traffic goes first. Cyclists and pedestrians too."
+        },
+        {
+          "v": "B",
+          "text": "Even if I come from the right?"
+        },
+        {
+          "v": "A",
+          "text": "Even then. And your indicator is information, not permission. On motorways and expressways you never turn round and never reverse."
+        },
+        {
+          "v": "B",
+          "text": "Anything about leaving the car?"
+        },
+        {
+          "v": "A",
+          "text": "Look back before you open a door. Use your far hand, the Dutch reach. Outside town, a car standing on the road at night shows parking lights and rear lights. In a street in town that is not required."
+        },
+        {
+          "v": "B",
+          "text": "And if I break down?"
+        },
+        {
+          "v": "A",
+          "text": "If others cannot see you in time, place a warning triangle about 30 metres back. But not required when your hazard lights are flashing. If someone tows you, the gap is at most 5 metres, and you need a licence to steer."
+        },
+        {
+          "v": "B",
+          "text": "I may have to eat my words."
+        },
+        {
+          "v": "A",
+          "text": "One more round of traps before you go. The question says you stop for 2 minutes to post a letter. What are you doing?"
+        },
+        {
+          "v": "B",
+          "text": "Parking. A letter is not a passenger and not a load of goods."
+        },
+        {
+          "v": "A",
+          "text": "The question says your car is beside a parked car while you run into the bakery."
+        },
+        {
+          "v": "B",
+          "text": "Double parking. Forbidden, with or without hazard lights."
+        },
+        {
+          "v": "A",
+          "text": "The question shows a marked car park where every bay is full, and there is room at the end of a row."
+        },
+        {
+          "v": "B",
+          "text": "I would squeeze in if I block nobody."
+        },
+        {
+          "v": "A",
+          "text": "And you would lose the point. Where bays are marked, you park only in the bays."
+        },
+        {
+          "v": "B",
+          "text": "And an empty parking space with a number plate shown under the disabled sign?"
+        },
+        {
+          "v": "A",
+          "text": "That space is reserved for that one vehicle. Even your own disabled card does not open it."
+        },
+        {
+          "v": "B",
+          "text": "What about a parking sign with a plate showing Monday to Friday, when it is Sunday?"
+        },
+        {
+          "v": "A",
+          "text": "Then the ban is asleep and you may park, unless another line or sign says no."
+        },
+        {
+          "v": "B",
+          "text": "And arrows under a sign?"
+        },
+        {
+          "v": "A",
+          "text": "They show in which direction the rule runs. Arrows both ways mean the ban is already active before you reach the sign, and it carries on after it."
+        },
+        {
+          "v": "B",
+          "text": "Loading bays?"
+        },
+        {
+          "v": "A",
+          "text": "Loading and unloading only, straight away and without a break. Buying a newspaper there is parking, however quick you are."
+        },
+        {
+          "v": "B",
+          "text": "What about passing a tram or a bus that is standing still while people get on and off on your side?"
+        },
+        {
+          "v": "A",
+          "text": "You give them the chance to do so. Wait if you have to. The same patience helps everywhere in this chapter."
+        },
+        {
+          "v": "B",
+          "text": "So when in doubt, I ask why I am standing still, and whether this is a place for it."
+        },
+        {
+          "v": "A",
+          "text": "That is the whole chapter in one sentence. Then look for the small print: a line along the kerb, a plate under the sign, a lane beside you."
+        },
+        {
+          "v": "B",
+          "text": "And if I want to move again, everyone else first."
+        },
+        {
+          "v": "A",
+          "text": "Better your words than my apple pie. Now try the recall round."
+        }
+      ]
+    },
+    {
+      "id": "parking-a02",
+      "kind": "recall",
+      "title": "Parking rapid recall",
+      "summary": "30 quick questions with a pause before each answer.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Quick recall on stopping and parking. I ask, you answer out loud, then listen. No cheating, the DAF is listening."
+        },
+        {
+          "v": "A",
+          "text": "What is parking?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Standing still longer than needed to let people in or out, or to load or unload, straight away. Purpose decides, not minutes. Neither the engine nor the driver's seat changes that."
+        },
+        {
+          "v": "A",
+          "text": "You wait in the car for your friend. Stopping or parking?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Parking. Your friend is not getting in right now. A minute or an hour makes no difference."
+        },
+        {
+          "v": "A",
+          "text": "You unload goods without a break for 10 minutes. What is that?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Stopping, because it is immediate unloading. The time on the clock does not matter here."
+        },
+        {
+          "v": "A",
+          "text": "You stand still in a queue in a tunnel. Are you breaking the ban?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. Traffic forces you, so you did not choose to stop. The bans are about standing still by choice."
+        },
+        {
+          "v": "A",
+          "text": "Within how many metres of a pedestrian crossing may you not stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "5 metres. A stopped car hides people who want to cross. The same distance also protects the view of drivers who approach."
+        },
+        {
+          "v": "A",
+          "text": "At a bus stop without road markings, what is the distance?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "12 metres from the bus stop sign, in which you may not stop. Block markings, when painted, replace that distance."
+        },
+        {
+          "v": "A",
+          "text": "What may you still do at a bus stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Let passengers get in or out right away. That is the only exception. Goods and waiting are not part of that exception."
+        },
+        {
+          "v": "A",
+          "text": "May you stop in your own lane next to a cycle lane?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. The ban covers the road alongside the cycle lane too. Cyclists would have to swing out around you."
+        },
+        {
+          "v": "A",
+          "text": "What does a continuous yellow line mean?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No stopping, so no parking either. Think of one unbroken line as one complete ban."
+        },
+        {
+          "v": "A",
+          "text": "What does a broken yellow line mean?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No parking. You may still drop someone off or load goods. Broken line, brief stop allowed."
+        },
+        {
+          "v": "A",
+          "text": "How close to a junction may you not park?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Within 5 metres, and of course not on it. Parked cars there would block the view round the corner."
+        },
+        {
+          "v": "A",
+          "text": "May you park across your own driveway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. Parking in front of an exit is forbidden, with no exception for the owner. Dropping someone there at once is still allowed."
+        },
+        {
+          "v": "A",
+          "text": "Where on a priority road is parking forbidden by that rule?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Outside built up areas, on the road itself. Inside town that particular ban does not apply."
+        },
+        {
+          "v": "A",
+          "text": "May you park with two wheels on the pavement?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No, unless a sign or markings allow it. The pavement belongs to people on foot."
+        },
+        {
+          "v": "A",
+          "text": "Where do you park in a home zone?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Only in marked or signed parking spaces. The rest of the zone is for walking and playing."
+        },
+        {
+          "v": "A",
+          "text": "One red bar or a red cross: which one bans stopping?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "The cross. It bans everything. One bar only bans parking, so a quick drop off stays legal."
+        },
+        {
+          "v": "A",
+          "text": "On which side of the road does a no parking sign apply?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Only the side where it stands, unless it is a zone sign. A zone sign covers every street until the zone ends."
+        },
+        {
+          "v": "A",
+          "text": "What does the Dutch word uitgezonderd mean?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Except. The plate makes an exception to the sign. It is one of the most useful words on any plate."
+        },
+        {
+          "v": "A",
+          "text": "You arrive in a blue zone at 13:20. What may you set on the disc?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "13:30. Round up to the next half hour or hour, once. Setting 14:00 would be one step too far."
+        },
+        {
+          "v": "A",
+          "text": "Where must the parking disc go?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Clearly visible behind the windscreen. A windscreen means the disc goes behind it."
+        },
+        {
+          "v": "A",
+          "text": "How long may a disabled card holder park at a no parking sign?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "At most 3 hours, with a parking disc. It only counts when the card holder travels with you."
+        },
+        {
+          "v": "A",
+          "text": "Who goes first when you pull away from the kerb?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "All other traffic. Pulling away is a special manoeuvre. That includes cyclists coming up behind you."
+        },
+        {
+          "v": "A",
+          "text": "You come out of an exit and a pedestrian is on the pavement. Who waits?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "You wait. All other traffic includes pedestrians. It makes no difference that there is no zebra crossing."
+        },
+        {
+          "v": "A",
+          "text": "Does your indicator give you priority?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. It only tells others what you plan to do. It gives no right to move into someone's path."
+        },
+        {
+          "v": "A",
+          "text": "Where may you never make a U turn or reverse?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "On motorways and expressways. Missing your exit is no excuse, so drive on to the next one."
+        },
+        {
+          "v": "A",
+          "text": "How far behind the car does the warning triangle go?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "About 30 metres, facing the traffic in danger. The right distance gives fast drivers time to react."
+        },
+        {
+          "v": "A",
+          "text": "Must you place it when your hazard lights are flashing?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "No. You may, but you are not obliged to. Many other countries are stricter, so do not answer from habit."
+        },
+        {
+          "v": "A",
+          "text": "What is the largest gap when towing?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "5 metres between the two vehicles. The person in the towed car steers and brakes, so needs a licence."
+        },
+        {
+          "v": "A",
+          "text": "A car stands on the road at night outside town. Which lights?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Parking lights and rear lights. In a lit street inside town this duty does not apply."
+        },
+        {
+          "v": "A",
+          "text": "May you park on the left side of a two way street, facing the other way?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "B",
+          "text": "Yes. The Dutch rules do not forbid it, unlike those of several other countries. But pulling away again is a special manoeuvre, so everyone else goes first."
+        },
+        {
+          "v": "A",
+          "text": "That is the round. Anything you hesitated on goes on your list for tomorrow. Purpose decides parking, a cross stops everything, and when you manoeuvre, you wait."
+        }
+      ]
+    }
+  ]
+}

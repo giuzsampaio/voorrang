@@ -1,0 +1,230 @@
+{
+  "topic": "speed",
+  "chapter": 4,
+  "title": "A bench, a dike and the clock",
+  "location": "A2 / Afsluitdijk",
+  "teaser": "Annie has bought a garden bench in Friesland, and Truus is going to fetch it with a trailer.",
+  "scenes": [
+    {
+      "id": "speed-s01",
+      "narration": [
+        "Annie hands you the keys of Truus at half past eight. Behind the orange DAF hangs a small empty trailer. She has bought a garden bench in Friesland, and you are going to fetch it the long way: up the A2, then across the Afsluitdijk. \"If you fail today,\" she says, \"you carry the bench alone.\"",
+        "On the slip road you gather speed. A lorry fills the right-hand lane beside you."
+      ],
+      "choice": {
+        "prompt": "Your acceleration lane runs out soon. What do you do?",
+        "options": [
+          {
+            "text": "Keep your indicator on, adjust your speed and join behind the lorry.",
+            "correct": true,
+            "outcome": "The lorry rumbles past and you slide in behind it. Joining is a special manoeuvre, so you give way to traffic on the main carriageway."
+          },
+          {
+            "text": "Move across: you are signalling, so the lorry must make room.",
+            "correct": false,
+            "outcome": "The lorry horn says otherwise and you brake hard. A signal announces your plan; it gives no priority when you join."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed-s02",
+      "narration": [
+        "The road opens up. A blue sign announced the motorway, and now a round sign shows 100 with a small plate: 6 - 19 h. The dashboard clock says 09:05. Annie is peeling an apple and watching your right foot. \"What may Truus do here?\" she asks, without looking at the speedometer. The trailer rattles behind you."
+      ],
+      "media": {
+        "sign": "A1-100"
+      },
+      "choice": {
+        "prompt": "What is your own maximum speed here?",
+        "options": [
+          {
+            "text": "90 km/h, because of the trailer.",
+            "correct": true,
+            "outcome": "\"Good,\" says Annie. The road allows 100, but a car with a trailer may never drive faster than 90, and the lowest limit applies."
+          },
+          {
+            "text": "100 km/h, because the sign says so.",
+            "correct": false,
+            "outcome": "Annie taps the rear window and points at the trailer. The sign is the road's limit; a car with a trailer has its own limit of 90."
+          },
+          {
+            "text": "130 km/h, because this is a motorway.",
+            "correct": false,
+            "outcome": "Annie stops peeling. By day the sign with its time plate sets 100, and with a trailer you may not pass 90."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed-s03",
+      "narration": [
+        "Near a junction the electronic signs light up: 50 above every lane, with amber lights flashing at the corners. The road ahead looks perfectly empty. A silver car shoots past on your left as if nothing has happened. There is no red ring round the numbers, and for a moment you wonder whether that makes them friendly advice."
+      ],
+      "media": {
+        "sign": "A3"
+      },
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Slow down to 50 and expect a queue around the bend.",
+            "correct": true,
+            "outcome": "Over the next rise the brake lights glow. Every speed on an electronic sign is a limit, and flashing lights warn of danger ahead."
+          },
+          {
+            "text": "Hold your speed: without a red ring it is only advice.",
+            "correct": false,
+            "outcome": "Round the bend you meet a standing queue and stop with smoking tyres. Only the blue square sign is advice; numbers above the lane are limits."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed-s04",
+      "narration": [
+        "The queue creeps. Your lane, the right-hand one, moves a little faster than the lane next to it, and you draw level with the silver car. Its driver looks offended. The hard shoulder on your right is wide and empty, and your exit sign for the next services says 400 metres. Annie says nothing, which is how she sets her traps."
+      ],
+      "choice": {
+        "prompt": "What is allowed?",
+        "options": [
+          {
+            "text": "Roll on in your own lane, past the silver car, and leave the hard shoulder alone.",
+            "correct": true,
+            "outcome": "In a queue you may pass on the right. The hard shoulder is only for emergencies, and a queue is not one."
+          },
+          {
+            "text": "Stay exactly level: passing on the right is never allowed.",
+            "correct": false,
+            "outcome": "\"Never is a big word,\" says Annie. Queues may be overtaken on the right."
+          },
+          {
+            "text": "Use the hard shoulder to reach the services.",
+            "correct": false,
+            "outcome": "A recovery truck with flashing lights needs that space a minute later. The hard shoulder is for emergencies only."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed-s05",
+      "narration": [
+        "At the services you buy coffee, and there is Sjoerd, the bicycle courier, eating chips beside a folded bike. \"Train,\" he says before you can ask. \"A motorway is only for motor vehicles that can and may do at least 60. I can do 60 downhill, but I'm not a motor vehicle.\" He salutes the trailer and asks Annie whether the bench is for him. It is not."
+      ]
+    },
+    {
+      "id": "speed-s06",
+      "narration": [
+        "Back on the motorway a red cross hangs above the right-hand lane. The lane under it looks clean and dry. Your next turn-off is on that side, only a short way ahead. Annie has closed her eyes, or pretends to. In the mirror you see that the middle lane has room behind you, but not for long."
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Stay out of the closed lane, even if you have to take the next exit.",
+            "correct": true,
+            "outcome": "Beyond the crest a stranded van sits in the closed lane with its driver behind the barrier. A red cross closes the lane for every metre."
+          },
+          {
+            "text": "Use the empty lane for the last bit: you can see that it is clear.",
+            "correct": false,
+            "outcome": "You nearly meet a stranded van that the crest had hidden. A red cross means the lane may not be used at all."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed-s07",
+      "narration": [
+        "North of the city the traffic thins and the land turns flat and green. You miss the exit for Annie's favourite cheese farm. She noticed it a full minute before you did and chose not to mention it. The painted wedge between the exit lane and the motorway is right beside you, still just reachable with one brave turn of the wheel."
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Drive on to the next exit and turn back from there.",
+            "correct": true,
+            "outcome": "\"The cheese will wait,\" says Annie. Stopping, reversing and crossing the striped area are all forbidden, and a missed exit is not an emergency."
+          },
+          {
+            "text": "Stop on the hard shoulder and reverse carefully.",
+            "correct": false,
+            "outcome": "Annie grips the dashboard with both hands. You may never reverse on a motorway, and the hard shoulder is only for emergencies."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed-s08",
+      "narration": [
+        "The Afsluitdijk begins: water to the left, water to the right, and a road as straight as a ruler. The signs today show 130 without any time plate, although it is still morning. A camper van crawls ahead of you, and the wind shoves the trailer. Annie pours the last coffee. \"Well,\" she says, \"one hundred and thirty. Enjoy yourself.\""
+      ],
+      "media": {
+        "sign": "A1-130"
+      },
+      "choice": {
+        "prompt": "How fast may you go?",
+        "options": [
+          {
+            "text": "At most 90, and less if the wind makes the trailer sway.",
+            "correct": true,
+            "outcome": "You ease past the camper at a calm pace and move back to the right. Your trailer limit stays 90, and you must always be able to stop within what you can see."
+          },
+          {
+            "text": "130, because no time plate means all day.",
+            "correct": false,
+            "outcome": "\"For a car, yes,\" says Annie, and points behind her. With a trailer you may not drive faster than 90, whatever the sign says."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed-s09",
+      "narration": [
+        "Halfway across, fog rolls in from the sea. The marker posts appear one by one, and the tail lights ahead are two faint red dots. The signs still allow 130, and the car behind you seems to believe it. Annie has stopped joking. She only asks how far you can see."
+      ],
+      "choice": {
+        "prompt": "What is the right speed now?",
+        "options": [
+          {
+            "text": "Slow down until you can stop within the distance you can see.",
+            "correct": true,
+            "outcome": "The dots become a queue, and you stop with room to spare. A speed limit is a maximum for good conditions, never a target."
+          },
+          {
+            "text": "Keep 90: it is your legal limit, so it is safe.",
+            "correct": false,
+            "outcome": "The red dots are suddenly a bumper. The law says you must be able to stop within the distance you can see to be clear."
+          }
+        ]
+      }
+    },
+    {
+      "id": "speed-s10",
+      "narration": [
+        "In the first village in Friesland you crawl through a narrow street with the bench strapped down behind you. A bicycle glides past on your right. Sjoerd again, somehow. Annie raises one eyebrow at you. \"Go on,\" she says. \"Shout at him. I want to hear which article you use.\""
+      ],
+      "choice": {
+        "prompt": "Is Sjoerd doing anything wrong?",
+        "options": [
+          {
+            "text": "No: a cyclist may overtake drivers on the right.",
+            "correct": true,
+            "outcome": "Sjoerd blows you a kiss. Cyclists pass other cyclists on the left, but they may pass other drivers on the right, so check your mirror."
+          },
+          {
+            "text": "Yes: everybody must overtake on the left.",
+            "correct": false,
+            "outcome": "Sjoerd quotes article 11 back at you, word for word. Cyclists are allowed to pass other drivers on the right."
+          }
+        ]
+      }
+    }
+  ],
+  "debrief": [
+    "Take the lowest limit that applies: the road, the signs, the clock and your own vehicle. With a trailer never more than 90.",
+    "A limit is a maximum. You must be able to stop within the distance you can see to be clear.",
+    "Joining, leaving and changing lanes mean giving way. Never stop, reverse or turn on a motorway.",
+    "Overtake on the left, except in the named cases such as queues, trams, left-turning drivers and roundabouts."
+  ]
+}

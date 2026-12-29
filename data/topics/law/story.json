@@ -1,0 +1,230 @@
+{
+  "topic": "law",
+  "chapter": 8,
+  "title": "The evening before",
+  "location": "Den Haag",
+  "teaser": "One day, one city and one unopened appeltaart stand between you and the exam.",
+  "scenes": [
+    {
+      "id": "law-s01",
+      "narration": [
+        "The Hague, late morning, the day before your exam. Truus rattles past ministries and trams. Annie has the cake tin on her knees and a list in her hand. \"Last town,\" she says. \"No more corners to learn. Today we learn what happens to people who think they know them all.\" Your licence from home lies in the glovebox."
+      ]
+    },
+    {
+      "id": "law-s02",
+      "narration": [
+        "At a junction your light turns green. A police officer in uniform steps into the road, looks straight at you and holds up a clear stop signal. Behind you a driver sounds his horn and points, very helpfully, at the green light. Annie studies the ceiling of Truus as if it were interesting."
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Drive on, because green means go.",
+            "correct": false,
+            "outcome": "The officer is not impressed. Instructions from police always come before the traffic light."
+          },
+          {
+            "text": "Stop and wait for the officer.",
+            "correct": true,
+            "outcome": "A moment later a motorcade sweeps across the junction. An officer's instruction goes above lights, signs and rules."
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-s03",
+      "narration": [
+        "Your phone buzzes while you wait at a long red light. The car stands completely still. It is Sjoerd, sending a photograph of an empty plate and the word SOON. Then the light turns green and the car in front begins to move. Your thumb is still on the screen."
+      ],
+      "choice": {
+        "prompt": "What now?",
+        "options": [
+          {
+            "text": "Finish reading while you roll gently forward.",
+            "correct": false,
+            "outcome": "Rolling is driving. Annie takes the phone and puts it in the cake tin, which she says is the safest place in the car."
+          },
+          {
+            "text": "Clamp it between ear and shoulder to call him.",
+            "correct": false,
+            "outcome": "Clamping is holding, so it is forbidden. It also stops you looking round."
+          },
+          {
+            "text": "Put the phone away before the car rolls.",
+            "correct": true,
+            "outcome": "\"Good,\" says Annie. Holding it while standing still is allowed, but once you are moving you may not hold it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-s04",
+      "narration": [
+        "Lunch with Annie's old colleagues from the CBR. Someone orders wine. A young trainee, who got her first driving licence 2 years ago, asks what she may drink before driving home. \"One or two, like everyone,\" says a man at the end of the table, very sure of himself."
+      ],
+      "choice": {
+        "prompt": "What do you tell her?",
+        "options": [
+          {
+            "text": "Your limit is 0.2 promille, so do not drink at all today.",
+            "correct": true,
+            "outcome": "\"Novice for five years,\" says Annie, \"and one glass can already be too much.\" She moves the wine out of reach."
+          },
+          {
+            "text": "The limit is 0.5 promille for everybody.",
+            "correct": false,
+            "outcome": "That is the limit for experienced drivers only. For novices it is 0.2."
+          },
+          {
+            "text": "Drink, then have a strong coffee.",
+            "correct": false,
+            "outcome": "Coffee does not remove alcohol. Only time does."
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-s05",
+      "narration": [
+        "Looking for a parking space behind a museum, you misjudge a gap. Truus kisses the bumper of a parked silver car and leaves a small orange memory. The street is empty. No owner, no witness, only a pigeon who looks as if he has seen worse."
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Wait five minutes and then go.",
+            "correct": false,
+            "outcome": "Waiting a little is not enough. The owner must be able to find out who you are."
+          },
+          {
+            "text": "Leave your name and contact details, or report it to the police.",
+            "correct": true,
+            "outcome": "You write a note with your details and tell the police. Driving away without making yourself known is an offence, however small the scratch."
+          },
+          {
+            "text": "Drive off, since nobody saw it.",
+            "correct": false,
+            "outcome": "Leaving without giving your details is a crime. The pigeon is not the only one who looks out of windows."
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-s06",
+      "narration": [
+        "Near the Scheveningen road a scooter has slid on a tram rail. The rider lies on the asphalt, awake, breathing and complaining about his ankle. His full-face helmet is still on. A man in a suit is already bending over him, both hands reaching for the chin strap."
+      ],
+      "choice": {
+        "prompt": "You have made the scene safe and someone is calling 112. What do you say?",
+        "options": [
+          {
+            "text": "Take it off so that he can breathe more freely.",
+            "correct": false,
+            "outcome": "He is breathing fine. Pulling the helmet off can move an injured neck."
+          },
+          {
+            "text": "Sit him up and give him some water.",
+            "correct": false,
+            "outcome": "Do not move him without need, and give nothing to drink."
+          },
+          {
+            "text": "Leave the helmet on and keep him still.",
+            "correct": true,
+            "outcome": "You kneel, open the visor and talk to him until the ambulance comes. While he breathes normally the helmet stays on."
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-s07",
+      "narration": [
+        "Back in the car, a small boy cycles out of a driveway without looking. You were driving slowly and stop in time, with a hand's width to spare. He waves and rides on. Annie breathes out. \"Suppose you had hit him,\" she says. \"Who pays, when it was entirely his mistake?\""
+      ],
+      "choice": {
+        "prompt": "What is your answer?",
+        "options": [
+          {
+            "text": "In principle I do, fully, because he is under 14.",
+            "correct": true,
+            "outcome": "\"Under fourteen: all of it, unless he did it on purpose or close to it. From fourteen: at least half.\" She nods, slowly."
+          },
+          {
+            "text": "Nobody, because I had priority.",
+            "correct": false,
+            "outcome": "Priority does not remove a motorist's liability towards a child on a bicycle."
+          },
+          {
+            "text": "We always split it half and half.",
+            "correct": false,
+            "outcome": "Half is the usual minimum for those of 14 and older. Under 14 it is in principle everything."
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-s08",
+      "narration": [
+        "At dinner Sjoerd appears, naturally, and sits down without being asked. He has had three beers and a great idea. \"Lend me Truus,\" he says. \"My bicycle is tired, and it is only two streets.\" Annie looks at him, then at her keys, then at you, and waits."
+      ],
+      "choice": {
+        "prompt": "What do you say?",
+        "options": [
+          {
+            "text": "Yes, if you drink a coffee first.",
+            "correct": false,
+            "outcome": "Coffee does not sober anyone up. Only time does."
+          },
+          {
+            "text": "No. Letting you drive now would be an offence for us too.",
+            "correct": true,
+            "outcome": "Sjoerd sighs and walks his bicycle home, technically in the right about one thing: walking it, he is a pedestrian."
+          },
+          {
+            "text": "Fine, two streets cannot hurt.",
+            "correct": false,
+            "outcome": "Distance does not matter. You may not let someone drive who is clearly under the influence."
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-s09",
+      "narration": [
+        "Night in a small hotel. Annie pours tea and asks one last question before bed. \"A friend of mine passed his theory exam, drove fifty-five kilometres per hour over the limit the next year and met a police officer. What happened at the roadside?\" She already has her hand on the lid of the tin."
+      ],
+      "choice": {
+        "prompt": "What happened?",
+        "options": [
+          {
+            "text": "He only got a fine in the post.",
+            "correct": false,
+            "outcome": "At 50 kilometres per hour or more over the limit, the licence can be taken at the roadside."
+          },
+          {
+            "text": "He got a penalty point and nothing else.",
+            "correct": false,
+            "outcome": "Novice points start lower, but at this speed the licence itself can be taken."
+          },
+          {
+            "text": "The police could take his licence on the spot.",
+            "correct": true,
+            "outcome": "\"Fifty or more,\" says Annie. \"He walked home. A long walk. Very educational.\""
+          }
+        ]
+      }
+    },
+    {
+      "id": "law-s10",
+      "narration": [
+        "The cake tin stands on the windowsill between your two rooms. It smells of cinnamon and unfinished business. \"Tomorrow,\" says Annie, \"you answer fifty questions that count, and I sit in the car and pretend not to care.\" At the door she stops. \"Bring your identity document. Sleep.\" Then she takes the tin with her."
+      ]
+    }
+  ],
+  "debrief": [
+    "No danger, no hindrance: article 5 beats any claim of priority. Officers beat lights.",
+    "Novice means 0.2 promille, for 5 years and sometimes 7; never hold a device while moving.",
+    "After a crash: secure, help, call 112, give your details. Never just drive off.",
+    "Motorists carry extra liability towards cyclists and pedestrians, fully for children under 14."
+  ]
+}

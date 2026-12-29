@@ -1,0 +1,1872 @@
+[
+  {
+    "id": "parking-q001",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "single",
+    "prompt": "What is 'parking' under the Dutch traffic rules?",
+    "options": [
+      "Letting your vehicle stand still for longer than needed to let people get in or out, or to load or unload goods, right away",
+      "Any stop where you switch off the engine",
+      "Any stop where the driver gets out of the vehicle",
+      "Standing still for more than 3 minutes"
+    ],
+    "answer": 0,
+    "explanation": "Parking is defined by what you are doing, not by a clock. If you stand still by choice for anything other than letting passengers get in or out, or loading or unloading goods, right away, you are parking. The engine and the number of minutes do not matter, and a driver may get out to unload without parking.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "stop-vs-park",
+    "trapNote": "The law has no time limit and does not look at the engine: only the purpose of the stop counts.",
+    "difficulty": 1,
+    "tags": [
+      "definition",
+      "parking"
+    ]
+  },
+  {
+    "id": "parking-q002",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "yesno",
+    "prompt": "Are you parking?",
+    "context": "You stop at the kerb. The engine is running and you stay at the wheel. You are waiting for a friend who is still inside her house.",
+    "answer": true,
+    "explanation": "Yes. Your friend is not getting in right now, so you are standing still for longer than immediate boarding needs. That is parking, even with the engine running and the driver at the wheel. Where parking is forbidden, you may not wait like this.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "stop-vs-park",
+    "trapNote": "Staying in the car with the engine on feels like 'just stopping', but waiting for someone is parking.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "waiting"
+    ]
+  },
+  {
+    "id": "parking-q003",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "yesno",
+    "prompt": "Are you parking?",
+    "context": "You stop at the kerb. Your passenger gets out at once and closes the door. You drive on straight away.",
+    "answer": false,
+    "explanation": "No. You stood still only for the time needed to let a passenger get out. That is stopping, not parking. It is allowed wherever only parking is forbidden, but not where stopping itself is forbidden.",
+    "rule": "RVV 1990 art. 1",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "definition",
+      "passenger"
+    ]
+  },
+  {
+    "id": "parking-q004",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "multi",
+    "prompt": "Which of these count as parking? Choose all that apply.",
+    "options": [
+      "You leave the car at the kerb for 2 minutes to post a letter",
+      "You stand still in a queue for a red light",
+      "You stop, a colleague gets out at once, and you drive on",
+      "You wait in the car, engine running, until your child comes out of school",
+      "You unload boxes onto the pavement right away and drive on"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "explanation": "Waiting for someone and running a short errand are both parking: you stand still for something other than immediate boarding or loading. Letting a passenger out and unloading goods right away are only stopping. A queue at a red light is neither: traffic forces you to stand still.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "stop-vs-park",
+    "trapNote": "Two minutes or a running engine do not turn parking into stopping.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "examples"
+    ]
+  },
+  {
+    "id": "parking-q005",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "single",
+    "prompt": "Are you breaking the ban on stopping in a tunnel?",
+    "context": "Traffic ahead comes to a halt. You have to stand still in a queue inside a tunnel.",
+    "options": [
+      "Yes, you should have waited outside the tunnel until the queue had gone",
+      "No, the ban is about stopping by choice, not about standing still because traffic forces you",
+      "Yes, unless you switch on your hazard lights"
+    ],
+    "answer": 1,
+    "explanation": "The stopping bans forbid you to make your vehicle stand still by choice. Standing still because of a queue, a red light or giving way is a different thing, and hazard lights change nothing. A junction and a level crossing are stricter: other rules say you may only drive onto them if you can clear them.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "stop-vs-park",
+    "trapNote": "Three different things: forced to stand still by traffic, stopping by choice, and parking.",
+    "difficulty": 3,
+    "tags": [
+      "definition",
+      "tunnel",
+      "queue"
+    ]
+  },
+  {
+    "id": "parking-q006",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "yesno",
+    "prompt": "Are you parking?",
+    "context": "You stop to load heavy boxes into your car. Loading takes 4 minutes. You work without a break and drive off as soon as the last box is in.",
+    "answer": false,
+    "explanation": "No. You stand still only for the time needed, and used, to load goods right away. That is stopping, however many minutes it takes. If you then go inside for a coffee, the stop turns into parking.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "stop-vs-park",
+    "trapNote": "People count minutes, but the law looks at the purpose: immediate loading is not parking.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "loading"
+    ]
+  },
+  {
+    "id": "parking-q007",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "single",
+    "prompt": "From which moment are you parking?",
+    "context": "You drop your mother at her front door. She gets out. You stay at the kerb with the engine running until she has walked to the door and is inside.",
+    "options": [
+      "Only after 5 minutes",
+      "Never, as long as you stay in the car",
+      "As soon as she is out of the car and you keep standing there",
+      "Only when you switch off the engine"
+    ],
+    "answer": 2,
+    "explanation": "Stopping covers only the time needed for getting in or out right away. Once your mother is out of the car, that purpose is over. Watching her walk to the door is waiting, and waiting is parking. The engine, the driver's seat and the clock play no part.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "stop-vs-park",
+    "trapNote": "Kind behaviour is still parking: the 'getting out' ends when the passenger is out.",
+    "difficulty": 3,
+    "tags": [
+      "definition",
+      "passenger"
+    ]
+  },
+  {
+    "id": "parking-q008",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "single",
+    "prompt": "What decides whether you are stopping or parking?",
+    "options": [
+      "Whether the driver stays in the car",
+      "Whether the engine is running",
+      "Why you are standing still",
+      "Whether the hazard lights are on"
+    ],
+    "answer": 2,
+    "explanation": "Only the purpose counts: immediate boarding, getting out, loading or unloading is stopping; anything else is parking. A running engine or a driver at the wheel does not change that. Hazard lights do not turn parking into something else either.",
+    "rule": "RVV 1990 art. 1",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "definition"
+    ]
+  },
+  {
+    "id": "parking-q009",
+    "topic": "parking",
+    "lesson": "parking-l01",
+    "type": "multi",
+    "prompt": "A sign forbids parking, not stopping. For which reasons may you still stand still there? Choose all that apply.",
+    "options": [
+      "To unload goods right away",
+      "To make a phone call",
+      "To wait for a parking space to become free",
+      "To let a passenger get in"
+    ],
+    "answer": [
+      0,
+      3
+    ],
+    "explanation": "Where only parking is forbidden, you may still stop for the two things that are not parking: letting people get in or out, and loading or unloading goods right away. Waiting for a space or making a call is standing still for another reason, so it is parking.",
+    "rule": "RVV 1990 art. 1",
+    "trap": "stop-vs-park",
+    "trapNote": "'I am only waiting' sounds like stopping, but any waiting is parking.",
+    "difficulty": 2,
+    "tags": [
+      "definition",
+      "no-parking"
+    ]
+  },
+  {
+    "id": "parking-q010",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "number",
+    "prompt": "You may not stop on a pedestrian crossing, or within how many metres of it?",
+    "media": {
+      "sign": "L2"
+    },
+    "answer": 5,
+    "unit": "m",
+    "explanation": "Stopping is forbidden on a pedestrian crossing and within 5 metres of it. A stopped car hides people who are about to cross. Do not mix this up with the 12 metres that belong to a bus stop.",
+    "rule": "RVV 1990 art. 23",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "pedestrian-crossing",
+      "distance"
+    ]
+  },
+  {
+    "id": "parking-q011",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "number",
+    "prompt": "Within how many metres of the bus stop sign may you not stop?",
+    "context": "A bus stop has only the bus stop sign. There are no block markings on the road.",
+    "media": {
+      "sign": "L3b"
+    },
+    "answer": 12,
+    "unit": "m",
+    "explanation": "At a bus stop you may not stop along the block markings. If there are no markings, the ban covers the stretch within 12 metres of the bus stop sign. The only exception is letting passengers get in or out right away.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "number-swap",
+    "trapNote": "12 metres is the bus stop; 5 metres is the pedestrian crossing and the junction.",
+    "difficulty": 1,
+    "tags": [
+      "bus-stop",
+      "distance"
+    ]
+  },
+  {
+    "id": "parking-q012",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "A bus stop with block markings. No bus is near. You stop on the markings, your passenger gets out at once, and you drive on.",
+    "answer": true,
+    "explanation": "Yes. The stopping ban at a bus stop does not apply to letting passengers get in or out right away. You must not hinder a bus, and you must drive on at once. Waiting there for someone is not covered by the exception.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "exception-word",
+    "trapNote": "The bus stop ban has one exception: immediate boarding or getting out. Many learners answer 'never'.",
+    "difficulty": 2,
+    "tags": [
+      "bus-stop",
+      "exception"
+    ]
+  },
+  {
+    "id": "parking-q013",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "single",
+    "prompt": "Is this allowed?",
+    "context": "A bus stop with block markings. You want to stop on the markings for one minute to unload two boxes for a shop.",
+    "options": [
+      "Yes, unloading goods right away is not parking",
+      "Yes, as long as no bus is coming",
+      "No, the exception at a bus stop is only for passengers getting in or out"
+    ],
+    "answer": 2,
+    "explanation": "At a bus stop stopping itself is forbidden, so it does not help that unloading is 'not parking'. The only exception is for letting passengers get in or out right away. Goods are not in that exception, even when no bus is in sight.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "exception-word",
+    "trapNote": "The exception names passengers only; 'unloading is not parking' is true but does not help where stopping is banned.",
+    "difficulty": 3,
+    "tags": [
+      "bus-stop",
+      "loading"
+    ]
+  },
+  {
+    "id": "parking-q014",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "multi",
+    "prompt": "Where may you not stop at all, not even to let someone get out? Choose all that apply.",
+    "options": [
+      "In front of an exit",
+      "On a cycle lane",
+      "In a tunnel",
+      "Within 5 metres of a junction",
+      "On a level crossing"
+    ],
+    "answer": [
+      1,
+      2,
+      4
+    ],
+    "explanation": "Stopping is forbidden in a tunnel, on a cycle lane and on a level crossing. Near a junction (within 5 metres) and in front of an exit only parking is forbidden. A quick stop to let someone out is allowed there if you cause no danger or hindrance.",
+    "rule": "RVV 1990 art. 23 and 24",
+    "trap": "stop-vs-park",
+    "trapNote": "The list mixes stopping bans with places where only parking is banned.",
+    "difficulty": 3,
+    "tags": [
+      "no-stopping",
+      "list"
+    ]
+  },
+  {
+    "id": "parking-q015",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "single",
+    "prompt": "Where may you stop to let your passenger out?",
+    "context": "A painted cycle lane with bicycle symbols runs along the right side of the road. There are no parking bays or signs.",
+    "options": [
+      "In your own lane, just left of the cycle lane",
+      "On the cycle lane, with your hazard lights on",
+      "Somewhere else: you may not stop on the cycle lane or in your lane next to it"
+    ],
+    "answer": 2,
+    "explanation": "You may not stop on a cycle lane, and also not on the carriageway alongside it. So you cannot stand in your own lane next to the cycle lane either, not even for a few seconds. Find a place without a cycle lane, such as a side street or a parking space.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "home-country-habit",
+    "trapNote": "Stopping next to the cycle lane seems considerate, but the ban covers the carriageway alongside it too.",
+    "difficulty": 3,
+    "tags": [
+      "cycle-lane",
+      "passenger"
+    ]
+  },
+  {
+    "id": "parking-q016",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "A cycle lane with bicycle symbols is separated from your lane by a broken line. You stop on it with your hazard lights on to let a passenger out.",
+    "answer": false,
+    "explanation": "No. Stopping on a cycle lane is forbidden, whether its line is broken or continuous. Hazard lights give no permission to stop where it is banned. Cyclists would have to swing out into the traffic around your car.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "home-country-habit",
+    "trapNote": "In many countries 'hazards on, just a second' is normal. In the Netherlands a cycle lane is never a stopping place.",
+    "difficulty": 2,
+    "tags": [
+      "cycle-lane",
+      "hazard-lights"
+    ]
+  },
+  {
+    "id": "parking-q017",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "single",
+    "prompt": "What may you do here?",
+    "context": "This sign stands on your side of the road.",
+    "media": {
+      "sign": "E2"
+    },
+    "options": [
+      "You may load and unload, but not park",
+      "You may stop to let a passenger out, but not park",
+      "You may not stop here at all, not even to let someone out"
+    ],
+    "answer": 2,
+    "explanation": "The red cross means no stopping. That also rules out letting passengers out and loading. The sign with a single red bar is the parking ban, where such short stops are still allowed.",
+    "rule": "RVV 1990 Appendix 1, sign E2",
+    "trap": "sign-lookalike",
+    "trapNote": "One red bar = no parking. A red cross = no stopping. Learners swap them.",
+    "difficulty": 1,
+    "tags": [
+      "e2",
+      "no-stopping"
+    ]
+  },
+  {
+    "id": "parking-q018",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "A bus stop without road markings. You stop 15 metres past the bus stop sign to unload goods right away. There are no other signs or lines.",
+    "answer": true,
+    "explanation": "Yes. Without block markings the ban covers the stretch within 12 metres of the sign, and you are 15 metres away. Unloading right away is stopping, not parking. Do not let a vague 'near a bus stop' feeling decide: use the number.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "number-swap",
+    "trapNote": "The question hides the 12-metre limit behind a harmless-looking 15.",
+    "difficulty": 3,
+    "tags": [
+      "bus-stop",
+      "distance",
+      "loading"
+    ]
+  },
+  {
+    "id": "parking-q019",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "single",
+    "prompt": "Where may you stop to take the call?",
+    "context": "You drive on a motorway. Your phone rings and you want to answer it with the phone in your hand.",
+    "options": [
+      "On the verge, well away from the carriageway",
+      "In an emergency refuge",
+      "At a parking area or service area, or after leaving the motorway",
+      "On the hard shoulder, with hazard lights on"
+    ],
+    "answer": 2,
+    "explanation": "On a motorway you may not stop on the carriageway, and the hard shoulder, emergency refuges and the verge are for emergencies only. A phone call is not an emergency. Parking areas and service areas are not part of the motorway, so you may stop there.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "looks-safe",
+    "trapNote": "The hard shoulder looks like a safe place to stop, but it is for emergencies only.",
+    "difficulty": 2,
+    "tags": [
+      "motorway",
+      "hard-shoulder"
+    ]
+  },
+  {
+    "id": "parking-q020",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "single",
+    "prompt": "What is correct?",
+    "context": "You want to let a passenger out. A pedestrian crossing is 3 metres ahead of your car. There are no signs.",
+    "options": [
+      "You may stop, because letting someone out is not parking",
+      "You may stop as long as you stay off the stripes",
+      "You may not stop here: you are within 5 metres of the crossing"
+    ],
+    "answer": 2,
+    "explanation": "Near a pedestrian crossing stopping itself is banned, so the difference between stopping and parking does not help you. Within 5 metres of the crossing, your car blocks the view of people who want to cross. Drive on and stop further away.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "stop-vs-park",
+    "trapNote": "'It is not parking' only helps where just parking is forbidden. Here stopping is forbidden.",
+    "difficulty": 2,
+    "tags": [
+      "pedestrian-crossing",
+      "passenger"
+    ]
+  },
+  {
+    "id": "parking-q021",
+    "topic": "parking",
+    "lesson": "parking-l02",
+    "type": "yesno",
+    "prompt": "May you stop in your own lane, next to the bus lane, to do this?",
+    "context": "A bus lane marked BUS runs along the right side of the carriageway. You want to let your passenger out.",
+    "answer": false,
+    "explanation": "No. Stopping is forbidden on the carriageway alongside a bus lane, and you may not drive onto the bus lane itself either. Your passenger would have to step out into the bus lane, and buses could be held up.",
+    "rule": "RVV 1990 art. 23 (Dutch text: 'op de rijbaan langs een busstrook')",
+    "trap": null,
+    "difficulty": 3,
+    "tags": [
+      "bus-lane",
+      "no-stopping"
+    ]
+  },
+  {
+    "id": "parking-q022",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "number",
+    "prompt": "You want to park in a side street. How many metres, at least, must you stay away from the junction?",
+    "answer": 5,
+    "unit": "m",
+    "explanation": "Parking is forbidden within 5 metres of a junction. Parked cars there block the view and the turning space. Stopping for a moment is still allowed there, as long as you are not on the junction itself.",
+    "rule": "RVV 1990 art. 24",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "junction",
+      "distance"
+    ]
+  },
+  {
+    "id": "parking-q023",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "You stop 3 metres before a junction. Your passenger gets out at once and you drive on. There are no signs or yellow lines.",
+    "answer": true,
+    "explanation": "Yes. The 5-metre rule near a junction is a parking ban. Letting a passenger out right away is stopping, not parking. On the junction itself stopping is forbidden, and you must never cause danger or hindrance.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "stop-vs-park",
+    "trapNote": "The 5 metres at a junction bans parking; the 5 metres at a pedestrian crossing bans stopping.",
+    "difficulty": 3,
+    "tags": [
+      "junction",
+      "passenger"
+    ]
+  },
+  {
+    "id": "parking-q024",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "number",
+    "prompt": "At least how many metres further from the sign must you drive before you may park?",
+    "context": "You want to park. A bus stop has only a sign, no block markings. You have halted 4 metres past the sign. There are no other signs or lines.",
+    "media": {
+      "sign": "L3b"
+    },
+    "answer": 8,
+    "unit": "m",
+    "explanation": "Without block markings you may not stand still within 12 metres of the bus stop sign. You are 4 metres from it, so you need another 8 metres. There is no separate parking distance: a stopping ban covers parking too.",
+    "rule": "RVV 1990 art. 23",
+    "trap": "number-swap",
+    "trapNote": "You must know it is 12 metres, not 5, before you can do the sum.",
+    "difficulty": 3,
+    "tags": [
+      "bus-stop",
+      "distance"
+    ]
+  },
+  {
+    "id": "parking-q025",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "single",
+    "prompt": "Where is parking forbidden here?",
+    "context": "You drive outside the built-up area on a road with this sign. You want to park and take a walk.",
+    "media": {
+      "sign": "B1"
+    },
+    "options": [
+      "On the verge",
+      "In a parking bay beside the road",
+      "On the carriageway"
+    ],
+    "answer": 2,
+    "explanation": "Outside built-up areas you may not park on the carriageway of a priority road. The verge and parking bays are not the carriageway, so parking there is allowed unless a sign says otherwise. Fast traffic must not find a parked car in its lane.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "scope",
+    "trapNote": "The ban covers only the carriageway, and only outside built-up areas.",
+    "difficulty": 2,
+    "tags": [
+      "priority-road",
+      "outside-built-up"
+    ]
+  },
+  {
+    "id": "parking-q026",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "yesno",
+    "prompt": "May you park on the carriageway, along the kerb?",
+    "context": "You are inside the built-up area on a road with this sign. There are no parking signs or yellow lines, and you are far from any junction.",
+    "media": {
+      "sign": "B1"
+    },
+    "answer": true,
+    "explanation": "Yes. The ban on parking on the carriageway of a priority road applies only outside built-up areas. Inside a town, priority roads often have cars parked along the kerb. The other rules, such as 5 metres from a junction, still apply.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "scope",
+    "trapNote": "Learners remember 'no parking on a priority road' and forget the words 'outside the built-up area'.",
+    "difficulty": 2,
+    "tags": [
+      "priority-road",
+      "built-up-area"
+    ]
+  },
+  {
+    "id": "parking-q027",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "A broken yellow line runs along the kerb. You stay at the wheel for one minute, waiting for a colleague who is still in the office.",
+    "answer": false,
+    "explanation": "No. A broken yellow line forbids parking. Waiting for someone who is not getting in right now is parking, even if you stay at the wheel. You could stop there only to let someone in or out at once, or to load and unload.",
+    "rule": "RVV 1990 art. 1 and 24",
+    "trap": "stop-vs-park",
+    "trapNote": "One minute of waiting is still parking.",
+    "difficulty": 2,
+    "tags": [
+      "yellow-line",
+      "waiting"
+    ]
+  },
+  {
+    "id": "parking-q028",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "single",
+    "prompt": "Is this allowed?",
+    "context": "You park on the public road, across the exit of your own driveway. Nobody else uses this exit.",
+    "options": [
+      "Yes, but for at most 3 hours",
+      "Yes, the ban only protects the owner, and that is you",
+      "No, parking in front of an entrance or exit is forbidden, also for the owner"
+    ],
+    "answer": 2,
+    "explanation": "The rule simply forbids parking in front of an entrance or exit. It makes no exception for the person who owns it. Stopping there to let someone out is allowed, because that is not parking.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "looks-safe",
+    "trapNote": "It harms nobody, so it feels legal. The rule has no exception for your own driveway.",
+    "difficulty": 3,
+    "tags": [
+      "exit",
+      "driveway"
+    ]
+  },
+  {
+    "id": "parking-q029",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "You stop in front of the exit of a house. Your passenger gets out at once and you drive on.",
+    "answer": true,
+    "explanation": "Yes. In front of an entrance or exit only parking is forbidden. Letting a passenger out right away is stopping. If you wait there for your passenger to come back, you are parking and you block the exit.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "stop-vs-park",
+    "trapNote": "The exit rule is a parking ban, not a stopping ban.",
+    "difficulty": 1,
+    "tags": [
+      "exit",
+      "passenger"
+    ]
+  },
+  {
+    "id": "parking-q030",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "single",
+    "prompt": "What is this?",
+    "context": "All spaces along the kerb are taken. You stop next to a parked car, get out and walk into the bakery for 2 minutes.",
+    "options": [
+      "Allowed, if you switch on your hazard lights",
+      "Double parking, which is forbidden",
+      "Stopping, because it takes less than 3 minutes"
+    ],
+    "answer": 1,
+    "explanation": "You leave the car for an errand, so you are parking, and you do it beside a parked car: that is double parking, which is forbidden. There is no 3-minute rule, and hazard lights do not make it legal.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "home-country-habit",
+    "trapNote": "'Two minutes with the hazards on' is tolerated in many countries; in the Dutch rules it is double parking.",
+    "difficulty": 2,
+    "tags": [
+      "double-parking",
+      "hazard-lights"
+    ]
+  },
+  {
+    "id": "parking-q031",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "A narrow street in Delft. To leave room for passing cars, you want to park with two wheels on the pavement. No sign or marking allows this.",
+    "answer": false,
+    "explanation": "No. You may not use the pavement for parking, not even with two wheels. The pavement is for pedestrians, including people with prams and wheelchairs. Only where a sign or marked spaces allow it may you park partly on the pavement.",
+    "rule": "RVV 1990 art. 10",
+    "trap": "home-country-habit",
+    "trapNote": "Half on the pavement feels polite to other drivers, but it is forbidden without a sign or markings.",
+    "difficulty": 2,
+    "tags": [
+      "pavement",
+      "narrow-street"
+    ]
+  },
+  {
+    "id": "parking-q032",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "multi",
+    "prompt": "Where is parking forbidden, while stopping to let someone out is still allowed? Choose all that apply.",
+    "options": [
+      "On a pedestrian crossing",
+      "Along a broken yellow line",
+      "Within 5 metres of a junction",
+      "In front of an exit",
+      "Along a continuous yellow line"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "Near a junction, in front of an exit and along a broken yellow line only parking is forbidden. On a pedestrian crossing and along a continuous yellow line stopping itself is forbidden, so you may not let anyone out there either.",
+    "rule": "RVV 1990 art. 23 and 24",
+    "trap": "stop-vs-park",
+    "trapNote": "Each place belongs to one list: the stopping bans or the parking bans.",
+    "difficulty": 3,
+    "tags": [
+      "no-parking",
+      "list"
+    ]
+  },
+  {
+    "id": "parking-q033",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "yesno",
+    "prompt": "Is this allowed?",
+    "context": "In a home zone (erf) you stop where there is no parking space. Your passenger gets out at once and you drive on. You block nobody.",
+    "media": {
+      "sign": "G5"
+    },
+    "answer": true,
+    "explanation": "Yes. In an erf you may not park a motor vehicle outside the marked parking spaces, but letting a passenger out at once is not parking. You must never block or endanger people, who may use the whole width of the street.",
+    "rule": "RVV 1990 art. 46",
+    "trap": "stop-vs-park",
+    "trapNote": "The erf rule bans parking outside marked spaces, not a quick stop.",
+    "difficulty": 2,
+    "tags": [
+      "erf",
+      "passenger"
+    ]
+  },
+  {
+    "id": "parking-q034",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "single",
+    "prompt": "Which part of the road may you use to park your car, if no sign or line forbids it?",
+    "context": "You are on an ordinary road, not a motorway or expressway.",
+    "options": [
+      "The cycle path",
+      "The verge",
+      "The pavement",
+      "The footpath"
+    ],
+    "answer": 1,
+    "explanation": "For parking you may use the carriageway and other parts of the road, such as the verge. The pavement, footpath, cycle path and bridle path are excluded. Motorways and expressways are different: their verge is for emergencies only.",
+    "rule": "RVV 1990 art. 10",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "verge",
+      "pavement"
+    ]
+  },
+  {
+    "id": "parking-q035",
+    "topic": "parking",
+    "lesson": "parking-l03",
+    "type": "single",
+    "prompt": "May you park there?",
+    "context": "A car park with this sign has marked bays. All bays are taken. At the end of a row there is room outside the lines, where you would block nobody.",
+    "media": {
+      "sign": "E4"
+    },
+    "options": [
+      "No, where bays are marked you may only park in the bays",
+      "Yes, but only with a parking disc",
+      "Yes, if you do not hinder anyone"
+    ],
+    "answer": 0,
+    "explanation": "If a signed parking place has marked bays, you may park only in those bays. Not hindering anyone is not enough. A parking disc has nothing to do with it.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "looks-safe",
+    "trapNote": "Harmless is not the same as allowed: outside the lines is forbidden.",
+    "difficulty": 2,
+    "tags": [
+      "parking-bays",
+      "car-park"
+    ]
+  },
+  {
+    "id": "parking-q036",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "single",
+    "prompt": "At which sign may you still stop to let a passenger out?",
+    "media": {
+      "signs": [
+        "E1",
+        "E2"
+      ]
+    },
+    "options": [
+      "At the sign with the red cross",
+      "At neither sign",
+      "At the sign with one red bar"
+    ],
+    "answer": 2,
+    "explanation": "One red bar on blue is the parking ban: stopping for a passenger is still allowed. The red cross is the stopping ban: nothing is allowed there. Think: a cross crosses out everything.",
+    "rule": "RVV 1990 Appendix 1, signs E1 and E2",
+    "trap": "sign-lookalike",
+    "trapNote": "The two round blue-and-red signs differ by one bar.",
+    "difficulty": 1,
+    "tags": [
+      "e1",
+      "e2"
+    ]
+  },
+  {
+    "id": "parking-q037",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "yesno",
+    "prompt": "May you stop here to unload a heavy parcel straight away?",
+    "context": "This sign has a plate under it: 'uitgezonderd laden en lossen'.",
+    "media": {
+      "signs": [
+        "E2",
+        "OB-laden-lossen"
+      ]
+    },
+    "answer": true,
+    "explanation": "Yes. This sign forbids stopping, but the plate says uitgezonderd laden en lossen: except loading and unloading. So unloading without delay is allowed. Without the plate it would be forbidden.",
+    "rule": "RVV 1990 art. 67; Appendix 1, sign E2",
+    "trap": "exception-word",
+    "trapNote": "The plate under the sign makes an exception to a stopping ban.",
+    "difficulty": 3,
+    "tags": [
+      "e2",
+      "sub-plate",
+      "loading"
+    ]
+  },
+  {
+    "id": "parking-q038",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "single",
+    "prompt": "Where does the parking ban apply?",
+    "context": "You pass this sign as you drive into a neighbourhood.",
+    "media": {
+      "sign": "E1-zone"
+    },
+    "options": [
+      "Only on the side of the road where the sign stands",
+      "On both sides of all roads in the zone, until the end-of-zone sign",
+      "Only until the next junction"
+    ],
+    "answer": 1,
+    "explanation": "The word ZONE means the sign applies in the whole area, from this sign until the sign that ends the zone. It is not repeated in every street. A normal parking-ban sign would cover only its own side of the road.",
+    "rule": "RVV 1990 art. 66",
+    "trap": "picture-detail",
+    "trapNote": "One small word on the sign, ZONE, changes where it applies.",
+    "difficulty": 2,
+    "tags": [
+      "zone",
+      "e1"
+    ]
+  },
+  {
+    "id": "parking-q039",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "yesno",
+    "prompt": "May you park in those bays?",
+    "context": "This sign stands at the start of a street. Further along, on the same side, there are marked parking bays.",
+    "media": {
+      "sign": "E1"
+    },
+    "answer": true,
+    "explanation": "Yes. A parking-ban sign does not stop you using the parts of the road that are meant for parking, such as marked bays. The ban is aimed at the rest of that side of the road, so \"never on this side\" is too strong.",
+    "rule": "RVV 1990 art. 65",
+    "trap": "absolute-words",
+    "trapNote": "The ban does not cover everything on that side: places designated for parking stay available.",
+    "difficulty": 3,
+    "tags": [
+      "e1",
+      "parking-bays"
+    ]
+  },
+  {
+    "id": "parking-q040",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "single",
+    "prompt": "What does this sign mean?",
+    "context": "You see this sign next to a railway station.",
+    "media": {
+      "sign": "E3"
+    },
+    "options": [
+      "Cycle path closed",
+      "Bicycles and mopeds may not be left here",
+      "Cars may not be parked here",
+      "No stopping for any vehicle"
+    ],
+    "answer": 1,
+    "explanation": "This sign forbids placing bicycles and mopeds. It looks like the parking-ban sign, but the bicycle and moped symbols show who it is for. It says nothing about cars.",
+    "rule": "RVV 1990 Appendix 1, sign E3",
+    "trap": "sign-lookalike",
+    "trapNote": "Same red ring and bar as the parking ban, but it is only about bicycles and mopeds.",
+    "difficulty": 1,
+    "tags": [
+      "e3",
+      "bicycles"
+    ]
+  },
+  {
+    "id": "parking-q041",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "single",
+    "prompt": "May you park here for 5 minutes?",
+    "context": "You want to buy a newspaper. The only free space has this sign.",
+    "media": {
+      "sign": "E7"
+    },
+    "options": [
+      "No, this place is only for loading and unloading goods right away",
+      "Yes, 5 minutes is short enough",
+      "Yes, if you leave your hazard lights on"
+    ],
+    "answer": 0,
+    "explanation": "This is a loading bay: parking is forbidden there. Buying a newspaper is an errand, so you would be parking, however short. The bay is for loading or unloading goods right away.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "stop-vs-park",
+    "trapNote": "A 5-minute errand is parking; only immediate loading and unloading is allowed here.",
+    "difficulty": 2,
+    "tags": [
+      "e7",
+      "loading-bay"
+    ]
+  },
+  {
+    "id": "parking-q042",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "single",
+    "prompt": "May you park here?",
+    "context": "Under this sign is a plate: 'alleen opladen elektrische voertuigen'. You drive a petrol car and want to park for 10 minutes.",
+    "media": {
+      "sign": "E4"
+    },
+    "options": [
+      "Yes, as long as no electric car is waiting",
+      "Yes, 10 minutes does not count as parking",
+      "No, the space is only for electric vehicles that are charging"
+    ],
+    "answer": 2,
+    "explanation": "The plate under the sign limits the parking place to charging electric vehicles. A parking place may only be used by the vehicles and for the purpose shown on the sign or sub-plate. Ten minutes is still parking.",
+    "rule": "RVV 1990 art. 24",
+    "trap": "exception-word",
+    "trapNote": "The Dutch sub-plate changes a general parking place into a charging-only space.",
+    "difficulty": 2,
+    "tags": [
+      "sub-plate",
+      "charging",
+      "e4"
+    ]
+  },
+  {
+    "id": "parking-q043",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "single",
+    "prompt": "Is this allowed?",
+    "context": "This sign marks a row of spaces outside a station. You want to wait there in your car for a friend who arrives by train.",
+    "media": {
+      "sign": "E5"
+    },
+    "options": [
+      "No, this is a taxi rank: only taxis may park here",
+      "Yes, for at most 10 minutes",
+      "Yes, waiting in the car is only stopping"
+    ],
+    "answer": 0,
+    "explanation": "The sign marks a taxi rank (taxistandplaats). Waiting for someone is parking, and here only taxis may park. Use a normal parking space instead.",
+    "rule": "RVV 1990 art. 24; Appendix 1, sign E5",
+    "trap": "stop-vs-park",
+    "trapNote": "Waiting for your friend is parking, not stopping.",
+    "difficulty": 2,
+    "tags": [
+      "e5",
+      "taxi"
+    ]
+  },
+  {
+    "id": "parking-q044",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "single",
+    "prompt": "Which sign marks a car park for people who travel on by public transport?",
+    "media": {
+      "signs": [
+        "E12",
+        "E13"
+      ]
+    },
+    "options": [
+      "The sign with P+R",
+      "Neither: both are for permit holders",
+      "The sign with the word 'carpool'"
+    ],
+    "answer": 0,
+    "explanation": "P+R means park and ride: you leave the car and continue by train, tram, bus or metro. The carpool sign is for people who leave their car and travel on together in another car. Neither sign is about permits.",
+    "rule": "RVV 1990 Appendix 1, signs E12 and E13",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "e12",
+      "e13"
+    ]
+  },
+  {
+    "id": "parking-q045",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "multi",
+    "prompt": "You have no permit and no disabled parking card. At which places may you park your car? Choose all that apply.",
+    "options": [
+      "A taxi rank",
+      "A P+R car park, if you travel on by public transport",
+      "A disabled parking space",
+      "A space for permit holders (vergunninghouders)",
+      "A carpool car park, if you travel on in someone else's car"
+    ],
+    "answer": [
+      1,
+      4
+    ],
+    "explanation": "P+R and carpool car parks are open to everyone who uses them for their purpose. A taxi rank is for taxis, a permit-holder space needs the right permit, and a disabled space needs a valid disabled parking card. Parking there 'only for a minute' is still parking.",
+    "rule": "RVV 1990 art. 24 and 26",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "parking-places",
+      "signs"
+    ]
+  },
+  {
+    "id": "parking-q046",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "single",
+    "prompt": "May you park here now?",
+    "context": "Under this sign is a plate: 'ma t/m vr 7-19 h'. It is Sunday afternoon. There are no other signs or lines.",
+    "media": {
+      "sign": "E1"
+    },
+    "options": [
+      "Only with a parking disc",
+      "No, a parking ban always applies",
+      "Yes, the ban applies only from Monday to Friday between 7:00 and 19:00"
+    ],
+    "answer": 2,
+    "explanation": "The plate limits the ban to the days and hours shown. 'ma t/m vr' means Monday up to and including Friday. On Sunday the ban does not apply, so you may park. A parking disc has nothing to do with this sign.",
+    "rule": "RVV 1990 art. 67",
+    "trap": "exception-word",
+    "trapNote": "The sub-plate with Dutch day abbreviations decides when the sign applies.",
+    "difficulty": 2,
+    "tags": [
+      "sub-plate",
+      "dutch-words",
+      "e1"
+    ]
+  },
+  {
+    "id": "parking-q047",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "single",
+    "prompt": "What must you do?",
+    "context": "You drive into a zone with this sign and park along a blue line.",
+    "media": {
+      "sign": "E10"
+    },
+    "options": [
+      "Leave your parking lights on",
+      "Buy a ticket at a machine",
+      "Nothing: parking is free and unlimited here",
+      "Place a parking disc behind the windscreen, set to your arrival time"
+    ],
+    "answer": 3,
+    "explanation": "This is a parking disc zone, the blue zone. Along a blue line you must show a parking disc, clearly visible behind the windscreen, with the time you started parking. The blue zone limits how long you may stay: the sign or plate shows the maximum time.",
+    "rule": "RVV 1990 art. 25",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "blue-zone",
+      "parking-disc",
+      "e10"
+    ]
+  },
+  {
+    "id": "parking-q048",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "number",
+    "prompt": "To how many minutes past 10 may you set the parking disc at the latest?",
+    "context": "You park along a blue line at 10:05. You know you may round your arrival time up.",
+    "answer": 30,
+    "unit": "minutes",
+    "explanation": "You may round the arrival time up to the next half hour or whole hour, so 10:05 becomes 10:30. Setting 11:00 would be rounding twice, which is not allowed.",
+    "rule": "RVV 1990 art. 25",
+    "trap": "number-swap",
+    "trapNote": "Round up once, to the next half hour or hour: not to the next full hour whatever the time.",
+    "difficulty": 2,
+    "tags": [
+      "blue-zone",
+      "parking-disc",
+      "time"
+    ]
+  },
+  {
+    "id": "parking-q049",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "yesno",
+    "prompt": "Is this setting of the parking disc allowed?",
+    "context": "You park along a blue line at 13:20 and set your parking disc to 14:00.",
+    "answer": false,
+    "explanation": "No. You may round your arrival time up to the next half hour or whole hour, and no further. After 13:20 the next one is 13:30. Setting 14:00 skips a step and gives you time you do not have.",
+    "rule": "RVV 1990 art. 25",
+    "trap": "number-swap",
+    "trapNote": "Up to the next half hour or hour means the first one that comes.",
+    "difficulty": 2,
+    "tags": [
+      "blue-zone",
+      "parking-disc",
+      "time"
+    ]
+  },
+  {
+    "id": "parking-q050",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "single",
+    "prompt": "Is this allowed?",
+    "context": "Your 2 hours in the blue zone are over. You walk back to the car, turn the disc to the new time and leave the car where it is.",
+    "options": [
+      "Yes, but only once a day",
+      "No, the disc must show when you started parking, and the maximum time may not be exceeded",
+      "Yes, each new setting starts a new parking period"
+    ],
+    "answer": 1,
+    "explanation": "The disc must show the time you began parking, and you may not stay longer than the permitted time. Turning the disc forward while the car stays where it is only hides that you have overstayed. A new period does not start by turning the disc.",
+    "rule": "RVV 1990 art. 25",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "blue-zone",
+      "parking-disc"
+    ]
+  },
+  {
+    "id": "parking-q051",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "yesno",
+    "prompt": "May you use a parking disc with a mechanism that sets or moves the arrival time by itself?",
+    "answer": false,
+    "explanation": "No. A parking disc that sets or shifts the arrival time automatically may not be used. You set the time yourself when you start parking. Such gadgets are on sale, so do not assume they are allowed.",
+    "rule": "RVV 1990 art. 25",
+    "trap": "home-country-habit",
+    "trapNote": "A gadget you can buy is not automatically legal to use in the Netherlands.",
+    "difficulty": 2,
+    "tags": [
+      "parking-disc"
+    ]
+  },
+  {
+    "id": "parking-q052",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "single",
+    "prompt": "What does this sign tell you?",
+    "media": {
+      "sign": "E11"
+    },
+    "options": [
+      "The parking disc zone ends here",
+      "A zone with paid parking starts here",
+      "Parking is forbidden from here",
+      "From here you may park for at most 2 hours"
+    ],
+    "answer": 0,
+    "explanation": "The grey sign with the diagonal lines ends the parking disc zone. After it the disc rules of the zone no longer apply. It is not a parking ban: the general parking rules simply return.",
+    "rule": "RVV 1990 Appendix 1, sign E11",
+    "trap": "sign-lookalike",
+    "trapNote": "Diagonal lines through a grey sign mean 'end of', not 'forbidden'.",
+    "difficulty": 1,
+    "tags": [
+      "e11",
+      "blue-zone"
+    ]
+  },
+  {
+    "id": "parking-q053",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "yesno",
+    "prompt": "Must you set your parking disc?",
+    "context": "Inside a parking disc zone you park in a marked parking space with white lines. There is no blue line and no other sign or plate.",
+    "answer": false,
+    "explanation": "No. In a parking disc zone the disc is required in spaces with a blue line. In a marked space without a blue line you need no disc, unless a sign says otherwise. Outside marked spaces and blue lines you may not park in the zone at all.",
+    "rule": "RVV 1990 art. 25",
+    "trap": "picture-detail",
+    "trapNote": "Look at the colour of the line: the disc belongs to the blue one.",
+    "difficulty": 3,
+    "tags": [
+      "blue-zone",
+      "parking-disc"
+    ]
+  },
+  {
+    "id": "parking-q054",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "number",
+    "prompt": "For how many hours at most may he park where this sign applies?",
+    "context": "A driver shows a valid disabled parking card and a parking disc. He is driving the card holder.",
+    "media": {
+      "sign": "E1"
+    },
+    "answer": 3,
+    "unit": "hours",
+    "explanation": "With a valid disabled parking card you may park for up to 3 hours where the parking-ban sign applies, with a parking disc showing your start time. The parking must be directly linked to transporting the disabled person. This does not work at a no-stopping sign.",
+    "rule": "RVV 1990 art. 85",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "disabled-card",
+      "e1"
+    ]
+  },
+  {
+    "id": "parking-q055",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "multi",
+    "prompt": "Where may he park? Choose all that apply.",
+    "context": "A driver with a valid disabled parking card is driving the card holder.",
+    "options": [
+      "Along a continuous yellow line, for up to 3 hours",
+      "In a parking disc zone, without the zone's time limit",
+      "Along a broken yellow line, for up to 3 hours with a parking disc",
+      "In a general disabled parking space",
+      "In a disabled space reserved for another vehicle's number plate"
+    ],
+    "answer": [
+      1,
+      2,
+      3
+    ],
+    "explanation": "The card opens general disabled spaces, lifts the parking disc zone rules, and allows up to 3 hours at a parking-ban sign or a broken yellow line (with a disc), and also outside marked spaces in a home zone. It never lifts a stopping ban, so the continuous yellow line stays forbidden. A space reserved for one number plate is only for that vehicle.",
+    "rule": "RVV 1990 art. 26 and 85",
+    "trap": "exception-word",
+    "trapNote": "Broken versus continuous yellow, and 'reserved for a number plate', are the details that decide.",
+    "difficulty": 3,
+    "tags": [
+      "disabled-card",
+      "yellow-line"
+    ]
+  },
+  {
+    "id": "parking-q056",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "yesno",
+    "prompt": "May you use the card to park in a disabled parking space?",
+    "context": "Your grandfather has a disabled parking card. He stays at home. You take his card and drive to the shops alone.",
+    "answer": false,
+    "explanation": "No. The card may only be used when the parking is directly linked to transporting the disabled person it was issued to. The card belongs to the person, not to the car or the family. Without your grandfather in the car you park like everyone else.",
+    "rule": "RVV 1990 art. 26",
+    "trap": "scope",
+    "trapNote": "The card follows the person: no card holder to transport, no rights.",
+    "difficulty": 2,
+    "tags": [
+      "disabled-card"
+    ]
+  },
+  {
+    "id": "parking-q057",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "yesno",
+    "prompt": "May you park here?",
+    "context": "Under this sign is a white plate with a number plate that is not yours. You have your own valid disabled parking card.",
+    "media": {
+      "sign": "E6"
+    },
+    "answer": false,
+    "explanation": "No. A disabled space with a number plate under the sign is reserved for that one vehicle. Your own card only gives access to general disabled spaces. Look for the sub-plate before you park.",
+    "rule": "RVV 1990 art. 26",
+    "trap": "picture-detail",
+    "trapNote": "The small plate with a registration number turns a general space into a reserved one.",
+    "difficulty": 2,
+    "tags": [
+      "disabled-space",
+      "sub-plate",
+      "e6"
+    ]
+  },
+  {
+    "id": "parking-q058",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "multi",
+    "prompt": "Which of these are special manoeuvres, where you must let all other traffic go first? Choose all that apply.",
+    "options": [
+      "Driving straight on at a junction",
+      "Making a U-turn",
+      "Pulling away from the kerb",
+      "Changing lanes",
+      "Reversing"
+    ],
+    "answer": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "explanation": "Pulling away, reversing, turning round and changing lanes are all special manoeuvres: you let all other traffic go first. Driving straight on at a junction is normal driving, where the ordinary priority rules apply.",
+    "rule": "RVV 1990 art. 54",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "special-manoeuvre",
+      "list"
+    ]
+  },
+  {
+    "id": "parking-q059",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "pick",
+    "prompt": "You drive out of an exit and want to turn right. Car B wants to turn left. Tap the one who goes first.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "W": {},
+          "E": {},
+          "N": {},
+          "S": {
+            "surface": "exit"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "N",
+            "to": "E"
+          }
+        ],
+        "alt": "A road runs from west to east. A side road joins it from the north. Opposite, from the south, is an exit (a driveway with the pavement running across it). You (car A) come out of the exit from the south and want to turn right, to the east. Car B comes from the side road in the north and turns left, also to the east. There are no signs."
+      }
+    },
+    "answer": "B",
+    "explanation": "Leaving an exit is a special manoeuvre, so you let all other traffic go first, including car B. At an equal junction your right turn would go before an oncoming left turn, but you are not at an equal junction. You come out of an exit.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "The rule that a short turn goes before a long turn does not help someone leaving an exit.",
+    "difficulty": 3,
+    "tags": [
+      "exit",
+      "turning",
+      "scene"
+    ]
+  },
+  {
+    "id": "parking-q060",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "single",
+    "prompt": "You want to turn right into the entrance. Who goes first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "S": {},
+          "E": {
+            "surface": "exit"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "E"
+          },
+          {
+            "id": "B",
+            "kind": "bicycle",
+            "from": "S",
+            "to": "N"
+          }
+        ],
+        "alt": "A road runs from south to north. On the east side an entrance (a driveway with the pavement running across it) leaves the road. You (car A) come from the south and want to turn right into the entrance. Cyclist B also comes from the south, beside you on your right, and rides straight on to the north. There are no signs."
+      }
+    },
+    "options": [
+      "The cyclist",
+      "You, if you signalled in good time",
+      "You, if your car is ahead of the bicycle"
+    ],
+    "answer": 0,
+    "explanation": "Turning off the road into an entrance is a special manoeuvre, so all other traffic goes first. The cyclist riding straight on beside you goes before you. Look over your right shoulder before you turn.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "Being slightly ahead of a cyclist gives you no right to turn across their path.",
+    "difficulty": 2,
+    "tags": [
+      "entrance",
+      "cyclist",
+      "scene"
+    ]
+  },
+  {
+    "id": "parking-q061",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "yesno",
+    "prompt": "You drive out of an exit. A pedestrian walks along the pavement across the exit. Must you let the pedestrian go first?",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "W": {},
+          "E": {},
+          "S": {
+            "surface": "exit"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "pedestrian",
+            "cross": "S",
+            "walk": "E"
+          }
+        ],
+        "alt": "T-junction. A road runs from west to east. From the south an exit (a driveway with the pavement running across it) joins the road. You (car A) come out of the exit from the south and want to turn left, to the west. Pedestrian B walks east along the pavement and is crossing the mouth of the exit in front of you. There are no signs and there is no pedestrian crossing."
+      }
+    },
+    "answer": true,
+    "explanation": "Yes. When you make a special manoeuvre you let all other traffic go first, and that includes pedestrians. It does not matter that there is no zebra crossing. Leaving an exit is different from driving on an ordinary road.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "driver-vs-road-user",
+    "trapNote": "Art. 54 says all other traffic, not just drivers: pedestrians go first too.",
+    "difficulty": 3,
+    "tags": [
+      "exit",
+      "pedestrian",
+      "scene"
+    ]
+  },
+  {
+    "id": "parking-q062",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "pick",
+    "prompt": "You want to turn left into a driveway. Tap the road user who goes last.",
+    "media": {
+      "scene": {
+        "center": "plain",
+        "arms": {
+          "N": {},
+          "S": {},
+          "W": {
+            "surface": "exit"
+          }
+        },
+        "actors": [
+          {
+            "id": "A",
+            "kind": "car",
+            "you": true,
+            "from": "S",
+            "to": "W"
+          },
+          {
+            "id": "B",
+            "kind": "car",
+            "from": "N",
+            "to": "S"
+          },
+          {
+            "id": "C",
+            "kind": "pedestrian",
+            "cross": "W",
+            "walk": "N"
+          }
+        ],
+        "alt": "A road runs from south to north. On the west side an entrance (a driveway with the pavement running across it) leaves the road. You (car A) come from the south and want to turn left into the driveway on the west. Car B comes towards you from the north and drives straight on to the south. Pedestrian C walks north along the pavement and is crossing the mouth of the driveway. There are no signs."
+      }
+    },
+    "answer": "A",
+    "explanation": "Turning off the road into an entrance is a special manoeuvre, so you let all other traffic go first. Oncoming car B drives straight on, and pedestrian C on the pavement also goes before you. You turn in last.",
+    "rule": "RVV 1990 art. 54 and 18",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "entrance",
+      "oncoming",
+      "scene"
+    ]
+  },
+  {
+    "id": "parking-q063",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "single",
+    "prompt": "What do you do?",
+    "context": "You are parked along the kerb and want to drive off. In your mirror you see a cyclist coming from behind.",
+    "options": [
+      "Signal, let the cyclist pass, then pull away",
+      "Pull away quickly before the cyclist reaches you",
+      "Signal and pull away: the cyclist must slow down once you indicate"
+    ],
+    "answer": 0,
+    "explanation": "Pulling away is a special manoeuvre: all other traffic goes first, including the cyclist behind you. You must signal, but an indicator only shows your plan; it gives you no right to go. Look over your shoulder as well, because a mirror has blind spots.",
+    "rule": "RVV 1990 art. 54 and 55",
+    "trap": "priority-illusion",
+    "trapNote": "Indicating is a duty, not a right of way.",
+    "difficulty": 2,
+    "tags": [
+      "pulling-away",
+      "cyclist",
+      "indicator"
+    ]
+  },
+  {
+    "id": "parking-q064",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "multi",
+    "prompt": "When must a car driver signal with the direction indicator? Choose all that apply.",
+    "options": [
+      "When pulling away from the kerb",
+      "Before overtaking",
+      "When slowing down for a red light",
+      "Before changing lanes",
+      "When leaving a roundabout"
+    ],
+    "answer": [
+      0,
+      1,
+      3,
+      4
+    ],
+    "explanation": "You must indicate when you pull away, overtake, change lanes, join or leave the main carriageway, make any other important sideways move, and when you turn. Leaving a roundabout is turning off. Slowing down is shown by your brake lights, not by an indicator.",
+    "rule": "RVV 1990 art. 17 and 55",
+    "trap": null,
+    "difficulty": 2,
+    "tags": [
+      "indicator",
+      "signalling"
+    ]
+  },
+  {
+    "id": "parking-q065",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "yesno",
+    "prompt": "May you reverse on the hard shoulder back to your exit?",
+    "context": "You are on a motorway and have just driven 50 metres past your exit. The hard shoulder is empty.",
+    "media": {
+      "sign": "G1"
+    },
+    "answer": false,
+    "explanation": "No. Reversing and U-turns are forbidden on motorways, and the hard shoulder is for emergencies only. A missed exit is not an emergency. Drive on to the next exit.",
+    "rule": "RVV 1990 art. 43",
+    "trap": "looks-safe",
+    "trapNote": "The hard shoulder is empty and the exit is close, but both things you would do are banned.",
+    "difficulty": 1,
+    "tags": [
+      "reversing",
+      "motorway"
+    ]
+  },
+  {
+    "id": "parking-q066",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "single",
+    "prompt": "What does this sign forbid?",
+    "media": {
+      "sign": "F7"
+    },
+    "options": [
+      "Reversing",
+      "Turning left",
+      "Making a U-turn",
+      "Overtaking"
+    ],
+    "answer": 2,
+    "explanation": "The sign forbids turning round. Turning left into a side road is still allowed unless another sign forbids it. Do not read the bent arrow as a left-turn ban.",
+    "rule": "RVV 1990 Appendix 1, sign F7",
+    "trap": "sign-lookalike",
+    "trapNote": "The U-shaped arrow is about turning round, not about turning left.",
+    "difficulty": 1,
+    "tags": [
+      "f7",
+      "u-turn"
+    ]
+  },
+  {
+    "id": "parking-q067",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "single",
+    "prompt": "What applies?",
+    "context": "You are in a quiet street inside the built-up area and want to turn round. No sign forbids it.",
+    "options": [
+      "You may turn round, and once you have started others must wait for you",
+      "You may turn round, but you must let all other traffic go first",
+      "It is forbidden: you may only turn round at a roundabout"
+    ],
+    "answer": 1,
+    "explanation": "A U-turn is allowed where no sign forbids it and you are not on a motorway or expressway. It is a special manoeuvre, so all other traffic goes first during the whole turn, cyclists and pedestrians included. Starting the manoeuvre does not give you a right to finish it first.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "may-vs-must",
+    "trapNote": "You may turn round, but you must give way to everyone while you do it.",
+    "difficulty": 2,
+    "tags": [
+      "u-turn",
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "parking-q068",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "single",
+    "prompt": "Who must give way?",
+    "context": "You drive on the acceleration lane of a motorway. The right-hand lane is busy.",
+    "options": [
+      "Nobody: joining and through traffic take turns",
+      "You: joining the main carriageway is a special manoeuvre",
+      "Drivers on the motorway: they must make room for joining traffic"
+    ],
+    "answer": 1,
+    "explanation": "Moving from the acceleration lane onto the main carriageway is a special manoeuvre, so you let the traffic on the motorway go first. Drivers there often make room, which is polite, but they do not have to. Use the lane to match your speed and find a gap.",
+    "rule": "RVV 1990 art. 54",
+    "trap": "priority-illusion",
+    "trapNote": "Drivers who kindly move over make it feel like a right. It is not.",
+    "difficulty": 2,
+    "tags": [
+      "motorway",
+      "joining",
+      "acceleration-lane"
+    ]
+  },
+  {
+    "id": "parking-q069",
+    "topic": "parking",
+    "lesson": "parking-l06",
+    "type": "single",
+    "prompt": "Who must wait?",
+    "context": "You reverse out of a parking bay in a public car park. Another car drives along the lane behind you.",
+    "options": [
+      "The driver who comes from the left",
+      "The other driver, because your reversing lights are on",
+      "You, because reversing is a special manoeuvre"
+    ],
+    "answer": 2,
+    "explanation": "Reversing is a special manoeuvre, and so is pulling away: you let all other traffic go first. Reversing lights only warn others; they give you no priority. Left or right plays no part here.",
+    "rule": "RVV 1990 art. 54",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "reversing",
+      "car-park"
+    ]
+  },
+  {
+    "id": "parking-q070",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "type": "number",
+    "prompt": "You tow a broken-down car with a rope. What is the greatest distance allowed between the two vehicles?",
+    "answer": 5,
+    "unit": "m",
+    "explanation": "When towing, the distance from the back of the towing vehicle to the front of the towed vehicle may not be more than 5 metres. A longer gap makes the pair hard to control and hard for other road users to read.",
+    "rule": "RVV 1990 art. 53",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "towing",
+      "distance"
+    ]
+  },
+  {
+    "id": "parking-q071",
+    "topic": "parking",
+    "lesson": "parking-l05",
+    "type": "number",
+    "prompt": "At most how many minutes can your car stand here in total?",
+    "context": "Blue zone with a maximum of 2 hours. You arrive at 13:40 and round your disc up as far as allowed.",
+    "media": {
+      "sign": "E10"
+    },
+    "answer": 140,
+    "unit": "minutes",
+    "explanation": "You may round 13:40 up to 14:00. The 2 hours run from 14:00 until 16:00. From 13:40 to 16:00 is 140 minutes, not just 120.",
+    "rule": "RVV 1990 art. 25",
+    "trap": "number-swap",
+    "trapNote": "The rounding adds real time: 20 minutes on top of the 2 hours.",
+    "difficulty": 3,
+    "tags": [
+      "blue-zone",
+      "parking-disc",
+      "time"
+    ]
+  },
+  {
+    "id": "parking-q072",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "type": "yesno",
+    "prompt": "May you switch off all the lights of your car?",
+    "context": "It is night. Your car has broken down and stands on the hard shoulder of a motorway.",
+    "answer": false,
+    "explanation": "No. A car standing on a hard shoulder at night must show its parking lights and rear lights. Switch on the hazard lights too, to warn others. A dark car beside fast traffic is very hard to see.",
+    "rule": "RVV 1990 art. 38",
+    "trap": "scope",
+    "trapNote": "Unlit parking is for streets in town, not for a motorway hard shoulder.",
+    "difficulty": 2,
+    "tags": [
+      "breakdown",
+      "lights",
+      "motorway"
+    ]
+  },
+  {
+    "id": "parking-q073",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "type": "single",
+    "prompt": "Which lights must your car show?",
+    "context": "It is night. You park on the carriageway of a road outside the built-up area. Parking is allowed there.",
+    "options": [
+      "Hazard lights",
+      "No lights: a parked car needs none",
+      "Parking lights (sidelights) and rear lights",
+      "Dipped headlights"
+    ],
+    "answer": 2,
+    "explanation": "A car standing on the carriageway outside the built-up area must show its sidelights and rear lights at night, and by day when visibility is seriously reduced. Dipped headlights are for driving, and hazard lights are for danger, not for normal parking.",
+    "rule": "RVV 1990 art. 38",
+    "trap": "scope",
+    "trapNote": "Outside the built-up area on the carriageway: lights on. In a street in town: not required.",
+    "difficulty": 2,
+    "tags": [
+      "lights",
+      "night",
+      "outside-built-up"
+    ]
+  },
+  {
+    "id": "parking-q074",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "type": "single",
+    "prompt": "Which lights must you leave on?",
+    "context": "It is night. You park in a street inside the built-up area.",
+    "options": [
+      "Hazard lights",
+      "None: the lighting rule for a stationary car does not apply here",
+      "Parking lights and rear lights"
+    ],
+    "answer": 1,
+    "explanation": "The duty to show sidelights and rear lights when standing still applies outside built-up areas on the carriageway, and on parking strips, lay-bys, hard shoulders and refuges along motorways and expressways. In a street in town you may leave the car unlit.",
+    "rule": "RVV 1990 art. 38",
+    "trap": "scope",
+    "trapNote": "Same question, different place: inside the built-up area the answer flips.",
+    "difficulty": 1,
+    "tags": [
+      "lights",
+      "night",
+      "built-up-area"
+    ]
+  },
+  {
+    "id": "parking-q075",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "type": "single",
+    "prompt": "What should your passenger do?",
+    "context": "You have stopped along the kerb in a busy street. Your passenger sits behind you, on the road side.",
+    "options": [
+      "Slide across and get out on the pavement side",
+      "Open the road-side door a little and wait for traffic to steer round it",
+      "Get out on the road side quickly, after you switch on the hazard lights"
+    ],
+    "answer": 0,
+    "explanation": "Getting out on the pavement side keeps your passenger and the door away from passing traffic. On the road side a door can hit a cyclist or be hit by a car. You may never cause danger or hindrance when a door opens.",
+    "rule": "Road Traffic Act 1994 art. 5; good practice",
+    "trap": null,
+    "difficulty": 1,
+    "tags": [
+      "doors",
+      "passenger"
+    ]
+  },
+  {
+    "id": "parking-q076",
+    "topic": "parking",
+    "lesson": "parking-l04",
+    "type": "yesno",
+    "prompt": "May you park 2 metres before this sign?",
+    "context": "There is a plate with arrows under this sign. You want to park on the same side of the road, just before you reach the sign.",
+    "media": {
+      "signs": [
+        "E1",
+        "OB-pijl-beide"
+      ]
+    },
+    "answer": false,
+    "explanation": "No. The arrows under the sign point both ways: the parking ban applies before the sign and after it. You are still inside the stretch it covers. Stopping to let someone out would be allowed.",
+    "rule": "RVV 1990 art. 67; Appendix 1, sign E1",
+    "trap": "picture-detail",
+    "trapNote": "Arrows in both directions mean the sign stands in the middle of the ban.",
+    "difficulty": 3,
+    "tags": [
+      "e1",
+      "sub-plate"
+    ]
+  },
+  {
+    "id": "parking-q077",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "type": "yesno",
+    "prompt": "May you park there, with the front of your car facing the oncoming traffic?",
+    "context": "A two-way street in the built-up area, with no parking signs or lines. The only free space is on the left side of the road.",
+    "answer": true,
+    "explanation": "Yes. The Dutch rules do not forbid parking on the left side of a two-way street, facing the other way. In several other countries this is an offence, so foreign drivers often answer no. Remember that crossing over and pulling out again are special manoeuvres: everyone else goes first.",
+    "rule": "RVV 1990 art. 24 (no ban on this); ANWB",
+    "trap": "home-country-habit",
+    "trapNote": "Many countries require parking in the direction of travel; the Netherlands does not.",
+    "difficulty": 3,
+    "tags": [
+      "parking-direction",
+      "left-side"
+    ]
+  },
+  {
+    "id": "parking-q078",
+    "topic": "parking",
+    "lesson": "parking-l07",
+    "type": "single",
+    "prompt": "What is true?",
+    "context": "A friend tows your broken-down car with a rope. You sit at the wheel of the towed car to steer and brake.",
+    "options": [
+      "Only the driver of the front car counts as a driver",
+      "You need a valid driving licence as well",
+      "You need no licence, because your engine is off"
+    ],
+    "answer": 1,
+    "explanation": "Both people are driving: one tows, the other steers and brakes the towed car. So both need a valid licence. An engine that is off does not turn you into a passenger.",
+    "rule": "ANWB; Road Traffic Act 1994 art. 107",
+    "trap": "who-is-who",
+    "trapNote": "The person steering a towed car is still a driver.",
+    "difficulty": 2,
+    "tags": [
+      "towing",
+      "licence"
+    ]
+  }
+]

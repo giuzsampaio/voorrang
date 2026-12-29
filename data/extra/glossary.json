@@ -2,7 +2,8 @@
   {
     "nl": "uitgezonderd",
     "en": "except",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "the sign does not apply to the road users shown after it"
   },
   {
     "nl": "behalve",
@@ -12,7 +13,8 @@
   {
     "nl": "alleen",
     "en": "only",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "the sign applies to, or allows, only what is shown"
   },
   {
     "nl": "uitsluitend",
@@ -28,12 +30,14 @@
   {
     "nl": "bestemmingsverkeer",
     "en": "traffic with a destination in the area",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "you may enter only if you have to be at an address there; not for driving through"
   },
   {
     "nl": "aanwonenden",
     "en": "residents",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "people who live along that road"
   },
   {
     "nl": "bewoners",
@@ -183,9 +187,9 @@
   },
   {
     "nl": "over",
-    "en": "for the next (distance)",
+    "en": "in, after (a distance ahead)",
     "where": "sub-plates",
-    "note": "for example: over 500 m"
+    "note": "'over 500 m' means 500 metres from here; it does not mean 'for 500 metres'"
   },
   {
     "nl": "na",
@@ -195,7 +199,8 @@
   {
     "nl": "tot",
     "en": "until, up to",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "for days, check whether it says 't/m' (up to and including)"
   },
   {
     "nl": "van",
@@ -205,7 +210,8 @@
   {
     "nl": "t/m",
     "en": "up to and including",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "tot en met: the last day or number counts too"
   },
   {
     "nl": "ma",
@@ -225,17 +231,20 @@
   {
     "nl": "do",
     "en": "Thursday",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "Dutch for Thursday (donderdag), not the English verb"
   },
   {
     "nl": "vr",
     "en": "Friday",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "vrijdag"
   },
   {
     "nl": "za",
     "en": "Saturday",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "zaterdag"
   },
   {
     "nl": "zo",
@@ -251,7 +260,8 @@
   {
     "nl": "werkdagen",
     "en": "working days",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "usually Monday to Friday; read the sub-plate for exact days"
   },
   {
     "nl": "feestdagen",
@@ -261,7 +271,8 @@
   {
     "nl": "koopavond",
     "en": "late shopping evening",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "the evening when shops stay open late"
   },
   {
     "nl": "schooltijden",
@@ -300,13 +311,14 @@
   },
   {
     "nl": "bij ijzel",
-    "en": "in black ice",
+    "en": "when there is black ice",
     "where": "sub-plates"
   },
   {
     "nl": "let op",
     "en": "pay attention",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "a warning, not an order to stop"
   },
   {
     "nl": "pas op",
@@ -321,12 +333,14 @@
   {
     "nl": "uitrit",
     "en": "exit, driveway",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "a driver leaving an exit gives way to all other traffic"
   },
   {
     "nl": "inrit",
     "en": "entrance to a property",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "an entrance; do not park in front of it"
   },
   {
     "nl": "school",
@@ -346,17 +360,20 @@
   {
     "nl": "slecht wegdek",
     "en": "bad road surface",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "slow down"
   },
   {
     "nl": "zachte berm",
     "en": "soft verge",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "the verge can give way under your wheels"
   },
   {
     "nl": "tegenliggers",
     "en": "oncoming traffic",
-    "where": "sub-plates"
+    "where": "sub-plates",
+    "note": "vehicles coming towards you"
   },
   {
     "nl": "kruisend verkeer",
@@ -401,7 +418,8 @@
   {
     "nl": "onverplicht fietspad",
     "en": "optional cycle path",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "cyclists may use it but do not have to; no mopeds with yellow plate"
   },
   {
     "nl": "voetpad",
@@ -421,7 +439,8 @@
   {
     "nl": "erf",
     "en": "home zone",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "a home zone, not a farm yard: 15 km/h, park only in marked places"
   },
   {
     "nl": "woonerf",
@@ -431,7 +450,8 @@
   {
     "nl": "bebouwde kom",
     "en": "built-up area",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "starts and ends at the place-name signs, not at the first houses"
   },
   {
     "nl": "fietsstraat",
@@ -442,7 +462,8 @@
   {
     "nl": "auto te gast",
     "en": "the car is a guest",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "seen on cycle streets: drive slowly and do not push cyclists"
   },
   {
     "nl": "doorgaand verkeer",
@@ -467,7 +488,8 @@
   {
     "nl": "afgesloten",
     "en": "closed",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "closed; 'uitgezonderd' on a plate may still let some in"
   },
   {
     "nl": "weg afgesloten",
@@ -477,32 +499,38 @@
   {
     "nl": "rijbaan",
     "en": "carriageway",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "the whole part for vehicles, not one lane"
   },
   {
     "nl": "rijstrook",
     "en": "lane",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "one lane of the carriageway"
   },
   {
     "nl": "vluchtstrook",
     "en": "hard shoulder",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "emergencies only; a queue or phone call is not one"
   },
   {
     "nl": "spitsstrook",
     "en": "rush-hour lane",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "a hard shoulder used as a lane: only when the matrix signs open it"
   },
   {
     "nl": "pechhaven",
     "en": "emergency refuge bay",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "a bay for breakdowns, not for a break"
   },
   {
     "nl": "berm",
     "en": "verge",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "the roadside next to the carriageway"
   },
   {
     "nl": "brug",
@@ -527,7 +555,8 @@
   {
     "nl": "overweg",
     "en": "level crossing",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "railway crossing, not a flyover"
   },
   {
     "nl": "spoorwegovergang",
@@ -577,22 +606,26 @@
   {
     "nl": "afrit",
     "en": "motorway exit, slip road off",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "off the motorway; 'oprit' goes on"
   },
   {
     "nl": "oprit",
     "en": "slip road on, driveway",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "also the driveway of a house"
   },
   {
     "nl": "knooppunt",
     "en": "motorway junction",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "where motorways join, not an ordinary exit"
   },
   {
     "nl": "verzorgingsplaats",
     "en": "motorway service area",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "a services area, not a care home"
   },
   {
     "nl": "tankstation",
@@ -611,7 +644,7 @@
   },
   {
     "nl": "carpool",
-    "en": "car sharing",
+    "en": "car pooling, sharing a ride",
     "where": "road signs"
   },
   {
@@ -647,7 +680,8 @@
   {
     "nl": "snelweg",
     "en": "motorway",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "everyday word; the law says autosnelweg"
   },
   {
     "nl": "autosnelweg",
@@ -657,7 +691,8 @@
   {
     "nl": "autoweg",
     "en": "expressway",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "not just any road for cars: at least 50 km/h, 100 km/h limit, no stopping"
   },
   {
     "nl": "rotonde",
@@ -672,12 +707,14 @@
   {
     "nl": "splitsing",
     "en": "fork in the road",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "the road splits"
   },
   {
     "nl": "voorrangsweg",
     "en": "priority road",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "yellow diamond sign; outside town no parking on the carriageway"
   },
   {
     "nl": "voorrangskruispunt",
@@ -697,7 +734,8 @@
   {
     "nl": "drempel",
     "en": "speed hump",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "literally a threshold"
   },
   {
     "nl": "wegversmalling",
@@ -722,7 +760,8 @@
   {
     "nl": "file",
     "en": "traffic jam",
-    "where": "road signs"
+    "where": "road signs",
+    "note": "a Dutch false friend: a queue of traffic, not a document"
   },
   {
     "nl": "ongeval",
@@ -752,7 +791,8 @@
   {
     "nl": "doorgetrokken streep",
     "en": "continuous line",
-    "where": "road markings"
+    "where": "road markings",
+    "note": "you may not cross it, unless a broken line is on your side"
   },
   {
     "nl": "onderbroken streep",
@@ -762,7 +802,8 @@
   {
     "nl": "blokmarkering",
     "en": "block markings, between lanes and slip roads",
-    "where": "road markings"
+    "where": "road markings",
+    "note": "thick short blocks; at a bus stop they mark where you may not stop"
   },
   {
     "nl": "zebrapad",
@@ -787,33 +828,37 @@
   },
   {
     "nl": "busbaan",
-    "en": "bus lane",
+    "en": "busway, a separate road for buses",
     "where": "road markings"
   },
   {
     "nl": "busstrook",
-    "en": "bus lane",
+    "en": "bus lane on the carriageway",
     "where": "road markings"
   },
   {
     "nl": "verdrijvingsvlak",
     "en": "hatched area, do not drive on it",
-    "where": "road markings"
+    "where": "road markings",
+    "note": "the striped area is not a place to wait or filter"
   },
   {
     "nl": "puntstuk",
     "en": "striped point where lanes split or join",
-    "where": "road markings"
+    "where": "road markings",
+    "note": "do not drive over the striped point"
   },
   {
     "nl": "gele streep",
     "en": "yellow line, parking or stopping ban",
-    "where": "road markings"
+    "where": "road markings",
+    "note": "continuous: no stopping; broken: no parking"
   },
   {
     "nl": "blauwe streep",
     "en": "blue line, parking with a disc",
-    "where": "road markings"
+    "where": "road markings",
+    "note": "a parking disc is needed there"
   },
   {
     "nl": "voorsorteerstrook",
@@ -828,17 +873,20 @@
   {
     "nl": "invoegstrook",
     "en": "acceleration lane",
-    "where": "road markings"
+    "where": "road markings",
+    "note": "you give way to traffic already on the motorway"
   },
   {
     "nl": "uitrijstrook",
     "en": "exit lane",
-    "where": "road markings"
+    "where": "road markings",
+    "note": "often called uitvoegstrook"
   },
   {
     "nl": "rood kruis",
     "en": "red cross: lane closed",
-    "where": "matrix signs and lights"
+    "where": "matrix signs and lights",
+    "note": "lane closed: leave it, do not drive under the cross"
   },
   {
     "nl": "groene pijl",
@@ -858,7 +906,8 @@
   {
     "nl": "oranje",
     "en": "amber",
-    "where": "matrix signs and lights"
+    "where": "matrix signs and lights",
+    "note": "the word also means the colour orange; at lights it is amber"
   },
   {
     "nl": "groen",
@@ -918,12 +967,14 @@
   {
     "nl": "parkeren",
     "en": "to park",
-    "where": "parking"
+    "where": "parking",
+    "note": "waiting in the car for someone is also parking"
   },
   {
     "nl": "stilstaan",
     "en": "to stop briefly",
-    "where": "parking"
+    "where": "parking",
+    "note": "a short stop you choose; waiting in a queue is not an offence"
   },
   {
     "nl": "parkeerschijf",
@@ -943,7 +994,8 @@
   {
     "nl": "kenteken",
     "en": "number plate, registration",
-    "where": "parking"
+    "where": "parking",
+    "note": "the registration number, not the plate itself"
   },
   {
     "nl": "kentekenplaat",
@@ -988,7 +1040,8 @@
   {
     "nl": "kwartier",
     "en": "quarter of an hour",
-    "where": "parking"
+    "where": "parking",
+    "note": "15 minutes"
   },
   {
     "nl": "half uur",
@@ -1008,7 +1061,8 @@
   {
     "nl": "pinnen",
     "en": "to pay by card",
-    "where": "parking"
+    "where": "parking",
+    "note": "pay with a bank card and PIN"
   },
   {
     "nl": "bevestigen",
@@ -1037,8 +1091,9 @@
   },
   {
     "nl": "garage",
-    "en": "parking garage",
-    "where": "parking"
+    "en": "garage; repair shop or car dealer",
+    "where": "parking",
+    "note": "often a car repair business, not a place for public parking"
   },
   {
     "nl": "parkeergarage",
@@ -1108,12 +1163,14 @@
   {
     "nl": "groot licht",
     "en": "main beam",
-    "where": "vehicle and safety"
+    "where": "vehicle and safety",
+    "note": "not 'large lamp': the full beam"
   },
   {
     "nl": "stadslicht",
     "en": "sidelights",
-    "where": "vehicle and safety"
+    "where": "vehicle and safety",
+    "note": "not enough for driving at night"
   },
   {
     "nl": "mistlicht",
@@ -1153,7 +1210,8 @@
   {
     "nl": "band",
     "en": "tyre",
-    "where": "vehicle and safety"
+    "where": "vehicle and safety",
+    "note": "a tyre, not a belt"
   },
   {
     "nl": "profieldiepte",
@@ -1213,17 +1271,20 @@
   {
     "nl": "snorfiets",
     "en": "light moped, blue plate",
-    "where": "vehicle and safety"
+    "where": "vehicle and safety",
+    "note": "follows the rules for cyclists unless stated otherwise; helmet compulsory"
   },
   {
     "nl": "bromfiets",
     "en": "moped, yellow plate",
-    "where": "vehicle and safety"
+    "where": "vehicle and safety",
+    "note": "not a motor vehicle in the traffic rules"
   },
   {
     "nl": "brommobiel",
     "en": "microcar",
-    "where": "vehicle and safety"
+    "where": "vehicle and safety",
+    "note": "follows car rules; not on motorways or expressways"
   },
   {
     "nl": "speed-pedelec",
@@ -1253,7 +1314,8 @@
   {
     "nl": "voorrangsvoertuig",
     "en": "priority vehicle",
-    "where": "vehicle and safety"
+    "where": "vehicle and safety",
+    "note": "only with blue flashing lights and siren together"
   },
   {
     "nl": "rijhulpsysteem",
@@ -1418,7 +1480,8 @@
   {
     "nl": "herexamen",
     "en": "resit",
-    "where": "CBR booking"
+    "where": "CBR booking",
+    "note": "an exam you take again"
   },
   {
     "nl": "bevestiging",
@@ -1588,7 +1651,8 @@
   {
     "nl": "goed",
     "en": "correct",
-    "where": "exam day"
+    "where": "exam day",
+    "note": "also means 'good'"
   },
   {
     "nl": "fout",
@@ -1599,5 +1663,64 @@
     "nl": "punten",
     "en": "points",
     "where": "exam day"
+  },
+  {
+    "nl": "slagboom",
+    "en": "barrier (at a crossing or car park)",
+    "where": "road signs",
+    "note": "not a tree (boom): a pole that closes the way"
+  },
+  {
+    "nl": "wegomlegging",
+    "en": "diversion",
+    "where": "road signs",
+    "note": "the road is re-routed; follow the yellow signs"
+  },
+  {
+    "nl": "gestremd",
+    "en": "blocked, closed",
+    "where": "road signs",
+    "note": "'doorgaand verkeer gestremd' means closed to through traffic"
+  },
+  {
+    "nl": "aanliggend",
+    "en": "adjoining, next to",
+    "where": "sub-plates",
+    "note": "e.g. access only to properties along that road"
+  },
+  {
+    "nl": "vluchtheuvel",
+    "en": "traffic island, refuge",
+    "where": "road markings",
+    "note": "not a hill"
+  },
+  {
+    "nl": "middenberm",
+    "en": "central reservation",
+    "where": "road signs"
+  },
+  {
+    "nl": "eenrichtingsverkeer",
+    "en": "one-way traffic",
+    "where": "road signs",
+    "note": "'uitgezonderd' plates may let cyclists come towards you"
+  },
+  {
+    "nl": "voorrang verlenen",
+    "en": "to give priority",
+    "where": "road signs",
+    "note": "owed to drivers"
+  },
+  {
+    "nl": "bestuurder",
+    "en": "driver",
+    "where": "vehicle and safety",
+    "note": "every road user except a pedestrian, so cyclists too"
+  },
+  {
+    "nl": "weggebruiker",
+    "en": "road user",
+    "where": "vehicle and safety",
+    "note": "includes pedestrians"
   }
 ]

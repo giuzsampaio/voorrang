@@ -1,0 +1,570 @@
+[
+  {
+    "id": "speed-f001",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "front": "Car, built-up area, no speed signs: maximum speed?",
+    "back": "50 km/h. The place-name sign starts the limit; no round sign is needed.",
+    "tags": [
+      "number",
+      "built-up-area"
+    ]
+  },
+  {
+    "id": "speed-f002",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "front": "Car, ordinary road outside the built-up area, no signs: maximum speed?",
+    "back": "80 km/h. Not 90 or 100 as in many other countries.",
+    "tags": [
+      "number",
+      "home-country-habit"
+    ]
+  },
+  {
+    "id": "speed-f003",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "front": "Car on an expressway (autoweg), no signs: maximum speed?",
+    "back": "100 km/h.",
+    "sign": "G3",
+    "tags": [
+      "number",
+      "expressway"
+    ]
+  },
+  {
+    "id": "speed-f004",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "front": "What is the legal maximum speed on a motorway when no sign limits it?",
+    "back": "130 km/h. The 100 km/h daytime limit applies only where signs show it.",
+    "sign": "G1",
+    "tags": [
+      "number",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-f005",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "front": "Maximum speed in a home zone (erf)?",
+    "back": "15 km/h. \"Walking pace\" has an exact legal figure: not 5, 10 or 30.",
+    "sign": "G5",
+    "tags": [
+      "number",
+      "erf"
+    ]
+  },
+  {
+    "id": "speed-f006",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "front": "You pass a 30 zone sign and turn into a side street without signs. Limit?",
+    "back": "Still 30 km/h. A zone limit applies in the whole area until the end-of-zone sign.",
+    "sign": "A1-30zone",
+    "tags": [
+      "zone"
+    ]
+  },
+  {
+    "id": "speed-f007",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "front": "What applies after the sign \"end of speed limit\"?",
+    "back": "The general limit for that type of road, for example 80 km/h outside the built-up area. Never \"no limit\".",
+    "sign": "A2",
+    "tags": [
+      "trap",
+      "end-of-limit"
+    ]
+  },
+  {
+    "id": "speed-f008",
+    "topic": "speed",
+    "lesson": "speed-l01",
+    "front": "Outside the built-up area: what does green between a double centre line tell you?",
+    "back": "It is the marking of a 100 km/h road. Signs still go before markings.",
+    "tags": [
+      "road-markings"
+    ]
+  },
+  {
+    "id": "speed-f009",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "front": "Motorway sign: 100 with sub-plate \"6 - 19 h\". What is the limit at 20:00 if there is no other sign?",
+    "back": "130 km/h. The sign counts only from 06:00 to 19:00; after that the legal limit applies.",
+    "sign": "A1-100",
+    "tags": [
+      "motorway",
+      "sub-plate"
+    ]
+  },
+  {
+    "id": "speed-f010",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "front": "May you ever drive 130 km/h on a motorway in the daytime?",
+    "back": "Yes, where a sign shows 130 without a time plate. A few stretches have this since April 2025, such as the A7 across the Afsluitdijk.",
+    "sign": "A1-130",
+    "tags": [
+      "motorway",
+      "absolute-words"
+    ]
+  },
+  {
+    "id": "speed-f011",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "front": "An electronic sign shows 70 without a red ring. Limit or advice?",
+    "back": "A limit. Every speed on an electronic sign is a maximum speed, with or without a red ring.",
+    "sign": "A3",
+    "tags": [
+      "electronic-sign",
+      "look-alike"
+    ]
+  },
+  {
+    "id": "speed-f012",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "front": "Which sign shows only a recommended speed?",
+    "back": "The blue square with a white number. It is advice, not a legal limit.",
+    "sign": "A4",
+    "tags": [
+      "advisory-speed",
+      "look-alike"
+    ]
+  },
+  {
+    "id": "speed-f013",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "front": "A fixed sign shows 100 and the electronic signs show 80. Which applies?",
+    "back": "80 km/h. When signs show different maximum speeds, the lowest applies.",
+    "tags": [
+      "electronic-sign",
+      "lowest-limit"
+    ]
+  },
+  {
+    "id": "speed-f014",
+    "topic": "speed",
+    "lesson": "speed-l02",
+    "front": "Amber lights flash next to the speed on an electronic sign. Meaning?",
+    "back": "Extra warning of danger ahead, often the tail of a queue. The number stays a limit.",
+    "tags": [
+      "electronic-sign",
+      "queue"
+    ]
+  },
+  {
+    "id": "speed-f015",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "Car with a trailer (up to 3,500 kg) on a motorway or expressway: maximum speed?",
+    "back": "90 km/h, even if the signs show 100, 120 or 130. With a trailer over 3,500 kg it is 80 km/h.",
+    "tags": [
+      "number",
+      "trailer"
+    ]
+  },
+  {
+    "id": "speed-f016",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "Car with a trailer on an ordinary road outside the built-up area: maximum speed?",
+    "back": "80 km/h. The trailer limit of 90 is a ceiling; the road's own limit still applies.",
+    "tags": [
+      "number",
+      "trailer",
+      "trap"
+    ]
+  },
+  {
+    "id": "speed-f017",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "Camper van over 3,500 kg, registered as a commercial vehicle: maximum speed outside the built-up area?",
+    "back": "80 km/h on every road, also on motorways. A camper van up to 3,500 kg has the same limits as a car.",
+    "tags": [
+      "number",
+      "camper-van"
+    ]
+  },
+  {
+    "id": "speed-f018",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "Legal maximum speed for a lorry on a motorway?",
+    "back": "80 km/h.",
+    "tags": [
+      "number",
+      "lorry"
+    ]
+  },
+  {
+    "id": "speed-f019",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "Moped (yellow plate): maximum speeds?",
+    "back": "45 km/h on the carriageway. On a cycle/moped path: 30 km/h in a built-up area, 40 km/h outside it.",
+    "tags": [
+      "number",
+      "moped"
+    ]
+  },
+  {
+    "id": "speed-f020",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "Light moped (snorfiets, blue plate): maximum speed?",
+    "back": "25 km/h.",
+    "tags": [
+      "number",
+      "light-moped"
+    ]
+  },
+  {
+    "id": "speed-f021",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "Who may use a motorway?",
+    "back": "Only motor vehicles that can and may drive at least 60 km/h. So no mopeds, microcars or tractors.",
+    "sign": "G1",
+    "tags": [
+      "number",
+      "motorway",
+      "access"
+    ]
+  },
+  {
+    "id": "speed-f022",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "Who may use an expressway?",
+    "back": "Only motor vehicles that can and may drive at least 50 km/h. A microcar (45 km/h) may not.",
+    "sign": "G3",
+    "tags": [
+      "number",
+      "expressway",
+      "access"
+    ]
+  },
+  {
+    "id": "speed-f023",
+    "topic": "speed",
+    "lesson": "speed-l03",
+    "front": "A sign shows 130 but your vehicle has its own limit of 90. Which applies?",
+    "back": "90 km/h. A higher number on a sign never lifts the special limit of your vehicle.",
+    "tags": [
+      "trailer",
+      "lowest-limit"
+    ]
+  },
+  {
+    "id": "speed-f024",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "front": "What does the basic speed rule (article 19) say?",
+    "back": "You must always be able to stop within the distance that you can see to be clear.",
+    "tags": [
+      "rule",
+      "safe-speed"
+    ]
+  },
+  {
+    "id": "speed-f025",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "front": "Stopping distance = ?",
+    "back": "Reaction distance + braking distance.",
+    "tags": [
+      "definition",
+      "stopping-distance"
+    ]
+  },
+  {
+    "id": "speed-f026",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "front": "You double your speed. What happens to reaction distance and braking distance?",
+    "back": "Reaction distance doubles. Braking distance becomes about four times as long.",
+    "tags": [
+      "number",
+      "trap",
+      "braking-distance"
+    ]
+  },
+  {
+    "id": "speed-f027",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "front": "What makes the reaction distance longer? And the braking distance?",
+    "back": "Reaction: tiredness, alcohol, medicines, distraction, more speed. Braking: more speed, wet or slippery road, worn tyres, bad brakes, heavy load.",
+    "tags": [
+      "trap",
+      "stopping-distance"
+    ]
+  },
+  {
+    "id": "speed-f028",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "front": "Rule of thumb: reaction distance at 100 km/h with 1 second reaction time?",
+    "back": "About 28 to 30 metres (speed / 10 x 3). You travel this far before you brake.",
+    "tags": [
+      "rule-of-thumb",
+      "reaction-distance"
+    ]
+  },
+  {
+    "id": "speed-f029",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "front": "Rough stopping distance (VVN figures) of an alert driver on a good dry road at 50 and at 100 km/h?",
+    "back": "About 26 m at 50 km/h (14 + 12) and 76 m at 100 km/h (28 + 48). A guide, not law: braking distance grows four times when speed doubles.",
+    "tags": [
+      "rule-of-thumb",
+      "stopping-distance"
+    ]
+  },
+  {
+    "id": "speed-f030",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "front": "How do you use the two-second rule?",
+    "back": "Count from the moment the vehicle in front passes a fixed point. You should reach it at least 2 seconds later. Leave more in rain or fog.",
+    "tags": [
+      "following-distance"
+    ]
+  },
+  {
+    "id": "speed-f031",
+    "topic": "speed",
+    "lesson": "speed-l04",
+    "front": "Is there a minimum speed on Dutch roads?",
+    "back": "No, also not on motorways. But driving very slowly for no reason and hindering others is an offence.",
+    "tags": [
+      "home-country-habit",
+      "minimum-speed"
+    ]
+  },
+  {
+    "id": "speed-f032",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "On which side do you overtake, and where is overtaking always forbidden?",
+    "back": "On the left. Never just before or on a zebra crossing.",
+    "tags": [
+      "rule",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "speed-f033",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "The driver ahead has moved to the left and signals a left turn. How do you overtake?",
+    "back": "On the right. This is not a choice: such a driver must be overtaken on the right.",
+    "tags": [
+      "may-vs-must",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "speed-f034",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "May you overtake a tram on the right?",
+    "back": "Yes, drivers may overtake trams on the right. At a stop, let passengers get on and off first.",
+    "tags": [
+      "tram",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "speed-f035",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "No-overtaking sign with two cars: what may you still overtake?",
+    "back": "Mopeds and cyclists: they are not motor vehicles. Not a tractor or a motorcycle. Passing a parked vehicle is also allowed.",
+    "sign": "F1",
+    "tags": [
+      "who-is-who",
+      "overtaking"
+    ]
+  },
+  {
+    "id": "speed-f036",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "No-overtaking sign with a red lorry: for whom?",
+    "back": "Only for lorry drivers. A passenger car may overtake.",
+    "sign": "F3",
+    "tags": [
+      "scope",
+      "look-alike"
+    ]
+  },
+  {
+    "id": "speed-f037",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "Overtaking or passing: what is the difference?",
+    "back": "Overtaking: going past traffic that moves in your direction. Passing: going past something that stands still, such as a parked car.",
+    "tags": [
+      "overtake-vs-pass",
+      "definition"
+    ]
+  },
+  {
+    "id": "speed-f038",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "Double centre line, solid on your side and broken on the other side. May you cross?",
+    "back": "No. Only the line on your own side counts, and you may not cross a solid line.",
+    "tags": [
+      "road-markings",
+      "picture-detail"
+    ]
+  },
+  {
+    "id": "speed-f039",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "When may you use your horn or flash your headlights?",
+    "back": "Only to warn of danger. Not to greet, to thank or to announce an overtake.",
+    "tags": [
+      "home-country-habit",
+      "signals"
+    ]
+  },
+  {
+    "id": "speed-f040",
+    "topic": "speed",
+    "lesson": "speed-l05",
+    "front": "Someone overtakes you. What do you do?",
+    "back": "Keep to the right and do not speed up.",
+    "tags": [
+      "overtaking",
+      "being-overtaken"
+    ]
+  },
+  {
+    "id": "speed-f041",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "front": "You join a motorway from the acceleration lane. Who gives way?",
+    "back": "You do. Joining is a special manoeuvre, so traffic on the main carriageway goes first.",
+    "tags": [
+      "motorway",
+      "special-manoeuvre"
+    ]
+  },
+  {
+    "id": "speed-f042",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "front": "Three things you may never do on the carriageway of a motorway or expressway?",
+    "back": "Stop, reverse and make a U-turn.",
+    "tags": [
+      "motorway",
+      "expressway",
+      "bans"
+    ]
+  },
+  {
+    "id": "speed-f043",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "front": "When may you use the hard shoulder or an emergency refuge?",
+    "back": "Only in an emergency, such as a breakdown. Not for a phone call, a rest or a missed exit.",
+    "sign": "L14",
+    "tags": [
+      "motorway",
+      "hard-shoulder"
+    ]
+  },
+  {
+    "id": "speed-f044",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "front": "Car with caravan, combination longer than 7 metres, motorway with three or more lanes: which lanes?",
+    "back": "Only the two right-hand lanes.",
+    "tags": [
+      "number",
+      "trailer",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-f045",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "front": "When may you pass on the right on a motorway?",
+    "back": "Only in a queue, or when you drive on the right of a block marking, for example on an exit lane.",
+    "tags": [
+      "overtake-on-right",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-f046",
+    "topic": "speed",
+    "lesson": "speed-l06",
+    "front": "Weaving section: who has priority, the drivers who join or the drivers who leave?",
+    "back": "Nobody. All of them change lanes, which is a special manoeuvre. Give each other room.",
+    "tags": [
+      "motorway",
+      "weaving",
+      "priority-illusion"
+    ]
+  },
+  {
+    "id": "speed-f047",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "front": "Lane signals: red cross, white arrow, green arrow?",
+    "back": "Red cross: lane closed. White arrow: change lanes, a red cross follows. Green arrow or a speed: the lane is open.",
+    "tags": [
+      "lane-signals",
+      "motorway"
+    ]
+  },
+  {
+    "id": "speed-f048",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "front": "A rush-hour lane has a red cross above it. What is it now?",
+    "back": "A hard shoulder again: emergencies only.",
+    "tags": [
+      "rush-hour-lane",
+      "hard-shoulder"
+    ]
+  },
+  {
+    "id": "speed-f049",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "front": "Fire or smoke ahead in a tunnel and traffic has stopped. What do you do?",
+    "back": "Switch off the engine, leave the key in the car and walk to the nearest emergency exit. Never turn round or reverse.",
+    "tags": [
+      "tunnel",
+      "fire"
+    ]
+  },
+  {
+    "id": "speed-f050",
+    "topic": "speed",
+    "lesson": "speed-l07",
+    "front": "Must you form an emergency corridor in every Dutch motorway queue?",
+    "back": "No, the law has no such general duty. You must let priority vehicles through and keep the hard shoulder free.",
+    "tags": [
+      "home-country-habit",
+      "queue"
+    ]
+  }
+]

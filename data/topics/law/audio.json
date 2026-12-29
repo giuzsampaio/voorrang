@@ -1,0 +1,582 @@
+{
+  "topic": "law",
+  "episodes": [
+    {
+      "id": "law-a01",
+      "kind": "briefing",
+      "title": "You, your licence and the law",
+      "summary": "Alcohol, phones, licences, police, accidents, first aid and liability.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "The Hague. The last stop on our trip, and the last chapter of the theory: you, your licence, and the law. Today is about what you may do, what you must do, and what happens when it goes wrong."
+        },
+        {
+          "v": "B",
+          "text": "No junctions today? I was just getting good at shark teeth."
+        },
+        {
+          "v": "A",
+          "text": "No shark teeth. But there are lawyers, which is nearly the same. Start with the rule behind all other rules. Article 5 of the Road Traffic Act. You may not cause danger or hindrance on the road, and you may not behave in a way that could cause it."
+        },
+        {
+          "v": "B",
+          "text": "That sounds very broad."
+        },
+        {
+          "v": "A",
+          "text": "It is meant to be broad. Imagine you drive on a priority road and a car from a side street ignores you. You could still brake. What do you do?"
+        },
+        {
+          "v": "B",
+          "text": "I have priority, so I sound the horn and keep going."
+        },
+        {
+          "v": "A",
+          "text": "And then there is a crash, and you have also broken article 5. Priority is something other people must give you. You may not take it by force. Brake."
+        },
+        {
+          "v": "B",
+          "text": "And article 6?"
+        },
+        {
+          "v": "A",
+          "text": "That is the heavy one. If by your own fault you cause an accident in which somebody is killed or seriously injured, that is a crime. Looking at your navigation for too long can be enough."
+        },
+        {
+          "v": "B",
+          "text": "All right. What about the police?"
+        },
+        {
+          "v": "A",
+          "text": "Instructions from police and recognisable traffic controllers go above traffic lights, signs and rules. Green light, officer says stop: you stop. An unmarked car showing the words stop police in red letters also means stop."
+        },
+        {
+          "v": "B",
+          "text": "And an ambulance behind me when my light is red?"
+        },
+        {
+          "v": "A",
+          "text": "Blue flashing lights and a siren mean priority. Make room if you can, but do not drive through the red light to do it. People think they are being helpful and collect a fine, or worse."
+        },
+        {
+          "v": "B",
+          "text": "Now the numbers. I know this one. Alcohol is 0.5 promille."
+        },
+        {
+          "v": "A",
+          "text": "For an experienced driver, yes. For a novice it is 0.2 promille. You are a novice for 5 years after your first licence, and 7 years if that first licence came at 16. But if you then get your car licence at 17, it is 5 years from that car licence."
+        },
+        {
+          "v": "B",
+          "text": "Then there are higher numbers too, are there not?"
+        },
+        {
+          "v": "A",
+          "text": "Yes, and they are about something else. Above 1.3 promille the police take an experienced driver's licence on the spot. For a novice that level is 0.8 promille. So always ask: is it the limit, or the level at which the licence goes?"
+        },
+        {
+          "v": "B",
+          "text": "Can they test me if I look perfectly sober?"
+        },
+        {
+          "v": "A",
+          "text": "They can. They do not need a suspicion, and refusing is an offence. Also, you may not let someone drive if you know, or should know, that he has had too much. The person with the keys can be punished too."
+        },
+        {
+          "v": "B",
+          "text": "And the morning after?"
+        },
+        {
+          "v": "A",
+          "text": "The body removes about one glass in 1 to 1.5 hours. Coffee, showers and big breakfasts do nothing. You can feel fresh and still be over the limit."
+        },
+        {
+          "v": "B",
+          "text": "Drugs?"
+        },
+        {
+          "v": "A",
+          "text": "Many drugs have a very low limit in the blood. And if you combine drugs, or drugs with alcohol, the limit is zero. The police use a saliva test, then a blood test."
+        },
+        {
+          "v": "B",
+          "text": "What if the drug came from a pharmacy?"
+        },
+        {
+          "v": "A",
+          "text": "A prescription is not permission. A yellow sticker on a medicine box means it can affect your driving. Ask the pharmacist whether you may drive, and from when."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "A",
+          "text": "Next, fitness. You are responsible for being fit to drive. If your eyesight or your health changes, talk to a doctor, even if your licence is valid for years. From the age of 75 a medical examination is required to renew."
+        },
+        {
+          "v": "B",
+          "text": "And if I am just tired?"
+        },
+        {
+          "v": "A",
+          "text": "Then you stop and sleep. An open window and loud music are not medicine."
+        },
+        {
+          "v": "B",
+          "text": "Phones. I thought I knew this one too."
+        },
+        {
+          "v": "A",
+          "text": "While driving you may not hold a mobile electronic device. Phone, tablet, music player. That includes cyclists. Holding it while standing completely still at a red light is not forbidden, but the moment you roll, it is."
+        },
+        {
+          "v": "B",
+          "text": "A holder on the dashboard?"
+        },
+        {
+          "v": "A",
+          "text": "You may operate a device in a holder, and hands-free calls are allowed. But if the call makes you dangerous, article 5 comes back."
+        },
+        {
+          "v": "B",
+          "text": "Let us talk about my licence."
+        },
+        {
+          "v": "A",
+          "text": "Category B covers cars and vans up to 3,500 kilos and at most 8 passengers besides you. It includes mopeds, but no motorcycle. A normal licence is valid for 10 years."
+        },
+        {
+          "v": "B",
+          "text": "And the young drivers?"
+        },
+        {
+          "v": "A",
+          "text": "They may take the theory exam at 16, start lessons at 16 and a half and take the test at 17. Until 18 they need a registered coach of at least 27, who has had a licence for at least 5 years."
+        },
+        {
+          "v": "B",
+          "text": "Novice points. Give it to me slowly."
+        },
+        {
+          "v": "A",
+          "text": "A novice can get a point for causing danger, for a serious accident, for tailgating above 80 kilometres per hour, or for speeding by more than 40 kilometres per hour on a motorway, or more than 30 elsewhere. With 2 points your driving is investigated."
+        },
+        {
+          "v": "B",
+          "text": "And when do they take the licence straight away for speed?"
+        },
+        {
+          "v": "A",
+          "text": "In a car at 50 kilometres per hour or more over the limit. The licence can also be taken for alcohol, refusing a test or dangerous driving. And you may then have to take a course, which you pay for."
+        },
+        {
+          "pause": 1
+        },
+        {
+          "v": "B",
+          "text": "Right. Now I have crashed. Tell me what to do."
+        },
+        {
+          "v": "A",
+          "text": "Stop. Protect yourself and warn others. Check for injuries. Call 112 if someone is hurt or there is danger. Then exchange details. Use hazard lights. Without them, place a warning triangle about 30 metres away if others might not see you in time."
+        },
+        {
+          "v": "B",
+          "text": "And the safety vest?"
+        },
+        {
+          "v": "A",
+          "text": "Very sensible, but not compulsory in the Netherlands. The European accident form records what happened. Signing it does not mean you admit guilt. Never drive away, not even after a scratch on an empty car."
+        },
+        {
+          "v": "B",
+          "text": "First aid?"
+        },
+        {
+          "v": "A",
+          "text": "Your own safety first. Then check the person and call 112. No normal breathing means resuscitation, and the operator will help. Press hard on severe bleeding. Cool burns with lukewarm water for 10 to 20 minutes. Keep a motorcycle helmet on unless breathing requires you to take it off. Give nothing to drink."
+        },
+        {
+          "v": "B",
+          "text": "Last point?"
+        },
+        {
+          "v": "A",
+          "text": "If you hit a cyclist or pedestrian, you are in principle liable for their damage. For a child under 14 fully, unless it was deliberate or close to it. From 14 at least half, unless you truly could not have prevented it. So drive around them as if they are glass."
+        },
+        {
+          "v": "B",
+          "text": "What do the police check when they stop me on an ordinary day?"
+        },
+        {
+          "v": "A",
+          "text": "Your driving licence, the original one, and the registration card of the car. A photo on your phone is not enough. And from the age of 14 everybody must be able to show identity."
+        },
+        {
+          "v": "B",
+          "text": "And the car itself?"
+        },
+        {
+          "v": "A",
+          "text": "It needs third party insurance for as long as it is registered, even if it never leaves your street. When you sell it, transfer the registration to the buyer at once, or the duties stay with you. If you put it away for a long time, you can suspend the registration, but then it may not stand on the public road."
+        },
+        {
+          "v": "B",
+          "text": "Danger, hindrance, numbers, phone, details, first aid. And the pie?"
+        },
+        {
+          "v": "A",
+          "text": "The pie is liable to stay with me until tomorrow."
+        }
+      ]
+    },
+    {
+      "id": "law-a02",
+      "kind": "recall",
+      "title": "Law in a flash",
+      "summary": "Rapid questions on numbers and duties, with time to answer.",
+      "segments": [
+        {
+          "v": "A",
+          "text": "Quick recall from The Hague. I ask, you answer out loud in the pause, and then I give the answer. No looking at the pie."
+        },
+        {
+          "v": "A",
+          "text": "What does article 5 of the Road Traffic Act forbid?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Causing danger or hindrance, or behaving so that you could. It applies even when you have priority. The ban on danger always comes before your wish to use your priority."
+        },
+        {
+          "v": "A",
+          "text": "Who must obey that article?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Every road user. Pedestrians too, because they are road users. The Act speaks of road users, which is a wider word than drivers."
+        },
+        {
+          "v": "A",
+          "text": "Your light is green and a police officer tells you to stop. What do you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Stop. Instructions go above traffic lights, signs and rules. The officer may know about something that the lights cannot see."
+        },
+        {
+          "v": "A",
+          "text": "An unmarked car shows stop police in red letters. Must you stop?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Yes. The car does not need police markings. The red letters are the stop signal, whatever the car looks like."
+        },
+        {
+          "v": "A",
+          "text": "An ambulance with blue lights and siren is behind you at a red light. May you drive through?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. Make room without passing the red light. Your red light stays valid, even when you are trying to be helpful."
+        },
+        {
+          "v": "A",
+          "text": "What is the alcohol limit for an experienced driver?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "0.5 promille. That is 220 micrograms per litre of breath. Remember it as the higher of the two driving limits."
+        },
+        {
+          "v": "A",
+          "text": "And for a novice driver?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "0.2 promille. That is 88 micrograms per litre of breath. For many people a single glass is already enough to pass it."
+        },
+        {
+          "v": "A",
+          "text": "How long is someone a novice after a first licence at 18?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "5 years. A first licence at 16 gives 7 years, and so does a moped or tractor licence at 17. A car licence at 17 gives 5 years from that car licence."
+        },
+        {
+          "v": "A",
+          "text": "Above what level is an experienced driver's licence taken on the spot?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Above 1.3 promille. For novices it is above 0.8 promille. Do not confuse this with the limit at which you may drive."
+        },
+        {
+          "v": "A",
+          "text": "May you refuse a breath test if you have not been drinking?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. Refusing is an offence and your licence can be taken. The police do not need a suspicion before they ask you to blow."
+        },
+        {
+          "v": "B",
+          "text": "Ten down. So far I am still allowed to drive."
+        },
+        {
+          "v": "A",
+          "text": "Does a coffee help you sober up?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. Only time removes alcohol. Your body works at its own speed, about one glass in 1 to 1.5 hours."
+        },
+        {
+          "v": "A",
+          "text": "What is the limit when you combine alcohol and drugs?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Zero. Any measurable amount is punishable. Together, the substances make each other stronger, so even a little is too much."
+        },
+        {
+          "v": "A",
+          "text": "You feel drowsy from a medicine your doctor prescribed. May you drive?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. A prescription is not permission to drive while your ability is reduced. You must judge your own state, and the law covers medicines as well."
+        },
+        {
+          "v": "A",
+          "text": "From what age do you need a medical examination to renew a car licence?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "From 75. You complete a health declaration and see a doctor, and the CBR decides."
+        },
+        {
+          "v": "A",
+          "text": "You stand completely still at a red light. May you hold your phone?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Yes. But as soon as you move, you may not. The ban is about driving, and a car that stands still is not being driven."
+        },
+        {
+          "v": "A",
+          "text": "Does the handheld ban cover cyclists?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Yes. Cyclists are drivers. Pedestrians are not covered. Passengers are not covered either, because they are not driving."
+        },
+        {
+          "v": "A",
+          "text": "What is the maximum mass of a car you may drive with licence B?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "3,500 kilos, including the load. It is the permitted maximum that counts, not the weight on the day."
+        },
+        {
+          "v": "A",
+          "text": "How many passengers may you take, not counting yourself?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "8. For more you need a bus licence. Together with you that makes 9 people."
+        },
+        {
+          "v": "A",
+          "text": "How fast over the limit can cost a car driver the licence on the spot?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "50 kilometres per hour or more. For a moped the level is 30 kilometres per hour or more."
+        },
+        {
+          "v": "A",
+          "text": "A novice gets a point for speeding above how much on a motorway?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "More than 40 kilometres per hour over. On other roads more than 30. Smaller excesses still bring a fine, so there is no free margin."
+        },
+        {
+          "v": "B",
+          "text": "Twenty. I may need a coffee, although I now know it will not help with anything."
+        },
+        {
+          "v": "A",
+          "text": "How old must the coach of a 17 year old driver be?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "At least 27, with a car licence for at least 5 years. The coach must also be registered for that young driver."
+        },
+        {
+          "v": "A",
+          "text": "From what age must everyone be able to show identity to the police?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "From 14. You must show it when an official with that power asks for it."
+        },
+        {
+          "v": "A",
+          "text": "You scratch a parked car and nobody sees it. What must you do?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Leave your details or report it to the police. Driving away is an offence. The owner must be able to find out who you are, even for a tiny scratch."
+        },
+        {
+          "v": "A",
+          "text": "Does signing the accident statement form mean you admit guilt?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. It records the facts you agree on. Still, never sign a statement that you think is wrong."
+        },
+        {
+          "v": "A",
+          "text": "What number do you call for an injured person?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "112. It works for police, ambulance and fire brigade, all over the European Union."
+        },
+        {
+          "v": "A",
+          "text": "A motorcyclist is breathing normally. Do you remove the helmet?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "No. Leave it on unless breathing or resuscitation requires removal. Pulling it off could make a neck injury worse."
+        },
+        {
+          "v": "A",
+          "text": "How do you treat a burn?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Lukewarm running water for 10 to 20 minutes. Do not use ice, butter or cream."
+        },
+        {
+          "v": "A",
+          "text": "A car hits a child cyclist of 11 who made a mistake. Who pays in principle?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "The motorist, fully, unless the child did it on purpose or close to it. Children under 14 get extra protection in Dutch liability law."
+        },
+        {
+          "v": "A",
+          "text": "Is your car insurance still required if the car stands unused but registered?"
+        },
+        {
+          "pause": 4
+        },
+        {
+          "v": "A",
+          "text": "Yes. Only suspending the registration ends that duty. A parked car can still cause damage, so the duty to insure stays."
+        },
+        {
+          "v": "B",
+          "text": "That was all of them."
+        },
+        {
+          "v": "A",
+          "text": "Then say the ones you missed once more, sleep well, and take your identity document tomorrow."
+        }
+      ]
+    }
+  ]
+}

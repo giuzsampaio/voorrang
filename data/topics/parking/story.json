@@ -1,0 +1,228 @@
+{
+  "topic": "parking",
+  "chapter": 5,
+  "title": "The Delft squeeze",
+  "location": "Delft",
+  "teaser": "Narrow canals, broken yellow lines and an apple pie that is still out of reach.",
+  "scenes": [
+    {
+      "id": "parking-s01",
+      "narration": [
+        "Delft greets you with canals, leaning gables and streets built for handcarts. Annie pats the dashboard. \"Truus is small,\" she says, \"and still she does not fit everywhere.\" She balances the *appeltaart* tin on her knees. \"Today you learn the difference between standing still, stopping and parking. Lose that, and you lose the bet. I like my odds.\""
+      ]
+    },
+    {
+      "id": "parking-s02",
+      "narration": [
+        "In a narrow street Annie asks you to pull over. \"My friend Els has a book of mine.\" There is no sign, but a broken yellow line runs along the kerb. Els is not outside. Annie says, \"Just wait here with the engine running. You are behind the wheel, so you are not parked, are you?\" Her face gives nothing away."
+      ],
+      "choice": {
+        "prompt": "Do you wait?",
+        "options": [
+          {
+            "text": "Yes, with the engine on and yourself at the wheel you are only stopping.",
+            "correct": false,
+            "outcome": "Annie writes a large cross in her notebook. Waiting for someone who is not getting in now is parking, and a broken yellow line forbids parking."
+          },
+          {
+            "text": "No, drive on and find a place where you may park.",
+            "correct": true,
+            "outcome": "Annie almost smiles. Waiting is parking, whatever the engine does, and a broken yellow line forbids it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking-s03",
+      "narration": [
+        "Near the market a bus stop has a sign but no blocks on the road. No bus is in sight. Annie must get out here for the cheese stall. \"My knees are 68 years old,\" she says. \"Make it snappy, and make it legal.\""
+      ],
+      "media": {
+        "sign": "L3b"
+      },
+      "choice": {
+        "prompt": "May you let Annie out right by the bus stop sign?",
+        "options": [
+          {
+            "text": "Yes, if she gets out at once and you drive on.",
+            "correct": true,
+            "outcome": "She hops out, lively for her knees. At a bus stop you may stop only to let passengers in or out right away."
+          },
+          {
+            "text": "Yes, and you may also wait there until she has bought the cheese.",
+            "correct": false,
+            "outcome": "A bus driver taps his horn behind you. Waiting is not covered by the exception."
+          },
+          {
+            "text": "No, you may never stop within 12 metres of a bus stop sign.",
+            "correct": false,
+            "outcome": "Annie sighs. The ban is real, but letting passengers get in or out right away is the one exception."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking-s04",
+      "narration": [
+        "Annie returns with a block of old cheese. Two streets on, a cycle lane runs along the right side. A shop owner waves: your parcel is ready for Annie's niece. \"Stop there,\" says Annie, pointing at your own lane beside the cycle lane. \"Two seconds. Hazards on. Everybody does it.\""
+      ],
+      "choice": {
+        "prompt": "What do you do?",
+        "options": [
+          {
+            "text": "Drive on and stop where there is no cycle lane.",
+            "correct": true,
+            "outcome": "\"Good,\" says Annie. \"Not on the cycle lane, and not on the road beside it either.\""
+          },
+          {
+            "text": "Stop beside the cycle lane with hazard lights on.",
+            "correct": false,
+            "outcome": "A row of cyclists has to swing round you. Stopping is forbidden on the carriageway alongside a cycle lane, and hazard lights change nothing."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking-s05",
+      "narration": [
+        "Sjoerd appears on his delivery bicycle, sweating and cheerful. \"Saw you thinking,\" he says. \"Good sign. Rare in drivers.\" He points to a zebra crossing by the school. \"Drop me just before it, and put my bike in the back.\" Annie looks at Truus, then at the bicycle, then at you."
+      ],
+      "media": {
+        "sign": "L2"
+      },
+      "choice": {
+        "prompt": "Your bumper would be 3 metres before the crossing. Stop there?",
+        "options": [
+          {
+            "text": "No, stop at least 5 metres away from the crossing.",
+            "correct": true,
+            "outcome": "\"Technically correct,\" says Sjoerd, who likes that. Five metres is for the pedestrian crossing."
+          },
+          {
+            "text": "Yes, getting in and loading is not parking.",
+            "correct": false,
+            "outcome": "Sjoerd shakes his head. Here even stopping is banned: on the crossing and within 5 metres of it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking-s06",
+      "narration": [
+        "On the edge of the old town a sign with a blue square and the word zone appears. Blue lines mark the spaces. Annie digs a plastic parking disc out of the glovebox. It is older than you might expect. It is 13:20, and the sign shows 2 hours. \"Set it,\" she says, \"and do not be greedy.\""
+      ],
+      "media": {
+        "sign": "E10"
+      },
+      "choice": {
+        "prompt": "Which time do you set on the disc?",
+        "options": [
+          {
+            "text": "14:00",
+            "correct": false,
+            "outcome": "Annie takes the disc back. You may round up to the next half hour or hour, and after 13:20 that is 13:30."
+          },
+          {
+            "text": "13:30",
+            "correct": true,
+            "outcome": "Correct. Round up once, to 13:30, and be gone by 15:30."
+          },
+          {
+            "text": "13:20 is the only time allowed.",
+            "correct": false,
+            "outcome": "Honest, but you give away 10 minutes. Rounding up to 13:30 is allowed."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking-s07",
+      "narration": [
+        "Lunch is over. You are squeezed in along a canal, nose against a bollard, so you must reverse out. A pedestrian with a map strolls behind Truus. A cyclist is coming from the left. Annie closes her eyes. \"Tell me when we are alive on the other side.\""
+      ],
+      "choice": {
+        "prompt": "Who must wait?",
+        "options": [
+          {
+            "text": "You, until both of them are out of your way.",
+            "correct": true,
+            "outcome": "Annie opens one eye. Reversing means all other traffic goes first, people on foot included."
+          },
+          {
+            "text": "The pedestrian and the cyclist, because your reversing lights are on.",
+            "correct": false,
+            "outcome": "The cyclist rings angrily. A lamp gives no right of way: reversing is a special manoeuvre."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking-s08",
+      "narration": [
+        "Back at the parking bay, Sjoerd waits to say goodbye. You are about to open your door. The street is narrow and bicycles slide past your mirror like fish. You hear a bell, then another, and you cannot tell where from. \"In my job,\" says Sjoerd, \"a door is a wall.\""
+      ],
+      "choice": {
+        "prompt": "How do you get out?",
+        "options": [
+          {
+            "text": "Look in the mirror once and push the door wide.",
+            "correct": false,
+            "outcome": "The door misses a cyclist by a finger. A mirror has a blind spot, and you may never endanger others with a door."
+          },
+          {
+            "text": "Open it with your far hand, looking back over your shoulder first.",
+            "correct": true,
+            "outcome": "Sjoerd applauds. The far hand turns your body, so you see what is coming. People call it the Dutch reach."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking-s09",
+      "narration": [
+        "On the way out of Delft, Truus coughs twice and dies on the road outside town. Cars come fast, but the road is straight and they can see you well. You switch on the hazard lights. They work. Annie finds a red warning triangle under the cheese. \"Well,\" she says, \"is it compulsory?\""
+      ],
+      "choice": {
+        "prompt": "What does the law say?",
+        "options": [
+          {
+            "text": "It is always compulsory, 30 metres back.",
+            "correct": false,
+            "outcome": "That is the habit from other countries. Thirty metres is the right distance, but flashing hazard lights remove the duty."
+          },
+          {
+            "text": "With the hazard lights flashing it is not compulsory, though you may place it.",
+            "correct": true,
+            "outcome": "Annie nods. The triangle is required for a danger others cannot see in time, but not while the hazard lights flash."
+          }
+        ]
+      }
+    },
+    {
+      "id": "parking-s10",
+      "narration": [
+        "A farmer with a tow rope takes pity on Truus. He ties it on and grins. \"Who steers the little orange one?\" You raise your hand. Annie opens the cake tin, considers it, and closes it again. \"Not yet,\" she says. \"You still have three towns to survive.\""
+      ],
+      "choice": {
+        "prompt": "How long may the gap between the two cars be?",
+        "options": [
+          {
+            "text": "At most 5 metres, and you need your licence to steer.",
+            "correct": true,
+            "outcome": "The farmer shortens the rope. The gap is at most 5 metres and the person steering the towed car is a driver."
+          },
+          {
+            "text": "Any length, as long as you drive slowly.",
+            "correct": false,
+            "outcome": "The rope stretches far across a bend. The limit is 5 metres."
+          }
+        ]
+      }
+    }
+  ],
+  "debrief": [
+    "Stopping is for getting in or out, or loading, right away. Anything else is parking.",
+    "No stopping: 5 metres at a pedestrian crossing, 12 metres at a bus stop, and beside cycle lanes. No parking: 5 metres from a junction.",
+    "Blue zone: round your arrival time up once. Special manoeuvre: everyone else goes first."
+  ]
+}

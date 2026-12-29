@@ -59,7 +59,7 @@
       "sign": "A4"
     },
     "answer": false,
-    "explanation": "A blue square with a speed is an advisory speed: a recommendation for that stretch of road. A legal limit is shown in a round sign with a red ring. The trap is to read every number on a sign as a limit; you still have to choose a safe speed for the bend yourself.",
+    "explanation": "A blue square with a speed is an advisory speed: a recommendation for that stretch of road. A legal limit is shown in a round sign with a red ring, or on an electronic sign above the road. The trap is to read this blue number as a limit; you still have to choose a safe speed for the bend yourself.",
     "rule": "RVV 1990 Appendix 1 (A4)",
     "trap": "may-vs-must",
     "trapNote": "An advisory speed in a blue square is advice; a number in a red ring is a duty.",
@@ -628,7 +628,7 @@
       "sign": "F7"
     },
     "answer": true,
-    "explanation": "The sign forbids a U-turn only: you may not turn round on this road. An ordinary left turn into a side road is still allowed. In some countries a similar bent arrow bans the left turn, but the Dutch sign is about turning back.",
+    "explanation": "The sign forbids a U-turn only: you may not turn round on this road. An ordinary left turn into a side road is still allowed. The bent arrow can look like a ban on turning left, but the sign is about turning back.",
     "rule": "RVV 1990 Appendix 1 (F7)",
     "trap": "home-country-habit",
     "trapNote": "The sign bans turning round, not turning left.",
@@ -1186,7 +1186,7 @@
     "explanation": "The round blue sign with people marks a footpath. Car drivers belong on the carriageway, so driving or parking on the footpath is not allowed, not even slowly or briefly.",
     "rule": "RVV 1990 art. 10, Appendix 1 (G7)",
     "trap": "home-country-habit",
-    "trapNote": "In some countries two wheels on the pavement is tolerated; the Dutch rules do not allow it.",
+    "trapNote": "Two wheels on the pavement may be a habit from elsewhere; the Dutch rules do not allow it.",
     "difficulty": 1,
     "tags": [
       "footpath",
@@ -1205,7 +1205,7 @@
     "options": [
       "Stopping on the carriageway is forbidden",
       "You may not make a U-turn or reverse",
-      "Your vehicle must be able to drive faster than 60 km/h",
+      "Your vehicle must be able, and allowed, to drive at least 60 km/h",
       "You may rest on the hard shoulder when you are tired"
     ],
     "answer": [
@@ -1213,7 +1213,7 @@
       1,
       2
     ],
-    "explanation": "On a motorway you may not stop on the carriageway, turn round or reverse, and only drivers of vehicles able to go faster than 60 km/h may use it. The hard shoulder is for emergencies; being tired means you should have left at a service area.",
+    "explanation": "On a motorway you may not stop on the carriageway, turn round or reverse, and only motor vehicles that can and may drive at least 60 km/h may use it. The hard shoulder is for emergencies; being tired means you should have left at a service area.",
     "rule": "RVV 1990 art. 42 and 43",
     "trap": null,
     "difficulty": 2,
@@ -1226,13 +1226,13 @@
     "topic": "signs",
     "lesson": "signs-l05",
     "type": "number",
-    "prompt": "To use this road, your vehicle must be able to drive faster than what speed?",
+    "prompt": "What is the minimum speed a motor vehicle must be able, and allowed, to drive to use this road?",
     "media": {
       "sign": "G3"
     },
     "answer": 50,
     "unit": "km/h",
-    "explanation": "This is the sign for a main highway (autoweg): only drivers of vehicles able to go faster than 50 km/h may use it. The number 60 belongs to the motorway, which has a different sign.",
+    "explanation": "This is the sign for a main highway (autoweg): only motor vehicles that can and may drive at least 50 km/h may use it. The number 60 belongs to the motorway, which has a different sign.",
     "rule": "RVV 1990 art. 42",
     "trap": "number-swap",
     "trapNote": "Motorway and main highway have different thresholds: 60 and 50.",
@@ -1738,7 +1738,7 @@
     "answer": 0,
     "explanation": "LIJNBUS is for scheduled service buses and trams. The shorter word BUS also lets coaches in. Taxis are not named by either word; they need a separate sign or plate.",
     "rule": "RVV 1990 art. 81",
-    "trap": "number-swap",
+    "trap": "who-is-who",
     "trapNote": "BUS and LIJNBUS differ by one Dutch word and by who may enter.",
     "difficulty": 3,
     "tags": [
@@ -2194,7 +2194,7 @@
     },
     "answer": 12,
     "unit": "m",
-    "explanation": "Without markings, the ban reaches 12 metres from the bus stop. Stopping to let passengers get in or out is the exception. The number 5 belongs to junctions and pedestrian crossings.",
+    "explanation": "Without markings, the ban reaches 12 metres from the bus stop. Stopping to let passengers get in or out is the exception. The number 5 belongs to pedestrian crossings (no stopping) and junctions (no parking).",
     "rule": "RVV 1990 art. 23",
     "trap": "number-swap",
     "trapNote": "12 m is for bus stops, 5 m for crossings and junctions.",

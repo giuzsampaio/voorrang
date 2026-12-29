@@ -4,7 +4,7 @@ import * as store from './core/store.js';
 import * as data from './core/data.js';
 import * as progress from './core/progress.js';
 import { FIXTURE } from './core/env.js';
-import { h, icon, appBar, overlays } from './core/ui.js';
+import { h, icon, appBar, overlays, confirm, closeTopOverlay } from './core/ui.js';
 
 /** route name → { file in js/views/, bottom tab to highlight, title, focus: hide the tabs } */
 export const ROUTES = {
@@ -155,6 +155,8 @@ async function render() {
     setFocus(on) { if (!me.dead) setFocus(on); },
     onCleanup(fn) { if (me.dead) runCleanup(fn); else me.cleanups.push(fn); },
     isActive: () => !me.dead,
+    /** fn() returns confirm() options while leaving would lose something, else null. */
+    setLeaveGuard(fn) { me.guard = fn; },
   };
 
   const screen = h('div.screen.screen--enter', { dataset: { route: name } });
@@ -180,7 +182,31 @@ async function render() {
 
 // ---- boot ----------------------------------------------------------------------------------
 
-function onHashChange() {
+// The hash has already changed when we hear about it, so a guarded view is kept by stepping back.
+let restoring = null;   // resolves once that step back has happened
+let asking = false;
+
+async function guardLeave(options) {
+  const state = history.state;
+  const delta = state && typeof state.i === 'number' ? state.i - depth : null;   // null: a new entry
+  if (delta === 0) return false;
+  await new Promise(done => { restoring = done; if (delta === null) history.back(); else history.go(-delta); });
+  if (asking) { closeTopOverlay(); return true; }          // Back while the question is open: stay
+  asking = true;
+  const me = current;
+  const leave = await confirm(options);
+  asking = false;
+  if (leave && !me.dead) {
+    me.guard = null;
+    if (delta === null) history.forward(); else history.go(delta);
+  }
+  return true;
+}
+
+async function onHashChange() {
+  if (restoring) { const done = restoring; restoring = null; done(); return; }
+  const options = current && !current.dead && current.guard ? current.guard() : null;
+  if (options && await guardLeave(options)) return;
   scrolls.set(depth, window.scrollY);
   const state = history.state;
   if (state && typeof state.i === 'number') depth = state.i;          // back / forward
@@ -197,8 +223,7 @@ function watchDock() {
 async function registerServiceWorker() {
   if (FIXTURE || !('serviceWorker' in navigator)) return;
   try {
-    const res = await fetch('sw.js', { method: 'HEAD', cache: 'no-store' });
-    if (res.ok) await navigator.serviceWorker.register('sw.js');
+    await navigator.serviceWorker.register('sw.js');
   } catch (e) { console.warn('[app] service worker not registered', e && e.message); }
 }
 
@@ -215,7 +240,7 @@ function boot() {
   if (history.state && typeof history.state.i === 'number') depth = history.state.i;
   else history.replaceState({ i: 0 }, '');
   data.signs();
-  progress.ready();
+  if (store.get('profile.onboarded')) progress.ready();
   render();
   import('./core/player.js').catch(e => console.warn('[app] audio player not available', e && e.message));
   registerServiceWorker();

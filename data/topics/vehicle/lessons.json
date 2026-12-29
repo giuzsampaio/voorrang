@@ -1,0 +1,697 @@
+{
+  "topic": "vehicle",
+  "title": "Vehicle, lights, load, towing, tech & eco",
+  "intro": "Small numbers and small words decide this topic: 50 m, 1.6 mm, 1.35 m, 750 kg. Experienced drivers lose points here by trusting habits from home.",
+  "lessons": [
+    {
+      "id": "vehicle-l01",
+      "title": "Driving lights and the horn",
+      "minutes": 4,
+      "summary": "Choose lights by visibility and by who can be dazzled; the horn and flashing are only for danger.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "At night, and by day when visibility is **seriously reduced**, you drive with **dipped headlights**. Rear lights and the number plate light burn together with your headlights.\n\nStreet lighting does not change this."
+        },
+        {
+          "type": "rule",
+          "title": "Main beam",
+          "md": "You may use **main beam** instead of dipped beam, except:\n- by day\n- when road users come towards you (cyclists too)\n- when you follow another vehicle closely\n\nYou are never obliged to use it.",
+          "ref": "RVV 1990 art. 32"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Light",
+            "When you may use it"
+          ],
+          "rows": [
+            [
+              "Front fog lamps",
+              "Fog, snow or rain seriously limiting visibility"
+            ],
+            [
+              "Rear fog lamp",
+              "Only fog or snow, visibility under 50 m"
+            ],
+            [
+              "Daytime running lights",
+              "By day; rear often stays dark"
+            ]
+          ]
+        },
+        {
+          "type": "trap",
+          "title": "Rain and the rear fog lamp",
+          "md": "Heavy rain never allows the **rear** fog lamp, even if you see only 40 metres. The front fog lamps are allowed then. With front fog lamps on, dipped headlights are not required.",
+          "trap": "exception-word"
+        },
+        {
+          "type": "rule",
+          "title": "Horn and flashing",
+          "md": "Use the horn or a headlamp flash **only to warn of danger**. Not to greet, hurry someone or say \"after you\".",
+          "ref": "RVV 1990 art. 28"
+        },
+        {
+          "type": "mnemonic",
+          "md": "Rear fog: **F and S below fifty** (fog and snow, under 50 m). Rain is not on the list."
+        },
+        {
+          "type": "abroad",
+          "md": "In many countries a flash means \"go ahead\" and a friendly beep is normal. Here neither is a legal signal."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "dimlicht",
+              "en": "dipped headlights"
+            },
+            {
+              "nl": "groot licht",
+              "en": "main beam"
+            },
+            {
+              "nl": "mistachterlicht",
+              "en": "rear fog lamp"
+            },
+            {
+              "nl": "dagrijlicht",
+              "en": "daytime running light"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "vehicle-q001",
+        "vehicle-q003",
+        "vehicle-q005",
+        "vehicle-q007",
+        "vehicle-q009",
+        "vehicle-q011",
+        "vehicle-q013"
+      ]
+    },
+    {
+      "id": "vehicle-l02",
+      "title": "Standing still, breaking down and towing",
+      "minutes": 4,
+      "summary": "Outside built-up areas a standing vehicle needs lights in the dark; warn others with hazards or a triangle.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "A car that stands still in the dark can be almost invisible. The rules care most about places **outside built-up areas**, where traffic is fast."
+        },
+        {
+          "type": "rule",
+          "title": "Lights while standing",
+          "md": "Outside built-up areas, at night or in poor visibility, show **parking lights and rear lights** when your car or trailer stands on the carriageway, or on a parking strip, parking bay, hard shoulder or refuge of a motorway or expressway.",
+          "ref": "RVV 1990 art. 38 to 40"
+        },
+        {
+          "type": "rule",
+          "title": "Warning others",
+          "md": "A standing car or trailer that others may not see in time must be marked with a **warning triangle** about **30 metres** away, facing the danger. Flashing **hazard lights** replace the triangle.",
+          "ref": "RVV 1990 art. 58"
+        },
+        {
+          "type": "text",
+          "md": "You do not have to carry a triangle or a safety vest in the Netherlands, although both are sensible.\n\nWhen you **tow** a broken car, the gap between the two vehicles may be **5 metres** at most. Nobody may ride in a caravan or in the loading space."
+        },
+        {
+          "type": "trap",
+          "title": "Hazard lights are not a parking permit",
+          "md": "Flashing lights warn of danger. They never make a forbidden stop legal.",
+          "trap": "stop-vs-park"
+        },
+        {
+          "type": "mnemonic",
+          "md": "Triangle at **30**, tow rope max **5**."
+        },
+        {
+          "type": "abroad",
+          "md": "Many countries require a triangle and a vest in the car. The Netherlands does not, but your duty to warn others stays."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "gevarendriehoek",
+              "en": "warning triangle"
+            },
+            {
+              "nl": "alarmlichten",
+              "en": "hazard lights"
+            },
+            {
+              "nl": "vluchtstrook",
+              "en": "hard shoulder"
+            },
+            {
+              "nl": "slepen",
+              "en": "towing a vehicle"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "A simple order after a breakdown: get the car as far out of the way as you can, switch on the hazard lights, make sure you can be seen, and get yourself and your passengers to a safe place. On a motorway the hard shoulder is for emergencies only, so wait behind the barrier and call for help."
+        }
+      ],
+      "quiz": [
+        "vehicle-q015",
+        "vehicle-q016",
+        "vehicle-q018",
+        "vehicle-q019",
+        "vehicle-q021",
+        "vehicle-q022",
+        "vehicle-q024"
+      ]
+    },
+    {
+      "id": "vehicle-l03",
+      "title": "Tyres, warning lamps and the APK",
+      "minutes": 5,
+      "summary": "1.6 mm tread, red means stop, and the APK never takes away your own responsibility.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Tyres",
+          "md": "The legal minimum tread depth is **1.6 mm**. Winter tyres are **not compulsory** here. Studded tyres are banned, and snow chains are not allowed on public roads except in special cases.",
+          "ref": "Regeling voertuigen; Rijksoverheid"
+        },
+        {
+          "type": "text",
+          "md": "Check pressure about monthly, on **cold** tyres. Low pressure costs fuel, wears the tyre and makes steering vague. Little tread raises the risk of *aquaplaning* (floating on water)."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Lamp colour",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Red",
+              "Stop safely now (oil, coolant, charging, brakes)"
+            ],
+            [
+              "Amber",
+              "Check soon; drive with care"
+            ],
+            [
+              "Green or blue",
+              "Something is switched on"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Car",
+            "First APK",
+            "After that"
+          ],
+          "rows": [
+            [
+              "Petrol or electric",
+              "4 years",
+              "at 6 and 8, then yearly"
+            ],
+            [
+              "Diesel or gas",
+              "3 years",
+              "yearly"
+            ]
+          ]
+        },
+        {
+          "type": "rule",
+          "title": "Your responsibility",
+          "md": "The APK (periodic test) checks one moment. Between tests you must keep the car safe yourself: lights, tyres, brakes, windscreen. Front side windows and windscreen must pass at least **55%** of light.",
+          "ref": "Vehicle Regulations; Rijksoverheid"
+        },
+        {
+          "type": "trap",
+          "title": "4 mm is advice",
+          "md": "For winter tyres 4 mm is **recommended**, but the legal limit stays 1.6 mm. A valid APK also does not make a broken lamp legal.",
+          "trap": "number-swap"
+        },
+        {
+          "type": "mnemonic",
+          "md": "Diesel goes first: **3**. Petrol gets one more: **4**."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "APK",
+              "en": "periodic vehicle test"
+            },
+            {
+              "nl": "profieldiepte",
+              "en": "tread depth"
+            },
+            {
+              "nl": "bandenspanning",
+              "en": "tyre pressure"
+            },
+            {
+              "nl": "winterbanden",
+              "en": "winter tyres"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Learn the common symbols: an oil can means oil pressure, a thermometer in liquid means coolant temperature, a battery means the charging system. A red brake symbol can mean the parking brake is on, but if it stays lit with the brake off, stop. Also watch for tyre pressure and airbag warnings. Never open a hot cooling system."
+        }
+      ],
+      "quiz": [
+        "vehicle-q026",
+        "vehicle-q028",
+        "vehicle-q030",
+        "vehicle-q032",
+        "vehicle-q034",
+        "vehicle-q036",
+        "vehicle-q038"
+      ]
+    },
+    {
+      "id": "vehicle-l04",
+      "title": "Belts, child seats and loose things",
+      "minutes": 4,
+      "summary": "Everyone belted; under 1.35 m and under 18 needs a child restraint; never rear-facing against a live airbag.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Seat belts",
+          "md": "Driver and passengers use the available belts, in front and behind. Where there are belts, you may not carry more people than belts.",
+          "ref": "RVV 1990 art. 59"
+        },
+        {
+          "type": "rule",
+          "title": "Children",
+          "md": "Under 18 **and** shorter than **1.35 m**: an approved child seat or booster. A **rear-facing** seat may only be on a seat with an airbag if the airbag is switched off.",
+          "ref": "RVV 1990 art. 59"
+        },
+        {
+          "type": "text",
+          "md": "Exceptions that exist:\n- a third child of 3 or older may use a belt in the back if two child seats leave no room\n- on an occasional short trip, a child of 3 or older who is not your own may sit in front with just the belt\n- taxis have their own rules\n\nFor children under 12 the driver is responsible and gets the fine."
+        },
+        {
+          "type": "trap",
+          "title": "Height and age together",
+          "md": "An adult of 1.30 m needs no child seat. A tall 8-year-old of 1.40 m can use the belt.",
+          "trap": "scope"
+        },
+        {
+          "type": "text",
+          "md": "A **head restraint** should be high, about level with the top of your head, and close behind it. It is there to limit neck injury.\n\nSecure dogs and heavy bags. In a crash, loose things keep moving forward."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**135** and **18**: below both means a child seat."
+        },
+        {
+          "type": "abroad",
+          "md": "Some countries use 1.50 m or an age limit. In the Netherlands remember 1.35 m."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "autogordel",
+              "en": "seat belt"
+            },
+            {
+              "nl": "kinderzitje",
+              "en": "child seat"
+            },
+            {
+              "nl": "zittingverhoger",
+              "en": "booster seat"
+            },
+            {
+              "nl": "hoofdsteun",
+              "en": "head restraint"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "vehicle-q040",
+        "vehicle-q041",
+        "vehicle-q042",
+        "vehicle-q044",
+        "vehicle-q045",
+        "vehicle-q047",
+        "vehicle-q048"
+      ]
+    },
+    {
+      "id": "vehicle-l05",
+      "title": "Load and dimensions",
+      "minutes": 4,
+      "summary": "Secure the load, keep lights and plate visible, 1 metre behind at most for ordinary goods.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Ordinary load on a car",
+          "md": "Ordinary goods may not stick out at the front and may protrude at most **1 metre** behind. Keep them within the sides of the car: goods on a rear carrier may not be wider than the car. Secure them well.",
+          "ref": "Rijksoverheid; Regeling voertuigen art. 5.18"
+        },
+        {
+          "type": "text",
+          "md": "Long one-piece (indivisible) loads have separate rules with marking boards: red and white diagonal stripes. Lights and number plate must stay visible.\n\nIf a **bike carrier** hides your plate, fit a white plate with your registration.\n\nA roof box and load raise fuel use and change handling; extra mass can lengthen the braking distance. The permitted maximum mass is on your registration certificate."
+        },
+        {
+          "type": "table",
+          "headers": [
+            "Limit",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Height including load",
+              "4 m"
+            ],
+            [
+              "Width, paved road",
+              "2.55 m"
+            ],
+            [
+              "Length of a passenger car",
+              "12 m"
+            ]
+          ]
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "C17",
+            "C18",
+            "C19"
+          ],
+          "md": "C17 length, C18 width, C19 height, each including the load. A roof box counts for height."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "C20",
+            "C21"
+          ],
+          "md": "C20 limits the load on one axle. C21 limits the total weight of vehicle or combination."
+        },
+        {
+          "type": "trap",
+          "title": "Read the arrows",
+          "md": "Arrows at top and bottom mean **height**; at the sides, **width**. C17 counts the whole combination, so your trailer counts.",
+          "trap": "sign-lookalike"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "lading",
+              "en": "load"
+            },
+            {
+              "nl": "fietsendrager",
+              "en": "bicycle carrier"
+            },
+            {
+              "nl": "kenteken",
+              "en": "vehicle registration number"
+            },
+            {
+              "nl": "doorrijhoogte",
+              "en": "clearance height"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "Spread the load well. Put heavy items low and close to the back seat, so they do not fly forward when you brake and do not press the rear of the car down too far. After loading, check tyre pressure and the headlamp aim, because a heavy boot can make your dipped beam dazzle others. Look in your mirrors: if you cannot see behind you, rearrange the load."
+        }
+      ],
+      "quiz": [
+        "vehicle-q050",
+        "vehicle-q052",
+        "vehicle-q054",
+        "vehicle-q056",
+        "vehicle-q058",
+        "vehicle-q060",
+        "vehicle-q062"
+      ]
+    },
+    {
+      "id": "vehicle-l06",
+      "title": "Trailers and caravans",
+      "minutes": 5,
+      "summary": "750 and 3,500 decide your licence; 90 is your top speed; ease off when it sways.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "Licence B",
+          "md": "You may tow:\n- a trailer with permitted maximum mass up to **750 kg**\n- a heavier one if car plus trailer together are at most **3,500 kg**\n\nWith **code 96** (B+) the combination may be **4,250 kg**. **BE** allows a trailer up to 3,500 kg.",
+          "ref": "Rijksoverheid"
+        },
+        {
+          "type": "text",
+          "md": "Use the **permitted maximum masses** on the registration, not today's real weight. A trailer over 750 kg has its own yellow plate; a lighter one carries a white copy of yours. A backup cable or coupling must hold it if it comes loose."
+        },
+        {
+          "type": "rule",
+          "title": "Speed and lanes",
+          "md": "Car with a trailer up to 3,500 kg: at most **90 km/h** on motorways and expressways, 80 outside built-up areas, 50 inside. On a motorway with three or more lanes, combinations over **7 m** keep to the two right lanes.",
+          "ref": "RVV 1990 art. 22 and 43"
+        },
+        {
+          "type": "text",
+          "md": "Put heavy items low and near the axle. Too little **nose weight** (weight on the towball) makes a caravan unstable, especially in crosswinds. Make sure you can see past it; extra mirrors help.\n\n**Swaying:** come off the accelerator, keep the wheel steady, never accelerate. Brake in a controlled way if needed."
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "C10",
+            "J31"
+          ],
+          "md": "C10: no motor vehicles with a trailer. J31: side winds."
+        },
+        {
+          "type": "trap",
+          "title": "90 is a ceiling",
+          "md": "On an 80 road you still drive 80. The motorway limit for cars does not apply with a trailer.",
+          "trap": "scope"
+        },
+        {
+          "type": "mnemonic",
+          "md": "**750, 3500, 4250**: trailer, B, B with 96."
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "aanhangwagen",
+              "en": "trailer"
+            },
+            {
+              "nl": "caravan",
+              "en": "caravan"
+            },
+            {
+              "nl": "trekhaak",
+              "en": "towbar"
+            },
+            {
+              "nl": "kogeldruk",
+              "en": "nose weight"
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        "vehicle-q064",
+        "vehicle-q066",
+        "vehicle-q068",
+        "vehicle-q070",
+        "vehicle-q072",
+        "vehicle-q074",
+        "vehicle-q076"
+      ]
+    },
+    {
+      "id": "vehicle-l07",
+      "title": "Driver assistance systems",
+      "minutes": 4,
+      "summary": "The system helps, the driver stays responsible, and signs beat screens.",
+      "blocks": [
+        {
+          "type": "rule",
+          "title": "The CBR principle",
+          "md": "**You** carry out the driving task, not the car. Know what each system can do and where it stops. Weather, road and traffic affect how it works.\n\nSince 1 October 2026 the theory questions on these systems focus on using them properly while you stay in control. The number of exam questions did not change.",
+          "ref": "CBR Rijprocedure B; CBR news 17 August 2026"
+        },
+        {
+          "type": "table",
+          "headers": [
+            "System",
+            "What it does"
+          ],
+          "rows": [
+            [
+              "ABS",
+              "Prevents locked wheels so you can steer"
+            ],
+            [
+              "ESC",
+              "Helps correct a skid"
+            ],
+            [
+              "Adaptive cruise control",
+              "Keeps speed and distance"
+            ],
+            [
+              "Lane keeping",
+              "Helps you stay in the lane"
+            ],
+            [
+              "Emergency braking",
+              "Brakes if a crash threatens"
+            ],
+            [
+              "Speed assistant",
+              "Warns about the limit"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "md": "New cars in the EU have had to carry speed assistance, drowsiness warning and reversing detection since July 2024. Speed assistance can be overridden or switched off. **eCall** calls 112 after a serious crash."
+        },
+        {
+          "type": "trap",
+          "title": "Comfort changes behaviour",
+          "md": "Do not follow closer because \"the car will brake\". Do not stop looking over your shoulder because of blind-spot sensors.",
+          "trap": "looks-safe"
+        },
+        {
+          "type": "text",
+          "md": "Snow, dirt, low sun, heavy rain or faded lines can blind sensors. When in doubt, switch off and drive yourself. Navigation is advice; signs and markings are the rules."
+        },
+        {
+          "type": "mnemonic",
+          "md": "**Help, not driver.**"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "rijhulpsystemen",
+              "en": "driver assistance systems"
+            },
+            {
+              "nl": "noodremsysteem",
+              "en": "emergency braking system"
+            },
+            {
+              "nl": "rijstrook",
+              "en": "lane"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "**ESC** can brake single wheels to help you keep your direction, but it cannot beat physics. **Lane keeping** needs visible lines. **Parking sensors and cameras** can miss thin posts, low objects or a child, so still look around. Names differ between car makes, so learn what your own system really does. Set up systems before you drive, not while moving. Warnings are a reason to act, and silence is not proof that everything is safe."
+        }
+      ],
+      "quiz": [
+        "vehicle-q079",
+        "vehicle-q080",
+        "vehicle-q082",
+        "vehicle-q083",
+        "vehicle-q085",
+        "vehicle-q086",
+        "vehicle-q088"
+      ]
+    },
+    {
+      "id": "vehicle-l08",
+      "title": "Eco-driving, electric cars and clean-air zones",
+      "minutes": 4,
+      "summary": "Shift early, look ahead, and read the zone sign: it now lists who is kept out.",
+      "blocks": [
+        {
+          "type": "text",
+          "md": "**Het Nieuwe Rijden** (the Dutch eco-driving style):\n- shift up early: about **2,500 rpm** petrol, **2,000 rpm** diesel\n- look far ahead and coast in gear\n- drive at a steady speed\n- check tyre pressure, remove unused roof racks\n- switch off the engine at longer stops"
+        },
+        {
+          "type": "text",
+          "md": "**Electric and hybrid cars** recover energy when slowing (*regenerative braking*). You still need the normal brakes. They are quiet, so others may not hear you. After a crash, keep away from orange high-voltage cables."
+        },
+        {
+          "type": "rule",
+          "title": "Noise",
+          "md": "Drivers must not make unnecessary noise, APK or not.",
+          "ref": "RVV 1990 art. 57"
+        },
+        {
+          "type": "rule",
+          "title": "Environmental and zero-emission zones",
+          "md": "**Environmental zones** can keep out older diesels; petrol cars may enter. **Zero-emission zones** target vans and lorries, not passenger cars.",
+          "ref": "RVV 1990 art. 86c to 86e; Rijksoverheid"
+        },
+        {
+          "type": "sign",
+          "codes": [
+            "C22e",
+            "C22a",
+            "C22b"
+          ],
+          "md": "First: the zone sign used since 2026 (our drawing is simplified). The plates under it list the vehicle types and emission classes that may not enter, and a matching sign marks the end of the zone. The other two are the old signs, shown only so you recognise them: they are no longer current (transition ended 1 July 2026)."
+        },
+        {
+          "type": "trap",
+          "title": "The sub-plate flipped",
+          "md": "The new sub-plate lists the emission classes that **may not** enter. The old style listed who was allowed.",
+          "trap": "negation"
+        },
+        {
+          "type": "dutch",
+          "terms": [
+            {
+              "nl": "milieuzone",
+              "en": "environmental zone"
+            },
+            {
+              "nl": "zero-emissiezone",
+              "en": "zone for emission-free vehicles only"
+            },
+            {
+              "nl": "zuinig rijden",
+              "en": "economical driving"
+            },
+            {
+              "nl": "uitstoot",
+              "en": "emissions"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "md": "The **economy gauge** or trip computer shows how much energy you use now and on average. Watch it to learn which habits cost most. Cruise control helps hold a steady speed on a quiet, flat road, but take over in traffic or bad weather. Do not leave the engine running just to warm up the car or to keep the radio on. For electric cars, gentle driving also gives more range, and cold weather can reduce it."
+        }
+      ],
+      "quiz": [
+        "vehicle-q090",
+        "vehicle-q091",
+        "vehicle-q093",
+        "vehicle-q095",
+        "vehicle-q097",
+        "vehicle-q099",
+        "vehicle-q101"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "topic": "vehicle",
+  "chapter": 7,
+  "title": "Lights out in Eindhoven",
+  "location": "Eindhoven",
+  "teaser": "Truus has no sensors, no screen and a tyre Annie would rather not discuss.",
+  "scenes": [
+    {
+      "id": "vehicle-s01",
+      "narration": [
+        "Eindhoven glows before you even reach it. \"City of light and technology,\" says Annie, patting the dashboard. Truus, born 1974, has no screen, no sensors and no lane assistant. Her most advanced feature is Annie shouting. It is raining hard and the road ahead disappears into a grey wall. You can see perhaps forty metres."
+      ],
+      "choice": {
+        "prompt": "Annie asks: \"Which fog lamps may you use now?\"",
+        "options": [
+          {
+            "text": "Front and rear, we can barely see.",
+            "correct": false,
+            "outcome": "Annie flicks your hand away. The rear fog lamp is only for fog or snow under 50 metres."
+          },
+          {
+            "text": "The front fog lamps, not the rear one.",
+            "correct": true,
+            "outcome": "\"Good,\" says Annie. Rain can justify front fog lamps, but never the rear fog lamp."
+          },
+          {
+            "text": "Only the rear one, so others see us.",
+            "correct": false,
+            "outcome": "\"Others would see red glare and miss our brake lights.\" Rain never allows it."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vehicle-s02",
+      "narration": [
+        "The rain stops and darkness falls on the ring road outside town. Nothing ahead, nothing coming, so Truus shines her main beam proudly into the fields. Then a small white light bobs towards you. It is Sjoerd on his cargo bike, delivering light bulbs, which feels appropriate."
+      ],
+      "choice": {
+        "prompt": "What do you do with your main beam?",
+        "options": [
+          {
+            "text": "Keep it on, the rule is about oncoming cars.",
+            "correct": false,
+            "outcome": "Sjoerd wobbles, blinded. \"All road users!\" he shouts, correct as usual."
+          },
+          {
+            "text": "Flash it twice to say hello.",
+            "correct": false,
+            "outcome": "\"A greeting is not a danger,\" says Annie. Flashing is only to warn of danger."
+          },
+          {
+            "text": "Dip it: an oncoming cyclist is a road user too.",
+            "correct": true,
+            "outcome": "Sjoerd lifts a hand in thanks. Main beam is not allowed with any oncoming road user."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vehicle-s03",
+      "narration": [
+        "Truus coughs, shudders and dies on a narrow lane just outside the built-up area. You roll to a stop on the carriageway. Her hazard lights have not worked since 1992. It is dark, and a bend hides you from behind."
+      ],
+      "media": {
+        "sign": "J37"
+      },
+      "choice": {
+        "prompt": "How do you protect the car?",
+        "options": [
+          {
+            "text": "Keep parking and rear lights on and put the triangle about 30 metres back.",
+            "correct": true,
+            "outcome": "Annie hands you a triangle from 1981. A standing car that is a hazard must be marked."
+          },
+          {
+            "text": "Stay inside with the interior light on.",
+            "correct": false,
+            "outcome": "\"A cosy way to be hit,\" says Annie. Warn traffic and show parking and rear lights."
+          },
+          {
+            "text": "Put the triangle right behind the bumper.",
+            "correct": false,
+            "outcome": "Drivers would see it too late. About 30 metres back gives them time."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vehicle-s04",
+      "narration": [
+        "A tow from Sjoerd's friend, who has a van, takes you to a garage. The mechanic kicks a tyre thoughtfully. \"One point five millimetres,\" he says. Annie pretends to study a calendar. \"She passed every test I ever gave her,\" she mutters. Truus is over 50, so she is exempt from the APK, which Annie mentions far too often."
+      ],
+      "choice": {
+        "prompt": "Is the tyre legal?",
+        "options": [
+          {
+            "text": "Yes, a car without APK duty has no tread limit.",
+            "correct": false,
+            "outcome": "\"The road does not care about her birthday,\" says the mechanic. The limit still applies."
+          },
+          {
+            "text": "No, the minimum is 1.6 mm, APK exemption or not.",
+            "correct": true,
+            "outcome": "The mechanic nods. Being exempt from a test never excuses an unsafe car."
+          },
+          {
+            "text": "Yes, anything above 1 mm is fine.",
+            "correct": false,
+            "outcome": "No. The legal minimum is 1.6 mm."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vehicle-s05",
+      "narration": [
+        "Annie's great-niece Noor, seven years old and 1.25 metres tall, joins for the afternoon. She points at the front seat. \"I'm practically an adult,\" she says. Her child seat is in the boot, under a box of lamps."
+      ],
+      "choice": {
+        "prompt": "What is the rule?",
+        "options": [
+          {
+            "text": "She is seven, so the belt alone is enough.",
+            "correct": false,
+            "outcome": "Age is not the test here: under 18 and under 1.35 m means a child restraint."
+          },
+          {
+            "text": "It is a short trip, so she can sit on your lap.",
+            "correct": false,
+            "outcome": "Annie looks at you over her glasses. A lap is never a restraint."
+          },
+          {
+            "text": "Under 1.35 m she needs an approved child seat or booster.",
+            "correct": true,
+            "outcome": "Noor sighs and climbs into her seat in the back, like a queen taking a throne."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vehicle-s06",
+      "narration": [
+        "At a lamp museum you collect a long box of antique tubes. Truus has a roof rack with the structural confidence of wet toast. The box can stick out in front, or well behind, depending how you arrange it."
+      ],
+      "choice": {
+        "prompt": "Annie asks what the simple rule is for ordinary goods.",
+        "options": [
+          {
+            "text": "Nothing sticking out in front, and at most 1 metre behind.",
+            "correct": true,
+            "outcome": "Annie approves, then ties a knot you have never seen before."
+          },
+          {
+            "text": "Up to 2 metres behind if you drive slowly.",
+            "correct": false,
+            "outcome": "Speed does not stretch the limit. One metre is the figure to know."
+          },
+          {
+            "text": "Anywhere, as long as a red rag is on it.",
+            "correct": false,
+            "outcome": "\"A rag is not a rule,\" says Annie."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vehicle-s07",
+      "narration": [
+        "Back on the motorway, a gleaming electric car glides past. Its driver reads a book. Well, a tablet, which is worse. Adaptive cruise control holds his distance and he has clearly given the car the whole job. Annie snorts. \"He thinks the car has a licence.\""
+      ],
+      "choice": {
+        "prompt": "Who is responsible for his following distance?",
+        "options": [
+          {
+            "text": "The car, while the system is switched on.",
+            "correct": false,
+            "outcome": "No. You stay responsible for the whole driving task."
+          },
+          {
+            "text": "The driver: the system only assists.",
+            "correct": true,
+            "outcome": "Correct. Holding a tablet is also banned while driving."
+          },
+          {
+            "text": "The manufacturer, if the car brakes too late.",
+            "correct": false,
+            "outcome": "Perhaps in a courtroom drama. On the road, you are the driver."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vehicle-s08",
+      "narration": [
+        "In the evening you reach a new emission zone sign at the start of a street. A plate under it lists vehicle types and emission classes. Truus eyes it nervously, if a headlamp can look nervous. She runs on petrol."
+      ],
+      "choice": {
+        "prompt": "What do the classes on the new sub-plate show?",
+        "options": [
+          {
+            "text": "Which classes are welcome.",
+            "correct": false,
+            "outcome": "That was the old style. The new plate lists the ones without access."
+          },
+          {
+            "text": "How much you must pay.",
+            "correct": false,
+            "outcome": "There is no price on it: it is about access."
+          },
+          {
+            "text": "Which emission classes may not enter.",
+            "correct": true,
+            "outcome": "Right. The new style lists who is kept out."
+          }
+        ]
+      }
+    },
+    {
+      "id": "vehicle-s09",
+      "narration": [
+        "Annie parks under an array of coloured lamps that change slowly over the square. \"The exam is also a light show,\" she says. \"Numbers glow, traps hide in the dark.\" Sjoerd rolls up with three chips and a receipt. \"You still owe me for the bulbs,\" he says. He is, annoyingly, right.",
+        "Annie cuts her appeltaart with a ruler to show you exactly one metre of it. Sadly, it is not a metre of cake."
+      ]
+    }
+  ],
+  "debrief": [
+    "Rear fog lamp: fog or snow under 50 metres, never rain. Main beam never at any oncoming road user.",
+    "Remember 30, 1.6, 1.35 and 1: triangle, tread, child seat height and rear overhang.",
+    "Technology helps, but you stay the driver: read the signs, keep your distance."
+  ]
+}

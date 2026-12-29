@@ -15,9 +15,9 @@
         },
         {
           "type": "rule",
-          "title": "Three answers, one rule",
-          "ref": "CBR (hazard and insight questions)",
-          "md": "- **Brake** when there is a concrete, immediate danger, or when you are sure you must slow down a lot or stop. A ball rolls into the street. The queue ahead stands still. A pedestrian steps onto the zebra crossing.\n- **Ease off the accelerator** when the situation is unclear or may develop. A child cycles near the kerb. Someone sits in a parked car. A van blocks your view of a side road.\n- **Carry on** when nothing you see concerns you. Cyclists on a separate path behind a verge. People walking calmly on the pavement."
+          "title": "Three answers: a rule of thumb",
+          "ref": "Good practice (defensive driving)",
+          "md": "This is the app's way to judge a situation, not an official rule. The old hazard-perception part of the exam used exactly these three answers.\n\n- **Brake** when there is a concrete, immediate danger, or when you are sure you must slow down a lot or stop. A ball rolls into the street. The queue ahead stands still. A pedestrian steps onto the zebra crossing.\n- **Ease off the accelerator** when the situation is unclear or may develop. A child cycles near the kerb. Someone sits in a parked car. A van blocks your view of a side road.\n- **Carry on** when nothing you see concerns you. Cyclists on a separate path behind a verge. People walking calmly on the pavement."
         },
         {
           "type": "text",
@@ -217,7 +217,7 @@
             [
               "Speed pedelec (yellow plate)",
               "45 km/h",
-              "Same as a moped: never the ordinary cycle path"
+              "Cycle/moped path or carriageway; ordinary cycle path only if a sub-plate allows it"
             ],
             [
               "E-bike",
@@ -269,7 +269,7 @@
         },
         {
           "type": "text",
-          "md": "**E-scooters:** a motor-driven e-scooter may use the road only if the vehicle authority RDW has approved the model, and since July 2025 it also needs a number plate. Many unapproved ones are still around, so expect them anyway.\n\n**Helmets** are compulsory on mopeds, speed pedelecs and, since 2023, light mopeds. Not on e-bikes.\n\nYou will meet **motorcyclists** riding between slow queues on the motorway: check your mirrors before you change lanes in a traffic jam."
+          "md": "**E-scooters** that drive themselves may use the road only if the vehicle authority RDW has approved the model. An approved one needs a number plate and insurance, and the rider must be 16 or older. Many unapproved ones are still around, so expect them anyway.\n\n**Helmets** are compulsory on mopeds, speed pedelecs and, since 2023, light mopeds. Not on e-bikes (a duty for riders under 18 is planned, but is not law at the end of 2026).\n\nYou will meet **motorcyclists** riding between slow queues on the motorway: check your mirrors before you change lanes in a traffic jam."
         },
         {
           "type": "dutch",
@@ -461,11 +461,11 @@
           "type": "rule",
           "title": "Agricultural vehicles",
           "ref": "RVV 1990 art. 22a; Rijksoverheid",
-          "md": "Tractors are slow: at most 25 km/h, or 40 km/h with a registration plate on roads outside built-up areas. They are wide, leave mud on the road and turn into fields where you do not expect a turn. A wide trailer can hide the indicators.\n\nA flashing **amber** light warns you. It gives no priority."
+          "md": "Tractors are slow: at most 25 km/h, or 40 km/h with a registration plate on roads outside built-up areas and on some roads inside them. They are wide, leave mud on the road and turn into fields where you do not expect a turn. A wide trailer can hide the indicators.\n\nA flashing **amber** light warns you. It gives no priority."
         },
         {
           "type": "text",
-          "md": "**Horses.** A rider is a driver, so priority from the right applies. Horses take fright easily: slow right down, pass wide, be ready to stop, and never use the horn or rev the engine.\n\n**Wild animals** cross mostly at dusk and dawn, and deer rarely come alone. Slow down and brake in a straight line; swerving usually ends worse."
+          "md": "**Horses.** A rider is a driver, so priority from the right applies. Horses take fright easily: slow right down, pass wide, be ready to stop, and never use the horn or rev the engine.\n\n**Wild animals** cross mostly at dusk and dawn, and deer often cross in groups. Slow down and brake in a straight line; swerving usually ends worse."
         },
         {
           "type": "sign",
@@ -579,7 +579,7 @@
           "type": "rule",
           "title": "Fog",
           "ref": "RVV 1990 art. 19, 32 and 34",
-          "md": "Use dipped headlights, never main beam. Front fog lamps are allowed when fog, snow or rain seriously reduce visibility. The **rear fog lamp** only in fog or snowfall with less than **50 metres** of view, and never in rain.\n\nHectometre posts stand 100 metres apart: use them to judge your view. Do not hang on to the tail lights ahead."
+          "md": "Use dipped headlights. Do not use main beam: fog throws the light back. Front fog lamps are allowed when fog, snow or rain seriously reduce visibility. The **rear fog lamp** only in fog or snowfall with less than **50 metres** of view, and never in rain.\n\nHectometre posts stand 100 metres apart: use them to judge your view. Do not hang on to the tail lights ahead."
         },
         {
           "type": "text",
@@ -656,7 +656,7 @@
         },
         {
           "type": "text",
-          "md": "Barriers closing while you are still on the crossing? **Drive on**, through the barrier if you must: rail manager ProRail says a barrier gives way. If the car will not move, everyone gets out, moves well away from the track and calls 112."
+          "md": "Barriers closing while you are still on the crossing? **Drive on**, through the barrier if you must. Rail manager ProRail advises this because a barrier is made to break. If the car will not move, everyone gets out, moves well away from the track and calls 112."
         },
         {
           "type": "sign",
@@ -682,7 +682,7 @@
         },
         {
           "type": "text",
-          "md": "**Tunnels.** Lights on, sunglasses off, keep your distance. Stopping in a tunnel is forbidden. If you see smoke or fire: leave your car and walk to the nearest emergency door, away from the smoke. Listen to the loudspeakers and the radio."
+          "md": "**Tunnels.** Lights on, sunglasses off, keep your distance. Stopping in a tunnel is forbidden. If you see smoke or fire: switch off the engine, leave the key in the car and walk to the nearest emergency door, away from the smoke. Listen to the loudspeakers and the radio."
         },
         {
           "type": "rule",
@@ -755,7 +755,7 @@
           "type": "rule",
           "title": "Fatigue",
           "ref": "SWOV; ANWB advice",
-          "md": "**Signs:** yawning again and again, heavy eyelids, losing concentration, drifting in your lane, missing an exit.\n\n**What helps:** sleep. Stop at a parking area, never on the hard shoulder, and take a short nap of about 20 minutes, or let someone else drive. Coffee helps a little and only for a short time.\n\n**What does not cure it:** an open window, loud music, chewing gum."
+          "md": "**Signs:** yawning again and again, heavy eyelids, losing concentration, drifting in your lane, missing an exit.\n\n**What helps:** sleep. Stop at a parking area, never on the hard shoulder, and take a short nap of about 20 minutes, or let someone else drive. Coffee helps a little and only for a short time.\n\n**What does not cure it:** an open window or loud music."
         },
         {
           "type": "rule",
